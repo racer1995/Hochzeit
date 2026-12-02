@@ -1,0 +1,11 @@
+# Private Hochzeitseinladung: bitte nicht in Suchmaschinen aufnehmen.
+# Link-Vorschau-Dienste (WhatsApp, Facebook, Telegram, Slack, X) dürfen die Passwortseite für die Vorschau lesen.
+User-agent: facebookexternalhit
+User-agent: WhatsApp
+User-agent: TelegramBot
+User-agent: Slackbot-LinkExpanding
+User-agent: Twitterbot
+Allow: /
+
+User-agent: *
+Disallow: /
