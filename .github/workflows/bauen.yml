@@ -62,12 +62,15 @@ jobs:
         run: |
           set -o pipefail
           umask 077
-          # Schlüssel tolerant einlesen (Leerzeichen, Zeilenumbrüche, Anführungszeichen beim Kopieren)
-          schluessel=$(printf '%s' "$QUELL_SCHLUESSEL" | tr -d '[:space:]`"'"'" | grep -io 'AGE-SECRET-KEY-1[0-9A-Za-z]*' | head -n1 | tr '[:lower:]' '[:upper:]' || true)
-          if [ -z "$schluessel" ]; then
-            echo "::error::QUELL_SCHLUESSEL enthält keinen Schlüssel, der mit AGE-SECRET-KEY-1 beginnt. Bitte das Secret neu anlegen."
+          # Schlüssel tolerant einlesen: nur Buchstaben/Ziffern behalten (entfernt Leerzeichen, Anführungszeichen,
+          # unsichtbare Zeichen und typografische Bindestriche aus Chat-Apps), dann Bindestriche neu setzen
+          sauber=$(printf '%s' "$QUELL_SCHLUESSEL" | LC_ALL=C tr -cd 'A-Za-z0-9' | tr '[:lower:]' '[:upper:]')
+          rest=$(printf '%s' "$sauber" | grep -o 'AGESECRETKEY1[0-9A-Z]\{58\}' | head -n1 | cut -c14- || true)
+          if [ -z "$rest" ]; then
+            echo "::error::QUELL_SCHLUESSEL enthält keinen gültigen Schlüssel (Länge gesamt ${#QUELL_SCHLUESSEL}, davon Buchstaben/Ziffern ${#sauber}, erwartet 71). Bitte das Secret neu anlegen."
             exit 1
           fi
+          schluessel="AGE-SECRET-KEY-1$rest"
           printf '%s\n' "$schluessel" > "$RUNNER_TEMP/schluessel.txt"
           if ! age -d -i "$RUNNER_TEMP/schluessel.txt" -o "$RUNNER_TEMP/quelle.tar.gz" bau/quelle.tar.gz.age; then
             rm -f "$RUNNER_TEMP/schluessel.txt"
