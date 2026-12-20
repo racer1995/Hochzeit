@@ -94,6 +94,14 @@ jobs:
           cp bau/site/index.html index.html
           mkdir -p vorschau
           cp bau/site/vorschau/index.html vorschau/index.html
+          # Fotos: einzeln verschlüsselt, alte Dateien entfernen
+          rm -rf f
+          cp -r bau/site/f f
+          for b in f/*.bin; do
+            if [ "$(head -c 3 "$b" | od -An -tx1 | tr -d ' ')" = "ffd8ff" ]; then
+              echo "::error::$b sieht nach unverschlüsseltem JPEG aus"; exit 1
+            fi
+          done
           # Sicherheitsnetz: nur verschlüsselte Seiten veröffentlichen
           for f in index.html vorschau/index.html; do
             grep -q 'staticrypt' "$f" || { echo "::error::$f sieht nicht verschlüsselt aus"; exit 1; }
@@ -107,7 +115,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add index.html vorschau/index.html
+          git add -A index.html vorschau/index.html f
           if git diff --cached --quiet; then
             echo "Keine Änderung."
             exit 0
