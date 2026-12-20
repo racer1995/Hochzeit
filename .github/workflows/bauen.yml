@@ -27,11 +27,11 @@ jobs:
   bauen:
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           ref: main
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v5
         with:
           node-version: 22
 
@@ -60,11 +60,24 @@ jobs:
         env:
           QUELL_SCHLUESSEL: ${{ secrets.QUELL_SCHLUESSEL }}
         run: |
+          set -o pipefail
           umask 077
-          printf '%s\n' "$QUELL_SCHLUESSEL" > "$RUNNER_TEMP/schluessel.txt"
-          age -d -i "$RUNNER_TEMP/schluessel.txt" bau/quelle.tar.gz.age | tar -xzf - -C bau
+          # Schlüssel tolerant einlesen (Leerzeichen, Zeilenumbrüche, Anführungszeichen beim Kopieren)
+          schluessel=$(printf '%s' "$QUELL_SCHLUESSEL" | tr -d '[:space:]`"'"'" | grep -io 'AGE-SECRET-KEY-1[0-9A-Za-z]*' | head -n1 | tr '[:lower:]' '[:upper:]' || true)
+          if [ -z "$schluessel" ]; then
+            echo "::error::QUELL_SCHLUESSEL enthält keinen Schlüssel, der mit AGE-SECRET-KEY-1 beginnt. Bitte das Secret neu anlegen."
+            exit 1
+          fi
+          printf '%s\n' "$schluessel" > "$RUNNER_TEMP/schluessel.txt"
+          if ! age -d -i "$RUNNER_TEMP/schluessel.txt" -o "$RUNNER_TEMP/quelle.tar.gz" bau/quelle.tar.gz.age; then
+            rm -f "$RUNNER_TEMP/schluessel.txt"
+            echo "::error::QUELL_SCHLUESSEL passt nicht zur verschlüsselten Quelle (Länge ${#schluessel} Zeichen, erwartet 74). Bitte das Secret genau mit der Zeile aus dem Chat neu anlegen."
+            exit 1
+          fi
           rm -f "$RUNNER_TEMP/schluessel.txt"
-          test -f bau/src/index.html
+          tar -xzf "$RUNNER_TEMP/quelle.tar.gz" -C bau
+          rm -f "$RUNNER_TEMP/quelle.tar.gz"
+          test -f bau/src/index.html || { echo "::error::Quelle unvollständig"; exit 1; }
 
       - name: Seite bauen und verschlüsseln
         env:
@@ -74,7 +87,7 @@ jobs:
           STATICRYPT: staticrypt
         run: |
           cp og-vorschau-v5.jpg robots.txt bau/
-          bash bau/build.sh
+          bash bau/build.sh || { echo "::error::build.sh ist fehlgeschlagen"; exit 1; }
           cp bau/site/index.html index.html
           mkdir -p vorschau
           cp bau/site/vorschau/index.html vorschau/index.html
