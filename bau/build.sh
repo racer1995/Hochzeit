@@ -2,8 +2,12 @@
 # Baut die verschlüsselte Website in ./site
 #   Gästeseite:   site/index.html          (ohne ausgeblendete Inhalte)
 #   Vorschau:     site/vorschau/index.html (mit allen ausgeblendeten Inhalten, nur per Direktlink, eigenes Passwort)
-# Nutzung: PASSWORT='...' VORSCHAU_PASSWORT='...' ./build.sh
-#   Fehlt eines der beiden Passwörter, wird nur die andere Seite neu gebaut (die bestehende bleibt unverändert).
+#   Fotos:        site/f/<id>.bin          (jedes Foto einzeln verschlüsselt, Original-Qualität)
+# Nutzung: PASSWORT='...' VORSCHAU_PASSWORT='...' ./build.sh   (beide nötig, der Foto-Schlüssel hängt an beiden)
+#
+# Fotos stecken nicht mehr als Text in der Seite (das blähte sie auf 5 MB auf), sondern liegen einzeln
+# verschlüsselt unter /f/. Die Seite enthält den Schlüssel (selbst verschlüsselt) und lädt die Fotos
+# nach dem Login nach Bedarf (siehe fotoUrl() in src/index.html). Erzeugt von bau/fotos.js.
 #
 # Ausgeblendete Inhalte in src/index.html stehen zwischen Markern:
 #   <!-- MENUE-START --> … <!-- MENUE-END -->        Speisekarte (auf der Gästeseite nur mit MENUE=1)
@@ -13,18 +17,25 @@
 # Wichtig: .staticrypt.json (Salt) immer mitnehmen, sonst gehen gemerkte Logins verloren.
 set -euo pipefail
 cd "$(dirname "$0")"
-if [ -z "${PASSWORT:-}" ] && [ -z "${VORSCHAU_PASSWORT:-}" ]; then
-  echo "Bitte PASSWORT (Gästeseite) und/oder VORSCHAU_PASSWORT setzen, z. B. PASSWORT='…' VORSCHAU_PASSWORT='…' ./build.sh" >&2
+if [ -z "${PASSWORT:-}" ] || [ -z "${VORSCHAU_PASSWORT:-}" ]; then
+  echo "Bitte PASSWORT (Gästeseite) und VORSCHAU_PASSWORT setzen, z. B. PASSWORT='…' VORSCHAU_PASSWORT='…' ./build.sh" >&2
   exit 1
 fi
 tmp=$(mktemp -d)
 trap 'rm -rf "$tmp"' EXIT
 
+# Fotos einzeln verschlüsseln → site/f/*.bin, Zuordnung + Schlüssel nach $tmp/fotos.json
+mkdir -p site
+rm -rf site/f
+SALT=$(python3 -c 'import json; print(json.load(open(".staticrypt.json"))["salt"])')
+FOTO_GEHEIMNIS="$PASSWORT"$'\n'"$VORSCHAU_PASSWORT" node fotos.js src site "$SALT" > "$tmp/fotos.json"
+export FOTOS_JSON="$tmp/fotos.json"
+
 # Quelle aufbereiten: Fotos als data-URI einbetten (damit sie mitverschlüsselt werden), ausgeblendete Blöcke je nach Seite entfernen
 # $1 = Zieldatei, $2 = gaeste | vorschau
 quelle() {
 python3 - "$1" "$2" <<'PY'
-import base64, os, re, sys
+import os, re, sys
 ziel, art = sys.argv[1], sys.argv[2]
 s = open('src/index.html', encoding='utf-8').read()
 def weg(marke):
@@ -46,10 +57,18 @@ else:
                   '.preview-bar b { color: #c62828; font-weight: 700; letter-spacing: .14em; margin-right: 6px; }\n  .preview-bar + nav {', 1)
     s = s.replace('<meta name="robots" content="noindex, nofollow">',
                   '<meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">', 1)
-def inline(m):
-    data = base64.b64encode(open('src/' + m.group(1), 'rb').read()).decode()
-    return '"data:image/jpeg;base64,' + data + '"'
-s = re.sub(r'"(fotos/[^"]+\.jpg)"', inline, s)
+# Fotos: auf die verschlüsselten Einzeldateien verweisen (img-Tags laden per data-foto nach)
+import json
+karte = json.load(open(os.environ['FOTOS_JSON']))
+leer = 'data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7'
+def bild(m):
+    return 'src="' + leer + '" data-foto="' + karte[m.group(1)] + '"'
+s = re.sub(r'src="(fotos/[^"]+\.jpe?g)"', bild, s)
+s = re.sub(r'"(fotos/[^"]+\.jpe?g)"', lambda m: '"' + karte[m.group(1)] + '"', s)
+if 'fotos/' in re.sub(r'//[^\n]*', '', s):
+    sys.exit('Unbekannter Foto-Verweis in src/index.html')
+assert s.count('__FOTO_KEY__') == 1, '__FOTO_KEY__ fehlt in src/index.html'
+s = s.replace('__FOTO_KEY__', karte['__key__'])
 open(ziel, 'w', encoding='utf-8').write(s)
 PY
 }
