@@ -1,0 +1,100 @@
+# Baut und verschlüsselt die Hochzeitsseite automatisch, sobald sich Quelle oder Bauskript ändern.
+# Benötigte Repo-Secrets (Settings → Secrets and variables → Actions):
+#   PASSWORT          Passwort der Gästeseite
+#   VORSCHAU_PASSWORT Passwort der Vorschau (/vorschau/)
+#   QUELL_SCHLUESSEL  privater age-Schlüssel, entschlüsselt bau/quelle.tar.gz.age
+# Optional als Repo-Variable (nicht Secret): MENUE = 1 schaltet die Speisekarte auf der Gästeseite frei.
+name: Seite bauen
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "bau/**"
+      - ".github/workflows/bauen.yml"
+      - "og-vorschau-v5.jpg"
+      - "robots.txt"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: seite-bauen
+  cancel-in-progress: false
+
+jobs:
+  bauen:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Werkzeuge installieren
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq age
+          npm install -g staticrypt@3
+
+      - name: Secrets prüfen
+        env:
+          PASSWORT: ${{ secrets.PASSWORT }}
+          VORSCHAU_PASSWORT: ${{ secrets.VORSCHAU_PASSWORT }}
+          QUELL_SCHLUESSEL: ${{ secrets.QUELL_SCHLUESSEL }}
+        run: |
+          fehlt=""
+          [ -n "$PASSWORT" ] || fehlt="$fehlt PASSWORT"
+          [ -n "$VORSCHAU_PASSWORT" ] || fehlt="$fehlt VORSCHAU_PASSWORT"
+          [ -n "$QUELL_SCHLUESSEL" ] || fehlt="$fehlt QUELL_SCHLUESSEL"
+          if [ -n "$fehlt" ]; then
+            echo "::error::Fehlende Secrets:$fehlt (Settings → Secrets and variables → Actions)"
+            exit 1
+          fi
+
+      - name: Quelle entschlüsseln
+        env:
+          QUELL_SCHLUESSEL: ${{ secrets.QUELL_SCHLUESSEL }}
+        run: |
+          umask 077
+          printf '%s\n' "$QUELL_SCHLUESSEL" > "$RUNNER_TEMP/schluessel.txt"
+          age -d -i "$RUNNER_TEMP/schluessel.txt" bau/quelle.tar.gz.age | tar -xzf - -C bau
+          rm -f "$RUNNER_TEMP/schluessel.txt"
+          test -f bau/src/index.html
+
+      - name: Seite bauen und verschlüsseln
+        env:
+          PASSWORT: ${{ secrets.PASSWORT }}
+          VORSCHAU_PASSWORT: ${{ secrets.VORSCHAU_PASSWORT }}
+          MENUE: ${{ vars.MENUE }}
+          STATICRYPT: staticrypt
+        run: |
+          cp og-vorschau-v5.jpg robots.txt bau/
+          bash bau/build.sh
+          cp bau/site/index.html index.html
+          mkdir -p vorschau
+          cp bau/site/vorschau/index.html vorschau/index.html
+          # Sicherheitsnetz: nur verschlüsselte Seiten veröffentlichen
+          for f in index.html vorschau/index.html; do
+            grep -q 'staticrypt' "$f" || { echo "::error::$f sieht nicht verschlüsselt aus"; exit 1; }
+            if grep -q 'Wunderlich' "$f" && grep -q 'RSVP_URL' "$f"; then
+              echo "::error::$f enthält Klartext der Quelle"; exit 1
+            fi
+          done
+          rm -rf bau/src bau/site bau/og-vorschau-v5.jpg bau/robots.txt
+
+      - name: Veröffentlichen
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html vorschau/index.html
+          if git diff --cached --quiet; then
+            echo "Keine Änderung."
+            exit 0
+          fi
+          git commit -m "Seite automatisch gebaut und verschlüsselt"
+          git push

@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html class="staticrypt-html" lang="de">
+    <head>
+        <meta charset="utf-8" />
+        <title>/*[|template_title|]*/0</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <!-- Immer hell: auch im Darkmode und gegen Safaris adaptiven Darkmode (light only) -->
+        <meta name="color-scheme" content="light only" />
+        <meta name="supported-color-schemes" content="light only" />
+        <meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex" />
+        <!-- Link-Vorschau (WhatsApp & Co.), __SITE_URL__ setzt build.sh -->
+        <meta name="description" content="Wir freuen uns auf euch! Alle Infos und die Anmeldung findet ihr hier." />
+        <meta property="og:type" content="website" />
+        <meta property="og:locale" content="de_DE" />
+        <meta property="og:title" content="Steffi &amp; Moritz: 28.08.2027" />
+        <meta property="og:description" content="Wir freuen uns auf euch! Alle Infos und die Anmeldung findet ihr hier." />
+        <meta property="og:url" content="__SITE_URL__/" />
+        <meta property="og:image" content="__SITE_URL__/og-vorschau-v5.jpg" />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="1200" />
+        <meta property="og:image:alt" content="Zeichnung von Kapelle, Herz und Scheune, 28.08.27" />
+        <meta name="twitter:card" content="summary" />
+        <meta http-equiv="cache-control" content="max-age=0" />
+        <meta http-equiv="cache-control" content="no-cache" />
+        <meta http-equiv="expires" content="0" />
+        <meta http-equiv="expires" content="Tue, 01 Jan 1980 1:00:00 GMT" />
+        <meta http-equiv="pragma" content="no-cache" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&family=Great+Vibes&family=Lato:wght@300;400&display=swap" rel="stylesheet" />
+        <style>
+            * { box-sizing: border-box; }
+            :root { color-scheme: light only; }
+            html, body { margin: 0; min-height: 100%; }
+            body { background: #fbf8f2; color: #3d3a35; font-family: "Lato", system-ui, sans-serif; font-weight: 300; -webkit-font-smoothing: antialiased; }
+            .hidden { display: none !important; }
+            .staticrypt-spinner-container { min-height: 100vh; display: flex; align-items: center; justify-content: center; }
+            .staticrypt-spinner { width: 2rem; height: 2rem; border: .2em solid #7d8f78; border-right-color: transparent; border-radius: 50%; animation: spin .75s linear infinite; }
+            @keyframes spin { to { transform: rotate(360deg); } }
+            .page { min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 28px 20px; text-align: center; }
+            main { max-width: 380px; width: 100%; }
+            .ey { font-size: 11px; letter-spacing: .3em; text-transform: uppercase; color: #7a746b; margin-bottom: 10px; }
+            .cd { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin: 0 auto 26px; }
+            .sub { font-family: "Cormorant Garamond", Georgia, serif; font-style: italic; font-size: 20px; line-height: 1.15; white-space: nowrap; color: #56664f; margin: 0 0 12px; }
+            .cd div { border: 1px solid #d6ddd2; border-radius: 6px; padding: 10px 2px 8px; background: #fff; }
+            .cd b { display: block; font-family: "Cormorant Garamond", Georgia, serif; font-size: 28px; font-weight: 600; line-height: 1; color: #56664f; font-variant-numeric: tabular-nums; }
+            .cd small { font-size: 10px; letter-spacing: .16em; text-transform: uppercase; color: #7a746b; }
+            .scene { width: 100%; display: block; margin: 0 auto 4px; }
+            .lbl { display: flex; justify-content: space-between; font-size: 11px; letter-spacing: .2em; text-transform: uppercase; color: #7a746b; margin: 0 auto 20px; padding: 0 6%; }
+            h1 { font-family: "Great Vibes", cursive; font-weight: 400; font-size: 56px; margin: 0; line-height: 1.05; }
+            .feat { font-family: "Cormorant Garamond", Georgia, serif; font-style: italic; font-size: 18px; color: #7a746b; margin: 0 0 2px; letter-spacing: .04em; }
+            .feat b { font-family: "Great Vibes", cursive; font-style: normal; font-weight: 400; color: #b8975a; font-size: 1.45em; letter-spacing: 0; padding-left: .15em; }
+            .d { font-family: "Cormorant Garamond", Georgia, serif; font-size: 19px; letter-spacing: .24em; margin: 6px 0 14px; color: #56664f; }
+            .hint { font-size: 15px; color: #7a746b; margin: 0 0 18px; }
+            form { display: flex; flex-direction: column; gap: 14px; }
+            .pw { position: relative; }
+            .pw input { font: inherit; font-size: 16px; width: 100%; padding: 14px 48px; background: #fff; border: 1px solid #d6ddd2; border-radius: 6px; text-align: center; color: #3d3a35; outline: none; }
+            .pw input:focus { border-color: #56664f; box-shadow: 0 0 0 3px rgba(86,102,79,.15); }
+            .staticrypt-toggle-password-visibility { position: absolute; right: 6px; top: 50%; transform: translateY(-50%); width: 20px; height: 20px; padding: 0; box-sizing: content-box; padding: 10px; opacity: .45; cursor: pointer; }
+            .err { color: #9b3b3b; font-size: 14px; margin: -4px 0 0; }
+            .staticrypt-remember { display: flex; align-items: center; justify-content: center; gap: 10px; font-size: 14px; color: #7a746b; cursor: pointer; }
+            .staticrypt-remember input { width: 18px; height: 18px; margin: 0; accent-color: #56664f; }
+            .staticrypt-decrypt-button { font: inherit; cursor: pointer; border: 0; background: #56664f; color: #fff; border-radius: 6px; padding: 15px; letter-spacing: .18em; text-transform: uppercase; font-size: 13px; font-weight: 400; -webkit-appearance: none; }
+            .staticrypt-decrypt-button:hover { filter: brightness(92%); }
+            /* Öffnungs-Animation „Goldene Funkelspur“ */
+            #funkeln { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 10; }
+            .herz { transition: opacity .25s; }
+            .tor { fill: none; transition: fill .5s; }
+            .oeffnet .herz { opacity: 0; }
+            .oeffnet .weg { stroke-dasharray: 240; stroke-dashoffset: 240; stroke-width: 2.4; animation: weg 1.4s ease forwards; }
+            @keyframes weg { to { stroke-dashoffset: 0; } }
+            .leuchtet .tor { fill: #f6dca6; }
+            .oeffnet .page { transition: opacity .7s ease-in, transform .7s ease-in; }
+            .ausblenden .page { opacity: 0; transform: translateY(-16px) scale(1.03); }
+            .oeffnet form { pointer-events: none; }
+            button:focus-visible, input:focus-visible { outline: 2px solid #56664f; outline-offset: 2px; }
+        </style>
+    </head>
+    <body class="staticrypt-body">
+        <canvas id="funkeln" aria-hidden="true"></canvas>
+        <div id="staticrypt_loading" class="staticrypt-spinner-container"><div class="staticrypt-spinner"></div></div>
+
+        <div id="staticrypt_content" class="hidden">
+            <div class="page"><main>
+                <h1>Steffi &amp; Moritz</h1>
+                <div class="feat">feat. <b>Sebastian</b></div>
+                <div class="d">28. August 2027</div>
+                <div class="sub" id="cd-titel">Countdown bis zum großen Tag</div>
+                <div class="cd" aria-label="Countdown bis zur Hochzeit">
+                    <div><b id="cd-t">–</b><small>Tage</small></div>
+                    <div><b id="cd-s">–</b><small>Std</small></div>
+                    <div><b id="cd-m">–</b><small>Min</small></div>
+                    <div><b id="cd-x">–</b><small>Sek</small></div>
+                </div>
+                <svg viewBox="0 0 340 150" class="scene" id="szene" aria-hidden="true"><g fill="none" stroke="#56664f" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+<path d="M10 140h320"/>
+<path d="M40 140V80l30-22 30 22v60"/><path d="M70 58V22"/><path d="M62 30h16"/><path d="M58 40l12-18 12 18"/>
+<path d="M62 140v-24a8 8 0 0 1 16 0v24"/><circle cx="70" cy="86" r="7"/>
+<path d="M210 140V92l50-34 50 34v48"/><path d="M200 99l60-46 60 46"/><path class="tor" d="M244 140v-30h32v30z"/><path d="M260 110v30"/>
+<path d="M228 100h10v10h-10zM282 100h10v10h-10z"/>
+<path d="M120 140c10-16 22-16 34 0M150 140c8-20 20-26 32-14"/>
+<path class="herz" d="M135 50c-3-6 5-9 7-3c2-6 10-3 7 3l-7 7z" fill="#e8b9a8" stroke="#b07a6a"/>
+<path class="herz" d="M150 70c-3-5 4-8 6-3c2-5 9-2 6 3l-6 6z" fill="#e8b9a8" stroke="#b07a6a"/>
+<path class="weg" d="M106 96c20-30 60-40 96-14" stroke="#b8975a" stroke-dasharray="3 5"/>
+</g></svg>
+                <div class="lbl"><span>Bischwind</span><span>Traustadt</span></div>
+                <p class="hint">/*[|template_instructions|]*/0</p>
+                <form id="staticrypt-form" action="#" method="post">
+                    <div class="pw">
+                        <input id="staticrypt-password" type="password" name="password" placeholder="/*[|template_placeholder|]*/0" autocomplete="current-password" aria-label="/*[|template_placeholder|]*/0" />
+                        <img class="staticrypt-toggle-password-visibility" alt="/*[|template_toggle_show|]*/0" title="/*[|template_toggle_show|]*/0" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNTEyIj48IS0tIUZvbnQgQXdlc29tZSBGcmVlIDYuNS4yIGJ5IEBmb250YXdlc29tZSAtIGh0dHBzOi8vZm9udGF3ZXNvbWUuY29tIExpY2Vuc2UgLSBodHRwczovL2ZvbnRhd2Vzb21lLmNvbS9saWNlbnNlL2ZyZWUgQ29weXJpZ2h0IDIwMjQgRm9udGljb25zLCBJbmMuLS0+PHBhdGggZD0iTTM4LjggNS4xQzI4LjQtMy4xIDEzLjMtMS4yIDUuMSA5LjJTLTEuMiAzNC43IDkuMiA0Mi45bDU5MiA0NjRjMTAuNCA4LjIgMjUuNSA2LjMgMzMuNy00LjFzNi4zLTI1LjUtNC4xLTMzLjdMNTI1LjYgMzg2LjdjMzkuNi00MC42IDY2LjQtODYuMSA3OS45LTExOC40YzMuMy03LjkgMy4zLTE2LjcgMC0yNC42Yy0xNC45LTM1LjctNDYuMi04Ny43LTkzLTEzMS4xQzQ2NS41IDY4LjggNDAwLjggMzIgMzIwIDMyYy02OC4yIDAtMTI1IDI2LjMtMTY5LjMgNjAuOEwzOC44IDUuMXpNMjIzLjEgMTQ5LjVDMjQ4LjYgMTI2LjIgMjgyLjcgMTEyIDMyMCAxMTJjNzkuNSAwIDE0NCA2NC41IDE0NCAxNDRjMCAyNC45LTYuMyA0OC4zLTE3LjQgNjguN0w0MDggMjk0LjVjOC40LTE5LjMgMTAuNi00MS40IDQuOC02My4zYy0xMS4xLTQxLjUtNDcuOC02OS40LTg4LjYtNzEuMWMtNS44LS4yLTkuMiA2LjEtNy40IDExLjdjMi4xIDYuNCAzLjMgMTMuMiAzLjMgMjAuM2MwIDEwLjItMi40IDE5LjgtNi42IDI4LjNsLTkwLjMtNzAuOHpNMzczIDM4OS45Yy0xNi40IDYuNS0zNC4zIDEwLjEtNTMgMTAuMWMtNzkuNSAwLTE0NC02NC41LTE0NC0xNDRjMC02LjkgLjUtMTMuNiAxLjQtMjAuMkw4My4xIDE2MS41QzYwLjMgMTkxLjIgNDQgMjIwLjggMzQuNSAyNDMuN2MtMy4zIDcuOS0zLjMgMTYuNyAwIDI0LjZjMTQuOSAzNS43IDQ2LjIgODcuNyA5MyAxMzEuMUMxNzQuNSA0NDMuMiAyMzkuMiA0ODAgMzIwIDQ4MGM0Ny44IDAgODkuOS0xMi45IDEyNi4yLTMyLjVMMzczIDM4OS45eiIvPjwvc3ZnPg==" />
+                    </div>
+                    <p id="staticrypt-error" class="err hidden" role="alert"></p>
+                    <label id="staticrypt-remember-label" class="staticrypt-remember hidden">
+                        <input id="staticrypt-remember" type="checkbox" name="remember" />
+                        /*[|template_remember|]*/0
+                    </label>
+                    <input type="submit" class="staticrypt-decrypt-button" value="/*[|template_button|]*/0" />
+                </form>
+            </main></div>
+        </div>
+
+
+        <script>
+            // Überschrift genau so breit wie die Loginseite (Countdown-Kästchen, Formular)
+            (function () {
+                var el = document.getElementById("cd-titel");
+                function fit() {
+                    var w = el.parentNode.clientWidth;
+                    if (!w) return;
+                    el.style.fontSize = "100px";
+                    el.style.fontSize = (100 * w / el.scrollWidth) + "px";
+                }
+                window.addEventListener("resize", fit);
+                if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+                window.addEventListener("load", function () { setTimeout(fit, 0); });
+                window.staticryptFit = fit;
+            })();
+        </script>
+        <script>
+            (function () {
+                var ziel = new Date("2027-08-28T12:30:00+02:00");
+                function p(n) { return String(n).padStart(2, "0"); }
+                function tick() {
+                    var s = Math.max(0, Math.floor((ziel - new Date()) / 1000));
+                    document.getElementById("cd-t").textContent = Math.floor(s / 86400);
+                    document.getElementById("cd-s").textContent = p(Math.floor((s % 86400) / 3600));
+                    document.getElementById("cd-m").textContent = p(Math.floor((s % 3600) / 60));
+                    document.getElementById("cd-x").textContent = p(s % 60);
+                }
+                tick();
+                window.loginUhr = setInterval(tick, 1000);
+            })();
+        </script>
+        <script>
+            // Öffnungs-Animation „Goldene Funkelspur“: läuft nur nach Eingabe des Passworts,
+            // nicht beim automatischen Öffnen mit „Auf diesem Gerät merken“.
+            window.loginSichtbar = false;
+            window.spieleFunkelspur = function (fertig) {
+                var ruhig = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+                var root = document.documentElement, svg = document.getElementById("szene"), cv = document.getElementById("funkeln");
+                if (!svg || !cv || !cv.getContext || ruhig) {
+                    root.classList.add("oeffnet", "ausblenden");
+                    setTimeout(fertig, ruhig ? 400 : 0);
+                    return;
+                }
+                var W = window.innerWidth, H = window.innerHeight, dpr = Math.min(2, window.devicePixelRatio || 1);
+                cv.width = W * dpr; cv.height = H * dpr;
+                var c = cv.getContext("2d"); c.scale(dpr, dpr);
+                var m = svg.getScreenCTM();
+                function P(x, y) { return { x: m.a * x + m.e, y: m.d * y + m.f }; }
+                var k = m.a, kirche = P(70, 84), tor = P(260, 122);
+                var farben = ["#e8b9a8", "#f1cfc2", "#d98f86", "#b07a6a", "#e2c88c", "#c9a463"];
+                var flieger = [], teile = [];
+                for (var i = 0; i < 3; i++) flieger.push({ t0: 300 + i * 220, dauer: 1500, ktrl: P(165, -20 + i * 12), gr: (15 - i * 2) * k, wob: Math.random() * 6 });
+                function herz(x, y, s, rot, farbe, alpha, rand) {
+                    c.save(); c.globalAlpha = alpha; c.translate(x, y); c.rotate(rot || 0); c.scale(s / 16, s / 16);
+                    c.beginPath(); c.moveTo(0, 5);
+                    c.bezierCurveTo(-1, 4, -8, -1, -8, -5.5); c.bezierCurveTo(-8, -9.5, -3, -10.5, 0, -6.5);
+                    c.bezierCurveTo(3, -10.5, 8, -9.5, 8, -5.5); c.bezierCurveTo(8, -1, 1, 4, 0, 5); c.closePath();
+                    c.fillStyle = farbe; c.fill();
+                    if (rand) { c.lineWidth = 1.3 * 16 / s; c.strokeStyle = "#b07a6a"; c.stroke(); }
+                    c.restore();
+                }
+                function bez(a, b, d, t) { return (1 - t) * (1 - t) * a + 2 * (1 - t) * t * b + t * t * d; }
+                function weich(t) { return t < .5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2; }
+                root.classList.add("oeffnet");
+                setTimeout(function () {
+                    root.classList.add("leuchtet");
+                    for (var j = 0; j < 26; j++) {
+                        var w = -Math.PI * Math.random(), v = 1.5 + Math.random() * 3.5;
+                        teile.push({ art: "h", x: tor.x, y: tor.y - 6, vx: Math.cos(w) * v, vy: Math.sin(w) * v - 1.5, s: (5 + Math.random() * 7) * k, farbe: farben[j % farben.length], leben: 1, rot: Math.random() - .5 });
+                    }
+                }, 2050);
+                setTimeout(function () { root.classList.add("ausblenden"); }, 2900);
+                setTimeout(fertig, 3600);
+                var T0 = performance.now();
+                (function bild(jetzt) {
+                    var el = jetzt - T0;
+                    c.clearRect(0, 0, W, H);
+                    flieger.forEach(function (f) {
+                        var t = (el - f.t0) / f.dauer;
+                        if (t < 0 || t > 1) return;
+                        var e = weich(t), x = bez(kirche.x, f.ktrl.x, tor.x, e), y = bez(kirche.y, f.ktrl.y, tor.y, e) + Math.sin(el / 120 + f.wob) * 2;
+                        var s = f.gr * (t < .5 ? 1 + t * .5 : 1.25 - (t - .5) * .9), a = t > .9 ? (1 - t) * 10 : 1;
+                        herz(x, y, s, Math.sin(el / 200 + f.wob) * .25, "#e8b9a8", a, true);
+                        for (var j = 0; j < 2; j++) teile.push({ art: "s", x: x + (Math.random() - .5) * 6, y: y + (Math.random() - .5) * 6, vx: (Math.random() - .5) * .4, vy: .25 + Math.random() * .4, s: 1 + Math.random() * 2, leben: 1, farbe: Math.random() < .7 ? "#d9b46a" : "#fff4d6" });
+                    });
+                    for (var i = teile.length - 1; i >= 0; i--) {
+                        var p = teile[i]; p.x += p.vx; p.y += p.vy;
+                        if (p.art === "h") { p.vy += .09; p.leben -= .011; herz(p.x, p.y, p.s, p.rot, p.farbe, Math.max(0, p.leben), false); }
+                        else {
+                            p.leben -= .025; c.globalAlpha = Math.max(0, p.leben); c.fillStyle = p.farbe; c.beginPath();
+                            var r = p.s; c.moveTo(p.x, p.y - r * 2); c.lineTo(p.x + r * .5, p.y - r * .5); c.lineTo(p.x + r * 2, p.y); c.lineTo(p.x + r * .5, p.y + r * .5);
+                            c.lineTo(p.x, p.y + r * 2); c.lineTo(p.x - r * .5, p.y + r * .5); c.lineTo(p.x - r * 2, p.y); c.lineTo(p.x - r * .5, p.y - r * .5); c.fill(); c.globalAlpha = 1;
+                        }
+                        if (p.leben <= 0) teile.splice(i, 1);
+                    }
+                    if (el < 3600) requestAnimationFrame(bild); else c.clearRect(0, 0, W, H);
+                })(T0);
+            };
+        </script>
+
+        <script>
+            // these variables will be filled when generating the file - the template format is '/*[|variable_name|]*/0'
+            const staticryptInitiator = /*[|js_staticrypt|]*/ 0;
+            const templateError = "/*[|template_error|]*/0",
+                templateToggleAltShow = "/*[|template_toggle_show|]*/0",
+                templateToggleAltHide = "/*[|template_toggle_hide|]*/0",
+                isRememberEnabled = /*[|is_remember_enabled|]*/ 0,
+                staticryptConfig = /*[|staticrypt_config|]*/ 0;
+
+            // you can edit these values to customize some of the behavior of StatiCrypt
+            const templateConfig = {
+                rememberExpirationKey: "staticrypt_expiration",
+                rememberPassphraseKey: "staticrypt_passphrase",
+                replaceHtmlCallback: function (html) {
+                    function ersetzen() { clearInterval(window.loginUhr); document.open(); document.write(html); document.close(); }
+                    if (window.loginSichtbar && window.spieleFunkelspur) window.spieleFunkelspur(ersetzen);
+                    else ersetzen();
+                },
+                clearLocalStorageCallback: null,
+            };
+
+            // init the staticrypt engine
+            const staticrypt = staticryptInitiator.init(staticryptConfig, templateConfig);
+
+            // try to automatically decrypt on load if there is a saved password
+            window.onload = async function () {
+                const { isSuccessful } = await staticrypt.handleDecryptOnLoad();
+
+                // if we didn't decrypt anything on load, show the password prompt. Otherwise the content has already been
+                // replaced, no need to do anything
+                if (!isSuccessful) {
+                    // hide loading screen
+                    document.getElementById("staticrypt_loading").classList.add("hidden");
+                    document.getElementById("staticrypt_content").classList.remove("hidden");
+                    window.loginSichtbar = true;
+                    if (window.staticryptFit) window.staticryptFit();
+                    document.getElementById("staticrypt-password").focus();
+
+                    // show the remember me checkbox
+                    if (isRememberEnabled) {
+                        document.getElementById("staticrypt-remember-label").classList.remove("hidden");
+                    }
+                }
+            };
+
+            // toggle password visibility
+            const toggleIcon = document.querySelector(".staticrypt-toggle-password-visibility");
+            // these two icons are coming from FontAwesome
+            const imgSrcEyeClosed =
+                "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNTEyIj48IS0tIUZvbnQgQXdlc29tZSBGcmVlIDYuNS4yIGJ5IEBmb250YXdlc29tZSAtIGh0dHBzOi8vZm9udGF3ZXNvbWUuY29tIExpY2Vuc2UgLSBodHRwczovL2ZvbnRhd2Vzb21lLmNvbS9saWNlbnNlL2ZyZWUgQ29weXJpZ2h0IDIwMjQgRm9udGljb25zLCBJbmMuLS0+PHBhdGggZD0iTTM4LjggNS4xQzI4LjQtMy4xIDEzLjMtMS4yIDUuMSA5LjJTLTEuMiAzNC43IDkuMiA0Mi45bDU5MiA0NjRjMTAuNCA4LjIgMjUuNSA2LjMgMzMuNy00LjFzNi4zLTI1LjUtNC4xLTMzLjdMNTI1LjYgMzg2LjdjMzkuNi00MC42IDY2LjQtODYuMSA3OS45LTExOC40YzMuMy03LjkgMy4zLTE2LjcgMC0yNC42Yy0xNC45LTM1LjctNDYuMi04Ny43LTkzLTEzMS4xQzQ2NS41IDY4LjggNDAwLjggMzIgMzIwIDMyYy02OC4yIDAtMTI1IDI2LjMtMTY5LjMgNjAuOEwzOC44IDUuMXpNMjIzLjEgMTQ5LjVDMjQ4LjYgMTI2LjIgMjgyLjcgMTEyIDMyMCAxMTJjNzkuNSAwIDE0NCA2NC41IDE0NCAxNDRjMCAyNC45LTYuMyA0OC4zLTE3LjQgNjguN0w0MDggMjk0LjVjOC40LTE5LjMgMTAuNi00MS40IDQuOC02My4zYy0xMS4xLTQxLjUtNDcuOC02OS40LTg4LjYtNzEuMWMtNS44LS4yLTkuMiA2LjEtNy40IDExLjdjMi4xIDYuNCAzLjMgMTMuMiAzLjMgMjAuM2MwIDEwLjItMi40IDE5LjgtNi42IDI4LjNsLTkwLjMtNzAuOHpNMzczIDM4OS45Yy0xNi40IDYuNS0zNC4zIDEwLjEtNTMgMTAuMWMtNzkuNSAwLTE0NC02NC41LTE0NC0xNDRjMC02LjkgLjUtMTMuNiAxLjQtMjAuMkw4My4xIDE2MS41QzYwLjMgMTkxLjIgNDQgMjIwLjggMzQuNSAyNDMuN2MtMy4zIDcuOS0zLjMgMTYuNyAwIDI0LjZjMTQuOSAzNS43IDQ2LjIgODcuNyA5MyAxMzEuMUMxNzQuNSA0NDMuMiAyMzkuMiA0ODAgMzIwIDQ4MGM0Ny44IDAgODkuOS0xMi45IDEyNi4yLTMyLjVMMzczIDM4OS45eiIvPjwvc3ZnPg==";
+            const imgSrcEyeOpened =
+                "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1NzYgNTEyIj48IS0tIUZvbnQgQXdlc29tZSBGcmVlIDYuNS4yIGJ5IEBmb250YXdlc29tZSAtIGh0dHBzOi8vZm9udGF3ZXNvbWUuY29tIExpY2Vuc2UgLSBodHRwczovL2ZvbnRhd2Vzb21lLmNvbS9saWNlbnNlL2ZyZWUgQ29weXJpZ2h0IDIwMjQgRm9udGljb25zLCBJbmMuLS0+PHBhdGggZD0iTTI4OCAzMmMtODAuOCAwLTE0NS41IDM2LjgtMTkyLjYgODAuNkM0OC42IDE1NiAxNy4zIDIwOCAyLjUgMjQzLjdjLTMuMyA3LjktMy4zIDE2LjcgMCAyNC42QzE3LjMgMzA0IDQ4LjYgMzU2IDk1LjQgMzk5LjRDMTQyLjUgNDQzLjIgMjA3LjIgNDgwIDI4OCA0ODBzMTQ1LjUtMzYuOCAxOTIuNi04MC42YzQ2LjgtNDMuNSA3OC4xLTk1LjQgOTMtMTMxLjFjMy4zLTcuOSAzLjMtMTYuNyAwLTI0LjZjLTE0LjktMzUuNy00Ni4yLTg3LjctOTMtMTMxLjFDNDMzLjUgNjguOCAzNjguOCAzMiAyODggMzJ6TTE0NCAyNTZhMTQ0IDE0NCAwIDEgMSAyODggMCAxNDQgMTQ0IDAgMSAxIC0yODggMHptMTQ0LTY0YzAgMzUuMy0yOC43IDY0LTY0IDY0Yy03LjEgMC0xMy45LTEuMi0yMC4zLTMuM2MtNS41LTEuOC0xMS45IDEuNi0xMS43IDcuNGMuMyA2LjkgMS4zIDEzLjggMy4yIDIwLjdjMTMuNyA1MS4yIDY2LjQgODEuNiAxMTcuNiA2Ny45czgxLjYtNjYuNCA2Ny45LTExNy42Yy0xMS4xLTQxLjUtNDcuOC02OS40LTg4LjYtNzEuMWMtNS44LS4yLTkuMiA2LjEtNy40IDExLjdjMi4xIDYuNCAzLjMgMTMuMiAzLjMgMjAuM3oiLz48L3N2Zz4=";
+            toggleIcon.addEventListener("click", function () {
+                const passwordInput = document.getElementById("staticrypt-password");
+                if (passwordInput.type === "password") {
+                    passwordInput.type = "text";
+                    toggleIcon.src = imgSrcEyeOpened;
+                    toggleIcon.alt = templateToggleAltHide;
+                    toggleIcon.title = templateToggleAltHide;
+                } else {
+                    passwordInput.type = "password";
+                    toggleIcon.src = imgSrcEyeClosed;
+                    toggleIcon.alt = templateToggleAltShow;
+                    toggleIcon.title = templateToggleAltShow;
+                }
+            });
+
+            // handle password form submission
+            document.getElementById("staticrypt-form").addEventListener("submit", async function (e) {
+                e.preventDefault();
+
+                const password = document.getElementById("staticrypt-password").value,
+                    isRememberChecked = document.getElementById("staticrypt-remember").checked;
+
+                document.getElementById("staticrypt-error").classList.add("hidden");
+                const { isSuccessful } = await staticrypt.handleDecryptionOfPage(password, isRememberChecked);
+
+                if (!isSuccessful) {
+                    const err = document.getElementById("staticrypt-error");
+                    err.textContent = templateError;
+                    err.classList.remove("hidden");
+                    document.getElementById("staticrypt-password").select();
+                }
+            });
+        </script>
+    </body>
+</html>
