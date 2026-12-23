@@ -84,8 +84,12 @@ FARBEN=(--template-color-primary "#7d8f78" --template-color-secondary "#fbf8f2")
 
 if [ -n "${PASSWORT:-}" ]; then
   quelle "$tmp/index.html" gaeste
-  # Persönliche Gäste-Links sind auf der Gästeseite noch aus (erst nach Mos Freigabe: GAESTELINKS = true + GAST_API setzen)
-  sed -e "s#__SITE_URL__#${SITE_URL}#g" -e 's#__GAST_API__##' login-template.html > "$tmp/login-template.html"
+  # Persönliche Gäste-Links auch auf der Gästeseite eingeschaltet (Mo, 23.12.2026, Beta-Test).
+  # Welche Links funktionieren, entscheidet das Google-Skript: solange LINKS_FUER_ALLE = false nur Testzeilen.
+  sed -e "s#__SITE_URL__#${SITE_URL}#g" \
+      -e 's#window.GAESTELINKS = false;#window.GAESTELINKS = true;#' \
+      -e "s#__GAST_API__#${GAST_API}#" login-template.html > "$tmp/login-template.html"
+  grep -q 'window.GAESTELINKS = true;' "$tmp/login-template.html" || { echo "Vorlage: Gäste-Links-Schalter nicht gefunden" >&2; exit 1; }
   $STATICRYPT "$tmp/index.html" -p "$PASSWORT" -d site --short --remember 90 --template "$tmp/login-template.html" \
     --template-title "Steffi & Moritz: 28.08.2027" \
     --template-instructions "Willkommen! Bitte gebt das Passwort aus eurer Einladung ein." \
