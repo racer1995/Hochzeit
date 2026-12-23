@@ -417,9 +417,10 @@
                 try { gemerkt = localStorage.getItem("gl_code_" + window.GAST_SEITE); offen = sessionStorage.getItem("gl_code_offen_" + window.GAST_SEITE); } catch (e) {}
                 if (m) {
                     window.gastCodeNeu = m[1].toUpperCase();
-                    // Derselbe, schon bekannte Link: wie Neuladen behandeln (sofort öffnen, Seite aktualisiert im Hintergrund).
+                    // Derselbe, schon bekannte Link: Funkelspur mit den gemerkten Daten, dann öffnen (ohne auf Google zu warten).
                     // Ein anderer Link wird erst gemerkt, wenn das Skript ihn kennt (ein ungültiger Link verdrängt keinen gültigen).
                     window.gastAusLink = window.gastCodeNeu !== gemerkt;
+                    window.gastGleich = !window.gastAusLink;
                     // Bis zur Antwort in diesem Tab merken, damit Neuladen bei hängendem Google den Link nicht verliert
                     if (window.gastAusLink) try { sessionStorage.setItem("gl_code_offen_" + window.GAST_SEITE, window.gastCodeNeu); } catch (e) {}
                     // Code nicht in der Adresszeile stehen lassen
@@ -469,6 +470,7 @@
                 // Persönlicher Link in der Adresse: immer erst beim Skript prüfen, auch wenn das Passwort gemerkt ist
                 // (zweiter Link auf demselben Handy, ungültiger oder abgeschnittener Link bekommen so ihren Hinweis)
                 const linkPruefen = window.GAESTELINKS && (window.gastAusLink || window.gastLinkKaputt);
+                if (window.GAESTELINKS && window.gastGleich && gleicherLink()) return;
                 const { isSuccessful } = linkPruefen ? { isSuccessful: false } : await staticrypt.handleDecryptOnLoad();
 
                 // if we didn't decrypt anything on load, show the password prompt. Otherwise the content has already been
@@ -489,6 +491,34 @@
                 }
             };
 
+
+            // Anrede auf der Ladeseite zeigen (aus der Antwort des Skripts oder aus dem Zwischenspeicher)
+            function anredeZeigen(d) {
+                var an = document.getElementById("gl-anrede");
+                an.textContent = "";
+                String(d.anrede).split(", ").forEach(function (t, i, a) { var sp = document.createElement("span"); if (t.length <= 22) sp.style.whiteSpace = "nowrap"; sp.textContent = t + (i < a.length - 1 ? ", " : ","); an.appendChild(sp); if (i < a.length - 1) an.appendChild(document.createTextNode(" ")); });
+                if (d.anrede_kinder) { var kz = document.createElement("span"); kz.className = "kinderzeile"; kz.textContent = d.anrede_kinder + ","; an.appendChild(kz); }
+                an.classList.add("da");
+            }
+            // Derselbe Link noch einmal angetippt (Mo 23.12.2026): Funkelspur jedes Mal, mit den gemerkten Daten.
+            // Hängt nicht an Google; die Seite lädt danach wie immer frisch nach. true = wird hier erledigt.
+            function gleicherLink() {
+                var c = null, pw = null;
+                try { c = JSON.parse(localStorage.getItem("gl_cache_" + window.GAST_SEITE) || "null"); pw = localStorage.getItem(templateConfig.rememberPassphraseKey); } catch (e) {}
+                if (!pw || !c || c.code !== window.gastCodeNeu || !c.anrede) return false;
+                document.getElementById("staticrypt_loading").classList.add("hidden");
+                document.getElementById("staticrypt_content").classList.remove("hidden");
+                document.documentElement.classList.add("gl-link");
+                window.loginSichtbar = true;
+                anredeZeigen(c);
+                setTimeout(function () {
+                    staticrypt.handleDecryptOnLoad().then(function (y) {
+                        // gemerktes Passwort abgelaufen oder falsch: normal über das Skript öffnen
+                        if (!y.isSuccessful) { window.gastAusLink = true; gastLinkOeffnen(); }
+                    });
+                }, 500);
+                return true;
+            }
 
             // Öffnen per persönlichem Link (L1). true = wird hier erledigt, false = normale Passworteingabe.
             function gastLinkOeffnen() {
@@ -536,11 +566,7 @@
                         if (x.netz) { if (++versuch < 2) return fragen(window.gastFragen()); return langsam(); }
                         var d = x.d;
                         if (!d || !d.ok || !d.pw) return ungueltig();
-                        var an = document.getElementById("gl-anrede");
-                        an.textContent = "";
-                        String(d.anrede).split(", ").forEach(function (t, i, a) { var sp = document.createElement("span"); if (t.length <= 22) sp.style.whiteSpace = "nowrap"; sp.textContent = t + (i < a.length - 1 ? ", " : ","); an.appendChild(sp); if (i < a.length - 1) an.appendChild(document.createTextNode(" ")); });
-                        if (d.anrede_kinder) { var kz = document.createElement("span"); kz.className = "kinderzeile"; kz.textContent = d.anrede_kinder + ","; an.appendChild(kz); }
-                        an.classList.add("da");
+                        anredeZeigen(d);
                         // Allergien und Nachricht nicht dauerhaft im Browser speichern (die Seite holt sie frisch)
                         var merk = Object.assign({}, d, { pw: undefined, code: window.gastCodeNeu });
                         if (merk.antwort) merk.antwort = Object.assign({}, merk.antwort, { essen: undefined, nachricht: undefined });
