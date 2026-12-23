@@ -39,7 +39,7 @@ jobs:
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq age
-          npm install -g staticrypt@3
+          npm install -g staticrypt@3.5.4
 
       - name: Secrets prüfen
         env:

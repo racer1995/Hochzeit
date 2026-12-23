@@ -92,7 +92,7 @@ if [ -n "${PASSWORT:-}" ]; then
   grep -q 'window.GAESTELINKS = true;' "$tmp/login-template.html" || { echo "Vorlage: Gäste-Links-Schalter nicht gefunden" >&2; exit 1; }
   $STATICRYPT "$tmp/index.html" -p "$PASSWORT" -d site --short --remember 90 --template "$tmp/login-template.html" \
     --template-title "Steffi & Moritz: 28.08.2027" \
-    --template-instructions "Willkommen! Bitte gebt das Passwort aus eurer Einladung ein." \
+    --template-instructions "Willkommen! Bitte öffnet die Seite über euren persönlichen Link oder gebt das Passwort ein." \
     --template-placeholder "Passwort" --template-button "Einladung öffnen" \
     --template-error "Das Passwort stimmt leider nicht." --template-remember "Auf diesem Gerät merken" \
     --template-toggle-show "Passwort anzeigen" --template-toggle-hide "Passwort verbergen" \

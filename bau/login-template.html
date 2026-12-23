@@ -190,26 +190,26 @@
             @keyframes spin { to { transform: rotate(360deg); } }
             .page { min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 28px 20px; text-align: center; }
             main { max-width: 380px; width: 100%; }
-            .ey { font-size: 11px; letter-spacing: .3em; text-transform: uppercase; color: #7a746b; margin-bottom: 10px; }
+            .ey { font-size: 11px; letter-spacing: .3em; text-transform: uppercase; color: #6f6961; margin-bottom: 10px; }
             .cd { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin: 0 auto 26px; }
             .sub { font-family: "Cormorant Garamond", Georgia, serif; font-style: italic; font-size: 20px; line-height: 1.15; white-space: nowrap; color: #56664f; margin: 0 0 12px; }
             .cd div { border: 1px solid #d6ddd2; border-radius: 6px; padding: 10px 2px 8px; background: #fff; }
             .cd b { display: block; font-family: "Cormorant Garamond", Georgia, serif; font-size: 28px; font-weight: 600; line-height: 1; color: #56664f; font-variant-numeric: tabular-nums; }
-            .cd small { font-size: 10px; letter-spacing: .16em; text-transform: uppercase; color: #7a746b; }
+            .cd small { font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: #6f6961; }
             .scene { width: 100%; display: block; margin: 0 auto 4px; }
-            .lbl { display: flex; justify-content: space-between; font-size: 11px; letter-spacing: .2em; text-transform: uppercase; color: #7a746b; margin: 0 auto 20px; padding: 0 6%; }
+            .lbl { display: flex; justify-content: space-between; font-size: 11px; letter-spacing: .2em; text-transform: uppercase; color: #6f6961; margin: 0 auto 20px; padding: 0 6%; }
             h1 { font-family: "Great Vibes", cursive; font-weight: 400; font-size: 56px; margin: 0; line-height: 1.05; }
-            .feat { font-family: "Cormorant Garamond", Georgia, serif; font-style: italic; font-size: 18px; color: #7a746b; margin: 0 0 2px; letter-spacing: .04em; }
-            .feat b { font-family: "Great Vibes", cursive; font-style: normal; font-weight: 400; color: #b8975a; font-size: 1.45em; letter-spacing: 0; padding-left: .15em; }
+            .feat { font-family: "Cormorant Garamond", Georgia, serif; font-style: italic; font-size: 18px; color: #6f6961; margin: 0 0 2px; letter-spacing: .04em; }
+            .feat b { font-family: "Great Vibes", cursive; font-style: normal; font-weight: 400; color: #8f7140; font-size: 1.45em; letter-spacing: 0; padding-left: .15em; }
             .d { font-family: "Cormorant Garamond", Georgia, serif; font-size: 19px; letter-spacing: .24em; margin: 6px 0 14px; color: #56664f; }
-            .hint { font-size: 15px; color: #7a746b; margin: 0 0 18px; }
+            .hint { font-size: 15px; color: #6f6961; margin: 0 0 18px; }
             form { display: flex; flex-direction: column; gap: 14px; }
             .pw { position: relative; }
             .pw input { font: inherit; font-size: 16px; width: 100%; padding: 14px 48px; background: #fff; border: 1px solid #d6ddd2; border-radius: 6px; text-align: center; color: #3d3a35; outline: none; }
             .pw input:focus { border-color: #56664f; box-shadow: 0 0 0 3px rgba(86,102,79,.15); }
             .staticrypt-toggle-password-visibility { position: absolute; right: 6px; top: 50%; transform: translateY(-50%); width: 20px; height: 20px; padding: 0; box-sizing: content-box; padding: 10px; opacity: .45; cursor: pointer; }
             .err { color: #9b3b3b; font-size: 14px; margin: -4px 0 0; }
-            .staticrypt-remember { display: flex; align-items: center; justify-content: center; gap: 10px; font-size: 14px; color: #7a746b; cursor: pointer; }
+            .staticrypt-remember { display: flex; align-items: center; justify-content: center; gap: 10px; font-size: 14px; color: #6f6961; cursor: pointer; }
             .staticrypt-remember input { width: 18px; height: 18px; margin: 0; accent-color: #56664f; }
             .staticrypt-decrypt-button { font: inherit; cursor: pointer; border: 0; background: #56664f; color: #fff; border-radius: 6px; padding: 15px; letter-spacing: .18em; text-transform: uppercase; font-size: 13px; font-weight: 400; -webkit-appearance: none; }
             .staticrypt-decrypt-button:hover { filter: brightness(92%); }
@@ -232,10 +232,11 @@
             .gl-gruss .an { font-family: "Great Vibes", cursive; font-size: 38px; color: #b8975a; line-height: 1.15; min-height: 1.15em; margin: 4px 0; opacity: 0; transition: opacity .6s; }
             .gl-gruss .an.da { opacity: 1; }
             .gl-gruss .an .kinderzeile { display: block; font-size: .66em; }
-            .gl-gruss p { margin: 0; color: #7a746b; font-size: 15px; }
+            .gl-gruss p { margin: 0; color: #6f6961; font-size: 15px; }
             .gl-punkte span { display: inline-block; width: 6px; height: 6px; border-radius: 50%; background: #b8975a; margin: 10px 3px 0; animation: glp 1s infinite alternate; }
             .gl-punkte span:nth-child(2) { animation-delay: .2s; } .gl-punkte span:nth-child(3) { animation-delay: .4s; }
             @keyframes glp { to { opacity: .2; } }
+            .gl-nochmal { font: inherit; margin-top: 8px; min-height: 44px; padding: 8px 18px; border: 1px solid #56664f; background: #fff; color: #3d3a35; border-radius: 99px; cursor: pointer; }
             .gl-warn { background: #f6efdf; border: 1px solid #d9c39a; border-radius: 10px; padding: 10px 12px; font-size: 14px; color: #6b5a33; margin: 0 0 12px; text-align: center; }
         </style>
     </head>
@@ -268,11 +269,11 @@
 </g></svg>
                 <div class="lbl"><span>Bischwind</span><span>Traustadt</span></div>
                 <p class="hint">/*[|template_instructions|]*/0</p>
-                <div class="gl-gruss" aria-live="polite"><div class="an" id="gl-anrede"></div><p id="gl-text">eure Einladung wird geöffnet</p><div class="gl-punkte"><span></span><span></span><span></span></div></div>
+                <div class="gl-gruss" aria-live="polite"><div class="an" id="gl-anrede"></div><p id="gl-text">Die Einladung wird geöffnet …</p><div class="gl-punkte"><span></span><span></span><span></span></div></div>
                 <form id="staticrypt-form" action="#" method="post">
                     <div class="pw">
                         <input id="staticrypt-password" type="password" name="password" placeholder="/*[|template_placeholder|]*/0" autocomplete="current-password" aria-label="/*[|template_placeholder|]*/0" />
-                        <img class="staticrypt-toggle-password-visibility" alt="/*[|template_toggle_show|]*/0" title="/*[|template_toggle_show|]*/0" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNTEyIj48IS0tIUZvbnQgQXdlc29tZSBGcmVlIDYuNS4yIGJ5IEBmb250YXdlc29tZSAtIGh0dHBzOi8vZm9udGF3ZXNvbWUuY29tIExpY2Vuc2UgLSBodHRwczovL2ZvbnRhd2Vzb21lLmNvbS9saWNlbnNlL2ZyZWUgQ29weXJpZ2h0IDIwMjQgRm9udGljb25zLCBJbmMuLS0+PHBhdGggZD0iTTM4LjggNS4xQzI4LjQtMy4xIDEzLjMtMS4yIDUuMSA5LjJTLTEuMiAzNC43IDkuMiA0Mi45bDU5MiA0NjRjMTAuNCA4LjIgMjUuNSA2LjMgMzMuNy00LjFzNi4zLTI1LjUtNC4xLTMzLjdMNTI1LjYgMzg2LjdjMzkuNi00MC42IDY2LjQtODYuMSA3OS45LTExOC40YzMuMy03LjkgMy4zLTE2LjcgMC0yNC42Yy0xNC45LTM1LjctNDYuMi04Ny43LTkzLTEzMS4xQzQ2NS41IDY4LjggNDAwLjggMzIgMzIwIDMyYy02OC4yIDAtMTI1IDI2LjMtMTY5LjMgNjAuOEwzOC44IDUuMXpNMjIzLjEgMTQ5LjVDMjQ4LjYgMTI2LjIgMjgyLjcgMTEyIDMyMCAxMTJjNzkuNSAwIDE0NCA2NC41IDE0NCAxNDRjMCAyNC45LTYuMyA0OC4zLTE3LjQgNjguN0w0MDggMjk0LjVjOC40LTE5LjMgMTAuNi00MS40IDQuOC02My4zYy0xMS4xLTQxLjUtNDcuOC02OS40LTg4LjYtNzEuMWMtNS44LS4yLTkuMiA2LjEtNy40IDExLjdjMi4xIDYuNCAzLjMgMTMuMiAzLjMgMjAuM2MwIDEwLjItMi40IDE5LjgtNi42IDI4LjNsLTkwLjMtNzAuOHpNMzczIDM4OS45Yy0xNi40IDYuNS0zNC4zIDEwLjEtNTMgMTAuMWMtNzkuNSAwLTE0NC02NC41LTE0NC0xNDRjMC02LjkgLjUtMTMuNiAxLjQtMjAuMkw4My4xIDE2MS41QzYwLjMgMTkxLjIgNDQgMjIwLjggMzQuNSAyNDMuN2MtMy4zIDcuOS0zLjMgMTYuNyAwIDI0LjZjMTQuOSAzNS43IDQ2LjIgODcuNyA5MyAxMzEuMUMxNzQuNSA0NDMuMiAyMzkuMiA0ODAgMzIwIDQ4MGM0Ny44IDAgODkuOS0xMi45IDEyNi4yLTMyLjVMMzczIDM4OS45eiIvPjwvc3ZnPg==" />
+                        <img class="staticrypt-toggle-password-visibility" role="button" tabindex="0" alt="/*[|template_toggle_show|]*/0" title="/*[|template_toggle_show|]*/0" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNTEyIj48IS0tIUZvbnQgQXdlc29tZSBGcmVlIDYuNS4yIGJ5IEBmb250YXdlc29tZSAtIGh0dHBzOi8vZm9udGF3ZXNvbWUuY29tIExpY2Vuc2UgLSBodHRwczovL2ZvbnRhd2Vzb21lLmNvbS9saWNlbnNlL2ZyZWUgQ29weXJpZ2h0IDIwMjQgRm9udGljb25zLCBJbmMuLS0+PHBhdGggZD0iTTM4LjggNS4xQzI4LjQtMy4xIDEzLjMtMS4yIDUuMSA5LjJTLTEuMiAzNC43IDkuMiA0Mi45bDU5MiA0NjRjMTAuNCA4LjIgMjUuNSA2LjMgMzMuNy00LjFzNi4zLTI1LjUtNC4xLTMzLjdMNTI1LjYgMzg2LjdjMzkuNi00MC42IDY2LjQtODYuMSA3OS45LTExOC40YzMuMy03LjkgMy4zLTE2LjcgMC0yNC42Yy0xNC45LTM1LjctNDYuMi04Ny43LTkzLTEzMS4xQzQ2NS41IDY4LjggNDAwLjggMzIgMzIwIDMyYy02OC4yIDAtMTI1IDI2LjMtMTY5LjMgNjAuOEwzOC44IDUuMXpNMjIzLjEgMTQ5LjVDMjQ4LjYgMTI2LjIgMjgyLjcgMTEyIDMyMCAxMTJjNzkuNSAwIDE0NCA2NC41IDE0NCAxNDRjMCAyNC45LTYuMyA0OC4zLTE3LjQgNjguN0w0MDggMjk0LjVjOC40LTE5LjMgMTAuNi00MS40IDQuOC02My4zYy0xMS4xLTQxLjUtNDcuOC02OS40LTg4LjYtNzEuMWMtNS44LS4yLTkuMiA2LjEtNy40IDExLjdjMi4xIDYuNCAzLjMgMTMuMiAzLjMgMjAuM2MwIDEwLjItMi40IDE5LjgtNi42IDI4LjNsLTkwLjMtNzAuOHpNMzczIDM4OS45Yy0xNi40IDYuNS0zNC4zIDEwLjEtNTMgMTAuMWMtNzkuNSAwLTE0NC02NC41LTE0NC0xNDRjMC02LjkgLjUtMTMuNiAxLjQtMjAuMkw4My4xIDE2MS41QzYwLjMgMTkxLjIgNDQgMjIwLjggMzQuNSAyNDMuN2MtMy4zIDcuOS0zLjMgMTYuNyAwIDI0LjZjMTQuOSAzNS43IDQ2LjIgODcuNyA5MyAxMzEuMUMxNzQuNSA0NDMuMiAyMzkuMiA0ODAgMzIwIDQ4MGM0Ny44IDAgODkuOS0xMi45IDEyNi4yLTMyLjVMMzczIDM4OS45eiIvPjwvc3ZnPg==" />
                     </div>
                     <p id="staticrypt-error" class="err hidden" role="alert"></p>
                     <label id="staticrypt-remember-label" class="staticrypt-remember hidden">
@@ -320,7 +321,12 @@
             // Öffnungs-Animation „Goldene Funkelspur“: läuft nur nach Eingabe des Passworts,
             // nicht beim automatischen Öffnen mit „Auf diesem Gerät merken“.
             window.loginSichtbar = false;
-            window.spieleFunkelspur = function (fertig) {
+            window.spieleFunkelspur = function (fertig0) {
+                // Antippen überspringt die Animation
+                var erledigt = false;
+                function fertig() { if (erledigt) return; erledigt = true; document.removeEventListener("pointerdown", ueberspringen); fertig0(); }
+                function ueberspringen() { document.documentElement.classList.add("ausblenden"); setTimeout(fertig, 200); }
+                document.addEventListener("pointerdown", ueberspringen);
                 var ruhig = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
                 var root = document.documentElement, svg = document.getElementById("szene"), cv = document.getElementById("funkeln");
                 if (!svg || !cv || !cv.getContext || ruhig) {
@@ -393,13 +399,31 @@
             window.GAST_SEITE = "gaeste";
             window.GAST_API = "__GAST_API__";
             window.gastCodeNeu = null;
+            window.gastAnfrage = null;
+            // Fragt das Skript nach diesem Code. Ergebnis: {d} bei Antwort, {netz:true} bei Netzfehler/Zeitüberschreitung.
+            window.gastFragen = function () {
+                if (!window.fetch) return Promise.resolve({ netz: true });
+                var ctrl = window.AbortController ? new AbortController() : null;
+                var uhr = setTimeout(function () { if (ctrl) ctrl.abort(); }, 12000);
+                return fetch(window.GAST_API, { method: "POST", body: new URLSearchParams({ aktion: "gast", code: window.gastCodeNeu, seite: window.GAST_SEITE, pw: "1" }), signal: ctrl ? ctrl.signal : undefined })
+                    .then(function (r) { if (!r.ok) throw new Error("http"); return r.json(); })
+                    .then(function (d) { clearTimeout(uhr); return { d: d }; }, function () { clearTimeout(uhr); return { netz: true }; });
+            };
             (function () {
+                if (!window.GAESTELINKS) return;
                 var m = location.hash.match(/^#([A-Za-z0-9]{10})$/);
-                if (!window.GAESTELINKS || !m) return;
-                window.gastCodeNeu = m[1].toUpperCase();
-                try { localStorage.setItem("gl_code_" + window.GAST_SEITE, window.gastCodeNeu); } catch (e) {}
-                // Code nicht in der Adresszeile stehen lassen (er bleibt auf diesem Gerät gespeichert)
-                try { history.replaceState(null, "", location.pathname + location.search); } catch (e) {}
+                if (m) {
+                    window.gastCodeNeu = m[1].toUpperCase();
+                    try { localStorage.setItem("gl_code_" + window.GAST_SEITE, window.gastCodeNeu); } catch (e) {}
+                    // Code nicht in der Adresszeile stehen lassen (er bleibt auf diesem Gerät gespeichert)
+                    try { history.replaceState(null, "", location.pathname + location.search); } catch (e) {}
+                } else {
+                    // Neu geladen ohne Code in der Adresse: den auf diesem Gerät gemerkten Link nehmen
+                    try { window.gastCodeNeu = localStorage.getItem("gl_code_" + window.GAST_SEITE); } catch (e) {}
+                }
+                // Anfrage gleich starten, nicht erst nach dem Laden der Seite (spart Sekunden im langsamen Netz).
+                // Wer das Passwort schon gemerkt hat, braucht sie nicht, sie schadet aber auch nicht.
+                if (window.gastCodeNeu && window.GAST_API && window.GAST_API.indexOf("__") !== 0) window.gastAnfrage = window.gastFragen();
             })();
         </script>
         <script>
@@ -452,34 +476,48 @@
             // Öffnen per persönlichem Link (L1). true = wird hier erledigt, false = normale Passworteingabe.
             function gastLinkOeffnen() {
                 if (!window.GAESTELINKS || !window.gastCodeNeu || !window.GAST_API || !window.fetch) return false;
-                var root = document.documentElement;
-                root.classList.add("gl-link");
-                function fehler() {
-                    root.classList.remove("gl-link");
-                    var f = document.getElementById("staticrypt-form");
-                    if (!document.querySelector(".gl-warn")) f.insertAdjacentHTML("afterbegin", '<p class="gl-warn" role="status">Dieser persönliche Link funktioniert leider nicht (mehr). Mit dem Passwort aus eurer Einladung kommt ihr trotzdem rein.</p>');
+                var root = document.documentElement, versuch = 0;
+                function hinweis(html) {
+                    var f = document.getElementById("staticrypt-form"), alt = document.querySelector(".gl-warn");
+                    if (alt) alt.remove();
+                    f.insertAdjacentHTML("afterbegin", '<div class="gl-warn" role="status">' + html + '</div>');
                     if (isRememberEnabled) document.getElementById("staticrypt-remember-label").classList.remove("hidden");
                     if (window.staticryptFit) window.staticryptFit();
                 }
-                var ctrl = window.AbortController ? new AbortController() : null;
-                var uhr = setTimeout(function () { if (ctrl) ctrl.abort(); }, 15000);
-                fetch(window.GAST_API, { method: "POST", body: new URLSearchParams({ aktion: "gast", code: window.gastCodeNeu, seite: window.GAST_SEITE, pw: "1" }), signal: ctrl ? ctrl.signal : undefined })
-                    .then(function (r) { return r.json(); })
-                    .then(function (d) {
-                        clearTimeout(uhr);
-                        if (!d || !d.ok || !d.pw) throw new Error("ungültig");
+                // Skript sagt „gibt es nicht“: Link wirklich ungültig, gemerkten Code vergessen
+                function ungueltig() {
+                    root.classList.remove("gl-link");
+                    try { localStorage.removeItem("gl_code_" + window.GAST_SEITE); localStorage.removeItem("gl_cache_" + window.GAST_SEITE); } catch (e) {}
+                    hinweis("Dieser persönliche Link funktioniert leider nicht (mehr). Bitte meldet euch kurz bei uns, dann schicken wir euch einen neuen.");
+                }
+                // Netz hakt oder Google antwortet nicht: nicht „ungültig“ sagen, sondern Nochmal-Knopf zeigen
+                function langsam() {
+                    root.classList.remove("gl-link");
+                    hinweis('Das dauert gerade länger als sonst. Bitte versucht es gleich noch einmal.<br><button type="button" class="gl-nochmal">Nochmal versuchen</button>');
+                    var b = document.querySelector(".gl-nochmal");
+                    if (b) b.onclick = function () { var w = document.querySelector(".gl-warn"); if (w) w.remove(); root.classList.add("gl-link"); versuch = 0; fragen(window.gastFragen()); };
+                }
+                function fragen(p) {
+                    p.then(function (x) {
+                        if (x.netz) { if (++versuch < 2) return fragen(window.gastFragen()); return langsam(); }
+                        var d = x.d;
+                        if (!d || !d.ok || !d.pw) return ungueltig();
                         var an = document.getElementById("gl-anrede");
-                        an.textContent = d.anrede + ",";
+                        an.textContent = "";
+                        String(d.anrede).split(", ").forEach(function (t, i, a) { var sp = document.createElement("span"); if (t.length <= 22) sp.style.whiteSpace = "nowrap"; sp.textContent = t + (i < a.length - 1 ? ", " : ","); an.appendChild(sp); if (i < a.length - 1) an.appendChild(document.createTextNode(" ")); });
                         if (d.anrede_kinder) { var kz = document.createElement("span"); kz.className = "kinderzeile"; kz.textContent = d.anrede_kinder + ","; an.appendChild(kz); }
                         an.classList.add("da");
-                        var solo = typeof d.solo === "boolean" ? d.solo : (d.erwachsene || []).length + (d.kinder || []).length === 1;
-                        document.getElementById("gl-text").textContent = (solo ? "deine" : "eure") + " Einladung wird geöffnet";
-                        try { sessionStorage.setItem("gl_frisch", "1"); localStorage.setItem("gl_cache_" + window.GAST_SEITE, JSON.stringify(Object.assign({}, d, { pw: undefined, code: window.gastCodeNeu }))); } catch (e) {}
+                        // Allergien und Nachricht nicht dauerhaft im Browser speichern (die Seite holt sie frisch)
+                        var merk = Object.assign({}, d, { pw: undefined, code: window.gastCodeNeu });
+                        if (merk.antwort) merk.antwort = Object.assign({}, merk.antwort, { essen: undefined, nachricht: undefined });
+                        try { sessionStorage.setItem("gl_frisch", "1"); localStorage.setItem("gl_cache_" + window.GAST_SEITE, JSON.stringify(merk)); } catch (e) {}
                         setTimeout(function () {
-                            staticrypt.handleDecryptionOfPage(d.pw, true).then(function (x) { if (!x.isSuccessful) fehler(); }, fehler);
-                        }, 1300);
-                    })
-                    .catch(function () { clearTimeout(uhr); fehler(); });
+                            staticrypt.handleDecryptionOfPage(d.pw, true).then(function (y) { if (!y.isSuccessful) ungueltig(); }, ungueltig);
+                        }, 500);
+                    });
+                }
+                root.classList.add("gl-link");
+                fragen(window.gastAnfrage || window.gastFragen());
                 return true;
             }
             // toggle password visibility
@@ -489,6 +527,7 @@
                 "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNTEyIj48IS0tIUZvbnQgQXdlc29tZSBGcmVlIDYuNS4yIGJ5IEBmb250YXdlc29tZSAtIGh0dHBzOi8vZm9udGF3ZXNvbWUuY29tIExpY2Vuc2UgLSBodHRwczovL2ZvbnRhd2Vzb21lLmNvbS9saWNlbnNlL2ZyZWUgQ29weXJpZ2h0IDIwMjQgRm9udGljb25zLCBJbmMuLS0+PHBhdGggZD0iTTM4LjggNS4xQzI4LjQtMy4xIDEzLjMtMS4yIDUuMSA5LjJTLTEuMiAzNC43IDkuMiA0Mi45bDU5MiA0NjRjMTAuNCA4LjIgMjUuNSA2LjMgMzMuNy00LjFzNi4zLTI1LjUtNC4xLTMzLjdMNTI1LjYgMzg2LjdjMzkuNi00MC42IDY2LjQtODYuMSA3OS45LTExOC40YzMuMy03LjkgMy4zLTE2LjcgMC0yNC42Yy0xNC45LTM1LjctNDYuMi04Ny43LTkzLTEzMS4xQzQ2NS41IDY4LjggNDAwLjggMzIgMzIwIDMyYy02OC4yIDAtMTI1IDI2LjMtMTY5LjMgNjAuOEwzOC44IDUuMXpNMjIzLjEgMTQ5LjVDMjQ4LjYgMTI2LjIgMjgyLjcgMTEyIDMyMCAxMTJjNzkuNSAwIDE0NCA2NC41IDE0NCAxNDRjMCAyNC45LTYuMyA0OC4zLTE3LjQgNjguN0w0MDggMjk0LjVjOC40LTE5LjMgMTAuNi00MS40IDQuOC02My4zYy0xMS4xLTQxLjUtNDcuOC02OS40LTg4LjYtNzEuMWMtNS44LS4yLTkuMiA2LjEtNy40IDExLjdjMi4xIDYuNCAzLjMgMTMuMiAzLjMgMjAuM2MwIDEwLjItMi40IDE5LjgtNi42IDI4LjNsLTkwLjMtNzAuOHpNMzczIDM4OS45Yy0xNi40IDYuNS0zNC4zIDEwLjEtNTMgMTAuMWMtNzkuNSAwLTE0NC02NC41LTE0NC0xNDRjMC02LjkgLjUtMTMuNiAxLjQtMjAuMkw4My4xIDE2MS41QzYwLjMgMTkxLjIgNDQgMjIwLjggMzQuNSAyNDMuN2MtMy4zIDcuOS0zLjMgMTYuNyAwIDI0LjZjMTQuOSAzNS43IDQ2LjIgODcuNyA5MyAxMzEuMUMxNzQuNSA0NDMuMiAyMzkuMiA0ODAgMzIwIDQ4MGM0Ny44IDAgODkuOS0xMi45IDEyNi4yLTMyLjVMMzczIDM4OS45eiIvPjwvc3ZnPg==";
             const imgSrcEyeOpened =
                 "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1NzYgNTEyIj48IS0tIUZvbnQgQXdlc29tZSBGcmVlIDYuNS4yIGJ5IEBmb250YXdlc29tZSAtIGh0dHBzOi8vZm9udGF3ZXNvbWUuY29tIExpY2Vuc2UgLSBodHRwczovL2ZvbnRhd2Vzb21lLmNvbS9saWNlbnNlL2ZyZWUgQ29weXJpZ2h0IDIwMjQgRm9udGljb25zLCBJbmMuLS0+PHBhdGggZD0iTTI4OCAzMmMtODAuOCAwLTE0NS41IDM2LjgtMTkyLjYgODAuNkM0OC42IDE1NiAxNy4zIDIwOCAyLjUgMjQzLjdjLTMuMyA3LjktMy4zIDE2LjcgMCAyNC42QzE3LjMgMzA0IDQ4LjYgMzU2IDk1LjQgMzk5LjRDMTQyLjUgNDQzLjIgMjA3LjIgNDgwIDI4OCA0ODBzMTQ1LjUtMzYuOCAxOTIuNi04MC42YzQ2LjgtNDMuNSA3OC4xLTk1LjQgOTMtMTMxLjFjMy4zLTcuOSAzLjMtMTYuNyAwLTI0LjZjLTE0LjktMzUuNy00Ni4yLTg3LjctOTMtMTMxLjFDNDMzLjUgNjguOCAzNjguOCAzMiAyODggMzJ6TTE0NCAyNTZhMTQ0IDE0NCAwIDEgMSAyODggMCAxNDQgMTQ0IDAgMSAxIC0yODggMHptMTQ0LTY0YzAgMzUuMy0yOC43IDY0LTY0IDY0Yy03LjEgMC0xMy45LTEuMi0yMC4zLTMuM2MtNS41LTEuOC0xMS45IDEuNi0xMS43IDcuNGMuMyA2LjkgMS4zIDEzLjggMy4yIDIwLjdjMTMuNyA1MS4yIDY2LjQgODEuNiAxMTcuNiA2Ny45czgxLjYtNjYuNCA2Ny45LTExNy42Yy0xMS4xLTQxLjUtNDcuOC02OS40LTg4LjYtNzEuMWMtNS44LS4yLTkuMiA2LjEtNy40IDExLjdjMi4xIDYuNCAzLjMgMTMuMiAzLjMgMjAuM3oiLz48L3N2Zz4=";
+            toggleIcon.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); toggleIcon.click(); } });
             toggleIcon.addEventListener("click", function () {
                 const passwordInput = document.getElementById("staticrypt-password");
                 if (passwordInput.type === "password") {
