@@ -78,11 +78,14 @@ mkdir -p site
 # Eigene Domain (bei IONOS registriert, DNS zeigt auf GitHub Pages)
 DOMAIN="${DOMAIN:-diewunderlichsheiraten.de}"
 SITE_URL="${SITE_URL:-https://${DOMAIN}}"
+# Adresse des Google-Skripts (für persönliche Gäste-Links auf der Passwortseite), aus src/index.html
+GAST_API=$(grep -o 'RSVP_URL: "https://script.google.com/[^"]*"' src/index.html | head -1 | sed 's/^RSVP_URL: "//; s/"$//')
 FARBEN=(--template-color-primary "#7d8f78" --template-color-secondary "#fbf8f2")
 
 if [ -n "${PASSWORT:-}" ]; then
   quelle "$tmp/index.html" gaeste
-  sed "s#__SITE_URL__#${SITE_URL}#g" login-template.html > "$tmp/login-template.html"
+  # Persönliche Gäste-Links sind auf der Gästeseite noch aus (erst nach Mos Freigabe: GAESTELINKS = true + GAST_API setzen)
+  sed -e "s#__SITE_URL__#${SITE_URL}#g" -e 's#__GAST_API__##' login-template.html > "$tmp/login-template.html"
   $STATICRYPT "$tmp/index.html" -p "$PASSWORT" -d site --short --remember 90 --template "$tmp/login-template.html" \
     --template-title "Steffi & Moritz: 28.08.2027" \
     --template-instructions "Willkommen! Bitte gebt das Passwort aus eurer Einladung ein." \
@@ -103,7 +106,11 @@ if [ -n "${VORSCHAU_PASSWORT:-}" ]; then
   sed -e '/property="og:/d' -e '/name="twitter:/d' \
       -e 's#"staticrypt_expiration"#"staticrypt_vorschau_expiration"#' \
       -e 's#"staticrypt_passphrase"#"staticrypt_vorschau_passphrase"#' \
-      -e "s#__SITE_URL__#${SITE_URL}#g" login-template.html > "$tmp/vorschau-template.html"
+      -e "s#__SITE_URL__#${SITE_URL}#g" \
+      -e 's#window.GAESTELINKS = false;#window.GAESTELINKS = true;#' \
+      -e 's#window.GAST_SEITE = "gaeste";#window.GAST_SEITE = "vorschau";#' \
+      -e "s#__GAST_API__#${GAST_API}#" login-template.html > "$tmp/vorschau-template.html"
+  grep -q 'window.GAESTELINKS = true;' "$tmp/vorschau-template.html" || { echo "Vorlage: Gäste-Links-Schalter nicht gefunden" >&2; exit 1; }
   grep -q staticrypt_vorschau_passphrase "$tmp/vorschau-template.html" || { echo "Vorlage: Speicherschlüssel nicht gefunden" >&2; exit 1; }
   $STATICRYPT "$tmp/vorschau/index.html" -p "$VORSCHAU_PASSWORT" -d site/vorschau --short --remember 90 --template "$tmp/vorschau-template.html" \
     --template-title "Vorschau · Steffi & Moritz" \
