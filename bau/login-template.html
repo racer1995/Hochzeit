@@ -225,6 +225,17 @@
             .ausblenden .page { opacity: 0; transform: translateY(-16px) scale(1.03); }
             .oeffnet form { pointer-events: none; }
             button:focus-visible, input:focus-visible { outline: 2px solid #56664f; outline-offset: 2px; }
+            /* Persönliche Gäste-Links (L1 Öffnen per Link, L4 Link ungültig) */
+            .gl-gruss { display: none; text-align: center; margin-top: 4px; }
+            .gl-link .gl-gruss { display: block; }
+            .gl-link #staticrypt-form, .gl-link .hint { display: none !important; }
+            .gl-gruss .an { font-family: "Great Vibes", cursive; font-size: 38px; color: #b8975a; line-height: 1.15; min-height: 1.15em; margin: 4px 0; opacity: 0; transition: opacity .6s; }
+            .gl-gruss .an.da { opacity: 1; }
+            .gl-gruss p { margin: 0; color: #7a746b; font-size: 15px; }
+            .gl-punkte span { display: inline-block; width: 6px; height: 6px; border-radius: 50%; background: #b8975a; margin: 10px 3px 0; animation: glp 1s infinite alternate; }
+            .gl-punkte span:nth-child(2) { animation-delay: .2s; } .gl-punkte span:nth-child(3) { animation-delay: .4s; }
+            @keyframes glp { to { opacity: .2; } }
+            .gl-warn { background: #f6efdf; border: 1px solid #d9c39a; border-radius: 10px; padding: 10px 12px; font-size: 14px; color: #6b5a33; margin: 0 0 12px; text-align: center; }
         </style>
     </head>
     <body class="staticrypt-body">
@@ -256,6 +267,7 @@
 </g></svg>
                 <div class="lbl"><span>Bischwind</span><span>Traustadt</span></div>
                 <p class="hint">/*[|template_instructions|]*/0</p>
+                <div class="gl-gruss" aria-live="polite"><div class="an" id="gl-anrede"></div><p id="gl-text">eure Einladung wird geöffnet</p><div class="gl-punkte"><span></span><span></span><span></span></div></div>
                 <form id="staticrypt-form" action="#" method="post">
                     <div class="pw">
                         <input id="staticrypt-password" type="password" name="password" placeholder="/*[|template_placeholder|]*/0" autocomplete="current-password" aria-label="/*[|template_placeholder|]*/0" />
@@ -373,6 +385,23 @@
         </script>
 
         <script>
+            // Persönliche Gäste-Links: diewunderlichsheiraten.de/#CODE (10 Zeichen, kein Name im Link).
+            // Die Seite fragt beim Google-Skript nur diesen einen Code ab und bekommt das Seitenpasswort und die Anrede.
+            // build.sh schaltet das je Seite ein (GAESTELINKS) und setzt die Skript-Adresse; sonst passiert hier nichts.
+            window.GAESTELINKS = false;
+            window.GAST_SEITE = "gaeste";
+            window.GAST_API = "__GAST_API__";
+            window.gastCodeNeu = null;
+            (function () {
+                var m = location.hash.match(/^#([A-Za-z0-9]{10})$/);
+                if (!window.GAESTELINKS || !m) return;
+                window.gastCodeNeu = m[1].toUpperCase();
+                try { localStorage.setItem("gl_code_" + window.GAST_SEITE, window.gastCodeNeu); } catch (e) {}
+                // Code nicht in der Adresszeile stehen lassen (er bleibt auf diesem Gerät gespeichert)
+                try { history.replaceState(null, "", location.pathname + location.search); } catch (e) {}
+            })();
+        </script>
+        <script>
             // these variables will be filled when generating the file - the template format is '/*[|variable_name|]*/0'
             const staticryptInitiator = /*[|js_staticrypt|]*/ 0;
             const templateError = "/*[|template_error|]*/0",
@@ -407,6 +436,7 @@
                     document.getElementById("staticrypt_loading").classList.add("hidden");
                     document.getElementById("staticrypt_content").classList.remove("hidden");
                     window.loginSichtbar = true;
+                    if (gastLinkOeffnen()) return;
                     if (window.staticryptFit) window.staticryptFit();
                     document.getElementById("staticrypt-password").focus();
 
@@ -417,6 +447,39 @@
                 }
             };
 
+
+            // Öffnen per persönlichem Link (L1). true = wird hier erledigt, false = normale Passworteingabe.
+            function gastLinkOeffnen() {
+                if (!window.GAESTELINKS || !window.gastCodeNeu || !window.GAST_API || !window.fetch) return false;
+                var root = document.documentElement;
+                root.classList.add("gl-link");
+                function fehler() {
+                    root.classList.remove("gl-link");
+                    var f = document.getElementById("staticrypt-form");
+                    if (!document.querySelector(".gl-warn")) f.insertAdjacentHTML("afterbegin", '<p class="gl-warn" role="status">Dieser persönliche Link funktioniert leider nicht (mehr). Mit dem Passwort aus eurer Einladung kommt ihr trotzdem rein.</p>');
+                    if (isRememberEnabled) document.getElementById("staticrypt-remember-label").classList.remove("hidden");
+                    if (window.staticryptFit) window.staticryptFit();
+                }
+                var ctrl = window.AbortController ? new AbortController() : null;
+                var uhr = setTimeout(function () { if (ctrl) ctrl.abort(); }, 15000);
+                fetch(window.GAST_API, { method: "POST", body: new URLSearchParams({ aktion: "gast", code: window.gastCodeNeu, seite: window.GAST_SEITE, pw: "1" }), signal: ctrl ? ctrl.signal : undefined })
+                    .then(function (r) { return r.json(); })
+                    .then(function (d) {
+                        clearTimeout(uhr);
+                        if (!d || !d.ok || !d.pw) throw new Error("ungültig");
+                        var an = document.getElementById("gl-anrede");
+                        an.textContent = d.anrede + ",";
+                        an.classList.add("da");
+                        var solo = (d.erwachsene || []).length + (d.kinder || []).length === 1;
+                        document.getElementById("gl-text").textContent = (solo ? "deine" : "eure") + " Einladung wird geöffnet";
+                        try { sessionStorage.setItem("gl_frisch", "1"); localStorage.setItem("gl_cache_" + window.GAST_SEITE, JSON.stringify(Object.assign({}, d, { pw: undefined, code: window.gastCodeNeu }))); } catch (e) {}
+                        setTimeout(function () {
+                            staticrypt.handleDecryptionOfPage(d.pw, true).then(function (x) { if (!x.isSuccessful) fehler(); }, fehler);
+                        }, 1300);
+                    })
+                    .catch(function () { clearTimeout(uhr); fehler(); });
+                return true;
+            }
             // toggle password visibility
             const toggleIcon = document.querySelector(".staticrypt-toggle-password-visibility");
             // these two icons are coming from FontAwesome
