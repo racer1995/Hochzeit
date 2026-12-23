@@ -411,11 +411,17 @@
             };
             (function () {
                 if (!window.GAESTELINKS) return;
-                var m = location.hash.match(/^#([A-Za-z0-9]{10})$/);
+                // Satzzeichen am Ende (z. B. Punkt aus dem Nachrichtentext mitkopiert) stören nicht
+                var m = location.hash.match(/^#([A-Za-z0-9]{10})[^A-Za-z0-9]*$/);
                 if (m) {
                     window.gastCodeNeu = m[1].toUpperCase();
-                    try { localStorage.setItem("gl_code_" + window.GAST_SEITE, window.gastCodeNeu); } catch (e) {}
-                    // Code nicht in der Adresszeile stehen lassen (er bleibt auf diesem Gerät gespeichert)
+                    // Neuer Link: erst merken, wenn das Skript ihn kennt (ein ungültiger Link verdrängt keinen gültigen)
+                    window.gastAusLink = true;
+                    // Code nicht in der Adresszeile stehen lassen
+                    try { history.replaceState(null, "", location.pathname + location.search); } catch (e) {}
+                } else if (/^#(?=[^#]*[A-Z0-9])[A-Za-z0-9]{5,16}[^A-Za-z0-9]*$/.test(location.hash)) {
+                    // Sieht aus wie ein abgeschnittener oder zu langer persönlicher Link
+                    window.gastLinkKaputt = true;
                     try { history.replaceState(null, "", location.pathname + location.search); } catch (e) {}
                 } else {
                     // Neu geladen ohne Code in der Adresse: den auf diesem Gerät gemerkten Link nehmen
@@ -452,7 +458,10 @@
 
             // try to automatically decrypt on load if there is a saved password
             window.onload = async function () {
-                const { isSuccessful } = await staticrypt.handleDecryptOnLoad();
+                // Persönlicher Link in der Adresse: immer erst beim Skript prüfen, auch wenn das Passwort gemerkt ist
+                // (zweiter Link auf demselben Handy, ungültiger oder abgeschnittener Link bekommen so ihren Hinweis)
+                const linkPruefen = window.GAESTELINKS && (window.gastAusLink || window.gastLinkKaputt);
+                const { isSuccessful } = linkPruefen ? { isSuccessful: false } : await staticrypt.handleDecryptOnLoad();
 
                 // if we didn't decrypt anything on load, show the password prompt. Otherwise the content has already been
                 // replaced, no need to do anything
@@ -475,8 +484,21 @@
 
             // Öffnen per persönlichem Link (L1). true = wird hier erledigt, false = normale Passworteingabe.
             function gastLinkOeffnen() {
-                if (!window.GAESTELINKS || !window.gastCodeNeu || !window.GAST_API || !window.fetch) return false;
+                if (!window.GAESTELINKS) return false;
                 var root = document.documentElement, versuch = 0;
+                if (window.gastLinkKaputt) {
+                    hinweis("Dieser Link ist leider unvollständig. Bitte öffnet ihn noch einmal direkt aus der Nachricht oder meldet euch kurz bei uns." + weiterKnopf());
+                    return true;
+                }
+                if (!window.gastCodeNeu || !window.GAST_API || !window.fetch) return false;
+                // Passwort auf diesem Gerät gemerkt: trotz kaputtem Link zur Einladung weitergehen können
+                function weiterKnopf() {
+                    var gemerkt = null;
+                    try { gemerkt = localStorage.getItem(templateConfig.rememberPassphraseKey); } catch (e) {}
+                    if (!gemerkt) return "";
+                    setTimeout(function () { var b = document.querySelector(".gl-weiter"); if (b) b.onclick = function () { staticrypt.handleDecryptOnLoad(); }; }, 0);
+                    return '<br><button type="button" class="gl-nochmal gl-weiter">Weiter zur Einladung</button>';
+                }
                 function hinweis(html) {
                     var f = document.getElementById("staticrypt-form"), alt = document.querySelector(".gl-warn");
                     if (alt) alt.remove();
@@ -487,8 +509,11 @@
                 // Skript sagt „gibt es nicht“: Link wirklich ungültig, gemerkten Code vergessen
                 function ungueltig() {
                     root.classList.remove("gl-link");
-                    try { localStorage.removeItem("gl_code_" + window.GAST_SEITE); localStorage.removeItem("gl_cache_" + window.GAST_SEITE); } catch (e) {}
-                    hinweis("Dieser persönliche Link funktioniert leider nicht (mehr). Bitte meldet euch kurz bei uns, dann schicken wir euch einen neuen.");
+                    // Nur einen gemerkten Code vergessen, der selbst ungültig ist (nicht den gültigen wegen eines fremden Links)
+                    try {
+                        if (localStorage.getItem("gl_code_" + window.GAST_SEITE) === window.gastCodeNeu) { localStorage.removeItem("gl_code_" + window.GAST_SEITE); localStorage.removeItem("gl_cache_" + window.GAST_SEITE); }
+                    } catch (e) {}
+                    hinweis("Dieser persönliche Link funktioniert leider nicht (mehr). Bitte meldet euch kurz bei uns, dann schicken wir euch einen neuen." + weiterKnopf());
                 }
                 // Netz hakt oder Google antwortet nicht: nicht „ungültig“ sagen, sondern Nochmal-Knopf zeigen
                 function langsam() {
@@ -510,7 +535,7 @@
                         // Allergien und Nachricht nicht dauerhaft im Browser speichern (die Seite holt sie frisch)
                         var merk = Object.assign({}, d, { pw: undefined, code: window.gastCodeNeu });
                         if (merk.antwort) merk.antwort = Object.assign({}, merk.antwort, { essen: undefined, nachricht: undefined });
-                        try { sessionStorage.setItem("gl_frisch", "1"); localStorage.setItem("gl_cache_" + window.GAST_SEITE, JSON.stringify(merk)); } catch (e) {}
+                        try { sessionStorage.setItem("gl_frisch", "1"); localStorage.setItem("gl_code_" + window.GAST_SEITE, window.gastCodeNeu); localStorage.setItem("gl_cache_" + window.GAST_SEITE, JSON.stringify(merk)); } catch (e) {}
                         setTimeout(function () {
                             staticrypt.handleDecryptionOfPage(d.pw, true).then(function (y) { if (!y.isSuccessful) ungueltig(); }, ungueltig);
                         }, 500);
