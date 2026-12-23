@@ -470,7 +470,7 @@
                         var an = document.getElementById("gl-anrede");
                         an.textContent = d.anrede + ",";
                         an.classList.add("da");
-                        var solo = (d.erwachsene || []).length + (d.kinder || []).length === 1;
+                        var solo = typeof d.solo === "boolean" ? d.solo : (d.erwachsene || []).length + (d.kinder || []).length === 1;
                         document.getElementById("gl-text").textContent = (solo ? "deine" : "eure") + " Einladung wird geöffnet";
                         try { sessionStorage.setItem("gl_frisch", "1"); localStorage.setItem("gl_cache_" + window.GAST_SEITE, JSON.stringify(Object.assign({}, d, { pw: undefined, code: window.gastCodeNeu }))); } catch (e) {}
                         setTimeout(function () {
