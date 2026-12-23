@@ -413,19 +413,27 @@
                 if (!window.GAESTELINKS) return;
                 // Satzzeichen am Ende (z. B. Punkt aus dem Nachrichtentext mitkopiert) stören nicht
                 var m = location.hash.match(/^#([A-Za-z0-9]{10})[^A-Za-z0-9]*$/);
+                var gemerkt = null, offen = null;
+                try { gemerkt = localStorage.getItem("gl_code_" + window.GAST_SEITE); offen = sessionStorage.getItem("gl_code_offen_" + window.GAST_SEITE); } catch (e) {}
                 if (m) {
                     window.gastCodeNeu = m[1].toUpperCase();
-                    // Neuer Link: erst merken, wenn das Skript ihn kennt (ein ungültiger Link verdrängt keinen gültigen)
-                    window.gastAusLink = true;
+                    // Derselbe, schon bekannte Link: wie Neuladen behandeln (sofort öffnen, Seite aktualisiert im Hintergrund).
+                    // Ein anderer Link wird erst gemerkt, wenn das Skript ihn kennt (ein ungültiger Link verdrängt keinen gültigen).
+                    window.gastAusLink = window.gastCodeNeu !== gemerkt;
+                    // Bis zur Antwort in diesem Tab merken, damit Neuladen bei hängendem Google den Link nicht verliert
+                    if (window.gastAusLink) try { sessionStorage.setItem("gl_code_offen_" + window.GAST_SEITE, window.gastCodeNeu); } catch (e) {}
                     // Code nicht in der Adresszeile stehen lassen
                     try { history.replaceState(null, "", location.pathname + location.search); } catch (e) {}
                 } else if (/^#(?=[^#]*[A-Z0-9])[A-Za-z0-9]{5,16}[^A-Za-z0-9]*$/.test(location.hash)) {
                     // Sieht aus wie ein abgeschnittener oder zu langer persönlicher Link
                     window.gastLinkKaputt = true;
                     try { history.replaceState(null, "", location.pathname + location.search); } catch (e) {}
+                } else if (offen && offen !== gemerkt) {
+                    // Neu geladen, bevor der neue Link geprüft war: weiter prüfen
+                    window.gastCodeNeu = offen; window.gastAusLink = true;
                 } else {
                     // Neu geladen ohne Code in der Adresse: den auf diesem Gerät gemerkten Link nehmen
-                    try { window.gastCodeNeu = localStorage.getItem("gl_code_" + window.GAST_SEITE); } catch (e) {}
+                    window.gastCodeNeu = gemerkt;
                 }
                 // Anfrage gleich starten, nicht erst nach dem Laden der Seite (spart Sekunden im langsamen Netz).
                 // Wer das Passwort schon gemerkt hat, braucht sie nicht, sie schadet aber auch nicht.
@@ -512,6 +520,7 @@
                     // Nur einen gemerkten Code vergessen, der selbst ungültig ist (nicht den gültigen wegen eines fremden Links)
                     try {
                         if (localStorage.getItem("gl_code_" + window.GAST_SEITE) === window.gastCodeNeu) { localStorage.removeItem("gl_code_" + window.GAST_SEITE); localStorage.removeItem("gl_cache_" + window.GAST_SEITE); }
+                        sessionStorage.removeItem("gl_code_offen_" + window.GAST_SEITE);
                     } catch (e) {}
                     hinweis("Dieser persönliche Link funktioniert leider nicht (mehr). Bitte meldet euch kurz bei uns, dann schicken wir euch einen neuen." + weiterKnopf());
                 }
@@ -535,7 +544,7 @@
                         // Allergien und Nachricht nicht dauerhaft im Browser speichern (die Seite holt sie frisch)
                         var merk = Object.assign({}, d, { pw: undefined, code: window.gastCodeNeu });
                         if (merk.antwort) merk.antwort = Object.assign({}, merk.antwort, { essen: undefined, nachricht: undefined });
-                        try { sessionStorage.setItem("gl_frisch", "1"); localStorage.setItem("gl_code_" + window.GAST_SEITE, window.gastCodeNeu); localStorage.setItem("gl_cache_" + window.GAST_SEITE, JSON.stringify(merk)); } catch (e) {}
+                        try { sessionStorage.setItem("gl_frisch", "1"); sessionStorage.removeItem("gl_code_offen_" + window.GAST_SEITE); localStorage.setItem("gl_code_" + window.GAST_SEITE, window.gastCodeNeu); localStorage.setItem("gl_cache_" + window.GAST_SEITE, JSON.stringify(merk)); } catch (e) {}
                         setTimeout(function () {
                             staticrypt.handleDecryptionOfPage(d.pw, true).then(function (y) { if (!y.isSuccessful) ungueltig(); }, ungueltig);
                         }, 500);
