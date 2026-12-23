@@ -231,6 +231,7 @@
             .gl-link #staticrypt-form, .gl-link .hint { display: none !important; }
             .gl-gruss .an { font-family: "Great Vibes", cursive; font-size: 38px; color: #b8975a; line-height: 1.15; min-height: 1.15em; margin: 4px 0; opacity: 0; transition: opacity .6s; }
             .gl-gruss .an.da { opacity: 1; }
+            .gl-gruss .an .kinderzeile { display: block; font-size: .66em; }
             .gl-gruss p { margin: 0; color: #7a746b; font-size: 15px; }
             .gl-punkte span { display: inline-block; width: 6px; height: 6px; border-radius: 50%; background: #b8975a; margin: 10px 3px 0; animation: glp 1s infinite alternate; }
             .gl-punkte span:nth-child(2) { animation-delay: .2s; } .gl-punkte span:nth-child(3) { animation-delay: .4s; }
@@ -469,6 +470,7 @@
                         if (!d || !d.ok || !d.pw) throw new Error("ungültig");
                         var an = document.getElementById("gl-anrede");
                         an.textContent = d.anrede + ",";
+                        if (d.anrede_kinder) { var kz = document.createElement("span"); kz.className = "kinderzeile"; kz.textContent = d.anrede_kinder + ","; an.appendChild(kz); }
                         an.classList.add("da");
                         var solo = typeof d.solo === "boolean" ? d.solo : (d.erwachsene || []).length + (d.kinder || []).length === 1;
                         document.getElementById("gl-text").textContent = (solo ? "deine" : "eure") + " Einladung wird geöffnet";
