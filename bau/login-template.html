@@ -238,20 +238,10 @@
             @keyframes glp { to { opacity: .2; } }
             .gl-nochmal { font: inherit; margin-top: 8px; min-height: 44px; padding: 8px 18px; border: 1px solid #56664f; background: #fff; color: #3d3a35; border-radius: 99px; cursor: pointer; }
             .gl-warn { background: #f6efdf; border: 1px solid #d9c39a; border-radius: 10px; padding: 10px 12px; font-size: 14px; color: #6b5a33; margin: 0 0 12px; text-align: center; }
-            /* iPhone, Darkmode + Safaris „Adaptive Dark Mode“: Streifen hinter Uhrzeit/Akku frei halten, wie #deckel in src/index.html */
-            #deckel { display: none; }
-            @media (prefers-color-scheme: dark) {
-                @supports (-webkit-touch-callout: none) and (animation-timeline: scroll()) {
-                    @keyframes deckel-mit { from { transform: translateY(0); } to { transform: translateY(100000px); } }
-                    #deckel { display: block; position: absolute; z-index: 5; left: 0; right: 0; top: -240px; height: 240px; background: #fbf8f2; pointer-events: none;
-                        animation: deckel-mit linear both; animation-timeline: scroll(root); animation-range: 0px 100000px; }
-                }
-            }
         </style>
     </head>
     <body class="staticrypt-body">
         <canvas id="funkeln" aria-hidden="true"></canvas>
-        <div id="deckel" aria-hidden="true"></div>
         <div id="staticrypt_loading" class="staticrypt-spinner-container"><div class="staticrypt-spinner"></div></div>
 
         <div id="staticrypt_content" class="hidden">
