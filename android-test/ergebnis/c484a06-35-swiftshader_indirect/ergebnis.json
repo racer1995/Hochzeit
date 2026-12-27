@@ -256,5 +256,73 @@
    "hell-quer.jpg"
   ],
   "s": 10
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Große Schrift",
+  "name": "Schrift 130 %",
+  "status": "bestanden",
+  "text": "Seite 412px breit, dpr 2.625, Text 21.3px | abgeschnittener Text: B.sr,B.sr",
+  "bilder": [
+   "hell-gross-Schrift130-passwort.jpg",
+   "hell-gross-Schrift130-start.jpg",
+   "hell-gross-Schrift130-geschichte.jpg",
+   "hell-gross-Schrift130-ablauf.jpg",
+   "hell-gross-Schrift130-rsvp.jpg",
+   "hell-gross-Schrift130-kontakt.jpg",
+   "hell-gross-Schrift130-tastatur.jpg"
+  ],
+  "s": 56
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Große Schrift",
+  "name": "Schrift 200 %",
+  "status": "bestanden",
+  "text": "Seite 412px breit, dpr 2.625, Text 32.5px | abgeschnittener Text: B.sr,B.sr",
+  "bilder": [
+   "hell-gross-Schrift200-passwort.jpg",
+   "hell-gross-Schrift200-start.jpg",
+   "hell-gross-Schrift200-geschichte.jpg",
+   "hell-gross-Schrift200-ablauf.jpg",
+   "hell-gross-Schrift200-rsvp.jpg",
+   "hell-gross-Schrift200-kontakt.jpg",
+   "hell-gross-Schrift200-tastatur.jpg"
+  ],
+  "s": 54
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Große Schrift",
+  "name": "Anzeige größte Stufe",
+  "status": "bestanden",
+  "text": "Seite 317px breit, dpr 3.4125001430511475, Text 17px | abgeschnittener Text: B.sr,B.sr",
+  "bilder": [
+   "hell-gross-AnzeigegrteStufe-passwort.jpg",
+   "hell-gross-AnzeigegrteStufe-start.jpg",
+   "hell-gross-AnzeigegrteStufe-geschichte.jpg",
+   "hell-gross-AnzeigegrteStufe-ablauf.jpg",
+   "hell-gross-AnzeigegrteStufe-rsvp.jpg",
+   "hell-gross-AnzeigegrteStufe-kontakt.jpg",
+   "hell-gross-AnzeigegrteStufe-tastatur.jpg"
+  ],
+  "s": 54
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Große Schrift",
+  "name": "Schrift 130 % und größte Anzeige",
+  "status": "bestanden",
+  "text": "Seite 317px breit, dpr 3.4125001430511475, Text 21.3px | abgeschnittener Text: B.sr,B.sr",
+  "bilder": [
+   "hell-gross-Schrift130undgrteAnzeige-passwort.jpg",
+   "hell-gross-Schrift130undgrteAnzeige-start.jpg",
+   "hell-gross-Schrift130undgrteAnzeige-geschichte.jpg",
+   "hell-gross-Schrift130undgrteAnzeige-ablauf.jpg",
+   "hell-gross-Schrift130undgrteAnzeige-rsvp.jpg",
+   "hell-gross-Schrift130undgrteAnzeige-kontakt.jpg",
+   "hell-gross-Schrift130undgrteAnzeige-tastatur.jpg"
+  ],
+  "s": 54
  }
 ]

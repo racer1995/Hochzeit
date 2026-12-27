@@ -31,3 +31,21 @@
 16:03:50 Eichung ohne Treffer
 16:03:50 Eichung hoch: links 135, oben 220, unten 1081, dpr 2.625, innen 759
 16:03:50 [hell] bestanden: Darstellung / quer: Breite, Leiste, Drehen verliert keine Eingaben (10s) 
+16:04:04 Chrome gestartet (com.android.chrome/com.google.android.apps.chrome.IntentDispatcher), Versuch 1
+16:04:09 Eichung hoch: links 0, oben 282, unten 2275, dpr 2.625, innen 759
+16:04:39 Eichung hoch: links 0, oben 282, unten 2275, dpr 2.625, innen 759
+16:04:48 [hell] bestanden: Große Schrift / Schrift 130 % (56s) Seite 412px breit, dpr 2.625, Text 21.3px | abgeschnittener Text: B.sr,B.sr
+16:05:03 Chrome gestartet (com.android.chrome/com.google.android.apps.chrome.IntentDispatcher), Versuch 1
+16:05:08 Eichung hoch: links 0, oben 282, unten 2275, dpr 2.625, innen 759
+16:05:36 Eichung hoch: links 0, oben 282, unten 2275, dpr 2.625, innen 759
+16:05:45 [hell] bestanden: Große Schrift / Schrift 200 % (54s) Seite 412px breit, dpr 2.625, Text 32.5px | abgeschnittener Text: B.sr,B.sr
+16:06:00 Chrome gestartet (com.android.chrome/com.google.android.apps.chrome.IntentDispatcher), Versuch 1
+16:06:05 Eichung hoch: links 0, oben 327, unten 2238, dpr 3.4125001430511475, innen 560
+16:06:32 Eichung hoch: links 0, oben 327, unten 2238, dpr 3.4125001430511475, innen 560
+16:06:42 [hell] bestanden: Große Schrift / Anzeige größte Stufe (54s) Seite 317px breit, dpr 3.4125001430511475, Text 17px | abgeschnittener Text: B.sr,B.sr
+16:06:57 Chrome gestartet (com.android.chrome/com.google.android.apps.chrome.IntentDispatcher), Versuch 1
+16:07:02 Eichung hoch: links 0, oben 327, unten 2238, dpr 3.4125001430511475, innen 560
+16:07:29 Eichung hoch: links 0, oben 327, unten 2238, dpr 3.4125001430511475, innen 560
+16:07:39 [hell] bestanden: Große Schrift / Schrift 130 % und größte Anzeige (54s) Seite 317px breit, dpr 3.4125001430511475, Text 21.3px | abgeschnittener Text: B.sr,B.sr
+16:07:51 Chrome gestartet (com.android.chrome/com.google.android.apps.chrome.IntentDispatcher), Versuch 1
+16:07:56 Eichung hoch: links 0, oben 282, unten 2275, dpr 2.625, innen 759
