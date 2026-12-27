@@ -1,0 +1,55 @@
+[
+ {
+  "modus": "hell",
+  "gruppe": "Fotos",
+  "name": "Fotoreihe wischen",
+  "status": "Fehler",
+  "text": "Station 1 → 1 → 1 | Reihe rastet nicht auf dem nächsten Foto ein | Hochwischen auf dem Foto scrollt die Seite nicht",
+  "bilder": [
+   "hell-fotos-reihe.jpg"
+  ],
+  "s": 9
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Fotos",
+  "name": "Foto öffnen, Seite dahinter bleibt stehen, mit × schließen",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [
+   "hell-foto-gross.jpg"
+  ],
+  "s": 7
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Fotos",
+  "name": "Foto mit der Zurück-Taste schließen",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [
+   "hell-foto-zurueck.jpg"
+  ],
+  "s": 8
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Fotos",
+  "name": "Zurück-Taste: Foto zweimal öffnen, danach normales Zurück",
+  "status": "bestanden",
+  "text": "normales Zurück danach: / 700",
+  "bilder": [],
+  "s": 25
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Fotos",
+  "name": "Foto im Ablauf (VIP-Pass) öffnen und schließen, auch quer",
+  "status": "bestanden",
+  "text": "Querformat hier nicht geprüft (Drehen bringt das simulierte Android zum Absturz)",
+  "bilder": [
+   "hell-vip-gross.jpg"
+  ],
+  "s": 15
+ }
+]

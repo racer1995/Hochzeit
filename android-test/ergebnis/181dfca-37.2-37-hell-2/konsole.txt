@@ -5,3 +5,10 @@
 16:51:41 Bildschirmfoto unbrauchbar: 72 Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma.Aborted .
 16:51:44 Weg für Bildschirmfotos: 1
 16:51:44 Android 17 (API 37) sdk_gphone64_x86_64 · Chrome 149.0.7827.5 · Bildschirm 1080x2400, Physical density: 420 · Bedienung 0 (0 = Knöpfe, 2 = Gesten) · Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Mobile Safari/537.36 · 
+16:51:54 Bilder pro Sekunde: 62
+16:52:01 Simulator läuft flüssig
+16:52:19 [hell] Fehler: Fotos / Fotoreihe wischen (9s) Station 1 → 1 → 1 | Reihe rastet nicht auf dem nächsten Foto ein | Hochwischen auf dem Foto scrollt die Seite nicht
+16:52:26 [hell] bestanden: Fotos / Foto öffnen, Seite dahinter bleibt stehen, mit × schließen (7s) 
+16:52:34 [hell] bestanden: Fotos / Foto mit der Zurück-Taste schließen (8s) 
+16:52:59 [hell] bestanden: Fotos / Zurück-Taste: Foto zweimal öffnen, danach normales Zurück (25s) normales Zurück danach: / 700
+16:53:14 [hell] bestanden: Fotos / Foto im Ablauf (VIP-Pass) öffnen und schließen, auch quer (15s) Querformat hier nicht geprüft (Drehen bringt das simulierte Android zum Absturz)
