@@ -423,5 +423,58 @@
    "dunkel-schnell-hoch.jpg"
   ],
   "s": 15
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Fotos",
+  "name": "Fotoreihe wischen",
+  "status": "Fehler",
+  "text": "Station 1 → 12 → 12 | Reihe rastet nicht auf dem nächsten Foto ein",
+  "bilder": [
+   "dunkel-fotos-reihe.jpg"
+  ],
+  "s": 7
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Fotos",
+  "name": "Foto öffnen, Seite dahinter bleibt stehen, mit × schließen",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [
+   "dunkel-foto-gross.jpg"
+  ],
+  "s": 7
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Fotos",
+  "name": "Foto mit der Zurück-Taste schließen",
+  "status": "Fehler",
+  "text": "„Zurück“ verlässt die Einladung (/kontrolle.html), statt nur das Foto zu schließen",
+  "bilder": [
+   "dunkel-foto-zurueck.jpg"
+  ],
+  "s": 7
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Fotos",
+  "name": "Foto im Ablauf (VIP-Pass) öffnen und schließen, auch quer",
+  "status": "Testproblem",
+  "text": " keine Verbindung zu Chrome",
+  "bilder": [
+   "dunkel-vip-gross.jpg",
+   "dunkel-problem-40.jpg"
+  ],
+  "s": 118
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "fotos",
+  "name": "Gruppe abgebrochen",
+  "status": "Testproblem",
+  "text": "keine Verbindung zu Chrome",
+  "bilder": []
  }
 ]

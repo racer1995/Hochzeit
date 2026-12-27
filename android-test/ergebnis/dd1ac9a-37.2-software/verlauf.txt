@@ -182,3 +182,13 @@ cmd: Can't find service: settings
 16:20:01 [dunkel] bestanden: Menüleiste / Leiste seitlich wischen, Seite bleibt stehen (3s) 
 16:20:43 [dunkel] Fehler: Menüleiste / Zurück-Taste nach einem Sprung (42s) vorher 700, Sprung 700, zurück 0 | Seite ist nach „Zurück“ weg (/kontrolle.html)
 16:20:58 [dunkel] bestanden: Menüleiste / schnelles Wischen: Leiste bleibt oben (15s) 15 Einzelbilder gemessen
+16:21:20 [dunkel] Fehler: Fotos / Fotoreihe wischen (7s) Station 1 → 12 → 12 | Reihe rastet nicht auf dem nächsten Foto ein
+16:21:27 [dunkel] bestanden: Fotos / Foto öffnen, Seite dahinter bleibt stehen, mit × schließen (7s) 
+16:21:34 [dunkel] Fehler: Fotos / Foto mit der Zurück-Taste schließen (7s) „Zurück“ verlässt die Einladung (/kontrolle.html), statt nur das Foto zu schließen
+16:22:13 nach dem Drehen: Zeitüberschreitung Runtime.evaluate
+16:22:53 adb-Fehler shell uiautomator dump /data/local/tmp/u.xml >/dev/null 2>&1 Command failed: adb shell uiautomator dump /data/local/tmp/u.xml >/dev/null 2>&1
+16:23:32 [dunkel] Testproblem: Fotos / Foto im Ablauf (VIP-Pass) öffnen und schließen, auch quer (118s)  keine Verbindung zu Chrome
+16:23:56 nach dem Drehen: Zeitüberschreitung Runtime.evaluate
+16:24:34 Gruppe fotos abgebrochen: keine Verbindung zu Chrome
+16:24:44 Chrome gestartet (com.android.chrome/com.google.android.apps.chrome.IntentDispatcher), Versuch 1
+16:24:49 Eichung hoch: links 0, oben 210, unten 2273, dpr 2.625, innen 786
