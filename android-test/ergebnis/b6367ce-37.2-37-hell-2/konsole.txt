@@ -17,3 +17,4 @@
 16:32:17 [hell] bestanden: Persönlicher Link / Willkommenskarte mit der Zurück-Taste schließen (5s) 
 16:32:42 [hell] bestanden: Persönlicher Link / Familie: Alter des Kindes, Absenden, Antwort ändern (25s) 
 16:33:10 [hell] bestanden: Persönlicher Link / Einzelgast mit Begleitung: Name fehlt, dann eintragen (29s) 
+16:33:13 FERTIG 10 von 11
