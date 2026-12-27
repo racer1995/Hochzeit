@@ -464,5 +464,49 @@
    "dunkel-schnell-hoch.jpg"
   ],
   "s": 5
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Fotos",
+  "name": "Fotoreihe wischen",
+  "status": "bestanden",
+  "text": "Station 1 → 2 → 1",
+  "bilder": [
+   "dunkel-fotos-reihe.jpg"
+  ],
+  "s": 6
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Fotos",
+  "name": "Foto öffnen, Seite dahinter bleibt stehen, mit × schließen",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [
+   "dunkel-foto-gross.jpg"
+  ],
+  "s": 6
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Fotos",
+  "name": "Foto mit der Zurück-Taste schließen",
+  "status": "Fehler",
+  "text": "„Zurück“ verlässt die Einladung (/kontrolle.html), statt nur das Foto zu schließen",
+  "bilder": [
+   "dunkel-foto-zurueck.jpg"
+  ],
+  "s": 6
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Fotos",
+  "name": "Foto im Ablauf (VIP-Pass) öffnen und schließen, auch quer",
+  "status": "Fehler",
+  "text": "quer: öffnet sich nicht",
+  "bilder": [
+   "dunkel-vip-gross.jpg"
+  ],
+  "s": 29
  }
 ]
