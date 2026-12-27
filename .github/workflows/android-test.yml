@@ -16,8 +16,17 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {teil: 15-hell-menue, modi: "hell", nur: "menue", version: "35", gpu: swiftshader_indirect, ohne: "", mehr: ""}
-          - {teil: 15-hell-link, modi: "hell", nur: "link", version: "35", gpu: swiftshader_indirect, ohne: "", mehr: ""}
+          - {teil: 37-hell-1, modi: "hell", nur: "passwort,menue", version: "37.2", gpu: swiftshader_indirect, ohne: "1", mehr: "-feature -ReadColorBufferDma,-GLDMA,-GLDMA2"}
+          - {teil: 37-hell-2, modi: "hell", nur: "fotos,formular,link", version: "37.2", gpu: swiftshader_indirect, ohne: "1", mehr: "-feature -ReadColorBufferDma,-GLDMA,-GLDMA2"}
+          - {teil: 37-hell-3, modi: "hell", nur: "darstellung,gross,dunkel", version: "37.2", gpu: swiftshader_indirect, ohne: "1", mehr: "-feature -ReadColorBufferDma,-GLDMA,-GLDMA2"}
+          - {teil: 37-dunkel-1, modi: "dunkel", nur: "passwort,menue", version: "37.2", gpu: swiftshader_indirect, ohne: "1", mehr: "-feature -ReadColorBufferDma,-GLDMA,-GLDMA2"}
+          - {teil: 37-dunkel-2, modi: "dunkel", nur: "fotos,formular,link", version: "37.2", gpu: swiftshader_indirect, ohne: "1", mehr: "-feature -ReadColorBufferDma,-GLDMA,-GLDMA2"}
+          - {teil: 37-dunkel-3, modi: "dunkel", nur: "darstellung,gross,dunkel", version: "37.2", gpu: swiftshader_indirect, ohne: "1", mehr: "-feature -ReadColorBufferDma,-GLDMA,-GLDMA2"}
+          - {teil: 15-hell-1, modi: "hell", nur: "passwort,menue,fotos", version: "35", gpu: swiftshader_indirect, ohne: "", mehr: ""}
+          - {teil: 15-hell-2, modi: "hell", nur: "formular,link,darstellung,gross,dunkel", version: "35", gpu: swiftshader_indirect, ohne: "", mehr: ""}
+          - {teil: 15-dunkel-1, modi: "dunkel", nur: "passwort,menue,fotos", version: "35", gpu: swiftshader_indirect, ohne: "", mehr: ""}
+          - {teil: 15-dunkel-2, modi: "dunkel", nur: "formular,link,darstellung,gross,dunkel", version: "35", gpu: swiftshader_indirect, ohne: "", mehr: ""}
+          - {teil: 15-diagnose, modi: "hell", nur: "diagnose", version: "35", gpu: swiftshader_indirect, ohne: "", mehr: ""}
     env:
       VERSION: ${{ matrix.version }}
       GPU: ${{ matrix.gpu }}
