@@ -20,3 +20,7 @@
 16:29:14 Eichung quer: links 135, oben 220, unten 1081, dpr 2.625, innen 328
 16:29:18 [hell] bestanden: Fotos / Foto im Ablauf (VIP-Pass) öffnen und schließen, auch quer (22s) 
 16:29:22 Eichung hoch: links 0, oben 282, unten 2275, dpr 2.625, innen 759
+16:29:42 [hell] bestanden: Anmeldung ohne Link / Name tippen, Ja antippen bei offener Tastatur (9s) 
+16:30:01 [hell] bestanden: Anmeldung ohne Link / Kind hinzufügen, Name, Alter, Allergien, Nachricht (18s) 
+16:30:04 [hell] bestanden: Anmeldung ohne Link / Tastatur schließen: kein Leerraum, Seite bleibt (3s) 
+16:30:13 [hell] bestanden: Anmeldung ohne Link / Senden: erst Fehler vom Server, dann erneut (9s) 
