@@ -1,0 +1,34 @@
+cmd: Can't find service: package
+cmd: Can't find service: package
+Can't find service: package
+cmd: Can't find service: activity
+Can't find service: window
+12-27 15:04:02.030  9378 10068 V SmsProvider: canReadRestrictedMessages=true
+12-27 15:04:02.044  2768  2768 E adbd    : failed to connect to socket 'localabstract:chrome_devtools_remote': could not connect to localabstract address 'localabstract:chrome_devtools_remote' (Connection refused)
+12-27 15:04:02.750  9937 10221 I serviceentitlement: (REDACTED) [CredManRegistrationManager] [%s] start to register
+12-27 15:04:03.010  9937 10221 I serviceentitlement: (REDACTED) [CredManRegistrationManager] [%s] Data length [%d] to register
+12-27 15:04:03.011  9937 10221 I serviceentitlement: (REDACTED) [CredManRegistrationManager] [%s] register #1
+12-27 15:04:03.011  9937 10221 I serviceentitlement: (REDACTED) [CredManRegistrationManager] [%s] register credential
+12-27 15:04:03.013  9937 10221 I serviceentitlement: (REDACTED) [CredManRegistrationManager] [%s] register #2
+12-27 15:04:03.014  9937 10221 I serviceentitlement: (REDACTED) [CredManRegistrationManager] [%s] register credential
+12-27 15:04:03.430  8976 10027 W ScanResultUtil: Empty or null ScanResult list
+12-27 15:04:03.436  8976 10027 W WifiService: Attempt to retrieve WifiConfiguration with invalid scanResult List
+12-27 15:04:03.436  8976  9537 W ScanResultUtil: Empty or null ScanResult list
+12-27 15:04:03.436  8976  9537 E WifiService: Attempt to retrieve passpoint with invalid scanResult List
+12-27 15:04:03.437  8976  9537 W ScanResultUtil: Empty or null ScanResult list
+12-27 15:04:03.437  8976  9537 W WifiService: Attempt to retrieve OsuProviders with invalid scanResult List
+12-27 15:04:03.574  2768  2768 E adbd    : failed to connect to socket 'localabstract:chrome_devtools_remote': could not connect to localabstract address 'localabstract:chrome_devtools_remote' (Connection refused)
+12-27 15:04:03.610  8976  9537 W ScanResultUtil: Empty or null ScanResult list
+12-27 15:04:03.611  8976  9537 W WifiService: Attempt to retrieve WifiConfiguration with invalid scanResult List
+12-27 15:04:03.611  8976  9537 W ScanResultUtil: Empty or null ScanResult list
+12-27 15:04:03.611  8976  9537 E WifiService: Attempt to retrieve passpoint with invalid scanResult List
+12-27 15:04:03.611  8976  9537 W ScanResultUtil: Empty or null ScanResult list
+12-27 15:04:03.611  8976  9537 W WifiService: Attempt to retrieve OsuProviders with invalid scanResult List
+12-27 15:04:04.493  9937 10227 I Trustlet_Onbody: (REDACTED) isChromeOsDevice: %s
+12-27 15:04:05.108  2768  2768 E adbd    : failed to connect to socket 'localabstract:chrome_devtools_remote': could not connect to localabstract address 'localabstract:chrome_devtools_remote' (Connection refused)
+12-27 15:04:06.083  8906  8967 F libc    : Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 8967 (RegionSampling), pid 8906 (surfaceflinger)
+12-27 15:04:06.861  2768  2768 E adbd    : failed to connect to socket 'localabstract:chrome_devtools_remote': could not connect to localabstract address 'localabstract:chrome_devtools_remote' (Connection refused)
+12-27 15:04:06.990  9523  9929 I Nearby  : (REDACTED) is blocked device type %s, isAuto=%s, isIot=%s, isLatchsky=%s, isChinaWearable=%s, isTv=%s, isWearable=%s (supportWearOs=%s), isChromeOsDevice=%s (supportChromeOs=%s)
+12-27 15:04:07.485  9379  9458 D WorkspaceItemProcessor: valid target true, marking restored: com.android.chrome, itemType=0, restoreFlag=0
+12-27 15:04:08.378  2768  2768 I adbd    : adbd service requested 'shell,v2,raw:pm path com.android.chrome'
+12-27 15:04:08.415  2768  2768 I adbd    : adbd service requested 'shell,v2,raw:dumpsys package com.android.chrome'

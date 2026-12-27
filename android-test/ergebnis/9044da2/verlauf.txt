@@ -2,3 +2,7 @@
 15:00:01 adb-Fehler shell uiautomator dump /data/local/tmp/u.xml >/dev/null 2>&1 Command failed: adb shell uiautomator dump /data/local/tmp/u.xml >/dev/null 2>&1
 15:00:01 adb-Fehler shell cat /data/local/tmp/u.xml cat: /data/local/tmp/u.xml: No such file or directory
 
+15:03:21 adb-Fehler shell am start -a android.intent.action.VIEW -d 'http://localhost:8123/kontrolle.html' -p  Error: Activity not started, unable to resolve Intent { act=android.intent.action.VIEW dat=http://localhost:8123/... flg
+15:03:30 adb-Fehler shell uiautomator dump /data/local/tmp/u.xml >/dev/null 2>&1 Command failed: adb shell uiautomator dump /data/local/tmp/u.xml >/dev/null 2>&1
+15:03:30 adb-Fehler shell cat /data/local/tmp/u.xml cat: /data/local/tmp/u.xml: No such file or directory
+
