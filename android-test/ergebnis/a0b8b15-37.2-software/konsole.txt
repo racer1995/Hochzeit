@@ -196,3 +196,26 @@
 15:49:40 Bildschirmfoto unbrauchbar: 72 Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma.Aborted .
 15:49:43 Bildschirmfoto unbrauchbar: 72 Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma.Aborted .
 15:49:47 [hell] Testproblem: Persönlicher Link / Einzelgast mit Begleitung: Name fehlt, dann eintragen (44s)  kein Bildschirmfoto möglich
+15:50:03 Bildschirmfoto unbrauchbar: 72 Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma.Aborted .
+15:50:06 Bildschirmfoto unbrauchbar: 72 Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma.Aborted .
+15:50:08 Bildschirmfoto unbrauchbar: 72 Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma.Aborted .
+15:50:11 Bildschirmfoto unbrauchbar: 72 Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma.Aborted .
+15:50:13 Bildschirmfoto unbrauchbar: 72 Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma.Aborted .
+15:50:15 Bildschirmfoto unbrauchbar: 72 Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma.Aborted .
+15:50:18 Bildschirmfoto unbrauchbar: 72 Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma.Aborted .
+15:50:20 Bildschirmfoto unbrauchbar: 72 Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma.Aborted .
+15:50:24 [hell] Testproblem: Darstellung / ganze Seite: nichts zu breit, überall hell (24s) abgeschnittener Text: B.sr,B.sr | Breite 411 kein Bildschirmfoto möglich
+15:50:38 Bildschirmfoto unbrauchbar: 72 Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma.Aborted .
+15:50:41 Bildschirmfoto unbrauchbar: 72 Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma.Aborted .
+15:50:43 Bildschirmfoto unbrauchbar: 72 Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma.Aborted .
+15:50:45 Bildschirmfoto unbrauchbar: 72 Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma.Aborted .
+15:50:49 Bildschirmfoto unbrauchbar: 72 Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma.Aborted .
+15:50:52 Bildschirmfoto unbrauchbar: 72 Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma.Aborted .
+15:50:57 Bildschirmfoto unbrauchbar: 72 Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma.Aborted .
+15:51:01 Bildschirmfoto unbrauchbar: 72 Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma.Aborted .
+15:51:45 [hell] Testproblem: Darstellung / Themen-Knöpfe bei Fragen, Aufklappen, Anrufen (81s)  kein Bildschirmfoto möglich
+15:52:06 Bildschirmfoto unbrauchbar: 72 Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma.Aborted .
+15:52:08 Bildschirmfoto unbrauchbar: 72 Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma.Aborted .
+15:52:10 Bildschirmfoto unbrauchbar: 72 Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma.Aborted .
+15:52:13 Bildschirmfoto unbrauchbar: 72 Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma.Aborted .
+15:52:55 [hell] Testproblem: Darstellung / quer: Breite, Leiste, Drehen verliert keine Eingaben (69s)  Zeitüberschreitung Runtime.evaluate

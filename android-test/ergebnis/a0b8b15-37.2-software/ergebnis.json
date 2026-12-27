@@ -195,5 +195,32 @@
   "text": " kein Bildschirmfoto möglich",
   "bilder": [],
   "s": 44
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Darstellung",
+  "name": "ganze Seite: nichts zu breit, überall hell",
+  "status": "Testproblem",
+  "text": "abgeschnittener Text: B.sr,B.sr | Breite 411 kein Bildschirmfoto möglich",
+  "bilder": [],
+  "s": 24
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Darstellung",
+  "name": "Themen-Knöpfe bei Fragen, Aufklappen, Anrufen",
+  "status": "Testproblem",
+  "text": " kein Bildschirmfoto möglich",
+  "bilder": [],
+  "s": 81
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Darstellung",
+  "name": "quer: Breite, Leiste, Drehen verliert keine Eingaben",
+  "status": "Testproblem",
+  "text": " Zeitüberschreitung Runtime.evaluate",
+  "bilder": [],
+  "s": 69
  }
 ]
