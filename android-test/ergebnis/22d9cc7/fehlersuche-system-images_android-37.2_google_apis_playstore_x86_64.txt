@@ -1,0 +1,26 @@
+package:/data/app/~~6Nw5iTXhRHCviP5bLvdfLg==/com.android.chrome-FHYHgeFfWYxeCOJnIJ80aA==/Chrome.apk
+package:com.google.android.overlay.googlewebview
+package:com.google.android.webview
+package:com.android.chrome
+    versionName=149.0.7827.5
+    pkgFlags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA UPDATED_SYSTEM_APP ALLOW_BACKUP KILL_AFTER_RESTORE RESTORE_ANY_VERSION ]
+    User 0: ceDataInode=344504 deDataInode=49647 pccCeDataInode=0 pccDeDataInode=0 installed=true hidden=false suspended=false appLockEnabled=false distractionFlags=0 stopped=true notLaunched=false enabled=0 instant=false virtual=false quarantined=false
+    versionName=149.0.7827.5
+    pkgFlags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA ALLOW_BACKUP KILL_AFTER_RESTORE ]
+    User 0: ceDataInode=0 deDataInode=0 pccCeDataInode=0 pccDeDataInode=0 installed=true hidden=false suspended=false appLockEnabled=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false quarantined=false
+RUNNING_UNLOCKED
+  mCurrentFocus=Window{b78ed5d u0 com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}
+12-27 15:07:55.269  4191  4191 E adbd    : failed to connect to socket 'localabstract:chrome_devtools_remote': could not connect to localabstract address 'localabstract:chrome_devtools_remote' (Connection refused)
+12-27 15:07:55.275 12674 13116 D NetworkMonitor/100: PROBE_HTTP http://connectivitycheck.gstatic.com/generate_204 time=23ms ret=204 request={Connection=[close], User-Agent=[Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/60.0.3112.32 Safari/537.36]} headers={null=[HTTP/1.1 204 No Content], Connection=[close], Content-Length=[0], Cross-Origin-Resource-Policy=[cross-origin], Date=[Sun, 27 Dec 2026 15:07:55 GMT], X-Android-Received-Millis=[1798384075275], X-Android-Response-Source=[NETWORK 204], X-Android-Selected-Protocol=[http/1.1], X-Android-Sent-Millis=[1798384075272]}
+12-27 15:07:55.298 12674 13115 D NetworkMonitor/100: PROBE_HTTPS https://www.google.com/generate_204 time=34ms ret=204 request={Connection=[close], User-Agent=[Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/60.0.3112.32 Safari/537.36]} headers={null=[HTTP/1.1 204 No Content], Alt-Svc=[h3=":443"; ma=2592000,h3-29=":443"; ma=2592000], Connection=[close], Content-Length=[0], Cross-Origin-Resource-Policy=[cross-origin], Date=[Sun, 27 Dec 2026 15:07:55 GMT], X-Android-Received-Millis=[1798384075298], X-Android-Response-Source=[NETWORK 204], X-Android-Selected-Protocol=[http/1.1], X-Android-Sent-Millis=[1798384075294]}
+12-27 15:07:56.780  4191  4191 E adbd    : failed to connect to socket 'localabstract:chrome_devtools_remote': could not connect to localabstract address 'localabstract:chrome_devtools_remote' (Connection refused)
+12-27 15:07:58.064 12305 12326 E BLASTSyncEngine: WM sent Transaction (#1, Organizer, tx=52849572577470) to organizer, but never received commit callback. Application ANR likely to follow.
+12-27 15:07:58.075 12305 12326 E BLASTSyncEngine: WM sent Transaction (#2, Organizer, tx=52849572577478) to organizer, but never received commit callback. Application ANR likely to follow.
+12-27 15:07:58.285  4191  4191 E adbd    : failed to connect to socket 'localabstract:chrome_devtools_remote': could not connect to localabstract address 'localabstract:chrome_devtools_remote' (Connection refused)
+12-27 15:07:58.530 12602 12602 V WifiManager: registerScanResultsCallback: callback=com.android.systemui.statusbar.pipeline.wifi.data.repository.prod.WifiRepositoryImpl$wifiScanResults$1$callback$1@8c8f7c8, executor=IntrinsicLockDispatcher@5c0a061
+12-27 15:07:58.839 12602 12602 V WifiManager: registerScanResultsCallback: callback=com.android.systemui.statusbar.connectivity.NetworkControllerImpl$5@21e0d33, executor=androidx.emoji2.text.ConcurrencyHelpers$$ExternalSyntheticLambda0@74358f0
+12-27 15:07:59.887  4191  4191 I adbd    : adbd service requested 'shell,v2,raw:pm path com.android.chrome'
+12-27 15:08:00.191  4191  4191 I adbd    : adbd service requested 'shell,v2,raw:dumpsys package com.android.chrome'
+12-27 15:08:00.545 12704 13418 V SmsProvider: canReadRestrictedMessages=true
+12-27 15:08:00.627 13405 13427 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~6Nw5iTXhRHCviP5bLvdfLg==/com.android.chrome-FHYHgeFfWYxeCOJnIJ80aA==/oat/x86_64/Chrome.odex) is kOatUpToDate with filter 'verify' executable 'false'
+12-27 15:08:00.627 13405 13427 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~6Nw5iTXhRHCviP5bLvdfLg==/com.android.chrome-FHYHgeFfWYxeCOJnIJ80aA==/oat/x86_64/Chrome.odex) is kOatUpToDate with filter 'verify' executable 'false'

@@ -1,0 +1,13 @@
+15:07:05 adb-Fehler shell am start -f 0x10000020 -a android.intent.action.VIEW -d 'http://localhost:8123/kontr Error type 3
+Error: Activity class {com.android.chrome/com.google.android.apps.chrome.Main} does not exist.
+
+file:///home/runner/work/Hochzeit/Hochzeit/android-test/pruefen.mjs:43
+  throw new Error('keine Verbindung zu Chrome');
+        ^
+
+Error: keine Verbindung zu Chrome
+    at verbinden (file:///home/runner/work/Hochzeit/Hochzeit/android-test/pruefen.mjs:43:9)
+    at async chromeStart (file:///home/runner/work/Hochzeit/Hochzeit/android-test/pruefen.mjs:205:249)
+    at async file:///home/runner/work/Hochzeit/Hochzeit/android-test/pruefen.mjs:214:3
+
+Node.js v22.23.5
