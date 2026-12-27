@@ -202,5 +202,44 @@
   "text": "Namensfeld erscheint nicht",
   "bilder": [],
   "s": 35
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Darstellung",
+  "name": "ganze Seite: nichts zu breit, überall hell",
+  "status": "bestanden",
+  "text": "abgeschnittener Text: B.sr,B.sr | Breite 866",
+  "bilder": [
+   "hell-abschnitt-1.jpg",
+   "hell-abschnitt-2.jpg",
+   "hell-abschnitt-3.jpg",
+   "hell-abschnitt-4.jpg",
+   "hell-abschnitt-5.jpg",
+   "hell-abschnitt-6.jpg",
+   "hell-abschnitt-7.jpg"
+  ],
+  "s": 18
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Darstellung",
+  "name": "Themen-Knöpfe bei Fragen, Aufklappen, Anrufen",
+  "status": "Fehler",
+  "text": "Themen-Knopf wirkt nicht | klappt nicht zu | nach „Anrufen“ offen: com.android.chrome | (Chrome fragt nach oder keine Telefon-App)",
+  "bilder": [
+   "hell-anrufen.jpg"
+  ],
+  "s": 52
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Darstellung",
+  "name": "quer: Breite, Leiste, Drehen verliert keine Eingaben",
+  "status": "Testproblem",
+  "text": " JS: TypeError: Cannot set properties of null (setting 'value')\n    at <anonymous>:1:49\n    at <anonymous>:1:138",
+  "bilder": [
+   "hell-problem-21.jpg"
+  ],
+  "s": 3
  }
 ]

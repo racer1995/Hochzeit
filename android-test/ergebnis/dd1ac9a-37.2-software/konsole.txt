@@ -74,3 +74,8 @@
 15:55:56 [hell] Fehler: Persönlicher Link / Willkommenskarte mit der Zurück-Taste schließen (4s) „Zurück“ verlässt die Einladung (/kontrolle.html)
 15:57:06 [hell] Fehler: Persönlicher Link / Familie: Alter des Kindes, Absenden, Antwort ändern (70s) Alter: Tastatur öffnet sich nicht | Alter: Feld bei offener Tastatur verdeckt (oben 0, unten 0, sichtbar 61–331) | Alter: getippt „5“, im Feld steht „“ | keine Bestätigung | gesendet: null | Knopf „Antwort ändern“ fehlt
 15:57:41 [hell] Fehler: Persönlicher Link / Einzelgast mit Begleitung: Name fehlt, dann eintragen (35s) Namensfeld erscheint nicht
+15:58:12 [hell] bestanden: Darstellung / ganze Seite: nichts zu breit, überall hell (18s) abgeschnittener Text: B.sr,B.sr | Breite 866
+15:59:04 [hell] Fehler: Darstellung / Themen-Knöpfe bei Fragen, Aufklappen, Anrufen (52s) Themen-Knopf wirkt nicht | klappt nicht zu | nach „Anrufen“ offen: com.android.chrome | (Chrome fragt nach oder keine Telefon-App)
+15:59:07 [hell] Testproblem: Darstellung / quer: Breite, Leiste, Drehen verliert keine Eingaben (3s)  JS: TypeError: Cannot set properties of null (setting 'value')
+    at <anonymous>:1:49
+    at <anonymous>:1:138
