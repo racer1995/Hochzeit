@@ -31,3 +31,4 @@ Vulkan = off
 16:39:13 Android läuft, warte auf Chrome (Version: ImageMagick 6.9.12-98 Q16 x86_6)
 16:40:10 ruhig: 8, Neustarts: 0
 16:40:12 Chrome bereit: system-images;android-35;google_apis_playstore;x86_64
+16:42:55 Prüfung beendet mit 0
