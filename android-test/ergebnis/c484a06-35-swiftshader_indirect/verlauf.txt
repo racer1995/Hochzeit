@@ -49,3 +49,11 @@
 16:07:39 [hell] bestanden: Große Schrift / Schrift 130 % und größte Anzeige (54s) Seite 317px breit, dpr 3.4125001430511475, Text 21.3px | abgeschnittener Text: B.sr,B.sr
 16:07:51 Chrome gestartet (com.android.chrome/com.google.android.apps.chrome.IntentDispatcher), Versuch 1
 16:07:56 Eichung hoch: links 0, oben 282, unten 2275, dpr 2.625, innen 759
+16:08:20 Chrome gestartet (com.android.chrome/com.google.android.apps.chrome.IntentDispatcher), Versuch 1
+16:08:25 Eichung hoch: links 0, oben 282, unten 2275, dpr 2.625, innen 759
+16:08:30 [dunkel] bestanden: Passwortseite / hoch: Darstellung, nichts zu breit, bleibt hell (5s) Breite 412
+16:08:54 [dunkel] bestanden: Passwortseite / Feld antippen, Tastatur, falsches und richtiges Passwort (24s) Feld ganz sichtbar | Knopf neben Tastatur sichtbar
+16:09:02 Eichung quer: links 135, oben 220, unten 1081, dpr 2.625, innen 328
+16:09:03 [dunkel] bestanden: Passwortseite / quer: alles ohne Scrollen sichtbar (9s) 815×328
+16:09:08 [dunkel] bestanden: Passwortseite / quer: mit Tastatur (6s) 
+16:09:13 Eichung hoch: links 0, oben 282, unten 2275, dpr 2.625, innen 759
