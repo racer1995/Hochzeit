@@ -123,5 +123,41 @@
   "text": " kein Bildschirmfoto möglich",
   "bilder": [],
   "s": 34
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Anmeldung ohne Link",
+  "name": "Name tippen, Ja antippen bei offener Tastatur",
+  "status": "Testproblem",
+  "text": " kein Bildschirmfoto möglich",
+  "bilder": [],
+  "s": 35
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Anmeldung ohne Link",
+  "name": "Kind hinzufügen, Name, Alter, Allergien, Nachricht",
+  "status": "Testproblem",
+  "text": "Plus-Knopf zählt nicht auf 1 JS: TypeError: Cannot read properties of null (reading 'getBoundingClientRect')\n    at <anonymous>:1:68\n    at <anonymous>:1:232",
+  "bilder": [],
+  "s": 27
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Anmeldung ohne Link",
+  "name": "Tastatur schließen: kein Leerraum, Seite bleibt",
+  "status": "Testproblem",
+  "text": "Tastatur war schon zu | Eingaben weg kein Bildschirmfoto möglich",
+  "bilder": [],
+  "s": 23
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Anmeldung ohne Link",
+  "name": "Senden: erst Fehler vom Server, dann erneut",
+  "status": "Testproblem",
+  "text": " kein Bildschirmfoto möglich",
+  "bilder": [],
+  "s": 25
  }
 ]
