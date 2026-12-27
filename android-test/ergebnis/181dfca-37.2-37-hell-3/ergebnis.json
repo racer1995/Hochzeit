@@ -1,0 +1,41 @@
+[
+ {
+  "modus": "hell",
+  "gruppe": "Darstellung",
+  "name": "ganze Seite: nichts zu breit, überall hell",
+  "status": "bestanden",
+  "text": "abgeschnittener Text: B.sr,B.sr | Breite 411",
+  "bilder": [
+   "hell-abschnitt-1.jpg",
+   "hell-abschnitt-2.jpg",
+   "hell-abschnitt-3.jpg",
+   "hell-abschnitt-4.jpg",
+   "hell-abschnitt-5.jpg",
+   "hell-abschnitt-6.jpg",
+   "hell-abschnitt-7.jpg"
+  ],
+  "s": 25
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Darstellung",
+  "name": "Themen-Knöpfe bei Fragen, Aufklappen, Anrufen",
+  "status": "bestanden",
+  "text": "nach „Anrufen“ offen: com.google.android.apps.nexuslauncher",
+  "bilder": [
+   "hell-anrufen.jpg"
+  ],
+  "s": 35
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Darstellung",
+  "name": "quer: Breite, Leiste, Drehen verliert keine Eingaben",
+  "status": "Testproblem",
+  "text": " JS: TypeError: Cannot set properties of null (setting 'value')\n    at <anonymous>:1:49\n    at <anonymous>:1:138 | zweiter Anlauf, erster:  Zeitüberschreitung Runtime.evaluate",
+  "bilder": [
+   "hell-problem-2.jpg"
+  ],
+  "s": 4
+ }
+]

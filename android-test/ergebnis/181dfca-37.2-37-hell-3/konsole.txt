@@ -5,3 +5,13 @@
 16:51:23 Bildschirmfoto unbrauchbar: 72 Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma.Aborted .
 16:51:27 Weg für Bildschirmfotos: 1
 16:51:27 Android 17 (API 37) sdk_gphone64_x86_64 · Chrome 149.0.7827.5 · Bildschirm 1080x2400, Physical density: 420 · Bedienung 0 (0 = Knöpfe, 2 = Gesten) · Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Mobile Safari/537.36 · 
+16:51:30 Bilder pro Sekunde: 61
+16:51:37 Simulator läuft flüssig
+16:52:11 [hell] bestanden: Darstellung / ganze Seite: nichts zu breit, überall hell (25s) abgeschnittener Text: B.sr,B.sr | Breite 411
+16:52:46 [hell] bestanden: Darstellung / Themen-Knöpfe bei Fragen, Aufklappen, Anrufen (35s) nach „Anrufen“ offen: com.google.android.apps.nexuslauncher
+16:53:28 adb-Fehler shell uiautomator dump /data/local/tmp/u.xml >/dev/null 2>&1 Command failed: adb shell uiautomator dump /data/local/tmp/u.xml >/dev/null 2>&1
+16:53:28 [hell] Testproblem: Darstellung / quer: Breite, Leiste, Drehen verliert keine Eingaben (43s)  Zeitüberschreitung Runtime.evaluate
+16:53:28 wiederhole: quer: Breite, Leiste, Drehen verliert keine Eingaben
+16:53:32 [hell] Testproblem: Darstellung / quer: Breite, Leiste, Drehen verliert keine Eingaben (4s)  JS: TypeError: Cannot set properties of null (setting 'value')
+    at <anonymous>:1:49
+    at <anonymous>:1:138
