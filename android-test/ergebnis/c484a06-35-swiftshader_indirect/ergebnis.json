@@ -371,5 +371,79 @@
    "dunkel-passwort-quer-tastatur.jpg"
   ],
   "s": 6
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Menüleiste",
+  "name": "alle Sprungziele, Adressleiste sichtbar",
+  "status": "Fehler",
+  "text": "#ablauf: Überschrift nicht zu sehen (2028), Verlauf 0,0,0,0,0 | #orte: Überschrift nicht zu sehen (4508), Verlauf 0,0,0,0,0 | #rsvp: Überschrift nicht zu sehen (6386), Verlauf 0,0,0,0,0 | #geschenke: Überschrift nicht zu sehen (7267), Verlauf 0,0,0,0,0 | #fragen: Überschrift nicht zu sehen (9003), Verlauf 0,0,0,0,0 | Abstand Überschrift zu Leiste: #geschichte 17, #ablauf 2028, #orte 4508, #rsvp 6386, #geschenke 7267, #kontakt 17, #fragen 9004",
+  "bilder": [
+   "dunkel-menue-aus-4.jpg"
+  ],
+  "s": 33
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Menüleiste",
+  "name": "alle Sprungziele, Adressleiste eingeklappt",
+  "status": "Fehler",
+  "text": "#rsvp: Überschrift nicht zu sehen (4320), Verlauf 2065,2065,2065,2065,2065 | Abstand Überschrift zu Leiste: #geschichte 17, #ablauf 18, #orte 17, #rsvp 4320, #geschenke 18, #kontakt 17, #fragen 17",
+  "bilder": [
+   "dunkel-menue-ein-4.jpg"
+  ],
+  "s": 42
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Menüleiste",
+  "name": "Sprung zur Anmeldung zehnmal direkt nach dem Wischen",
+  "status": "Fehler",
+  "text": "Abstand: 4320, 4337, 4378, 4333, 4325, 4335, 4323, 4339, 4324, 4341 | 10 von 10 Sprüngen bleiben hängen",
+  "bilder": [
+   "dunkel-sprung-haenger-0.jpg",
+   "dunkel-sprung-haenger-1.jpg",
+   "dunkel-sprung-haenger-2.jpg",
+   "dunkel-sprung-haenger-3.jpg",
+   "dunkel-sprung-haenger-4.jpg",
+   "dunkel-sprung-haenger-5.jpg",
+   "dunkel-sprung-haenger-6.jpg",
+   "dunkel-sprung-haenger-7.jpg",
+   "dunkel-sprung-haenger-8.jpg",
+   "dunkel-sprung-haenger-9.jpg"
+  ],
+  "s": 69
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Menüleiste",
+  "name": "Leiste seitlich wischen, Seite bleibt stehen",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [
+   "dunkel-menue-gewischt.jpg"
+  ],
+  "s": 3
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Menüleiste",
+  "name": "Zurück-Taste nach einem Sprung",
+  "status": "bestanden",
+  "text": "vorher 699, Sprung 4491, zurück 699",
+  "bilder": [],
+  "s": 27
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Menüleiste",
+  "name": "schnelles Wischen: Leiste bleibt oben",
+  "status": "bestanden",
+  "text": "45 Einzelbilder gemessen",
+  "bilder": [
+   "dunkel-schnell-runter.jpg",
+   "dunkel-schnell-hoch.jpg"
+  ],
+  "s": 8
  }
 ]

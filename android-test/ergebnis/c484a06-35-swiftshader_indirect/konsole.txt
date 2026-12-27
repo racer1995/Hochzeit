@@ -57,3 +57,11 @@
 16:09:03 [dunkel] bestanden: Passwortseite / quer: alles ohne Scrollen sichtbar (9s) 815×328
 16:09:08 [dunkel] bestanden: Passwortseite / quer: mit Tastatur (6s) 
 16:09:13 Eichung hoch: links 0, oben 282, unten 2275, dpr 2.625, innen 759
+16:09:56 [dunkel] Fehler: Menüleiste / alle Sprungziele, Adressleiste sichtbar (33s) #ablauf: Überschrift nicht zu sehen (2028), Verlauf 0,0,0,0,0 | #orte: Überschrift nicht zu sehen (4508), Verlauf 0,0,0,0,0 | #rsvp: Überschrift nicht zu sehen (6386), Verlauf 0,0,0,0,0 | #geschenke: Überschrift nicht zu sehen (7267), Verlauf 0,0,0,0,0 | #fragen: Überschrift nicht zu sehen (9003), Verlauf 0,0,0,0,0 | Abstand Überschrift zu Leiste: #geschichte 17, #ablauf 2028, #orte 4508, #rsvp 6386, #geschenke 7267, #kontakt 17, #fragen 9004
+16:10:35 Tipp (document.querySelectorAll('nav li a')[6: etwas liegt darüber
+16:10:38 [dunkel] Fehler: Menüleiste / alle Sprungziele, Adressleiste eingeklappt (42s) #rsvp: Überschrift nicht zu sehen (4320), Verlauf 2065,2065,2065,2065,2065 | Abstand Überschrift zu Leiste: #geschichte 17, #ablauf 18, #orte 17, #rsvp 4320, #geschenke 18, #kontakt 17, #fragen 17
+16:10:54 Tipp (document.querySelectorAll('nav li a')[3: Lage um -147px berichtigt
+16:11:47 [dunkel] Fehler: Menüleiste / Sprung zur Anmeldung zehnmal direkt nach dem Wischen (69s) Abstand: 4320, 4337, 4378, 4333, 4325, 4335, 4323, 4339, 4324, 4341 | 10 von 10 Sprüngen bleiben hängen
+16:11:50 [dunkel] bestanden: Menüleiste / Leiste seitlich wischen, Seite bleibt stehen (3s) 
+16:12:17 [dunkel] bestanden: Menüleiste / Zurück-Taste nach einem Sprung (27s) vorher 699, Sprung 4491, zurück 699
+16:12:25 [dunkel] bestanden: Menüleiste / schnelles Wischen: Leiste bleibt oben (8s) 45 Einzelbilder gemessen
