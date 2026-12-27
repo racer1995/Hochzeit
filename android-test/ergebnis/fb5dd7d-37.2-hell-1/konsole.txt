@@ -4,3 +4,7 @@
 15:56:20 Bildschirmfoto unbrauchbar: 72 Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma.Aborted .
 15:56:23 Weg für Bildschirmfotos: 1
 15:56:23 Android 17 (API 37) sdk_gphone64_x86_64 · Chrome 149.0.7827.5 · Bildschirm 1080x2400, Physical density: 420 · Bedienung 0 (0 = Knöpfe, 2 = Gesten) · Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Mobile Safari/537.36 · 
+15:56:30 [hell] bestanden: Passwortseite / hoch: Darstellung, nichts zu breit, bleibt hell (6s) Breite 411
+15:56:54 [hell] Fehler: Passwortseite / Feld antippen, Tastatur, falsches und richtiges Passwort (24s) Passwort: Feld bei offener Tastatur verdeckt (oben 619, unten 668, sichtbar 0–464) | Feld nur teilweise sichtbar | Knopf bei offener Tastatur verdeckt (scrollen oder Enter) | Fehlermeldung verdeckt
+15:56:58 [hell] nicht geprüft: Passwortseite / quer: alles ohne Scrollen sichtbar (4s) Querformat hier nicht geprüft (Drehen bringt das simulierte Android zum Absturz)
+15:56:58 [hell] nicht geprüft: Passwortseite / quer: mit Tastatur (0s) Querformat hier nicht geprüft (Drehen bringt das simulierte Android zum Absturz)
