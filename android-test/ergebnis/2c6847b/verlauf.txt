@@ -1,0 +1,2 @@
+15:19:52 adb-Fehler shell wm size cmd: Can't find service: window
+
