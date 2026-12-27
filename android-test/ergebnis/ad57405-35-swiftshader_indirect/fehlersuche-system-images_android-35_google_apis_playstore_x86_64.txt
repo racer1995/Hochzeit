@@ -1,0 +1,53 @@
+package:/data/app/~~Ek45lE73JBSawzrQiva2zA==/com.android.chrome-bmcxAupnfeZRg1lX_AG71w==/Chrome.apk
+package:com.google.android.overlay.googlewebview
+package:com.google.android.webview
+package:com.android.chrome
+    versionName=124.0.6367.219
+    pkgFlags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA UPDATED_SYSTEM_APP ALLOW_BACKUP KILL_AFTER_RESTORE RESTORE_ANY_VERSION ]
+    User 0: ceDataInode=344462 deDataInode=49602 installed=true hidden=false suspended=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false quarantined=false
+    versionName=124.0.6367.219
+    pkgFlags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA ALLOW_BACKUP ]
+    User 0: ceDataInode=0 deDataInode=0 installed=true hidden=false suspended=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false quarantined=false
+RUNNING_UNLOCKED
+  mCurrentFocus=Window{adbef7e u0 com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity}
+0000000000000000: 00000002 00000000 00010000 0001 01 31244 @chrome_devtools_remote
+12-27 15:23:29.327  5091  5091 I LoadedApk: No resource references to update in package com.google.android.trichromelibrary
+12-27 15:23:29.330  5074  5074 I LoadedApk: No resource references to update in package com.google.android.trichromelibrary
+12-27 15:23:29.331  5074  5074 I cr_SplitCompatApp: Launched version=124.0.6367.219 minSdkVersion=29 isBundle=true processName=com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:1 isIsolated=true
+12-27 15:23:29.333  5091  5091 I cr_SplitCompatApp: Launched version=124.0.6367.219 minSdkVersion=29 isBundle=true processName=com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:3 isIsolated=true
+12-27 15:23:29.364  5084  5084 I LoadedApk: No resource references to update in package com.google.android.trichromelibrary
+12-27 15:23:29.369  5084  5084 I cr_SplitCompatApp: Launched version=124.0.6367.219 minSdkVersion=29 isBundle=true processName=com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:2 isIsolated=true
+12-27 15:23:29.376   567   601 I ActivityManager: Start proc 5103:com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:4/u0ai4 for  {com.android.chrome/org.chromium.content.app.SandboxedProcessService0:4}
+12-27 15:23:29.392   567   601 I ActivityManager: Start proc 5116:com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:5/u0ai5 for  {com.android.chrome/org.chromium.content.app.SandboxedProcessService0:5}
+12-27 15:23:29.452  4566  4566 W JobInfo : Job 'com.android.chrome/org.chromium.components.background_task_scheduler.internal.BackgroundTaskJobService#54' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-27 15:23:29.457   567  1276 W JobInfo : Job 'com.android.chrome/org.chromium.components.background_task_scheduler.internal.BackgroundTaskJobService#54' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-27 15:23:29.586   567   601 I ActivityManager: Start proc 5134:com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:6/u0ai6 for  {com.android.chrome/org.chromium.content.app.SandboxedProcessService0:6}
+12-27 15:23:29.618  4751  4787 W Finsky  : [69] PSR: Package com.google.android.trichromelibrary not installed
+12-27 15:23:29.647  5116  5116 I LoadedApk: No resource references to update in package com.google.android.trichromelibrary
+12-27 15:23:29.653   567  2478 I ActivityManager: Killing 5091:com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:3/u0a146i-8997 (adj 0): isolated not needed
+12-27 15:23:29.679  5103  5103 I LoadedApk: No resource references to update in package com.google.android.trichromelibrary
+12-27 15:23:29.681  5103  5103 I cr_SplitCompatApp: Launched version=124.0.6367.219 minSdkVersion=29 isBundle=true processName=com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:4 isIsolated=true
+12-27 15:23:29.715  5116  5116 I cr_SplitCompatApp: Launched version=124.0.6367.219 minSdkVersion=29 isBundle=true processName=com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:5 isIsolated=true
+12-27 15:23:29.763   567  1790 I ActivityManager: Killing 5074:com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:1/u0a146i-8999 (adj 0): isolated not needed
+12-27 15:23:29.815  5134  5134 I LoadedApk: No resource references to update in package com.google.android.trichromelibrary
+12-27 15:23:29.822  5134  5134 I cr_SplitCompatApp: Launched version=124.0.6367.219 minSdkVersion=29 isBundle=true processName=com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:6 isIsolated=true
+12-27 15:23:29.900  4545  4547 I artd    : Dex parent of /data/app/~~Ek45lE73JBSawzrQiva2zA==/com.android.chrome-bmcxAupnfeZRg1lX_AG71w==/Chrome.apk is not writable: Permission denied
+12-27 15:23:29.900  4545  4547 I artd    : GetBestInfo checking odex in dalvik-cache (/data/dalvik-cache/x86_64/data@app@~~Ek45lE73JBSawzrQiva2zA==@com.android.chrome-bmcxAupnfeZRg1lX_AG71w==@Chrome.apk@classes.dex)
+12-27 15:23:29.900  4545  4547 I artd    : Loading /data/dalvik-cache/x86_64/data@app@~~Ek45lE73JBSawzrQiva2zA==@com.android.chrome-bmcxAupnfeZRg1lX_AG71w==@Chrome.apk@classes.dex with executable: 0
+12-27 15:23:29.900  4545  4547 I artd    : OatFileAssistant test for existing oat file /data/dalvik-cache/x86_64/data@app@~~Ek45lE73JBSawzrQiva2zA==@com.android.chrome-bmcxAupnfeZRg1lX_AG71w==@Chrome.apk@classes.dex: File /data/dalvik-cache/x86_64/data@app@~~Ek45lE73JBSawzrQiva2zA==@com.android.chrome-bmcxAupnfeZRg1lX_AG71w==@Chrome.apk@classes.vdex does not exist.
+12-27 15:23:29.900  4545  4547 I artd    : GetBestInfo checking odex next to the dex file (/data/app/~~Ek45lE73JBSawzrQiva2zA==/com.android.chrome-bmcxAupnfeZRg1lX_AG71w==/oat/x86_64/Chrome.odex)
+12-27 15:23:29.900  4545  4547 I artd    : Loading /data/app/~~Ek45lE73JBSawzrQiva2zA==/com.android.chrome-bmcxAupnfeZRg1lX_AG71w==/oat/x86_64/Chrome.odex with executable: 0
+12-27 15:23:29.901  4545  4547 I artd    : Successfully loaded /data/app/~~Ek45lE73JBSawzrQiva2zA==/com.android.chrome-bmcxAupnfeZRg1lX_AG71w==/oat/x86_64/Chrome.odex with executable: 0
+12-27 15:23:29.901  4545  4547 I artd    : /data/app/~~Ek45lE73JBSawzrQiva2zA==/com.android.chrome-bmcxAupnfeZRg1lX_AG71w==/oat/x86_64/Chrome.odex is kOatUpToDate with filter verify
+12-27 15:23:29.906  4566  4566 W JobInfo : Job 'com.android.chrome/org.chromium.components.background_task_scheduler.internal.BackgroundTaskJobService#54' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-27 15:23:29.907   567  1926 W JobInfo : Job 'com.android.chrome/org.chromium.components.background_task_scheduler.internal.BackgroundTaskJobService#54' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-27 15:23:29.982   567  1926 I ActivityManager: Process com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:5 (pid 5116) has died: vis BTOP
+12-27 15:23:29.983   567  1926 W ActivityManager: Scheduling restart of crashed service com.android.chrome/org.chromium.content.app.SandboxedProcessService0:5 in 1000ms for connection
+12-27 15:23:29.984   567  1933 I ActivityManager: Killing 5084:com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:2/u0a146i-8998 (adj 0): isolated not needed
+12-27 15:23:30.005  4566  4566 W JobInfo : Job 'com.android.chrome/org.chromium.components.background_task_scheduler.internal.BackgroundTaskJobService#54' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-27 15:23:30.005   567  2478 W JobInfo : Job 'com.android.chrome/org.chromium.components.background_task_scheduler.internal.BackgroundTaskJobService#54' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-27 15:23:30.079  4566  4566 W JobInfo : Job 'com.android.chrome/org.chromium.components.background_task_scheduler.internal.BackgroundTaskJobService#54' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-27 15:23:30.079   567   648 W JobInfo : Job 'com.android.chrome/org.chromium.components.background_task_scheduler.internal.BackgroundTaskJobService#54' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-27 15:23:30.144   567   601 I ActivityManager: Start proc 5208:com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:7/u0ai7 for  {com.android.chrome/org.chromium.content.app.SandboxedProcessService0:7}
+12-27 15:23:30.180   567  1543 I ActivityManager: Process com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:4 (pid 5103) has died: vis BTOP
+12-27 15:23:30.180   567  1543 W ActivityManager: Scheduling restart of crashed service com.android.chrome/org.chromium.content.app.SandboxedProcessService0:4 in 10803ms for connection

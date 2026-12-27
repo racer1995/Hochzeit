@@ -1,0 +1,2 @@
+15:23:23 Chrome gestartet (com.android.chrome/com.google.android.apps.chrome.IntentDispatcher), Versuch 1
+15:23:29 Eichung hoch: oben 282, unten 2275, dpr 2.625, innen 759
