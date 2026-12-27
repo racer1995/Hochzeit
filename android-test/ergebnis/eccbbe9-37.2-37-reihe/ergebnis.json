@@ -9,5 +9,16 @@
    "hell-fotos-reihe.jpg"
   ],
   "s": 18
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Fotos",
+  "name": "Fotoreihe wischen",
+  "status": "Fehler",
+  "text": "Wischen ohne Wirkung (1 → 1) | rastet nicht ein (49px) | Wischen ohne Wirkung (12 → 12) | rastet nicht ein (49px) | Wischen ohne Wirkung (12 → 12) | Stationen 1 → 1 → 12 → 12 → 12 → 10",
+  "bilder": [
+   "dunkel-fotos-reihe.jpg"
+  ],
+  "s": 18
  }
 ]
