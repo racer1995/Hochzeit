@@ -620,6 +620,26 @@
                 }
             });
 
+            // Android: Die Tastatur legt sich über die Seite. Passwortfeld, Meldung und Knopf in den sichtbaren Teil rücken.
+            // iPhones erledigen das selbst und bleiben unverändert.
+            (function () {
+                const vv = window.visualViewport, page = document.querySelector(".page");
+                if (!vv || !page || (window.CSS && CSS.supports("-webkit-touch-callout", "none"))) return;
+                const feld = document.getElementById("staticrypt-password"), form = document.getElementById("staticrypt-form");
+                window.formularSicht = function () {
+                    if (vv.scale > 1.05) return;
+                    const tastatur = window.innerHeight - vv.height, offen = tastatur > 120 && document.activeElement === feld;
+                    page.style.paddingBottom = offen ? tastatur + 28 + "px" : "";
+                    if (!offen) return;
+                    const zuTief = form.getBoundingClientRect().bottom + 12 - vv.offsetTop - vv.height;
+                    const platz = feld.getBoundingClientRect().top - 12 - vv.offsetTop; // Feld selbst nie oben hinausschieben
+                    const weg = Math.min(zuTief, platz);
+                    if (weg > 1) window.scrollBy({ top: weg, behavior: "instant" });
+                };
+                vv.addEventListener("resize", window.formularSicht);
+                feld.addEventListener("focus", function () { setTimeout(window.formularSicht, 350); });
+            })();
+
             // handle password form submission
             document.getElementById("staticrypt-form").addEventListener("submit", async function (e) {
                 e.preventDefault();
@@ -635,6 +655,7 @@
                     err.textContent = templateError;
                     err.classList.remove("hidden");
                     document.getElementById("staticrypt-password").select();
+                    if (window.formularSicht) window.formularSicht();
                 }
             });
         </script>
