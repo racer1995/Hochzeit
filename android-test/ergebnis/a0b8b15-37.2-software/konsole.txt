@@ -88,3 +88,41 @@
 15:42:53 Bildschirmfoto unbrauchbar: 72 Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma.Aborted .
 15:42:56 Bildschirmfoto unbrauchbar: 72 Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma.Aborted .
 15:43:00 [hell] Testproblem: Menüleiste / schnelles Wischen: Leiste bleibt oben (32s)  kein Bildschirmfoto möglich
+15:43:25 Bildschirmfoto unbrauchbar: 72 Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma.Aborted .
+15:43:28 Bildschirmfoto unbrauchbar: 72 Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma.Aborted .
+15:43:30 Bildschirmfoto unbrauchbar: 72 Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma.Aborted .
+15:43:32 Bildschirmfoto unbrauchbar: 72 Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma.Aborted .
+15:43:35 Bildschirmfoto unbrauchbar: 72 Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma.Aborted .
+15:43:37 Bildschirmfoto unbrauchbar: 72 Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma.Aborted .
+15:43:39 Bildschirmfoto unbrauchbar: 72 Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma.Aborted .
+15:43:42 Bildschirmfoto unbrauchbar: 72 Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma.Aborted .
+15:43:46 [hell] Testproblem: Fotos / Fotoreihe wischen (27s) Station 1 → 12 → 11 | Reihe rastet nicht auf dem nächsten Foto ein kein Bildschirmfoto möglich
+15:43:49 Bildschirmfoto unbrauchbar: 72 Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma.Aborted .
+15:43:52 Bildschirmfoto unbrauchbar: 72 Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma.Aborted .
+15:43:54 Bildschirmfoto unbrauchbar: 72 Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma.Aborted .
+15:43:56 Bildschirmfoto unbrauchbar: 72 Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma.Aborted .
+15:43:58 Bildschirmfoto unbrauchbar: 72 Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma.Aborted .
+15:44:01 Bildschirmfoto unbrauchbar: 72 Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma.Aborted .
+15:44:03 Bildschirmfoto unbrauchbar: 72 Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma.Aborted .
+15:44:05 Bildschirmfoto unbrauchbar: 72 Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma.Aborted .
+15:44:09 [hell] Testproblem: Fotos / Foto öffnen, Seite dahinter bleibt stehen, mit × schließen (24s)  kein Bildschirmfoto möglich
+15:44:12 Tipp (document.querySelectorAll('#g2 [data-gr: etwas liegt darüber
+15:44:16 Bildschirmfoto unbrauchbar: 72 Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma.Aborted .
+15:44:19 Bildschirmfoto unbrauchbar: 72 Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma.Aborted .
+15:44:21 Bildschirmfoto unbrauchbar: 72 Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma.Aborted .
+15:44:23 Bildschirmfoto unbrauchbar: 72 Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma.Aborted .
+15:44:26 Bildschirmfoto unbrauchbar: 72 Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma.Aborted .
+15:44:28 Bildschirmfoto unbrauchbar: 72 Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma.Aborted .
+15:44:30 Bildschirmfoto unbrauchbar: 72 Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma.Aborted .
+15:44:33 Bildschirmfoto unbrauchbar: 72 Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma.Aborted .
+15:44:37 [hell] Testproblem: Fotos / Foto mit der Zurück-Taste schließen (27s)  kein Bildschirmfoto möglich
+15:44:50 Bildschirmfoto unbrauchbar: 72 Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma.Aborted .
+15:44:53 Bildschirmfoto unbrauchbar: 72 Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma.Aborted .
+15:44:55 Bildschirmfoto unbrauchbar: 72 Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma.Aborted .
+15:44:57 Bildschirmfoto unbrauchbar: 72 Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma.Aborted .
+15:45:00 Bildschirmfoto unbrauchbar: 72 Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma.Aborted .
+15:45:02 Bildschirmfoto unbrauchbar: 72 Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma.Aborted .
+15:45:04 Bildschirmfoto unbrauchbar: 72 Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma.Aborted .
+15:45:07 Bildschirmfoto unbrauchbar: 72 Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma.Aborted .
+15:45:11 [hell] Testproblem: Fotos / Foto im Ablauf (VIP-Pass) öffnen und schließen, auch quer (34s)  kein Bildschirmfoto möglich
+15:45:14 Eichung hoch: oben 210, unten 2273, dpr 2.625, innen 786

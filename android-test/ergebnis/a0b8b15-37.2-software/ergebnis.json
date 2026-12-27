@@ -87,5 +87,41 @@
   "text": " kein Bildschirmfoto möglich",
   "bilder": [],
   "s": 32
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Fotos",
+  "name": "Fotoreihe wischen",
+  "status": "Testproblem",
+  "text": "Station 1 → 12 → 11 | Reihe rastet nicht auf dem nächsten Foto ein kein Bildschirmfoto möglich",
+  "bilder": [],
+  "s": 27
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Fotos",
+  "name": "Foto öffnen, Seite dahinter bleibt stehen, mit × schließen",
+  "status": "Testproblem",
+  "text": " kein Bildschirmfoto möglich",
+  "bilder": [],
+  "s": 24
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Fotos",
+  "name": "Foto mit der Zurück-Taste schließen",
+  "status": "Testproblem",
+  "text": " kein Bildschirmfoto möglich",
+  "bilder": [],
+  "s": 27
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Fotos",
+  "name": "Foto im Ablauf (VIP-Pass) öffnen und schließen, auch quer",
+  "status": "Testproblem",
+  "text": " kein Bildschirmfoto möglich",
+  "bilder": [],
+  "s": 34
  }
 ]
