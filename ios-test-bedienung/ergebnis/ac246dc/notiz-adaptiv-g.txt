@@ -1,0 +1,43 @@
+20:50:47 AUF light.html
+20:50:47 light.html Mitte [41, 39, 33]
+20:50:47 ADAPTIV BEWIESEN
+20:50:54 AUF seite.html?gast&zu&g
+20:50:56 TIPP Punkt 1 45,107
+20:51:01 TIPP Zahl 10 201,312
+20:51:04 BILD adaptiv-g-01-zahl10 oben [139, 138, 135] mitte [198, 40, 40]
+20:51:06 TIPP Punkt 1 45,107
+20:51:11 TIPP Zahl 3 74,443
+20:51:14 BILD adaptiv-g-02-zahl3 oben [139, 138, 135] mitte [198, 40, 40]
+20:51:17 ZIEH 0.75,0.45 -> 0.25,0.46
+20:51:18 BILD adaptiv-g-03-karte-gewischt oben [139, 138, 135] mitte [198, 40, 40]
+20:51:21 BILD adaptiv-g-04-karte-kraeftig-1 oben [139, 138, 135] mitte [198, 40, 40]
+20:51:25 BILD adaptiv-g-05-karte-kraeftig-2 oben [139, 138, 135] mitte [198, 40, 40]
+20:51:28 BILD adaptiv-g-06-karte-kraeftig-3 oben [139, 138, 135] mitte [198, 40, 40]
+20:51:31 BILD adaptiv-g-07-karte-kraeftig-zurueck oben [139, 138, 135] mitte [198, 40, 40]
+20:51:34 TIPP Karte rechts 372,403
+20:51:38 TIPP Karte links 30,403
+20:51:42 TIPP Karte rechts 372,403
+20:51:44 BILD adaptiv-g-08-karte-pfeil oben [139, 138, 135] mitte [198, 40, 40]
+20:51:47 TIPP Station 9 261,676
+20:51:49 BILD adaptiv-g-09-karte-punkt oben [139, 138, 135] mitte [198, 40, 40]
+20:51:52 BILD adaptiv-g-10-foto-gross oben [139, 138, 135] mitte [198, 40, 40]
+20:51:54 ZIEH 0.5,0.6 -> 0.5,0.3
+20:51:56 ZIEH 0.5,0.3 -> 0.5,0.6
+20:51:56 nach Ziehen im Foto
+20:51:56 BILD adaptiv-g-11-foto-gezogen oben [139, 138, 135] mitte [198, 40, 40]
+20:52:00 BILD adaptiv-g-12-foto-quer oben [30, 28, 25] mitte [198, 40, 40]
+20:52:04 BILD adaptiv-g-13-foto-wieder-hoch oben [139, 138, 135] mitte [198, 40, 40]
+20:52:05 TIPP Foto zu 367,127
+20:52:06 BILD adaptiv-g-14-foto-zu oben [139, 138, 135] mitte [255, 255, 255]
+20:52:11 ZIEH 0.03,0.6 -> 0.03,0.4
+20:52:11 BILD adaptiv-g-15-nach-foto-gescrollt oben [139, 138, 135] mitte [243, 236, 224]
+20:52:14 TIPP Punkt 1 45,109
+20:52:19 TIPP Zahl 3 74,443
+20:52:27 BILD adaptiv-g-16-foto-gezoomt oben [56, 24, 23] mitte [198, 40, 40]
+20:52:28 TIPP aufs gezoomte Foto
+20:52:30 BILD adaptiv-g-17-foto-zu-nach-zoom oben [139, 138, 135] mitte [198, 40, 40]
+20:52:36 AUF seite.html?gast&zu&g2
+20:52:40 TIPP Punkt 1 45,107
+20:52:45 TIPP Zahl 3 74,443
+20:52:52 ZIEH 0.5,0.45 -> 0.51,0.25
+20:52:52 BILD adaptiv-g-18-senkrecht-ab-karte oben [139, 138, 135] mitte [243, 236, 224]

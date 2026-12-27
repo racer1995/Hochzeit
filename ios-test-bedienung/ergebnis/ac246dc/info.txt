@@ -84,3 +84,11 @@ visionOS 27.2 (27.2 - 24N120) - com.apple.CoreSimulator.SimRuntime.xrOS-27-2
 gewaehlt (27, 3, 'iPhone 18 Pro', 'E6BFC407-FC16-4971-B967-AC7A2B099A20')
 Hell xcodebuild: 65 Modus: light
 Dunkel xcodebuild: 0 Modus: dark
+Adaptiv xcodebuild: 0 Modus: dark
+20:45:22 ADAPTIV BEWIESEN
+20:45:42 ADAPTIV BEWIESEN
+20:50:47 ADAPTIV BEWIESEN
+20:48:13 ADAPTIV BEWIESEN
+20:56:16 ADAPTIV BEWIESEN
+20:53:12 ADAPTIV BEWIESEN
+20:53:59 ADAPTIV BEWIESEN
