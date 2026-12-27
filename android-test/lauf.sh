@@ -34,7 +34,7 @@ while read -r B <&3; do
       [ $R -ge 8 ] || BEREIT=
     fi
     if [ -n "$BEREIT" ]; then
-      sag "Chrome bereit: $B"; timeout 3000 node pruefen.mjs > /tmp/aus/konsole.txt 2>&1; sag "Prüfung beendet mit $?"; [ -s /tmp/aus/ergebnis.json ] && exit 0; else sag "Chrome nicht bereit: $B"; fi
+      sag "Chrome bereit: $B"; timeout 1500 node pruefen.mjs > /tmp/aus/konsole.txt 2>&1; sag "Prüfung beendet mit $?"; [ -s /tmp/aus/ergebnis.json ] && exit 0; else sag "Chrome nicht bereit: $B"; fi
     # Fehlersuche
     { adb logcat -d -b crash | cut -c1-260 | head -90; grep -E 'Abort message|Fatal signal' /tmp/logcat.txt | cut -c1-260 | sort | uniq -c | tail -20; grep -A14 'FATAL EXCEPTION IN SYSTEM' /tmp/logcat.txt | cut -c1-220 | head -40; adb shell pm path com.android.chrome; adb shell pm list packages | grep -iE 'chrome|browser|webview|trichrome'; adb shell dumpsys package com.android.chrome | grep -E 'versionName|enabled=|installed=|pkgFlags' | head; adb shell am get-started-user-state 0; adb shell dumpsys window | grep mCurrentFocus; adb shell 'cat /proc/net/unix | grep -i devtools'; adb logcat -d -t 4000 | grep -iE 'chrome|FATAL|ANR' | tail -40; } > "/tmp/aus/fehlersuche-$(echo $B | tr ';' _).txt" 2>&1
     adb exec-out screencap -p > /tmp/b.png && convert /tmp/b.png -resize 50% "/tmp/aus/fehlersuche-$(echo $B | tr ';' _).jpg"; $ABLEGEN; OK=
