@@ -21,3 +21,14 @@ system-images;android-37.2;google_apis_playstore;x86_64
 system-images;android-37.2;google_apis_playstore_ps16k;x86_64
 system-images;android-37.2;google_apis_ps16k;x86_64
 14:33:14 Reihenfolge: system-images;android-37.2;google_apis;x86_64 system-images;android-37.2;google_apis_playstore;x86_64 system-images;android-37.2;google_apis_playstore_ps16k;x86_64 system-images;android-37.2;google_apis_ps16k;x86_64 system-images;android-37.1;google_apis_playstore_ps16k;x86_64 
+14:33:15 lade system-images;android-37.2;google_apis;x86_64
+14:34:17 Download fehlgeschlagen
+14:34:17 lade system-images;android-37.2;google_apis_playstore;x86_64
+14:35:04 Download fehlgeschlagen
+14:35:04 lade system-images;android-37.2;google_apis_playstore_ps16k;x86_64
+14:36:26 Download fehlgeschlagen
+14:36:26 lade system-images;android-37.2;google_apis_ps16k;x86_64
+14:37:35 Download fehlgeschlagen
+14:37:35 lade system-images;android-37.1;google_apis_playstore_ps16k;x86_64
+14:39:14 Download fehlgeschlagen
+14:39:14 kein Android gestartet
