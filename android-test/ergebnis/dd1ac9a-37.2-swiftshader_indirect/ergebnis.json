@@ -292,5 +292,60 @@
    "hell-gross-Schrift130undgrteAnzeige-tastatur.jpg"
   ],
   "s": 81
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Passwortseite",
+  "name": "hoch: Darstellung, nichts zu breit, bleibt hell",
+  "status": "bestanden",
+  "text": "Breite 411",
+  "bilder": [
+   "dunkel-passwort-hoch.jpg"
+  ],
+  "s": 6
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Passwortseite",
+  "name": "Feld antippen, Tastatur, falsches und richtiges Passwort",
+  "status": "Fehler",
+  "text": "Passwort: Feld bei offener Tastatur verdeckt (oben 619, unten 668, sichtbar 0–464) | Knopf bei offener Tastatur verdeckt (scrollen oder Enter) | Fehlermeldung verdeckt",
+  "bilder": [
+   "dunkel-passwort-tastatur.jpg",
+   "dunkel-passwort-falsch.jpg",
+   "dunkel-passwort-funkelspur.jpg",
+   "dunkel-start.jpg"
+  ],
+  "s": 23
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Passwortseite",
+  "name": "quer: alles ohne Scrollen sichtbar",
+  "status": "Testproblem",
+  "text": " keine Verbindung zu Chrome",
+  "bilder": [
+   "dunkel-problem-27.jpg"
+  ],
+  "s": 109
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Passwortseite",
+  "name": "quer: mit Tastatur",
+  "status": "Testproblem",
+  "text": " Zeitüberschreitung Runtime.evaluate",
+  "bilder": [
+   "dunkel-problem-28.jpg"
+  ],
+  "s": 65
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "passwort",
+  "name": "Gruppe abgebrochen",
+  "status": "Testproblem",
+  "text": "keine Verbindung zu Chrome",
+  "bilder": []
  }
 ]
