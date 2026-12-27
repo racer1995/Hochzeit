@@ -1,0 +1,12 @@
+20:37:18 AUF seite.html?gast&u
+20:37:18 BILD dunkel-u-01-willkommen oben [251, 248, 242] mitte [251, 248, 242]
+20:37:22 ZIEH 0.03,0.8 -> 0.03,0.4
+20:37:24 TIPP Weiter 201,568
+20:37:27 BILD dunkel-u-02-willkommen-zu oben [251, 248, 242] mitte [251, 248, 242]
+20:37:30 ZIEH 0.5,0.7 -> 0.5,0.4
+20:37:30 BILD dunkel-u-03-danach-scrollen oben [251, 248, 242] mitte [255, 255, 255]
+20:37:33 TIPP Umschlag 373,156
+20:37:35 BILD dunkel-u-04-umschlag-auf oben [251, 248, 242] mitte [251, 248, 242]
+20:37:37 TIPP Zu 341,288
+20:37:41 ZIEH 0.5,0.7 -> 0.5,0.4
+20:37:42 BILD dunkel-u-05-umschlag-zu oben [251, 248, 242] mitte [255, 255, 255]

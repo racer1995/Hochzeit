@@ -1,0 +1,38 @@
+20:37:59 AUF seite.html?leer
+20:38:06 AUF login/?a
+20:38:06 BILD dunkel-z-01-pw-start oben [251, 249, 242] mitte [251, 248, 242]
+20:38:06 Tastatur gleich offen: true
+20:38:08 TEXT ab
+20:38:08 BILD dunkel-z-02-pw-getippt oben [251, 250, 245] mitte [251, 248, 242]
+20:38:10 TIPP Zeigen 356,303
+20:38:11 Tastatur nach Zeigen: false
+20:38:13 TIPP Testfeld 201,608
+20:38:14 Tastatur da: true
+20:38:15 BILD dunkel-z-03-pw-sichtbar oben [250, 248, 242] mitte [251, 248, 242]
+20:38:16 TEXT cRETURN
+20:38:19 BILD dunkel-z-04-pw-falsch oben [250, 247, 240] mitte [251, 248, 242]
+20:38:26 AUF seite.html?leer
+20:38:32 AUF login/?einmal
+20:38:33 TEXT test
+20:38:34 BILD dunkel-z-05-pw-vor oben [251, 250, 245] mitte [251, 248, 242]
+20:38:36 TIPP Merken 201,350
+20:38:39 TIPP Testfeld 201,605
+20:38:40 Tastatur da: true
+20:38:42 TEXT RETURN
+20:38:52 WEG Not Now
+20:38:53 BILD dunkel-z-06-pw-offen oben [251, 248, 242] mitte [239, 238, 231]
+20:38:58 TIPP Punkt 4 316,107
+20:39:03 TIPP Ja A 118,563
+20:39:05 BILD dunkel-z-07-pw-ja oben [251, 248, 242] mitte [251, 248, 242]
+20:39:11 AUF login/?wieder
+20:39:12 BILD dunkel-z-08-pw-gemerkt oben [251, 248, 242] mitte [243, 240, 229]
+20:39:18 AUF seite.html?leer
+20:39:28 AUF login/?quer
+20:39:29 BILD dunkel-z-09-quer-start oben [251, 248, 242] mitte [251, 248, 242]
+20:39:29 BILD dunkel-z-10-quer-tastatur oben [251, 248, 242] mitte [251, 248, 242]
+20:39:31 TEXT test
+20:39:31 BILD dunkel-z-11-quer-getippt oben [251, 248, 242] mitte [251, 248, 242]
+20:39:33 TEXT RETURN
+20:39:43 WEG Not Now
+20:39:44 BILD dunkel-z-12-quer-offen oben [251, 248, 242] mitte [184, 151, 90]
+20:39:48 BILD dunkel-z-13-quer-zurueck-hochkant oben [251, 248, 242] mitte [243, 240, 229]
