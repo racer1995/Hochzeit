@@ -360,5 +360,52 @@
    "hell-gross-Schrift130undgrteAnzeige-tastatur.jpg"
   ],
   "s": 46
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Passwortseite",
+  "name": "hoch: Darstellung, nichts zu breit, bleibt hell",
+  "status": "bestanden",
+  "text": "Breite 412",
+  "bilder": [
+   "dunkel-passwort-hoch.jpg"
+  ],
+  "s": 4
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Passwortseite",
+  "name": "Feld antippen, Tastatur, falsches und richtiges Passwort",
+  "status": "bestanden",
+  "text": "Knopf neben Tastatur sichtbar",
+  "bilder": [
+   "dunkel-passwort-tastatur.jpg",
+   "dunkel-passwort-falsch.jpg",
+   "dunkel-passwort-funkelspur.jpg",
+   "dunkel-start.jpg"
+  ],
+  "s": 18
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Passwortseite",
+  "name": "quer: alles ohne Scrollen sichtbar",
+  "status": "bestanden",
+  "text": "815×328",
+  "bilder": [
+   "dunkel-passwort-quer.jpg"
+  ],
+  "s": 8
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Passwortseite",
+  "name": "quer: mit Tastatur",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [
+   "dunkel-passwort-quer-tastatur.jpg"
+  ],
+  "s": 15
  }
 ]
