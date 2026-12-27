@@ -47,7 +47,10 @@ async function js(c) { const f = `(async()=>{${/\breturn\b/.test(c) ? c : 'retur
 let oben = 0, unten = 0, quer = false, modus = 'hell';
 async function bild(n) {
   const f = `${AUS}/bilder/${modus}-${n}`; let d;
-  if (LOKAL) d = Buffer.from((await cdp('Page.captureScreenshot')).data, 'base64'); else d = execFileSync('adb', ['exec-out', 'screencap', '-p'], {maxBuffer: 5e7, timeout: 60000});
+  if (LOKAL) d = Buffer.from((await cdp('Page.captureScreenshot')).data, 'base64'); else for (let i = 0; i < 4; i++) { // vor dem Bild kann eine Warnung stehen
+    try { d = execFileSync('adb', ['exec-out', 'screencap', '-p'], {maxBuffer: 5e7, timeout: 60000}); const k = d.indexOf(Buffer.from([0x89, 0x50, 0x4e, 0x47])); if (k > 0) d = d.subarray(k); if (k >= 0 && d.length > 5000) break; log('Bildschirmfoto unbrauchbar:', d.length, d.subarray(0, 150).toString().replace(/[^ -~]/g, '.')); } catch (e) { log('Bildschirmfoto:', String(e.message).slice(0, 100)); } d = null; await warte(2000);
+  }
+  if (!d) throw new Error('kein Bildschirmfoto möglich');
   fs.writeFileSync(f + '.png', d); execFileSync('convert', [f + '.png', '-quality', '80', f + '.jpg']); const p = f + '.png'; letztes = p; if (vorletztes && vorletztes !== p) fs.rmSync(vorletztes, {force: true}); vorletztes = p; return `${modus}-${n}.jpg`;
 }
 let letztes, vorletztes;
@@ -219,7 +222,7 @@ let chrom;
 if (LOKAL) { const {chromium} = (await import('node:module')).createRequire(import.meta.url)('playwright'); chrom = await chromium.launch({args: ['--remote-debugging-port=9333']}); const c = await chrom.newContext({viewport: {width: 412, height: 780}, isMobile: true, hasTouch: true, deviceScaleFactor: 2.625}); await c.newPage(); B = 1080; H = Math.round(780 * 2.625); await verbinden(); await auf('/kontrolle.html'); await eichen(); }
 else {
   adb('reverse', 'tcp:8123', 'tcp:8123'); const g = sh('wm size').match(/(\d+)x(\d+)/); B = +g[1]; H = +g[2];
-  await chromeStart(); await bild('00-start'); fs.writeFileSync(AUS + '/geraet.txt', `Android ${sh('getprop ro.build.version.release').trim()} (API ${sh('getprop ro.build.version.sdk').trim()}) ${sh('getprop ro.product.model').trim()}\nChrome ${(sh('dumpsys package com.android.chrome | grep versionName').match(/versionName=(\S+)/) || [])[1]}\nBildschirm ${B}x${H}, ${sh('wm density').trim()}\nBedienung ${sh('settings get secure navigation_mode').trim()} (0 = Knöpfe, 2 = Gesten)\n` + await js('navigator.userAgent') + '\n'); log(fs.readFileSync(AUS + '/geraet.txt', 'utf8').replace(/\n/g, ' · ')); ablegen();
+  await chromeStart(); try { await bild('00-start'); } catch (e) { log(e.message); } fs.writeFileSync(AUS + '/geraet.txt', `Android ${sh('getprop ro.build.version.release').trim()} (API ${sh('getprop ro.build.version.sdk').trim()}) ${sh('getprop ro.product.model').trim()}\nChrome ${(sh('dumpsys package com.android.chrome | grep versionName').match(/versionName=(\S+)/) || [])[1]}\nBildschirm ${B}x${H}, ${sh('wm density').trim()}\nBedienung ${sh('settings get secure navigation_mode').trim()} (0 = Knöpfe, 2 = Gesten)\n` + await js('navigator.userAgent') + '\n'); log(fs.readFileSync(AUS + '/geraet.txt', 'utf8').replace(/\n/g, ' · ')); ablegen();
 }
 const nur = (process.env.NUR || '').split(',').filter(Boolean);
 for (modus of (process.env.MODI || 'hell,dunkel').split(',')) {
