@@ -37,3 +37,8 @@
 16:58:22 Eichung hoch: links 0, oben 272, unten 2235, dpr 3.4125001430511475, innen 575
 16:58:54 Eichung hoch: links 0, oben 272, unten 2235, dpr 3.4125001430511475, innen 575
 16:59:04 [hell] bestanden: Große Schrift / Schrift 130 % und größte Anzeige (59s) Seite 316px breit, dpr 3.4125001430511475, Text 17px | abgeschnittener Text: B.sr,B.sr
+16:59:19 adb-Fehler shell pidof com.android.chrome Command failed: adb shell pidof com.android.chrome
+16:59:19 Chrome-Start 1 misslungen: com.android.chrome/com.google.android.apps.chrome.IntentDispatcher Starting: Intent { act=android.intent.action.VIEW dat=http://localhost:8123/... flg=0x10000020 cmp=com.android.chrome/com.google.android.apps.chrome.IntentDispatcher } · system_server 23873
+16:59:41 Chrome gestartet (com.android.chrome/com.google.android.apps.chrome.IntentDispatcher), Versuch 2
+16:59:43 adb-Fehler shell uiautomator dump /data/local/tmp/u.xml >/dev/null 2>&1 Command failed: adb shell uiautomator dump /data/local/tmp/u.xml >/dev/null 2>&1
+16:59:46 Eichung hoch: links 0, oben 210, unten 2273, dpr 2.625, innen 786
