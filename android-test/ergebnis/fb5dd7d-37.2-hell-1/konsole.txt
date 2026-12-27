@@ -21,3 +21,4 @@
 16:02:50 [hell] bestanden: Fotos / Foto öffnen, Seite dahinter bleibt stehen, mit × schließen (7s) 
 16:02:57 [hell] Fehler: Fotos / Foto mit der Zurück-Taste schließen (8s) „Zurück“ verlässt die Einladung (/kontrolle.html), statt nur das Foto zu schließen
 16:03:12 [hell] bestanden: Fotos / Foto im Ablauf (VIP-Pass) öffnen und schließen, auch quer (14s) Querformat hier nicht geprüft (Drehen bringt das simulierte Android zum Absturz)
+16:03:14 FERTIG 5 von 14
