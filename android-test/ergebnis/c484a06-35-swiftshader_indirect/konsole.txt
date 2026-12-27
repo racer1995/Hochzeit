@@ -8,3 +8,9 @@
 15:50:29 [hell] bestanden: Passwortseite / quer: alles ohne Scrollen sichtbar (10s) 815×328
 15:50:37 [hell] bestanden: Passwortseite / quer: mit Tastatur (7s) 
 15:50:41 Eichung hoch: links 0, oben 282, unten 2275, dpr 2.625, innen 759
+15:53:08 [hell] Testproblem: Menüleiste / alle Sprungziele, Adressleiste sichtbar (136s) #ablauf: Überschrift nicht zu sehen (2028), Verlauf 0,0,0,0,0 | #rsvp: Überschrift nicht zu sehen (6386), Verlauf 0,0,0,0,0 | #geschenke: Überschrift nicht zu sehen (7267), Verlauf 0,0,0,0,0 Zeitüberschreitung Runtime.evaluate
+15:54:29 [hell] Testproblem: Menüleiste / alle Sprungziele, Adressleiste eingeklappt (80s)  Zeitüberschreitung Runtime.evaluate
+15:55:49 [hell] Testproblem: Menüleiste / Sprung zur Anmeldung zehnmal direkt nach dem Wischen (80s)  Zeitüberschreitung Runtime.evaluate
+15:57:09 [hell] Testproblem: Menüleiste / Leiste seitlich wischen, Seite bleibt stehen (80s)  Zeitüberschreitung Runtime.evaluate
+15:58:29 [hell] Testproblem: Menüleiste / Zurück-Taste nach einem Sprung (80s)  Zeitüberschreitung Page.navigate
+15:59:49 [hell] Testproblem: Menüleiste / schnelles Wischen: Leiste bleibt oben (80s)  Zeitüberschreitung Runtime.evaluate

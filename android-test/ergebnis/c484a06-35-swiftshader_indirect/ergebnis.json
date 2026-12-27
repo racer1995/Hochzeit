@@ -45,5 +45,72 @@
    "hell-passwort-quer-tastatur.jpg"
   ],
   "s": 7
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Menüleiste",
+  "name": "alle Sprungziele, Adressleiste sichtbar",
+  "status": "Testproblem",
+  "text": "#ablauf: Überschrift nicht zu sehen (2028), Verlauf 0,0,0,0,0 | #rsvp: Überschrift nicht zu sehen (6386), Verlauf 0,0,0,0,0 | #geschenke: Überschrift nicht zu sehen (7267), Verlauf 0,0,0,0,0 Zeitüberschreitung Runtime.evaluate",
+  "bilder": [
+   "hell-menue-aus-4.jpg",
+   "hell-problem-4.jpg"
+  ],
+  "s": 136
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Menüleiste",
+  "name": "alle Sprungziele, Adressleiste eingeklappt",
+  "status": "Testproblem",
+  "text": " Zeitüberschreitung Runtime.evaluate",
+  "bilder": [
+   "hell-problem-5.jpg"
+  ],
+  "s": 80
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Menüleiste",
+  "name": "Sprung zur Anmeldung zehnmal direkt nach dem Wischen",
+  "status": "Testproblem",
+  "text": " Zeitüberschreitung Runtime.evaluate",
+  "bilder": [
+   "hell-problem-6.jpg"
+  ],
+  "s": 80
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Menüleiste",
+  "name": "Leiste seitlich wischen, Seite bleibt stehen",
+  "status": "Testproblem",
+  "text": " Zeitüberschreitung Runtime.evaluate",
+  "bilder": [
+   "hell-problem-7.jpg"
+  ],
+  "s": 80
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Menüleiste",
+  "name": "Zurück-Taste nach einem Sprung",
+  "status": "Testproblem",
+  "text": " Zeitüberschreitung Page.navigate",
+  "bilder": [
+   "hell-problem-8.jpg"
+  ],
+  "s": 80
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Menüleiste",
+  "name": "schnelles Wischen: Leiste bleibt oben",
+  "status": "Testproblem",
+  "text": " Zeitüberschreitung Runtime.evaluate",
+  "bilder": [
+   "hell-problem-9.jpg"
+  ],
+  "s": 80
  }
 ]
