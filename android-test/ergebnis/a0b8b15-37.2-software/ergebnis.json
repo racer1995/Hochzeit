@@ -1,0 +1,46 @@
+[
+ {
+  "modus": "hell",
+  "gruppe": "Passwortseite",
+  "name": "hoch: Darstellung, nichts zu breit, bleibt hell",
+  "status": "Testproblem",
+  "text": " kein Bildschirmfoto möglich",
+  "bilder": [],
+  "s": 35
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Passwortseite",
+  "name": "Feld antippen, Tastatur, falsches und richtiges Passwort",
+  "status": "Testproblem",
+  "text": " kein Bildschirmfoto möglich",
+  "bilder": [],
+  "s": 42
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Passwortseite",
+  "name": "quer: alles ohne Scrollen sichtbar",
+  "status": "Testproblem",
+  "text": " Zeitüberschreitung Runtime.evaluate",
+  "bilder": [],
+  "s": 90
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Passwortseite",
+  "name": "quer: mit Tastatur",
+  "status": "Testproblem",
+  "text": " Zeitüberschreitung Runtime.evaluate",
+  "bilder": [],
+  "s": 74
+ },
+ {
+  "modus": "hell",
+  "gruppe": "passwort",
+  "name": "Gruppe abgebrochen",
+  "status": "Testproblem",
+  "text": "Zeitüberschreitung Runtime.evaluate",
+  "bilder": []
+ }
+]
