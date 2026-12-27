@@ -9,3 +9,10 @@
 15:32:06 Gruppe passwort abgebrochen: Zeitüberschreitung Runtime.evaluate
 15:32:15 Chrome gestartet (com.android.chrome/com.google.android.apps.chrome.IntentDispatcher), Versuch 1
 15:32:20 Eichung hoch: oben 282, unten 2275, dpr 2.625, innen 759
+15:34:05 Tipp (document.querySelectorAll('nav li a')[6: etwas liegt darüber
+15:34:08 [hell] Fehler: Menüleiste / alle Sprungziele, Adressleiste sichtbar (95s) Punkt 1 nicht antippbar | #geschichte: Überschrift nicht zu sehen (776) | #geschichte: nicht markiert | Punkt 2 nicht antippbar | #ablauf: Überschrift nicht zu sehen (2028) | #ablauf: nicht markiert | Punkt 3 nicht antippbar | #orte: Überschrift nicht zu sehen (4508) | #orte: nicht markiert | Punkt 4 nicht antippbar | #rsvp: Überschrift nicht zu sehen (6386) | #rsvp: nicht markiert | #kontakt: Überschrift nicht zu sehen (7785) | #fragen: Überschrift nicht zu sehen (5244) | Abstand Überschrift zu Leiste: #geschichte 776, #ablauf 2028, #orte 4508, #rsvp 6386, #geschenke 18, #kontakt 7785, #fragen 5244
+15:34:46 Tipp (document.querySelectorAll('nav li a')[6: etwas liegt darüber
+15:34:48 [hell] Fehler: Menüleiste / alle Sprungziele, Adressleiste eingeklappt (41s) #rsvp: Überschrift nicht zu sehen (4323) | Abstand Überschrift zu Leiste: #geschichte 17, #ablauf 18, #orte 17, #rsvp 4323, #geschenke 18, #kontakt 17, #fragen 17
+15:34:51 [hell] bestanden: Menüleiste / Leiste seitlich wischen, Seite bleibt stehen (2s) 
+15:35:30 [hell] Fehler: Menüleiste / Zurück-Taste nach einem Sprung (40s) vorher 699, Sprung 699, zurück 0 | Seite ist nach „Zurück“ weg (/kontrolle.html)
+15:35:45 [hell] bestanden: Menüleiste / schnelles Wischen: Leiste bleibt oben (15s) 16 Einzelbilder gemessen
