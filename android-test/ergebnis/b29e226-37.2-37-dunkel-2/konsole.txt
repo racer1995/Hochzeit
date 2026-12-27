@@ -17,3 +17,13 @@
 16:18:24 [dunkel] bestanden: Darstellung / ganze Seite: nichts zu breit, überall hell (25s) abgeschnittener Text: B.sr,B.sr | Breite 411
 16:19:04 [dunkel] bestanden: Darstellung / Themen-Knöpfe bei Fragen, Aufklappen, Anrufen (40s) nach „Anrufen“ offen: com.google.android.apps.nexuslauncher
 16:19:48 [dunkel] Testproblem: Darstellung / quer: Breite, Leiste, Drehen verliert keine Eingaben (44s)  Zeitüberschreitung Runtime.evaluate
+16:20:10 [dunkel] bestanden: Dunkelmodus / Wechsel hell/dunkel bei offener Seite (20s) 
+16:20:19 adb-Fehler shell pidof com.android.chrome Command failed: adb shell pidof com.android.chrome
+16:20:19 Chrome-Start 1 misslungen: com.android.chrome/com.google.android.apps.chrome.IntentDispatcher Starting: Intent { act=android.intent.action.VIEW dat=http://localhost:8123/... flg=0x10000020 cmp=com.android.chrome/com.google.android.apps.chrome.IntentDispatcher } · system_server 15266
+16:20:42 Chrome gestartet (com.android.chrome/com.google.android.apps.chrome.IntentDispatcher), Versuch 2
+16:20:49 Eichung hoch: links 0, oben 210, unten 2273, dpr 2.625, innen 786
+16:21:23 adb-Fehler shell pidof com.android.chrome Command failed: adb shell pidof com.android.chrome
+16:21:23 Chrome-Start 1 misslungen: com.android.chrome/com.google.android.apps.chrome.IntentDispatcher Starting: Intent { act=android.intent.action.VIEW dat=http://localhost:8123/... flg=0x10000020 cmp=com.android.chrome/com.google.android.apps.chrome.IntentDispatcher } · system_server 18611
+16:21:46 Chrome gestartet (com.android.chrome/com.google.android.apps.chrome.IntentDispatcher), Versuch 2
+16:21:55 Eichung hoch: links 0, oben 210, unten 2273, dpr 2.625, innen 786
+16:21:55 [dunkel] bestanden: Dunkelmodus / Chrome dunkelt Webseiten automatisch ab: Einladung bleibt hell (105s) Kontrollseite 34,32,28
