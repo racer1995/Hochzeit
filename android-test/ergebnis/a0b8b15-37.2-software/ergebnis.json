@@ -222,5 +222,41 @@
   "text": " Zeitüberschreitung Runtime.evaluate",
   "bilder": [],
   "s": 69
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Große Schrift",
+  "name": "Schrift 130 %",
+  "status": "Testproblem",
+  "text": " kein Bildschirmfoto möglich",
+  "bilder": [],
+  "s": 46
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Große Schrift",
+  "name": "Schrift 200 %",
+  "status": "Testproblem",
+  "text": " kein Bildschirmfoto möglich",
+  "bilder": [],
+  "s": 54
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Große Schrift",
+  "name": "Anzeige größte Stufe",
+  "status": "Testproblem",
+  "text": " kein Bildschirmfoto möglich",
+  "bilder": [],
+  "s": 47
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Große Schrift",
+  "name": "Schrift 130 % und größte Anzeige",
+  "status": "Testproblem",
+  "text": " kein Bildschirmfoto möglich",
+  "bilder": [],
+  "s": 47
  }
 ]
