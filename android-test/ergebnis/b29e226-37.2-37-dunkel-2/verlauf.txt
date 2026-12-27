@@ -14,3 +14,6 @@
 16:16:52 [dunkel] Fehler: Persönlicher Link / Willkommenskarte mit der Zurück-Taste schließen (5s) „Zurück“ verlässt die Einladung (/kontrolle.html)
 16:17:18 [dunkel] bestanden: Persönlicher Link / Familie: Alter des Kindes, Absenden, Antwort ändern (26s) 
 16:17:48 [dunkel] bestanden: Persönlicher Link / Einzelgast mit Begleitung: Name fehlt, dann eintragen (30s) 
+16:18:24 [dunkel] bestanden: Darstellung / ganze Seite: nichts zu breit, überall hell (25s) abgeschnittener Text: B.sr,B.sr | Breite 411
+16:19:04 [dunkel] bestanden: Darstellung / Themen-Knöpfe bei Fragen, Aufklappen, Anrufen (40s) nach „Anrufen“ offen: com.google.android.apps.nexuslauncher
+16:19:48 [dunkel] Testproblem: Darstellung / quer: Breite, Leiste, Drehen verliert keine Eingaben (44s)  Zeitüberschreitung Runtime.evaluate
