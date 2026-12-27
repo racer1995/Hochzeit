@@ -159,5 +159,41 @@
   "text": " kein Bildschirmfoto möglich",
   "bilder": [],
   "s": 25
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Persönlicher Link",
+  "name": "Link öffnen, Willkommenskarte, schließen, wieder öffnen",
+  "status": "Testproblem",
+  "text": " kein Bildschirmfoto möglich",
+  "bilder": [],
+  "s": 37
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Persönlicher Link",
+  "name": "Willkommenskarte mit der Zurück-Taste schließen",
+  "status": "Testproblem",
+  "text": " kein Bildschirmfoto möglich",
+  "bilder": [],
+  "s": 25
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Persönlicher Link",
+  "name": "Familie: Alter des Kindes, Absenden, Antwort ändern",
+  "status": "Testproblem",
+  "text": " kein Bildschirmfoto möglich",
+  "bilder": [],
+  "s": 43
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Persönlicher Link",
+  "name": "Einzelgast mit Begleitung: Name fehlt, dann eintragen",
+  "status": "Testproblem",
+  "text": " kein Bildschirmfoto möglich",
+  "bilder": [],
+  "s": 44
  }
 ]
