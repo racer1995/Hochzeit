@@ -2,3 +2,12 @@
 17:05:23 Eichung hoch: links 0, oben 282, unten 2275, dpr 2.625, innen 759
 17:05:25 Weg für Bildschirmfotos: 0
 17:05:25 Android 15 (API 35) sdk_gphone64_x86_64 · Chrome 124.0.6367.219 · Bildschirm 1080x2400, Physical density: 420 · Bedienung 0 (0 = Knöpfe, 2 = Gesten) · Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36 · 
+17:05:27 Bilder pro Sekunde: 61
+17:05:34 Simulator läuft flüssig
+17:06:12 [hell] bestanden: Menüleiste / alle Sprungziele, Adressleiste sichtbar (28s) Abstand Überschrift zu Leiste: #geschichte 17, #ablauf 18, #orte 17, #rsvp 18, #geschenke 18, #kontakt 17, #fragen 17
+17:06:49 Tipp (document.querySelectorAll('nav li a')[6: etwas liegt darüber
+17:06:52 [hell] bestanden: Menüleiste / alle Sprungziele, Adressleiste eingeklappt (40s) Abstand Überschrift zu Leiste: #geschichte 17, #ablauf 18, #orte 17, #rsvp 18, #geschenke 18, #kontakt 17, #fragen 17
+17:07:05 Tipp (document.querySelectorAll('nav li a')[3: Lage um -147px berichtigt
+17:07:46 [hell] bestanden: Menüleiste / Sprung zur Anmeldung zehnmal direkt nach dem Wischen (54s) Abstand: 18, 18, 18, 18, 18, 18, 18, 18, 18, 18
+17:08:58 [hell] bestanden: Menüleiste / jeder Sprung, wenn die Leiste nachrücken muss, auch nach „Zurück“ (72s) Abstand zuerst: 17,18,17,18,18,17,17 | nach Zurück: 17,18,17,18,18,17,17
+17:09:24 [hell] bestanden: Menüleiste / Zurück-Taste nach einem Sprung (27s) vorher 699, Sprung 4491, zurück 699
