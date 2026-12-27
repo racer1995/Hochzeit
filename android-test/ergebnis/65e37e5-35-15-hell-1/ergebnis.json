@@ -1,0 +1,49 @@
+[
+ {
+  "modus": "hell",
+  "gruppe": "Passwortseite",
+  "name": "hoch: Darstellung, nichts zu breit, bleibt hell",
+  "status": "bestanden",
+  "text": "Breite 412",
+  "bilder": [
+   "hell-passwort-hoch.jpg"
+  ],
+  "s": 5
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Passwortseite",
+  "name": "Feld antippen, Tastatur, falsches und richtiges Passwort",
+  "status": "bestanden",
+  "text": "Feld ganz sichtbar | Knopf neben Tastatur sichtbar",
+  "bilder": [
+   "hell-passwort-tastatur.jpg",
+   "hell-passwort-falsch.jpg",
+   "hell-passwort-funkelspur.jpg",
+   "hell-start.jpg"
+  ],
+  "s": 22
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Passwortseite",
+  "name": "quer: alles ohne Scrollen sichtbar",
+  "status": "bestanden",
+  "text": "815×328",
+  "bilder": [
+   "hell-passwort-quer.jpg"
+  ],
+  "s": 9
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Passwortseite",
+  "name": "quer: mit Tastatur",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [
+   "hell-passwort-quer-tastatur.jpg"
+  ],
+  "s": 6
+ }
+]
