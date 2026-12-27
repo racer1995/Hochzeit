@@ -273,3 +273,27 @@ cmd: Can't find service: window
 16:25:46 [dunkel] Testproblem: Persönlicher Link / Familie: Alter des Kindes, Absenden, Antwort ändern (60s)  Zeitüberschreitung Page.navigate
 16:26:08 adb-Fehler shell uiautomator dump /data/local/tmp/u.xml >/dev/null 2>&1 Command failed: adb shell uiautomator dump /data/local/tmp/u.xml >/dev/null 2>&1
 16:26:46 [dunkel] Testproblem: Persönlicher Link / Einzelgast mit Begleitung: Name fehlt, dann eintragen (60s)  Zeitüberschreitung Page.navigate
+16:27:14 Gruppe darstellung abgebrochen: Zeitüberschreitung Page.navigate
+16:27:14 adb-Fehler shell settings put system user_rotation 0; settings put system font_scale 1.0; wm density  cmd: Can't find service: settings
+cmd: Can't find service: settings
+cmd: Can't find service: window
+
+16:27:14 adb-Fehler shell am force-stop com.android.chrome cmd: Can't find service: activity
+
+16:27:15 adb-Fehler shell cmd package resolve-activity --brief -a android.intent.action.VIEW -d http://localho cmd: Can't find service: package
+
+16:27:23 adb-Fehler shell pidof system_server Command failed: adb shell pidof system_server
+16:27:23 Chrome-Start 1 misslungen: undefined kein Ziel · system_server 
+16:27:38 adb-Fehler shell am start -f 0x10000020 -a android.intent.action.VIEW -d 'http://localhost:8123/kontr Command failed: adb shell am start -f 0x10000020 -a android.intent.action.VIEW -d 'http://localhost:8123/kontrolle.html'
+16:27:46 Chrome-Start 2 misslungen: com.android.chrome/com.google.android.apps.chrome.IntentDispatcher  · system_server 9169
+16:27:58 adb-Fehler shell am force-stop com.android.chrome cmd: Can't find service: activity
+
+16:27:59 adb-Fehler shell cmd package resolve-activity --brief -a android.intent.action.VIEW -d http://localho cmd: Can't find service: package
+
+16:28:07 Chrome-Start 3 misslungen: undefined kein Ziel · system_server 10268
+16:28:29 adb-Fehler shell pidof system_server Command failed: adb shell pidof system_server
+16:28:29 Chrome-Start 4 misslungen: undefined kein Ziel · system_server 
+16:28:41 adb-Fehler shell am force-stop com.android.chrome cmd: Can't find service: activity
+
+16:28:43 adb-Fehler shell cmd package resolve-activity --brief -a android.intent.action.VIEW -d http://localho cmd: Can't find service: package
+
