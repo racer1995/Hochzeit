@@ -1,0 +1,85 @@
+[
+ {
+  "modus": "dunkel",
+  "gruppe": "Menüleiste",
+  "name": "alle Sprungziele, Adressleiste sichtbar",
+  "status": "Fehler",
+  "text": "#ablauf: Überschrift nicht zu sehen (2028), Verlauf 0,0,0,0,0 | #orte: Überschrift nicht zu sehen (4508), Verlauf 0,0,0,0,0 | #rsvp: Überschrift nicht zu sehen (6386), Verlauf 0,0,0,0,0 | Abstand Überschrift zu Leiste: #geschichte 17, #ablauf 2028, #orte 4508, #rsvp 6386, #geschenke 18, #kontakt 17, #fragen 17",
+  "bilder": [
+   "dunkel-menue-aus-4.jpg"
+  ],
+  "s": 29
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Menüleiste",
+  "name": "alle Sprungziele, Adressleiste eingeklappt",
+  "status": "Fehler",
+  "text": "#rsvp: Überschrift nicht zu sehen (4342), Verlauf 2044,2044,2044,2044,2044 | Abstand Überschrift zu Leiste: #geschichte 17, #ablauf 18, #orte 17, #rsvp 4342, #geschenke 18, #kontakt 17, #fragen 17",
+  "bilder": [
+   "dunkel-menue-ein-4.jpg"
+  ],
+  "s": 39
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Menüleiste",
+  "name": "Sprung zur Anmeldung zehnmal direkt nach dem Wischen",
+  "status": "Fehler",
+  "text": "Abstand: 4353, 4324, 4586, 4530, 4530, 4321, 4530, 4347, 4329, 4346 | 1-mal hat das Tippen nur das Ausrollen gestoppt (normal bei Android) | 9 von 10 Sprüngen: Punkt markiert, Seite bleibt aber stehen",
+  "bilder": [
+   "dunkel-sprung-haenger-0.jpg",
+   "dunkel-sprung-haenger-1.jpg",
+   "dunkel-sprung-haenger-2.jpg",
+   "dunkel-sprung-haenger-3.jpg",
+   "dunkel-sprung-haenger-4.jpg",
+   "dunkel-sprung-haenger-5.jpg",
+   "dunkel-sprung-haenger-6.jpg",
+   "dunkel-sprung-haenger-7.jpg",
+   "dunkel-sprung-haenger-8.jpg",
+   "dunkel-sprung-haenger-9.jpg"
+  ],
+  "s": 62
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Menüleiste",
+  "name": "Ursache: jeder Sprung mit und ohne Nachrücken der Leiste",
+  "status": "Fehler",
+  "text": "Abstand mit Nachrücken: 776,18,17,6386,7267,7785,9004 | ohne: 17,18,17,18,18,17,17 | Sprung bleibt mit Nachrücken hängen",
+  "bilder": [],
+  "s": 64
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Menüleiste",
+  "name": "Leiste seitlich wischen, Seite bleibt stehen",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [
+   "dunkel-menue-gewischt.jpg"
+  ],
+  "s": 3
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Menüleiste",
+  "name": "Zurück-Taste nach einem Sprung",
+  "status": "bestanden",
+  "text": "vorher 699, Sprung 4491, zurück 699",
+  "bilder": [],
+  "s": 26
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Menüleiste",
+  "name": "schnelles Wischen: Leiste bleibt oben",
+  "status": "bestanden",
+  "text": "48 Einzelbilder gemessen",
+  "bilder": [
+   "dunkel-schnell-runter.jpg",
+   "dunkel-schnell-hoch.jpg"
+  ],
+  "s": 8
+ }
+]

@@ -2,3 +2,13 @@
 16:10:50 Eichung hoch: links 0, oben 282, unten 2275, dpr 2.625, innen 759
 16:10:51 Weg für Bildschirmfotos: 0
 16:10:51 Android 15 (API 35) sdk_gphone64_x86_64 · Chrome 124.0.6367.219 · Bildschirm 1080x2400, Physical density: 420 · Bedienung 0 (0 = Knöpfe, 2 = Gesten) · Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36 · 
+16:11:19 Chrome gestartet (com.android.chrome/com.google.android.apps.chrome.IntentDispatcher), Versuch 1
+16:11:24 Eichung hoch: links 0, oben 282, unten 2275, dpr 2.625, innen 759
+16:12:01 [dunkel] Fehler: Menüleiste / alle Sprungziele, Adressleiste sichtbar (29s) #ablauf: Überschrift nicht zu sehen (2028), Verlauf 0,0,0,0,0 | #orte: Überschrift nicht zu sehen (4508), Verlauf 0,0,0,0,0 | #rsvp: Überschrift nicht zu sehen (6386), Verlauf 0,0,0,0,0 | Abstand Überschrift zu Leiste: #geschichte 17, #ablauf 2028, #orte 4508, #rsvp 6386, #geschenke 18, #kontakt 17, #fragen 17
+16:12:37 Tipp (document.querySelectorAll('nav li a')[6: etwas liegt darüber
+16:12:40 [dunkel] Fehler: Menüleiste / alle Sprungziele, Adressleiste eingeklappt (39s) #rsvp: Überschrift nicht zu sehen (4342), Verlauf 2044,2044,2044,2044,2044 | Abstand Überschrift zu Leiste: #geschichte 17, #ablauf 18, #orte 17, #rsvp 4342, #geschenke 18, #kontakt 17, #fragen 17
+16:13:41 [dunkel] Fehler: Menüleiste / Sprung zur Anmeldung zehnmal direkt nach dem Wischen (62s) Abstand: 4353, 4324, 4586, 4530, 4530, 4321, 4530, 4347, 4329, 4346 | 1-mal hat das Tippen nur das Ausrollen gestoppt (normal bei Android) | 9 von 10 Sprüngen: Punkt markiert, Seite bleibt aber stehen
+16:14:45 [dunkel] Fehler: Menüleiste / Ursache: jeder Sprung mit und ohne Nachrücken der Leiste (64s) Abstand mit Nachrücken: 776,18,17,6386,7267,7785,9004 | ohne: 17,18,17,18,18,17,17 | Sprung bleibt mit Nachrücken hängen
+16:14:48 [dunkel] bestanden: Menüleiste / Leiste seitlich wischen, Seite bleibt stehen (3s) 
+16:15:14 [dunkel] bestanden: Menüleiste / Zurück-Taste nach einem Sprung (26s) vorher 699, Sprung 4491, zurück 699
+16:15:22 [dunkel] bestanden: Menüleiste / schnelles Wischen: Leiste bleibt oben (8s) 48 Einzelbilder gemessen
