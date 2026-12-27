@@ -10,3 +10,4 @@
 17:03:59 Eichung hoch: links 0, oben 282, unten 2275, dpr 2.625, innen 759
 17:04:25 [dunkel] bestanden: Fotos / Fotoreihe wischen (17s) Stationen 1 → 2 → 3 → 2 → 4 → 2
 17:04:29 Eichung hoch: links 0, oben 135, unten 2275, dpr 2.625, innen 815
+17:04:31 FERTIG 2 von 2
