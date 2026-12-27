@@ -1,0 +1,90 @@
+--------- beginning of crash
+12-27 15:23:34.899  5537  5537 F libc    : Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 5537 (screencap), pid 5537 (screencap)
+12-27 15:23:35.088  5582  5582 F DEBUG   : *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+12-27 15:23:35.088  5582  5582 F DEBUG   : Build fingerprint: 'google/sdk_gphone64_x86_64/emu64xa:16/BE4B.251210.005/14574095:user/release-keys'
+12-27 15:23:35.088  5582  5582 F DEBUG   : Kernel Release: '6.12.38-android16-5-gbb9513914902-ab13996879'
+12-27 15:23:35.088  5582  5582 F DEBUG   : Revision: '0'
+12-27 15:23:35.088  5582  5582 F DEBUG   : ABI: 'x86_64'
+12-27 15:23:35.088  5582  5582 F DEBUG   : Timestamp: 2026-12-27 15:23:34.960127951+0000
+12-27 15:23:35.088  5582  5582 F DEBUG   : Process uptime: 2s
+12-27 15:23:35.088  5582  5582 F DEBUG   : Executable: /system/bin/screencap
+12-27 15:23:35.088  5582  5582 F DEBUG   : Cmdline: screencap -p
+12-27 15:23:35.088  5582  5582 F DEBUG   : pid: 5537, tid: 5537, name: screencap  >>> screencap <<<
+12-27 15:23:35.088  5582  5582 F DEBUG   : uid: 2000
+12-27 15:23:35.088  5582  5582 F DEBUG   : signal 6 (SIGABRT), code -1 (SI_QUEUE), fault addr --------
+12-27 15:23:35.088  5582  5582 F DEBUG   : Abort message: 'Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma'
+12-27 15:23:35.088  5582  5582 F DEBUG   :     rax 0000000000000000  rbx 00000000000015a1  rcx 00007f158f12ace4  rdx 0000000000000006
+12-27 15:23:35.088  5582  5582 F DEBUG   :     r8  00007ffc6388a620  r9  00007ffc6388a620  r10 00007ffc6388a5e0  r11 0000000000000217
+12-27 15:23:35.088  5582  5582 F DEBUG   :     r12 00007f15ace6e010  r13 000070874c58d000  r14 00000000000015a1  r15 00007f132f006210
+12-27 15:23:35.088  5582  5582 F DEBUG   :     rdi 00000000000015a1  rsi 00000000000015a1
+12-27 15:23:35.088  5582  5582 F DEBUG   :     rbp 00007ffc6388a680  rsp 00007ffc6388a5e0  rip 00007f158f12ace4  err 0000000000000000
+12-27 15:23:35.088  5582  5582 F DEBUG   : 11 total frames
+12-27 15:23:35.088  5582  5582 F DEBUG   : backtrace:
+12-27 15:23:35.088  5582  5582 F DEBUG   :       #00 pc 000000000006fce4  /apex/com.android.runtime/lib64/bionic/libc.so (abort+196) (BuildId: 3f8afd2a8485f380e843af6d787a9af4)
+12-27 15:23:35.088  5582  5582 F DEBUG   :       #01 pc 000000000000c27d  /system/lib64/liblog.so (__android_log_default_aborter+13) (BuildId: b23f78b6d97e699808c03a27da4c6517)
+12-27 15:23:35.088  5582  5582 F DEBUG   :       #02 pc 000000000000c3eb  /system/lib64/liblog.so (__android_log_assert+315) (BuildId: b23f78b6d97e699808c03a27da4c6517)
+12-27 15:23:35.088  5582  5582 F DEBUG   :       #03 pc 00000000000057b1  /vendor/lib64/hw/mapper.ranchu.so ((anonymous namespace)::GoldfishMapper::readFromHost(cb_handle_t const&) const+449) (BuildId: 36d27c0f6da68e62c2c69e2d16d54c3a)
+12-27 15:23:35.088  5582  5582 F DEBUG   :       #04 pc 00000000000053c2  /vendor/lib64/hw/mapper.ranchu.so ((anonymous namespace)::GoldfishMapper::GoldfishMapper()::'lambda'(native_handle const*, unsigned long, ARect, int, void**)::__invoke(native_handle cons
+12-27 15:23:35.088  5582  5582 F DEBUG   :       #05 pc 000000000004c29f  /system/lib64/libui.so (android::Gralloc5Mapper::lock(native_handle const*, unsigned long, android::Rect const&, int, void**, int*, int*) const+63) (BuildId: 96dec685e3aab7e663a4caac6aa0
+12-27 15:23:35.088  5582  5582 F DEBUG   :       #06 pc 0000000000034a54  /system/lib64/libui.so (android::GraphicBufferMapper::lock(native_handle const*, long, android::Rect const&, android::base::unique_fd_impl<android::base::DefaultCloser>&&)+148) (BuildId:
+12-27 15:23:35.088  5582  5582 F DEBUG   :       #07 pc 00000000000346ee  /system/lib64/libui.so (android::GraphicBuffer::lockAsync(unsigned long, unsigned long, android::Rect const&, void**, int, int*, int*)+286) (BuildId: 96dec685e3aab7e663a4caac6aa05e85)
+12-27 15:23:35.088  5582  5582 F DEBUG   :       #08 pc 0000000000034573  /system/lib64/libui.so (android::GraphicBuffer::lock(unsigned int, void**, int*, int*)+67) (BuildId: 96dec685e3aab7e663a4caac6aa05e85)
+12-27 15:23:35.088  5582  5582 F DEBUG   :       #09 pc 0000000000004f8e  /system/bin/screencap (main+2622) (BuildId: 56c75b138bfe6b0da9a8f977ee1f52fb)
+12-27 15:23:35.088  5582  5582 F DEBUG   :       #10 pc 0000000000064415  /apex/com.android.runtime/lib64/bionic/libc.so (__libc_init+117) (BuildId: 3f8afd2a8485f380e843af6d787a9af4)
+      1 12-27 15:23:34.899 F/libc    ( 5537): Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 5537 (screencap), pid 5537 (screencap)
+      1 12-27 15:23:35.088 F/DEBUG   ( 5582): Abort message: 'Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma'
+package:/data/app/~~easXE2o71_rP0uABy9XQ1w==/com.android.chrome-vo0M1SActvOETTfTR_sb0g==/Chrome.apk
+package:com.google.android.overlay.googlewebview
+package:com.google.android.webview
+package:com.android.chrome
+    versionName=134.0.6998.135
+    pkgFlags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA UPDATED_SYSTEM_APP ALLOW_BACKUP KILL_AFTER_RESTORE RESTORE_ANY_VERSION ]
+    User 0: ceDataInode=344483 deDataInode=57810 installed=true hidden=false suspended=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false quarantined=false
+    versionName=134.0.6998.135
+    pkgFlags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA ALLOW_BACKUP KILL_AFTER_RESTORE ]
+    User 0: ceDataInode=0 deDataInode=0 installed=true hidden=false suspended=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false quarantined=false
+RUNNING_UNLOCKED
+  mCurrentFocus=Window{57999 u0 com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity}
+0000000000000000: 00000002 00000000 00010000 0001 01 27370 @chrome_devtools_remote
+0000000000000000: 00000002 00000000 00010000 0001 01 21977 @stetho_com.google.android.apps.messaging_devtools_remote
+0000000000000000: 00000002 00000000 00010000 0001 01 23666 @stetho_com.google.android.apps.messaging:rcs_devtools_remote
+12-27 15:23:34.639  5560  5560 I Zygote  : Process 5560 created for com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:2
+12-27 15:23:34.676   720   751 I ActivityManager: Start proc 5560:com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:2/u0ai2 for  {com.android.chrome/org.chromium.content.app.SandboxedProcessService0:2}
+12-27 15:23:34.739  1586  1586 I 43-CredManRegistrationM: (REDACTED) [%s][%s] Success to register credentials
+12-27 15:23:34.819  5560  5560 I LoadedApk: No resource references to update in package com.google.android.trichromelibrary
+12-27 15:23:34.820  5560  5560 I cr_SplitCompatApp: version=134.0.6998.135 (699813538) minSdkVersion=29 isBundle=false processName=com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:2 isIsolatedProcess=true
+12-27 15:23:34.899  5537  5537 F libc    : Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 5537 (screencap), pid 5537 (screencap)
+12-27 15:23:34.927  5086  5086 W JobInfo : Job 'com.android.chrome/org.chromium.components.background_task_scheduler.internal.BackgroundTaskJobService#54' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-27 15:23:34.967   720  2631 I ActivityManager: Process com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:1 (pid 5538) has died: vis BTOP
+12-27 15:23:34.967   720  2850 W JobInfo : Job 'com.android.chrome/org.chromium.components.background_task_scheduler.internal.BackgroundTaskJobService#54' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-27 15:23:34.969   720  2631 W ActivityManager: Scheduling restart of crashed service com.android.chrome/org.chromium.content.app.SandboxedProcessService0:1 in 1000ms for connection
+12-27 15:23:35.091  1586  1586 I 43-CredManRegistrationM: (REDACTED) [%s][%s] Success to register credentials
+12-27 15:23:35.156  5585  5585 I Zygote  : Process 5585 created for com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:3
+12-27 15:23:35.162   720   751 I ActivityManager: Start proc 5585:com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:3/u0ai3 for  {com.android.chrome/org.chromium.content.app.SandboxedProcessService0:3}
+12-27 15:23:35.173  5086  5086 W JobInfo : Job 'com.android.chrome/org.chromium.components.background_task_scheduler.internal.BackgroundTaskJobService#54' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-27 15:23:35.177   720  1039 W JobInfo : Job 'com.android.chrome/org.chromium.components.background_task_scheduler.internal.BackgroundTaskJobService#54' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-27 15:23:35.263  5086  5086 W JobInfo : Job 'com.android.chrome/org.chromium.components.background_task_scheduler.internal.BackgroundTaskJobService#54' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-27 15:23:35.265   720  2241 W JobInfo : Job 'com.android.chrome/org.chromium.components.background_task_scheduler.internal.BackgroundTaskJobService#54' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-27 15:23:35.343  5585  5585 I LoadedApk: No resource references to update in package com.google.android.trichromelibrary
+12-27 15:23:35.344  5585  5585 I cr_SplitCompatApp: version=134.0.6998.135 (699813538) minSdkVersion=29 isBundle=false processName=com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:3 isIsolatedProcess=true
+12-27 15:23:35.370  5614  5614 I Zygote  : Process 5614 created for com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:4
+12-27 15:23:35.432   720  2241 I ActivityManager: Process com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:2 (pid 5560) has died: vis BTOP
+12-27 15:23:35.432   720  2241 W ActivityManager: Scheduling restart of crashed service com.android.chrome/org.chromium.content.app.SandboxedProcessService0:2 in 1000ms for connection
+12-27 15:23:35.465   720   751 I ActivityManager: Start proc 5614:com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:4/u0ai4 for  {com.android.chrome/org.chromium.content.app.SandboxedProcessService0:4}
+12-27 15:23:35.476   720   749 W ActivityManager: Rescheduling restart of crashed service com.android.chrome/org.chromium.content.app.SandboxedProcessService0:2 in 9956ms for mem-pressure-event
+12-27 15:23:35.509  5627  5627 I Zygote  : Process 5627 created for com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:5
+12-27 15:23:35.517   720   751 I ActivityManager: Start proc 5627:com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:5/u0ai5 for  {com.android.chrome/org.chromium.content.app.SandboxedProcessService0:5}
+12-27 15:23:35.526  1586  1586 I 43-CredManRegistrationM: (REDACTED) [%s][%s] Success to register credentials
+12-27 15:23:35.565  4881  4884 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~easXE2o71_rP0uABy9XQ1w==/com.android.chrome-vo0M1SActvOETTfTR_sb0g==/oat/x86_64/Chrome.odex) is kOatUpToDate with filter 'verify' executable 'false'
+12-27 15:23:35.592  1586  1586 I 43-CredManRegistrationM: (REDACTED) [%s][%s] Success to register credentials
+12-27 15:23:35.638  5086  5086 W JobInfo : Job 'com.android.chrome/org.chromium.components.background_task_scheduler.internal.BackgroundTaskJobService#54' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-27 15:23:35.639   720  2241 W JobInfo : Job 'com.android.chrome/org.chromium.components.background_task_scheduler.internal.BackgroundTaskJobService#54' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-27 15:23:35.680  5666  5666 I Zygote  : Process 5666 created for com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:6
+12-27 15:23:35.692   720   751 I ActivityManager: Start proc 5666:com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:6/u0ai6 for  {com.android.chrome/org.chromium.content.app.SandboxedProcessService0:6}
+12-27 15:23:35.703  5627  5627 I LoadedApk: No resource references to update in package com.google.android.trichromelibrary
+12-27 15:23:35.704  5627  5627 I cr_SplitCompatApp: version=134.0.6998.135 (699813538) minSdkVersion=29 isBundle=false processName=com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:5 isIsolatedProcess=true
+12-27 15:23:35.714  5614  5614 I LoadedApk: No resource references to update in package com.google.android.trichromelibrary
+12-27 15:23:35.717  5614  5614 I cr_SplitCompatApp: version=134.0.6998.135 (699813538) minSdkVersion=29 isBundle=false processName=com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:4 isIsolatedProcess=true
+12-27 15:23:35.741   720  2241 I ActivityManager: Killing 5585:com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:3/u0a162i-8997 (adj 0): isolated not needed
+12-27 15:23:35.814  5086  5086 W JobInfo : Job 'com.android.chrome/org.chromium.components.background_task_scheduler.internal.BackgroundTaskJobService#54' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-27 15:23:35.835   720  2241 W JobInfo : Job 'com.android.chrome/org.chromium.components.background_task_scheduler.internal.BackgroundTaskJobService#54' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
