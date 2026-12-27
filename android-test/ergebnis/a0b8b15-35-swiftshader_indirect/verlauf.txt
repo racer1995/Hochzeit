@@ -35,3 +35,21 @@
 15:39:22 Eichung quer: oben 282, unten 2275, dpr 2.625, innen 328
 15:39:26 Eichung hoch: oben 282, unten 2275, dpr 2.625, innen 759
 15:39:26 [hell] bestanden: Darstellung / quer: Breite, Leiste, Drehen verliert keine Eingaben (9s) 
+15:39:41 Chrome gestartet (com.android.chrome/com.google.android.apps.chrome.IntentDispatcher), Versuch 1
+15:39:46 Eichung hoch: oben 282, unten 2275, dpr 2.625, innen 759
+15:40:08 Eichung hoch: oben 282, unten 2275, dpr 2.625, innen 759
+15:40:16 [hell] bestanden: Große Schrift / Schrift 130 % (48s) Seite 412px breit, dpr 2.625, Text 21.3px | abgeschnittener Text: B.sr,B.sr
+15:40:31 Chrome gestartet (com.android.chrome/com.google.android.apps.chrome.IntentDispatcher), Versuch 1
+15:40:36 Eichung hoch: oben 282, unten 2275, dpr 2.625, innen 759
+15:40:56 Eichung hoch: oben 282, unten 2275, dpr 2.625, innen 759
+15:41:04 [hell] bestanden: Große Schrift / Schrift 200 % (45s) Seite 412px breit, dpr 2.625, Text 32.5px | abgeschnittener Text: B.sr,B.sr
+15:41:19 Chrome gestartet (com.android.chrome/com.google.android.apps.chrome.IntentDispatcher), Versuch 1
+15:41:24 Eichung hoch: oben 327, unten 2238, dpr 3.4125001430511475, innen 560
+15:41:44 Eichung hoch: oben 327, unten 2238, dpr 3.4125001430511475, innen 560
+15:41:53 [hell] bestanden: Große Schrift / Anzeige größte Stufe (46s) Seite 317px breit, dpr 3.4125001430511475, Text 17px | abgeschnittener Text: B.sr,B.sr
+15:42:08 Chrome gestartet (com.android.chrome/com.google.android.apps.chrome.IntentDispatcher), Versuch 1
+15:42:13 Eichung hoch: oben 327, unten 2238, dpr 3.4125001430511475, innen 560
+15:42:33 Eichung hoch: oben 327, unten 2238, dpr 3.4125001430511475, innen 560
+15:42:41 [hell] bestanden: Große Schrift / Schrift 130 % und größte Anzeige (46s) Seite 317px breit, dpr 3.4125001430511475, Text 21.3px | abgeschnittener Text: B.sr,B.sr
+15:42:54 Chrome gestartet (com.android.chrome/com.google.android.apps.chrome.IntentDispatcher), Versuch 1
+15:42:59 Eichung hoch: oben 282, unten 2275, dpr 2.625, innen 759
