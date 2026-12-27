@@ -10,3 +10,7 @@
 16:16:04 Gruppe formular abgebrochen: Zeitüberschreitung Page.navigate
 16:16:14 Chrome gestartet (com.android.chrome/com.google.android.apps.chrome.IntentDispatcher), Versuch 1
 16:16:24 Eichung hoch: links 0, oben 210, unten 2273, dpr 2.625, innen 786
+16:16:48 [dunkel] bestanden: Persönlicher Link / Link öffnen, Willkommenskarte, schließen, wieder öffnen (22s) 
+16:16:52 [dunkel] Fehler: Persönlicher Link / Willkommenskarte mit der Zurück-Taste schließen (5s) „Zurück“ verlässt die Einladung (/kontrolle.html)
+16:17:18 [dunkel] bestanden: Persönlicher Link / Familie: Alter des Kindes, Absenden, Antwort ändern (26s) 
+16:17:48 [dunkel] bestanden: Persönlicher Link / Einzelgast mit Begleitung: Name fehlt, dann eintragen (30s) 
