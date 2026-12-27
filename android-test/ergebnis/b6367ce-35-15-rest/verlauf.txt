@@ -2,3 +2,14 @@
 16:25:10 Eichung hoch: links 0, oben 282, unten 2275, dpr 2.625, innen 759
 16:25:11 Weg für Bildschirmfotos: 0
 16:25:12 Android 15 (API 35) sdk_gphone64_x86_64 · Chrome 124.0.6367.219 · Bildschirm 1080x2400, Physical density: 420 · Bedienung 0 (0 = Knöpfe, 2 = Gesten) · Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36 · 
+16:27:24 nach Problem: Chrome neu starten
+16:27:34 Chrome gestartet (com.android.chrome/com.google.android.apps.chrome.IntentDispatcher), Versuch 1
+16:27:39 Eichung hoch: links 0, oben 282, unten 2275, dpr 2.625, innen 759
+16:27:39 [hell] Testproblem: Passwortseite / hoch: Darstellung, nichts zu breit, bleibt hell (145s)  Zeitüberschreitung Runtime.evaluate
+16:27:42 [hell] Testproblem: Passwortseite / Feld antippen, Tastatur, falsches und richtiges Passwort (3s)  JS: TypeError: Cannot read properties of null (reading 'getBoundingClientRect')
+    at <anonymous>:1:77
+    at <anonymous>:1:241
+16:27:49 Eichung quer: links 135, oben 220, unten 1081, dpr 2.625, innen 328
+16:27:50 [hell] bestanden: Passwortseite / quer: alles ohne Scrollen sichtbar (9s) 815×328
+16:27:56 [hell] bestanden: Passwortseite / quer: mit Tastatur (6s) 
+16:28:00 Eichung hoch: links 0, oben 282, unten 2275, dpr 2.625, innen 759

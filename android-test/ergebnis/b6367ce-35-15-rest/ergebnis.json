@@ -1,0 +1,47 @@
+[
+ {
+  "modus": "hell",
+  "gruppe": "Passwortseite",
+  "name": "hoch: Darstellung, nichts zu breit, bleibt hell",
+  "status": "Testproblem",
+  "text": " Zeitüberschreitung Runtime.evaluate",
+  "bilder": [
+   "hell-passwort-hoch.jpg",
+   "hell-problem-0.jpg"
+  ],
+  "s": 145
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Passwortseite",
+  "name": "Feld antippen, Tastatur, falsches und richtiges Passwort",
+  "status": "Testproblem",
+  "text": " JS: TypeError: Cannot read properties of null (reading 'getBoundingClientRect')\n    at <anonymous>:1:77\n    at <anonymous>:1:241",
+  "bilder": [
+   "hell-problem-1.jpg"
+  ],
+  "s": 3
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Passwortseite",
+  "name": "quer: alles ohne Scrollen sichtbar",
+  "status": "bestanden",
+  "text": "815×328",
+  "bilder": [
+   "hell-passwort-quer.jpg"
+  ],
+  "s": 9
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Passwortseite",
+  "name": "quer: mit Tastatur",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [
+   "hell-passwort-quer-tastatur.jpg"
+  ],
+  "s": 6
+ }
+]
