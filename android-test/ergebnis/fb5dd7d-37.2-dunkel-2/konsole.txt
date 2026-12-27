@@ -16,3 +16,6 @@
 16:06:18 [dunkel] Testproblem: Persönlicher Link / Willkommenskarte mit der Zurück-Taste schließen (81s)  Zeitüberschreitung Runtime.evaluate
 16:07:39 [dunkel] Testproblem: Persönlicher Link / Familie: Alter des Kindes, Absenden, Antwort ändern (81s)  Zeitüberschreitung Page.navigate
 16:09:00 [dunkel] Testproblem: Persönlicher Link / Einzelgast mit Begleitung: Name fehlt, dann eintragen (81s)  Zeitüberschreitung Page.navigate
+16:09:23 Gruppe darstellung abgebrochen: Zeitüberschreitung Page.navigate
+16:09:33 Chrome gestartet (com.android.chrome/com.google.android.apps.chrome.IntentDispatcher), Versuch 1
+16:09:38 Eichung hoch: links 0, oben 210, unten 2273, dpr 2.625, innen 786
