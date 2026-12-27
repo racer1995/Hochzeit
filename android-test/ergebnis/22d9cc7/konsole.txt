@@ -1,21 +1,35 @@
-15:14:56 Chrome-Start 1 misslungen: undefined kein Ziel · system_server 3758
-15:15:18 Chrome-Start 2 misslungen: undefined kein Ziel · system_server 5947
-15:15:30 adb-Fehler shell am force-stop com.android.chrome cmd: Can't find service: activity
+15:18:45 Chrome gestartet (com.android.chrome/com.google.android.apps.chrome.IntentDispatcher), Versuch 1
+15:18:48 Fenster weggetippt: Use without an account
+15:18:55 Fenster weggetippt: Use without an account
+15:19:01 Fenster weggetippt: No thanks
+15:19:09 Eichung hoch: oben 282, unten 2338, dpr 2.625, innen 783
+node:internal/child_process:1120
+    result.error = new ErrnoException(result.error, 'spawnSync ' + options.file);
+                   ^
 
-15:15:40 Chrome-Start 3 misslungen: undefined kein Ziel · system_server 8078
-15:15:53 adb-Fehler shell am force-stop com.android.chrome Command failed: adb shell am force-stop com.android.chrome
-15:16:02 Chrome-Start 4 misslungen: undefined kein Ziel · system_server 10132
-15:16:24 adb-Fehler shell pidof com.android.chrome Command failed: adb shell pidof com.android.chrome
-15:16:24 Chrome-Start 5 misslungen: com.android.chrome/com.google.android.apps.chrome.IntentDispatcher Starting: Intent { act=android.intent.action.VIEW dat=http://localhost:8123/... flg=0x10000020 cmp=com.android.chrome/com.google.android.apps.chrome.IntentDispatcher } · system_server 12285
-15:16:47 adb-Fehler shell pidof com.android.chrome Command failed: adb shell pidof com.android.chrome
-15:16:47 Chrome-Start 6 misslungen: com.android.chrome/com.google.android.apps.chrome.IntentDispatcher Starting: Intent { act=android.intent.action.VIEW dat=http://localhost:8123/... flg=0x10000020 cmp=com.android.chrome/com.google.android.apps.chrome.IntentDispatcher } · system_server 14415
-15:16:59 adb-Fehler shell pidof com.android.chrome Command failed: adb shell pidof com.android.chrome
-file:///home/runner/work/Hochzeit/Hochzeit/android-test/pruefen.mjs:212
-  if (!sh('pidof com.android.chrome').trim()) throw new Error('Chrome startet nicht');
-                                                    ^
-
-Error: Chrome startet nicht
-    at chromeStart (file:///home/runner/work/Hochzeit/Hochzeit/android-test/pruefen.mjs:212:53)
-    at async file:///home/runner/work/Hochzeit/Hochzeit/android-test/pruefen.mjs:222:3
+<ref *1> Error: spawnSync convert ENOENT
+    at Object.spawnSync (node:internal/child_process:1120:20)
+    at spawnSync (node:child_process:902:24)
+    at execFileSync (node:child_process:945:15)
+    at bild (file:///home/runner/work/Hochzeit/Hochzeit/android-test/pruefen.mjs:51:36)
+    at file:///home/runner/work/Hochzeit/Hochzeit/android-test/pruefen.mjs:222:30 {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'spawnSync convert',
+  path: 'convert',
+  spawnargs: [
+    '/tmp/aus/bilder/hell-00-start.png',
+    '-quality',
+    '80',
+    '/tmp/aus/bilder/hell-00-start.jpg'
+  ],
+  error: [Circular *1],
+  status: null,
+  signal: null,
+  output: null,
+  pid: 0,
+  stdout: undefined,
+  stderr: undefined
+}
 
 Node.js v22.23.5

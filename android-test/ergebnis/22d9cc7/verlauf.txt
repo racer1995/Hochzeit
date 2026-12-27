@@ -21,3 +21,8 @@ Error: Activity class {com.android.chrome/com.google.android.apps.chrome.Main} d
 15:16:47 adb-Fehler shell pidof com.android.chrome Command failed: adb shell pidof com.android.chrome
 15:16:47 Chrome-Start 6 misslungen: com.android.chrome/com.google.android.apps.chrome.IntentDispatcher Starting: Intent { act=android.intent.action.VIEW dat=http://localhost:8123/... flg=0x10000020 cmp=com.android.chrome/com.google.android.apps.chrome.IntentDispatcher } · system_server 14415
 15:16:59 adb-Fehler shell pidof com.android.chrome Command failed: adb shell pidof com.android.chrome
+15:18:45 Chrome gestartet (com.android.chrome/com.google.android.apps.chrome.IntentDispatcher), Versuch 1
+15:18:48 Fenster weggetippt: Use without an account
+15:18:55 Fenster weggetippt: Use without an account
+15:19:01 Fenster weggetippt: No thanks
+15:19:09 Eichung hoch: oben 282, unten 2338, dpr 2.625, innen 783
