@@ -18,3 +18,13 @@
 16:57:32 [dunkel] Testproblem: Darstellung / quer: Breite, Leiste, Drehen verliert keine Eingaben (4s)  JS: TypeError: Cannot set properties of null (setting 'value')
     at <anonymous>:1:49
     at <anonymous>:1:138
+16:57:55 [dunkel] bestanden: Dunkelmodus / Wechsel hell/dunkel bei offener Seite (20s) 
+16:58:05 adb-Fehler shell pidof com.android.chrome Command failed: adb shell pidof com.android.chrome
+16:58:05 Chrome-Start 1 misslungen: com.android.chrome/com.google.android.apps.chrome.IntentDispatcher Starting: Intent { act=android.intent.action.VIEW dat=http://localhost:8123/... flg=0x10000020 cmp=com.android.chrome/com.google.android.apps.chrome.IntentDispatcher } · system_server 15296
+16:58:28 Chrome gestartet (com.android.chrome/com.google.android.apps.chrome.IntentDispatcher), Versuch 2
+16:58:38 Eichung hoch: links 0, oben 210, unten 2273, dpr 2.625, innen 786
+16:59:11 adb-Fehler shell pidof com.android.chrome Command failed: adb shell pidof com.android.chrome
+16:59:11 Chrome-Start 1 misslungen: com.android.chrome/com.google.android.apps.chrome.IntentDispatcher Starting: Intent { act=android.intent.action.VIEW dat=http://localhost:8123/... flg=0x10000020 cmp=com.android.chrome/com.google.android.apps.chrome.IntentDispatcher } · system_server 18468
+16:59:34 Chrome gestartet (com.android.chrome/com.google.android.apps.chrome.IntentDispatcher), Versuch 2
+16:59:40 Eichung hoch: links 0, oben 210, unten 2273, dpr 2.625, innen 786
+16:59:40 [dunkel] bestanden: Dunkelmodus / Chrome dunkelt Webseiten automatisch ab: Einladung bleibt hell (106s) Kontrollseite 34,32,28
