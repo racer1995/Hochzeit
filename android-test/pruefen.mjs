@@ -202,7 +202,7 @@ async function gruppeDunkelExtra() {
 }
 async function chromeStart(mehr = '') {
   sh('am force-stop com.android.chrome'); sh(`echo "_ --disable-fre --no-first-run --no-default-browser-check --disable-search-engine-choice-screen ${mehr}" > /data/local/tmp/chrome-command-line; chmod 644 /data/local/tmp/chrome-command-line; am set-debug-app --persistent com.android.chrome`);
-  await warte(800); sh(`am start -a android.intent.action.VIEW -d '${BASIS}/kontrolle.html' -p com.android.chrome`); await warte(9000); for (let i = 0; i < 6 && dialogWeg(); i++) await warte(2500); await verbinden(); await cdp('Page.navigate', {url: BASIS + '/kontrolle.html'}); await warte(2000); await eichen();
+  await warte(800); sh(`am start -f 0x10000020 -a android.intent.action.VIEW -d '${BASIS}/kontrolle.html' -n com.android.chrome/com.google.android.apps.chrome.Main`); await warte(9000); for (let i = 0; i < 6 && dialogWeg(); i++) await warte(2500); await verbinden(); await cdp('Page.navigate', {url: BASIS + '/kontrolle.html'}); await warte(2000); await eichen();
 }
 
 // ---------- Ablauf ----------

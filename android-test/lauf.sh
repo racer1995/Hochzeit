@@ -22,8 +22,8 @@ while read -r B <&3; do
   for i in $(seq 1 90); do kill -0 $E 2>/dev/null || break; [ "$(adb shell getprop sys.boot_completed 2>/dev/null | tr -d '\r')" = 1 ] && OK=1 && break; sleep 4; done
   if [ -n "$OK" ]; then
     sag "Android läuft, warte auf Chrome"; $ABLEGEN; BEREIT=
-    for i in $(seq 1 45); do
-      adb shell 'ls /sdcard/Download' >/dev/null 2>&1 && adb shell cmd package resolve-activity --brief -a android.intent.action.VIEW -d http://localhost:8123/ -p com.android.chrome 2>/dev/null | grep -q '^com.android.chrome/' && BEREIT=1 && break; sleep 4; done
+    for i in $(seq 1 80); do
+      adb shell am get-started-user-state 0 2>/dev/null | grep -q RUNNING_UNLOCKED && adb shell 'ls /sdcard/Download' >/dev/null 2>&1 && adb shell cmd package resolve-activity --brief -a android.intent.action.VIEW -d http://localhost:8123/ -p com.android.chrome 2>/dev/null | grep -q '^com.android.chrome/' && BEREIT=1 && break; sleep 4; done
     if [ -n "$BEREIT" ]; then sleep 10; sag "Chrome bereit: $B"; timeout 3000 node pruefen.mjs > /tmp/aus/konsole.txt 2>&1; sag "Prüfung beendet mit $?"; [ -s /tmp/aus/ergebnis.json ] && exit 0; else sag "Chrome nicht bereit: $B"; fi
     # Fehlersuche
     { adb shell pm path com.android.chrome; adb shell pm list packages | grep -iE 'chrome|browser|webview|trichrome'; adb shell dumpsys package com.android.chrome | grep -E 'versionName|enabled=|installed=|pkgFlags' | head; adb shell am get-started-user-state 0; adb shell dumpsys window | grep mCurrentFocus; adb shell 'cat /proc/net/unix | grep -i devtools'; adb logcat -d -t 4000 | grep -iE 'chrome|FATAL|ANR' | tail -40; } > "/tmp/aus/fehlersuche-$(echo $B | tr ';' _).txt" 2>&1

@@ -8,7 +8,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: android-test
+  group: android-test-${{ github.sha }}
 jobs:
   chrome:
     runs-on: ubuntu-24.04
