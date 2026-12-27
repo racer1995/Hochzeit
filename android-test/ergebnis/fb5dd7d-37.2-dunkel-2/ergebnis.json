@@ -1,0 +1,47 @@
+[
+ {
+  "modus": "dunkel",
+  "gruppe": "Anmeldung ohne Link",
+  "name": "Name tippen, Ja antippen bei offener Tastatur",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [
+   "dunkel-formular-name.jpg",
+   "dunkel-formular-ja.jpg"
+  ],
+  "s": 16
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Anmeldung ohne Link",
+  "name": "Kind hinzufügen, Name, Alter, Allergien, Nachricht",
+  "status": "Testproblem",
+  "text": "Alter: Tastatur öffnet sich nicht Zeitüberschreitung Runtime.evaluate",
+  "bilder": [
+   "dunkel-problem-1.jpg"
+  ],
+  "s": 90
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Anmeldung ohne Link",
+  "name": "Tastatur schließen: kein Leerraum, Seite bleibt",
+  "status": "Testproblem",
+  "text": " Zeitüberschreitung Runtime.evaluate",
+  "bilder": [
+   "dunkel-problem-2.jpg"
+  ],
+  "s": 82
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Anmeldung ohne Link",
+  "name": "Senden: erst Fehler vom Server, dann erneut",
+  "status": "Testproblem",
+  "text": " Zeitüberschreitung Runtime.evaluate",
+  "bilder": [
+   "dunkel-problem-3.jpg"
+  ],
+  "s": 81
+ }
+]
