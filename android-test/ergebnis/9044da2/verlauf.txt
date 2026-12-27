@@ -8,3 +8,8 @@
 
 15:06:06 adb-Fehler shell wm size cmd: Can't find service: window
 
+15:08:23 adb-Fehler shell am start -f 0x10000020 -a android.intent.action.VIEW -d 'http://localhost:8123/kontr Error type 3
+Error: Activity class {com.android.chrome/com.google.android.apps.chrome.Main} does not exist.
+
+15:08:35 adb-Fehler shell cat /data/local/tmp/u.xml cat: /data/local/tmp/u.xml: No such file or directory
+

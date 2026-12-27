@@ -1,0 +1,32 @@
+package:/data/app/~~hC2Q4-NDCWveqkiWKDgDzQ==/com.android.chrome-Haks6GYVdZMId32wNxxP_g==/Chrome.apk
+package:com.google.android.overlay.googlewebview
+package:com.google.android.webview
+package:com.android.chrome
+    versionName=134.0.6998.135
+    pkgFlags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA UPDATED_SYSTEM_APP ALLOW_BACKUP KILL_AFTER_RESTORE RESTORE_ANY_VERSION ]
+    User 0: ceDataInode=344483 deDataInode=57810 installed=true hidden=false suspended=false distractionFlags=0 stopped=true notLaunched=false enabled=0 instant=false virtual=false quarantined=false
+    versionName=134.0.6998.135
+    pkgFlags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA ALLOW_BACKUP KILL_AFTER_RESTORE ]
+    User 0: ceDataInode=0 deDataInode=0 installed=true hidden=false suspended=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false quarantined=false
+BOOTING
+  mCurrentFocus=Window{cc39b12 u0 com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}
+12-27 15:09:10.717  8803  9003 D WifiScanRequestProxy: Sending scan available broadcast: true
+12-27 15:09:10.718  8803  9003 I WifiScanRequestProxy: Scanning is enabled
+12-27 15:09:10.718  8803  9003 I WifiScanRequestProxy: Scanning for hidden networks is enabled
+12-27 15:09:10.782  8803  8925 W PinnerService: Could not find pinlist.meta for "/data/app/~~WFY0bf8mlSIW-_zo5hQzig==/com.google.android.trichromelibrary_699813538-zvm2T_F7u3d0CqCYFpvQUw==/TrichromeLibrary.apk": pinning as blob
+12-27 15:09:10.834  9114  9114 V WebViewLibraryLoader: RelroFileCreator (64bit = true), package: com.google.android.webview library: libmonochrome_64.so
+12-27 15:09:10.837  9114  9114 D nativeloader: Configuring clns-9 for other apk /data/app/~~WFY0bf8mlSIW-_zo5hQzig==/com.google.android.trichromelibrary_699813538-zvm2T_F7u3d0CqCYFpvQUw==/TrichromeLibrary.apk. target_sdk_version=35, uses_libraries=ALL, library_path=/data/app/~~S3pARw2jzB6KMD2s9njDPw==/com.google.android.webview-1Xddiw-4k63GJFl5z8C5lw==/lib/x86_64:/data/app/~~S3pARw2jzB6KMD2s9njDPw==/com.google.android.webview-1Xddiw-4k63GJFl5z8C5lw==/WebViewGoogle.apk!/lib/x86_64:/data/app/~~WFY0bf8mlSIW-_zo5hQzig==/com.google.android.trichromelibrary_699813538-zvm2T_F7u3d0CqCYFpvQUw==/TrichromeLibrary.apk!/lib/x86_64, permitted_path=/data:/mnt/expand
+12-27 15:09:10.838  9114  9114 D nativeloader: Configuring clns-10 for other apk /data/app/~~S3pARw2jzB6KMD2s9njDPw==/com.google.android.webview-1Xddiw-4k63GJFl5z8C5lw==/WebViewGoogle.apk. target_sdk_version=35, uses_libraries=, library_path=/data/app/~~S3pARw2jzB6KMD2s9njDPw==/com.google.android.webview-1Xddiw-4k63GJFl5z8C5lw==/lib/x86_64:/data/app/~~S3pARw2jzB6KMD2s9njDPw==/com.google.android.webview-1Xddiw-4k63GJFl5z8C5lw==/WebViewGoogle.apk!/lib/x86_64:/data/app/~~WFY0bf8mlSIW-_zo5hQzig==/com.google.android.trichromelibrary_699813538-zvm2T_F7u3d0CqCYFpvQUw==/TrichromeLibrary.apk!/lib/x86_64, permitted_path=/data:/mnt/expand
+12-27 15:09:10.950  9138  9138 D nativeloader: Configuring clns-9 for other apk /data/app/~~WFY0bf8mlSIW-_zo5hQzig==/com.google.android.trichromelibrary_699813538-zvm2T_F7u3d0CqCYFpvQUw==/TrichromeLibrary.apk. target_sdk_version=35, uses_libraries=ALL, library_path=/data/app/~~S3pARw2jzB6KMD2s9njDPw==/com.google.android.webview-1Xddiw-4k63GJFl5z8C5lw==/lib/x86_64:/data/app/~~S3pARw2jzB6KMD2s9njDPw==/com.google.android.webview-1Xddiw-4k63GJFl5z8C5lw==/WebViewGoogle.apk!/lib/x86_64:/data/app/~~WFY0bf8mlSIW-_zo5hQzig==/com.google.android.trichromelibrary_699813538-zvm2T_F7u3d0CqCYFpvQUw==/TrichromeLibrary.apk!/lib/x86_64, permitted_path=/data:/mnt/expand
+12-27 15:09:10.951  9138  9138 D nativeloader: Configuring clns-10 for other apk /data/app/~~S3pARw2jzB6KMD2s9njDPw==/com.google.android.webview-1Xddiw-4k63GJFl5z8C5lw==/WebViewGoogle.apk. target_sdk_version=35, uses_libraries=, library_path=/data/app/~~S3pARw2jzB6KMD2s9njDPw==/com.google.android.webview-1Xddiw-4k63GJFl5z8C5lw==/lib/x86_64:/data/app/~~S3pARw2jzB6KMD2s9njDPw==/com.google.android.webview-1Xddiw-4k63GJFl5z8C5lw==/WebViewGoogle.apk!/lib/x86_64:/data/app/~~WFY0bf8mlSIW-_zo5hQzig==/com.google.android.trichromelibrary_699813538-zvm2T_F7u3d0CqCYFpvQUw==/TrichromeLibrary.apk!/lib/x86_64, permitted_path=/data:/mnt/expand
+12-27 15:09:10.959  9138  9138 D nativeloader: Load /data/app/~~WFY0bf8mlSIW-_zo5hQzig==/com.google.android.trichromelibrary_699813538-zvm2T_F7u3d0CqCYFpvQUw==/TrichromeLibrary.apk!/lib/x86_64/libmonochrome_64.so using class loader ns clns-10 (caller=/data/app/~~S3pARw2jzB6KMD2s9njDPw==/com.google.android.webview-1Xddiw-4k63GJFl5z8C5lw==/WebViewGoogle.apk): ok
+12-27 15:09:11.035  8803  9165 E StatsCompanionService: Could not get installer for package: com.google.android.trichromelibrary
+12-27 15:09:11.035  8803  9165 E StatsCompanionService: android.content.pm.PackageManager$NameNotFoundException: com.google.android.trichromelibrary
+12-27 15:09:11.223  8803  8803 V StorageManagerService: Package com.android.chrome does not have legacy storage
+12-27 15:09:11.466  1439  1439 E adbd    : failed to connect to socket 'localabstract:chrome_devtools_remote': could not connect to localabstract address 'localabstract:chrome_devtools_remote'
+12-27 15:09:11.542  9097  9097 V WifiManager: registerScanResultsCallback: callback=com.android.systemui.statusbar.pipeline.wifi.data.repository.prod.WifiRepositoryImpl$wifiScanResults$1$callback$1@c2439e6, executor=java.util.concurrent.ScheduledThreadPoolExecutor@6c6daef[Running, pool size = 4, active threads = 0, queued tasks = 0, completed tasks = 138]
+12-27 15:09:12.345  9236  9411 E SatelliteAppTracker: packageName: com.android.chrome, value: null
+12-27 15:09:12.839  8803  9003 D WifiScanRequestProxy: Sending scan available broadcast: true
+12-27 15:09:12.840  8803  9003 I WifiScanRequestProxy: Scanning is enabled
+12-27 15:09:12.840  8803  9003 I WifiScanRequestProxy: Scanning for hidden networks is enabled
+12-27 15:09:13.138  9515  9518 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~hC2Q4-NDCWveqkiWKDgDzQ==/com.android.chrome-Haks6GYVdZMId32wNxxP_g==/oat/x86_64/Chrome.odex) is kOatUpToDate with filter 'verify' executable 'false'
