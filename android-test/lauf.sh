@@ -13,6 +13,7 @@ sdkmanager --list 2>/dev/null | grep -oE 'system-images;android-[0-9.]+;google_a
 # Android-Version und Grafik kommen aus dem Auftrag (VERSION, GPU); Ausgabe mit Play Store enthält Chrome
 grep -E "android-$VERSION;google_apis_playstore(_ps16k)?;" /tmp/alle.txt | awk '{print length($0), $0}' | sort -n | head -1 | cut -d' ' -f2 > /tmp/wahl.txt
 sag "Auftrag: $(cat /tmp/wahl.txt), Grafik $GPU"; $ABLEGEN
+cat /tmp/wahl.txt /tmp/wahl.txt > /tmp/w2 && mv /tmp/w2 /tmp/wahl.txt # bei Startfehler ein zweiter Versuch
 OK=
 while read -r B <&3; do
   grep -rhoiE "^(GLDMA2?|ReadColorBufferDma|.*ColorBufferDma.*|GLDirectMem|Vulkan) *=.*" $S/emulator/lib/advancedFeatures.ini >> $I; sag "lade $B"; yes 2>/dev/null | sdkmanager --install "$B" > /tmp/sdk.log 2>&1; [ -d "$S/${B//;//}" ] || { sag "Download fehlgeschlagen: $(tr '\r' '\n' < /tmp/sdk.log | tail -2)"; continue; }

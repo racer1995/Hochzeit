@@ -36,10 +36,13 @@ async function verbinden() {
   for (let i = 0; i < 25; i++) { try {
     if (!LOKAL) adb('forward', 'tcp:9222', 'localabstract:chrome_devtools_remote');
     const l = (await (await fetch(`http://127.0.0.1:${PORT}/json`, {signal: AbortSignal.timeout(5000)})).json()).filter(t => t.type === 'page' && t.webSocketDebuggerUrl);
-    const t = l.find(t => t.url.startsWith(BASIS)) || l[0]; if (!t) throw 0;
-    ws = new WebSocket(t.webSocketDebuggerUrl); await new Promise((r, x) => { ws.onopen = r; ws.onerror = x; });
-    ws.onmessage = m => { const d = JSON.parse(m.data); if (offen[d.id]) { offen[d.id](d); delete offen[d.id]; } };
-    await cdp('Page.enable'); return; } catch (e) { await warte(1500); } }
+    // nur der sichtbare Tab zählt: Ein zweiter Startversuch lässt sonst einen verdeckten Tab zurück
+    for (const t of [...l.filter(t => t.url.startsWith(BASIS)), ...l.filter(t => !t.url.startsWith(BASIS))]) {
+      ws = new WebSocket(t.webSocketDebuggerUrl); await new Promise((r, x) => { ws.onopen = r; ws.onerror = x; });
+      ws.onmessage = m => { const d = JSON.parse(m.data); if (offen[d.id]) { offen[d.id](d); delete offen[d.id]; } };
+      const v = LOKAL || await Promise.race([cdp('Runtime.evaluate', {expression: 'document.visibilityState', returnByValue: true}).then(r => r.result.value === 'visible').catch(() => false), warte(4000).then(() => false)]);
+      if (v) { await cdp('Page.enable'); return; } ws.close();
+    } throw 0; } catch (e) { await warte(1500); } }
   throw new Error('keine Verbindung zu Chrome');
 }
 const cdp = (method, params = {}) => new Promise((r, x) => { const id = ++nr; const u = setTimeout(() => { delete offen[id]; x(new Error('Zeitüberschreitung ' + method)); }, 20000); offen[id] = d => { clearTimeout(u); d.error ? x(new Error(d.error.message)) : r(d.result); }; ws.send(JSON.stringify({id, method, params})); });
@@ -72,7 +75,7 @@ const tastaturWeg = async () => { if (tastaturDa()) { await taste('BACK'); await
 // Fenster von Chrome/Android wegtippen, die sich über die Seite legen
 function dialogWeg() {
   if (LOKAL) return ''; sh('uiautomator dump /data/local/tmp/u.xml >/dev/null 2>&1'); const x = sh('cat /data/local/tmp/u.xml'); if (!x) return '';
-  for (const w of ['No thanks', 'Never', 'Not now', 'Got it', 'No, thanks', 'Skip', 'Use without an account', 'Close app', 'Wait', "Don't allow", 'Don’t allow', 'Dismiss', 'OK']) {
+  for (const w of ['No thanks', 'Never', 'Not now', 'Got it', 'No, thanks', 'Skip', 'Use without an account', 'Close app', 'Wait', "Don't allow", 'Don’t allow', 'Dismiss', 'OK', 'Nein danke', 'Nein, danke', 'Nie', 'Nicht jetzt', 'Überspringen', 'Ohne Konto verwenden', 'Nicht zulassen', 'Schließen']) {
     const m = x.match(new RegExp(`text="${w}"[^>]*bounds="\\[(\\d+),(\\d+)\\]\\[(\\d+),(\\d+)\\]"`, 'i')); if (m) { sh(`input tap ${(+m[1] + +m[3]) / 2 | 0} ${(+m[2] + +m[4]) / 2 | 0}`); log('Fenster weggetippt:', w); return w; } }
   return '';
 }
@@ -104,8 +107,10 @@ const sichtbar = async s => { const r = await lage(s); const nav = await js(`con
 const erg = []; let gruppe = '';
 const speichern = () => fs.writeFileSync(AUS + '/ergebnis.json', JSON.stringify(erg, null, 1));
 async function punkt(name, f) {
+  if (process.env.PUNKT && !new RegExp(process.env.PUNKT).test(name)) return;
   const e = {modus, gruppe, name, status: 'bestanden', text: '', bilder: []}; const t0 = Date.now(); const h = {bild: async n => { const b = await bild(n); e.bilder.push(b); return b; }, fehler: t => { e.status = 'Fehler'; e.text += (e.text ? ' | ' : '') + t; }, info: t => { e.text += (e.text ? ' | ' : '') + t; }, nicht: t => { e.status = 'nicht geprüft'; e.text += t; }};
-  try { await Promise.race([f(h), warte(150000).then(() => { throw new Error('dauert über 150 s'); })]); } catch (x) { if (/KEIN DREHEN/.test(x.message)) { e.text += (e.text ? ' | ' : '') + 'Querformat hier nicht geprüft (Drehen bringt das simulierte Android zum Absturz)'; if (/^quer/.test(name)) e.status = 'nicht geprüft'; } else { e.status = 'Testproblem'; e.text += ' ' + String(x.message || x).slice(0, 300); try { await h.bild('problem-' + erg.length); } catch (y) {} try { dialogWeg(); await verbinden(); } catch (y) {} } }
+  try { await Promise.race([f(h), warte(150000).then(() => { throw new Error('dauert über 150 s'); })]); } catch (x) { if (/KEIN DREHEN/.test(x.message)) { e.text += (e.text ? ' | ' : '') + 'Querformat hier nicht geprüft (Drehen bringt das simulierte Android zum Absturz)'; if (/^quer/.test(name)) e.status = 'nicht geprüft'; } else { e.status = 'Testproblem'; e.text += ' ' + String(x.message || x).slice(0, 300); try { await h.bild('problem-' + erg.length); } catch (y) {} try { dialogWeg(); await verbinden(); } catch (y) { // andere App vorn oder Seite hängt: Chrome neu starten und Einladung wieder öffnen
+      log('nach Problem: Chrome neu starten'); try { LOKAL ? await verbinden() : await chromeStart(); if (gruppe !== 'Passwortseite') await login(); } catch (z) { log('Neustart misslungen: ' + z.message); } } } }
   e.s = Math.round((Date.now() - t0) / 1000); erg.push(e); speichern(); log(`[${modus}] ${e.status}: ${gruppe} / ${name} (${e.s}s) ${e.text}`);
 }
 const ablegen = () => { if (process.env.ABLEGEN) try { execSync(process.env.ABLEGEN, {stdio: 'ignore', timeout: 90000}); } catch (e) { log('Zwischenstand nicht abgelegt'); } };
@@ -152,9 +157,16 @@ async function gruppeMenue() {
       if (r.h2o < -1 || r.h2u > r.ih) { h.fehler(`${r.z}: Überschrift nicht zu sehen (${r.h2o | 0}), Verlauf ${spur}`); } else if (r.h2o > 150 && !r.ende) h.fehler(`${r.z}: Überschrift erst ${r.h2o | 0}px unter der Leiste`); if (!r.on) h.fehler(`${r.z}: nicht markiert`); if (Math.abs(r.n) > 1) h.fehler(`Leiste steht bei ${r.n}px`);
       if (i === 3 || r.h2o < -1 || !r.on) await h.bild(`menue-${ein ? 'ein' : 'aus'}-${i + 1}`);
     } h.info('Abstand Überschrift zu Leiste: ' + messung.join(', ')); });
-  await punkt('Sprung zur Anmeldung zehnmal direkt nach dem Wischen', async h => { const aus = [];
-    for (let i = 0; i < 10; i++) { await js(`scrollTo({top:1500,behavior:'instant'});document.querySelector('nav ul').scrollLeft=0;return 1`); await warte(300); await wisch(.5, .75, .5, .35, 350); await warte(i % 2 ? 1000 : 150); await tipp(`(document.querySelectorAll('nav li a')[3])`, {mitte: false}); await warte(i % 2 ? 2500 : 3500); const d = await js(`document.querySelector('#rsvp h2').getBoundingClientRect().top-document.querySelector('nav').getBoundingClientRect().bottom`); aus.push(Math.round(d)); if (d < -1 || d > 150) await h.bild('sprung-haenger-' + i); }
-    h.info('Abstand: ' + aus.join(', ')); const n = aus.filter(d => d < -1 || d > 150).length; if (n) h.fehler(`${n} von 10 Sprüngen bleiben hängen`); });
+  await punkt('Sprung zur Anmeldung zehnmal direkt nach dem Wischen', async h => { const aus = []; let haenger = 0, gestoppt = 0;
+    for (let i = 0; i < 10; i++) { await js(`scrollTo({top:1500,behavior:'instant'});document.querySelector('nav ul').scrollLeft=0;return 1`); await warte(300); await wisch(.5, .75, .5, .35, 350); await warte(i % 2 ? 1000 : 150); await tipp(`(document.querySelectorAll('nav li a')[3])`, {mitte: false}); await warte(i % 2 ? 2500 : 3500); const d = await js(`document.querySelector('#rsvp h2').getBoundingClientRect().top-document.querySelector('nav').getBoundingClientRect().bottom`); const an = await js(`document.querySelectorAll('nav li a')[3].classList.contains('on')`); aus.push(Math.round(d)); if (d < -1 || d > 150) { an ? haenger++ : gestoppt++; await h.bild('sprung-haenger-' + i); } }
+    h.info('Abstand: ' + aus.join(', ')); if (gestoppt) h.info(`${gestoppt}-mal hat das Tippen nur das Ausrollen gestoppt (normal bei Android)`); if (haenger) h.fehler(`${haenger} von 10 Sprüngen: Punkt markiert, Seite bleibt aber stehen`); });
+  await punkt('Ursache: jeder Sprung mit und ohne Nachrücken der Leiste', async h => { const n = await js(`document.querySelectorAll('nav li a').length`); const zeile = {};
+    for (const nachruecken of [true, false]) { const aus = [];
+      for (let i = 0; i < n; i++) { await js(`const u=document.querySelector('nav ul'),a=document.querySelectorAll('nav li a')[${i}],li=a.parentElement;delete u.scrollTo;scrollTo({top:0,behavior:'instant'});u.scrollTo({left:Math.max(0,li.offsetLeft+li.offsetWidth-u.clientWidth+20),behavior:'instant'});${nachruecken ? '' : 'u.scrollTo=()=>{};'}return 1`); await warte(1500);
+        await js(`document.querySelectorAll('nav li a')[${i}].click();return 1`); await warte(3000);
+        aus.push(await js(`const a=document.querySelectorAll('nav li a')[${i}],s=document.querySelector(a.getAttribute('href'));return Math.round(s.querySelector('h2').getBoundingClientRect().top-document.querySelector('nav').getBoundingClientRect().bottom)`)); }
+      zeile[nachruecken] = aus; } await js(`delete document.querySelector('nav ul').scrollTo;return 1`);
+    h.info(`Abstand mit Nachrücken: ${zeile.true} | ohne: ${zeile.false}`); if (zeile.true.some(d => d < -1 || d > 400)) h.fehler('Sprung bleibt mit Nachrücken hängen'); if (zeile.false.some(d => d < -1 || d > 400)) h.fehler('Sprung bleibt auch ohne Nachrücken hängen'); });
   await punkt('Leiste seitlich wischen, Seite bleibt stehen', async h => { await js(`scrollTo({top:900,behavior:'instant'});document.querySelector('nav ul').scrollLeft=0;return 1`); await warte(500); const r = await lage('nav ul'); oben = LOKAL ? 0 : unten - r.ih * r.d; const y = (oben + (r.o + r.u) / 2 * r.d) / H; const v = await js('scrollY'); await wisch(.8, y, .2, y, 250); await warte(1000); const n = await js(`return{x:document.querySelector('nav ul').scrollLeft,y:scrollY}`); if (n.x < 30) h.fehler('Leiste bewegt sich nicht'); if (Math.abs(n.y - v) > 3) h.fehler('Seite scrollt mit'); await h.bild('menue-gewischt'); });
   await punkt('Zurück-Taste nach einem Sprung', async h => { await auf('/'); await bisWahr(`!!document.getElementById('rsvp-form')`); await login(); await js(`scrollTo({top:700,behavior:'instant'});return 1`); await warte(600); const v = await js('scrollY'); await tipp(`(document.querySelectorAll('nav li a')[2])`, {mitte: false}); await warte(2300); const m = await js('scrollY'); await taste('BACK'); await warte(2500); const n = await js(`return{y:scrollY,da:!!document.getElementById('rsvp-form'),u:location.pathname+location.hash}`); h.info(`vorher ${v | 0}, Sprung ${m | 0}, zurück ${n.y | 0}`); if (!n.da) { h.fehler('Seite ist nach „Zurück“ weg (' + n.u + ')'); await h.bild('menue-zurueck'); } else if (Math.abs(n.y - v) > 80) h.fehler('landet nicht an der alten Stelle'); });
   await punkt('schnelles Wischen: Leiste bleibt oben', async h => { if (!await js(`!!document.getElementById('rsvp-form')`)) await login(); await js(`scrollTo({top:300,behavior:'instant'});return 1`); await js(`window.__n=[];const n=document.querySelector('nav');(function f(){__n.push(n.getBoundingClientRect().top);if(__n.length<900)requestAnimationFrame(f)})();return 1`); for (let i = 0; i < 4; i++) await wisch(.5, .8, .5, .2, 90); await h.bild('schnell-runter'); for (let i = 0; i < 3; i++) await wisch(.5, .3, .5, .85, 90); await warte(1500); const m = await js(`return{n:Math.max(...__n.map(Math.abs)),z:__n.length}`); if (m.n > 1.5) h.fehler(`Leiste wandert bis ${m.n.toFixed(1)}px`); h.info(m.z + ' Einzelbilder gemessen'); await h.bild('schnell-hoch'); });
