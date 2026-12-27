@@ -117,5 +117,59 @@
    "dunkel-schnell-hoch.jpg"
   ],
   "s": 6
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Fotos",
+  "name": "Fotoreihe wischen",
+  "status": "Fehler",
+  "text": "Station 1 → 3 → 1 | Reihe rastet nicht auf dem nächsten Foto ein",
+  "bilder": [
+   "dunkel-fotos-reihe.jpg"
+  ],
+  "s": 7
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Fotos",
+  "name": "Foto öffnen, Seite dahinter bleibt stehen, mit × schließen",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [
+   "dunkel-foto-gross.jpg"
+  ],
+  "s": 6
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Fotos",
+  "name": "Foto mit der Zurück-Taste schließen",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [
+   "dunkel-foto-zurueck.jpg"
+  ],
+  "s": 7
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Fotos",
+  "name": "Zurück-Taste: Foto zweimal öffnen, danach normales Zurück",
+  "status": "bestanden",
+  "text": "normales Zurück danach: / 699",
+  "bilder": [],
+  "s": 25
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Fotos",
+  "name": "Foto im Ablauf (VIP-Pass) öffnen und schließen, auch quer",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [
+   "dunkel-vip-gross.jpg",
+   "dunkel-vip-quer.jpg"
+  ],
+  "s": 22
  }
 ]
