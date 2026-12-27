@@ -61,5 +61,55 @@
   "status": "Testproblem",
   "text": "Zeitüberschreitung Page.navigate",
   "bilder": []
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Fotos",
+  "name": "Fotoreihe wischen",
+  "status": "Fehler",
+  "text": "Station 1 → 1 → 1 | Reihe rastet nicht auf dem nächsten Foto ein | Hochwischen auf dem Foto scrollt die Seite nicht",
+  "bilder": [
+   "hell-fotos-reihe.jpg"
+  ],
+  "s": 9
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Fotos",
+  "name": "Foto öffnen, Seite dahinter bleibt stehen, mit × schließen",
+  "status": "Fehler",
+  "text": "öffnet sich nicht",
+  "bilder": [],
+  "s": 18
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Fotos",
+  "name": "Foto mit der Zurück-Taste schließen",
+  "status": "Testproblem",
+  "text": " Zeitüberschreitung Runtime.evaluate",
+  "bilder": [
+   "hell-problem-8.jpg"
+  ],
+  "s": 67
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Fotos",
+  "name": "Foto im Ablauf (VIP-Pass) öffnen und schließen, auch quer",
+  "status": "Testproblem",
+  "text": " Zeitüberschreitung Page.navigate",
+  "bilder": [
+   "hell-problem-9.jpg"
+  ],
+  "s": 61
+ },
+ {
+  "modus": "hell",
+  "gruppe": "fotos",
+  "name": "Gruppe abgebrochen",
+  "status": "Testproblem",
+  "text": "keine Verbindung zu Chrome",
+  "bilder": []
  }
 ]

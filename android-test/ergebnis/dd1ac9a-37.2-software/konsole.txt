@@ -55,3 +55,12 @@
 15:49:08 Chrome gestartet (com.android.chrome/com.google.android.apps.chrome.IntentDispatcher), Versuch 5
 15:49:16 Eichung ohne Treffer
 15:49:16 Eichung hoch: links 0, oben 210, unten 2273, dpr 2.625, innen 310
+15:49:43 [hell] Fehler: Fotos / Fotoreihe wischen (9s) Station 1 → 1 → 1 | Reihe rastet nicht auf dem nächsten Foto ein | Hochwischen auf dem Foto scrollt die Seite nicht
+15:50:01 [hell] Fehler: Fotos / Foto öffnen, Seite dahinter bleibt stehen, mit × schließen (18s) öffnet sich nicht
+15:51:08 [hell] Testproblem: Fotos / Foto mit der Zurück-Taste schließen (67s)  Zeitüberschreitung Runtime.evaluate
+15:52:09 [hell] Testproblem: Fotos / Foto im Ablauf (VIP-Pass) öffnen und schließen, auch quer (61s)  Zeitüberschreitung Page.navigate
+15:52:33 nach dem Drehen: Zeitüberschreitung Runtime.evaluate
+15:53:11 Gruppe fotos abgebrochen: keine Verbindung zu Chrome
+15:53:21 Chrome gestartet (com.android.chrome/com.google.android.apps.chrome.IntentDispatcher), Versuch 1
+15:53:29 Eichung ohne Treffer
+15:53:29 Eichung hoch: links 0, oben 1404, unten 2273, dpr 2.625, innen 331
