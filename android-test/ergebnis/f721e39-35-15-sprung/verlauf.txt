@@ -11,3 +11,9 @@
 17:07:46 [hell] bestanden: Menüleiste / Sprung zur Anmeldung zehnmal direkt nach dem Wischen (54s) Abstand: 18, 18, 18, 18, 18, 18, 18, 18, 18, 18
 17:08:58 [hell] bestanden: Menüleiste / jeder Sprung, wenn die Leiste nachrücken muss, auch nach „Zurück“ (72s) Abstand zuerst: 17,18,17,18,18,17,17 | nach Zurück: 17,18,17,18,18,17,17
 17:09:24 [hell] bestanden: Menüleiste / Zurück-Taste nach einem Sprung (27s) vorher 699, Sprung 4491, zurück 699
+17:09:47 Tippen nach 0,3 s Punkt 1 gut: 522 touchstart · 526 touchend · 532 click · 537 popstate · 538 hashchange · 716 y=3 · 1400 scrollend:#document · 1401 scrollTo UL · Lücke 1481–1723
+17:09:51 Tippen nach 0,3 s Punkt 2 gut: 553 touchstart · 561 touchend · 572 click · 575 popstate · 576 hashchange · 599 scrollend:#document · 1025 scrollIntoView SECTION · 1054 scrollend:#document · 1054 y=2011
+17:10:21 [hell] bestanden: Diagnose / Tippen nach 0,3 s (46s) Abstand: 17,18,17,18,18,17,18,17,18,18
+17:10:35 Tippen nach 2 s Punkt 1 gut: 542 touchstart · 542 touchend · 557 click · 558 popstate · 574 hashchange · 674 y=31 · 1296 scrollend:#document · 1297 scrollTo UL · Lücke 1430–1600
+17:10:40 Tippen nach 2 s Punkt 2 gut: 531 touchstart · 532 touchend · 536 click · 542 popstate · 544 hashchange · 563 scrollend:#document · 987 scrollIntoView SECTION · 995 scrollend:#document · 995 y=2011
+17:11:23 [hell] bestanden: Diagnose / Tippen nach 2 s (62s) Abstand: 17,18,17,18,18,17,18,17,18,18
