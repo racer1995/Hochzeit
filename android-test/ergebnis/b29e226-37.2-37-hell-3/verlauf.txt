@@ -4,3 +4,6 @@
 16:13:09 Bildschirmfoto unbrauchbar: 72 Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma.Aborted .
 16:13:13 Weg für Bildschirmfotos: 1
 16:13:13 Android 17 (API 37) sdk_gphone64_x86_64 · Chrome 149.0.7827.5 · Bildschirm 1080x2400, Physical density: 420 · Bedienung 0 (0 = Knöpfe, 2 = Gesten) · Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Mobile Safari/537.36 · 
+16:13:51 [hell] bestanden: Darstellung / ganze Seite: nichts zu breit, überall hell (26s) abgeschnittener Text: B.sr,B.sr | Breite 411
+16:14:33 [hell] bestanden: Darstellung / Themen-Knöpfe bei Fragen, Aufklappen, Anrufen (41s) nach „Anrufen“ offen: com.google.android.apps.nexuslauncher
+16:15:17 [hell] Testproblem: Darstellung / quer: Breite, Leiste, Drehen verliert keine Eingaben (44s)  Zeitüberschreitung Runtime.evaluate
