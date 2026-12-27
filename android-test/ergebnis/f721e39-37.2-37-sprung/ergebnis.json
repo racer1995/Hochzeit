@@ -1,0 +1,78 @@
+[
+ {
+  "modus": "hell",
+  "gruppe": "Menüleiste",
+  "name": "alle Sprungziele, Adressleiste sichtbar",
+  "status": "Fehler",
+  "text": "Punkt 1 nicht antippbar | #geschichte: Überschrift nicht zu sehen (803), Verlauf 0,0,0,0,0 | #geschichte: nicht markiert | Punkt 2 nicht antippbar | #ablauf: Überschrift nicht zu sehen (2054), Verlauf 0,0,0,0,0 | #ablauf: nicht markiert | Punkt 3 nicht antippbar | #orte: Überschrift nicht zu sehen (4534), Verlauf 0,0,0,0,0 | #orte: nicht markiert | Punkt 4 nicht antippbar | #rsvp: Überschrift nicht zu sehen (6411), Verlauf 0,0,0,0,0 | #rsvp: nicht markiert dauert über 150 s | zweiter Anlauf, erster: Punkt 1 nicht antippbar | #geschichte: Überschrift nicht zu sehen (803), Verlauf 0,0,0,0,0 | #geschichte: nicht markiert | Punkt 2 nicht antippbar | #ablauf: Üb | Punkt 5 nicht antippbar | #geschenke: Überschrift nicht zu sehen (5483), Verlauf 1808,1808,1808,1808,1808 | #geschenke: nicht markiert | Punkt 6 nicht antippbar | #kontakt: Überschrift nicht zu sehen (5733), Verlauf 2076,2076,2076,2076,2076 | #kontakt: nicht markiert",
+  "bilder": [
+   "hell-menue-aus-1.jpg",
+   "hell-menue-aus-2.jpg",
+   "hell-menue-aus-3.jpg",
+   "hell-menue-aus-4.jpg",
+   "hell-problem-0.jpg",
+   "hell-menue-aus-5.jpg",
+   "hell-menue-aus-6.jpg"
+  ],
+  "s": 159
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Menüleiste",
+  "name": "alle Sprungziele, Adressleiste eingeklappt",
+  "status": "Fehler",
+  "text": "Punkt 1 nicht antippbar | #geschichte: Überschrift nicht zu sehen (-1212), Verlauf 2015,2015,2015,2015,2015 | #geschichte: nicht markiert | Punkt 2 nicht antippbar | #ablauf: Überschrift nicht zu sehen (-11), Verlauf 2066,2066,2066,2066,2066 | Punkt 3 nicht antippbar | #orte: Überschrift nicht zu sehen (2461), Verlauf 2072,2072,2072,2072,2072 | #orte: nicht markiert | Punkt 4 nicht antippbar | #rsvp: Überschrift nicht zu sehen (4359), Verlauf 2052,2052,2052,2052,2052 | #rsvp: nicht markiert | Punkt 5 nicht antippbar | #geschenke: Überschrift nicht zu sehen (5234), Verlauf 2058,2058,2058,2058,2058 | #geschenke: nicht markiert dauert über 150 s | zweiter Anlauf, erster: Punkt 1 nicht antippbar | #geschichte: Überschrift nicht zu sehen (-1005), Verlauf 1808,1808,1808,1808,1808 | #geschichte: nicht markiert | Punkt 2 nicht antipp | Punkt 6 nicht antippbar | #kontakt: Überschrift nicht zu sehen (5748), Verlauf 2072,2072,1500,1710,2062,2062 | #kontakt: nicht markiert | Punkt 7 nicht antippbar | #fragen: Überschrift nicht zu sehen (6959), Verlauf 2070,2070,2070,2070,2070 | #fragen: nicht markiert | Abstand Überschrift zu Leiste: #geschichte -1212, #ablauf -12, #orte 2462, #rsvp 4359, #geschenke 5234, #kontakt 5749, #fragen 6959",
+  "bilder": [
+   "hell-menue-ein-1.jpg",
+   "hell-menue-ein-2.jpg",
+   "hell-menue-ein-3.jpg",
+   "hell-menue-ein-4.jpg",
+   "hell-menue-ein-5.jpg",
+   "hell-problem-1.jpg",
+   "hell-menue-ein-6.jpg",
+   "hell-menue-ein-7.jpg"
+  ],
+  "s": 156
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Menüleiste",
+  "name": "Sprung zur Anmeldung zehnmal direkt nach dem Wischen",
+  "status": "Testproblem",
+  "text": " dauert über 150 s | zweiter Anlauf, erster:  dauert über 150 s | Abstand: 4396, 4348, 4347, 4365, 4345, 4350, 4346, 4346, 6412, 4781 | 10-mal hat das Tippen nur das Ausrollen gestoppt (normal bei Android)",
+  "bilder": [
+   "hell-sprung-haenger-0.jpg",
+   "hell-sprung-haenger-1.jpg",
+   "hell-sprung-haenger-2.jpg",
+   "hell-sprung-haenger-3.jpg",
+   "hell-sprung-haenger-4.jpg",
+   "hell-sprung-haenger-5.jpg",
+   "hell-sprung-haenger-6.jpg",
+   "hell-sprung-haenger-7.jpg",
+   "hell-problem-2.jpg",
+   "hell-sprung-haenger-8.jpg",
+   "hell-sprung-haenger-9.jpg"
+  ],
+  "s": 156
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Menüleiste",
+  "name": "jeder Sprung, wenn die Leiste nachrücken muss, auch nach „Zurück“",
+  "status": "Fehler",
+  "text": "Abstand zuerst: -1253,17,17,17,17,17,17 | nach Zurück: 17,17,17,17,17,17,17 | Sprung bleibt hängen | Punkt nicht markiert oder nicht im Bild: 1",
+  "bilder": [],
+  "s": 76
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Menüleiste",
+  "name": "Zurück-Taste nach einem Sprung",
+  "status": "Fehler",
+  "text": "vorher 700, Sprung 700, zurück 0 | Seite ist nach „Zurück“ weg (/kontrolle.html)",
+  "bilder": [
+   "hell-menue-zurueck.jpg"
+  ],
+  "s": 44
+ }
+]
