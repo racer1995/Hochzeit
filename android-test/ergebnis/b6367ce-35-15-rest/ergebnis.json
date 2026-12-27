@@ -144,5 +144,75 @@
    "hell-formular-danke.jpg"
   ],
   "s": 9
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Persönlicher Link",
+  "name": "Link öffnen, Willkommenskarte, schließen, wieder öffnen",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [
+   "hell-link-oeffnet.jpg",
+   "hell-link-karte.jpg",
+   "hell-link-start.jpg"
+  ],
+  "s": 17
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Persönlicher Link",
+  "name": "Fehler vom Server: Meldung ganz im Bild, dann erneut senden",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [
+   "hell-link-serverfehler.jpg"
+  ],
+  "s": 24
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Persönlicher Link",
+  "name": "Karte beim ersten Besuch: Zurück ohne vorheriges Antippen",
+  "status": "bestanden",
+  "text": "verlässt die Einladung (bekannte Grenze älterer Browser)",
+  "bilder": [],
+  "s": 17
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Persönlicher Link",
+  "name": "Willkommenskarte mit der Zurück-Taste schließen",
+  "status": "Fehler",
+  "text": "„Zurück“ verlässt die Einladung (/kontrolle.html)",
+  "bilder": [
+   "hell-link-karte-zurueck.jpg"
+  ],
+  "s": 4
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Persönlicher Link",
+  "name": "Familie: Alter des Kindes, Absenden, Antwort ändern",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [
+   "hell-link-alter.jpg",
+   "hell-link-danke.jpg",
+   "hell-link-aendern.jpg"
+  ],
+  "s": 24
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Persönlicher Link",
+  "name": "Einzelgast mit Begleitung: Name fehlt, dann eintragen",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [
+   "hell-link-begleitung-fehlt.jpg",
+   "hell-link-begleitung.jpg",
+   "hell-link-begleitung-danke.jpg"
+  ],
+  "s": 25
  }
 ]
