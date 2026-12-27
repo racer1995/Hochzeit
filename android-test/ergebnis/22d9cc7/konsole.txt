@@ -1,5 +1,8 @@
-15:07:05 adb-Fehler shell am start -f 0x10000020 -a android.intent.action.VIEW -d 'http://localhost:8123/kontr Error type 3
+15:10:12 adb-Fehler shell am start -f 0x10000020 -a android.intent.action.VIEW -d 'http://localhost:8123/kontr Error type 3
 Error: Activity class {com.android.chrome/com.google.android.apps.chrome.Main} does not exist.
+
+15:10:22 adb-Fehler shell uiautomator dump /data/local/tmp/u.xml >/dev/null 2>&1 Command failed: adb shell uiautomator dump /data/local/tmp/u.xml >/dev/null 2>&1
+15:10:22 adb-Fehler shell cat /data/local/tmp/u.xml cat: /data/local/tmp/u.xml: No such file or directory
 
 file:///home/runner/work/Hochzeit/Hochzeit/android-test/pruefen.mjs:43
   throw new Error('keine Verbindung zu Chrome');

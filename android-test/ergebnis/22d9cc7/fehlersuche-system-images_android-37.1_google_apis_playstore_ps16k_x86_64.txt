@@ -1,0 +1,32 @@
+package:/data/app/~~8Hv5V0oMA7lWXugnkKsV_A==/com.android.chrome-JmosogFAfERBjr1J6YbDDg==/Chrome.apk
+package:com.google.android.overlay.googlewebview
+package:com.google.android.webview
+package:com.android.chrome
+    versionName=149.0.7827.5
+    pkgFlags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA UPDATED_SYSTEM_APP ALLOW_BACKUP KILL_AFTER_RESTORE RESTORE_ANY_VERSION ]
+    User 0: ceDataInode=344483 deDataInode=49626 pccCeDataInode=0 pccDeDataInode=0 installed=true hidden=false suspended=false appLockEnabled=false distractionFlags=0 stopped=true notLaunched=false enabled=0 instant=false virtual=false quarantined=false
+    versionName=149.0.7827.5
+    pkgFlags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA ALLOW_BACKUP KILL_AFTER_RESTORE ]
+    User 0: ceDataInode=0 deDataInode=0 pccCeDataInode=0 pccDeDataInode=0 installed=true hidden=false suspended=false appLockEnabled=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false quarantined=false
+BOOTING
+  mCurrentFocus=null
+12-27 15:10:58.464  8698  8698 W PackageSettings: Missing permission state for package com.android.chrome on user 0
+12-27 15:10:58.465  8698  8698 W PackageSettings: Missing permission state for package com.google.android.trichromelibrary_782700538 on user 0
+12-27 15:10:58.654  2884  2884 E adbd    : failed to connect to socket 'localabstract:chrome_devtools_remote': could not connect to localabstract address 'localabstract:chrome_devtools_remote' (Connection refused)
+12-27 15:10:58.709  8698  8822 D PackageCacher: Feature flags for package /product/app/Chrome-Stub: {android.permission.flags.access_local_network_permission_enabled=true}
+12-27 15:10:58.712  8698  8822 D PackageCacher: Feature flags for package /product/app/TrichromeLibrary-Stub: {android.permission.flags.access_local_network_permission_enabled=true}
+12-27 15:10:58.843  8698  8698 W PackageManager: Failed to scan /product/app/Chrome-Stub: Package com.android.chrome at /product/app/Chrome-Stub ignored: updated version 782700538 better than this 782700538
+12-27 15:10:58.846  8698  8698 W PackageManager: Failed to scan /product/app/TrichromeLibrary-Stub: Package com.google.android.trichromelibrary_782700538 at /product/app/TrichromeLibrary-Stub ignored: updated version 782700538 better than this 782700538
+12-27 15:10:58.852  8698  8698 W PackageManager: Failed to parse /product/app/Chrome: Missing base APK in /product/app/Chrome
+12-27 15:10:58.855  8698  8698 W PackageManager: Failed to parse /product/app/TrichromeLibrary: Missing base APK in /product/app/TrichromeLibrary
+12-27 15:10:58.913  8698  8823 D PackageCacher: Feature flags for package /data/app/~~-TbqOlWdGH5xI_WidDk-Lw==/com.google.android.trichromelibrary_782700538-OcCzpV8i4i4wWCzfuyO_jQ==: {android.permission.flags.access_local_network_permission_enabled=true}
+12-27 15:10:58.914  8698  8698 W PackageManager: Relax SCAN_REQUIRE_KNOWN requirement for package com.google.android.trichromelibrary_782700538
+12-27 15:10:58.915  8698  8820 D PackageCacher: Feature flags for package /data/app/~~8Hv5V0oMA7lWXugnkKsV_A==/com.android.chrome-JmosogFAfERBjr1J6YbDDg==: {android.permission.flags.access_local_network_permission_enabled=true}
+12-27 15:10:58.916  8698  8698 W PackageManager: Relax SCAN_REQUIRE_KNOWN requirement for package com.android.chrome
+12-27 15:11:00.181  2884  2884 I adbd    : adbd service requested 'shell,v2,raw:pm path com.android.chrome'
+12-27 15:11:00.304  2884  2884 I adbd    : adbd service requested 'shell,v2,raw:dumpsys package com.android.chrome'
+12-27 15:11:00.384  8698  8901 I WifiScanRequestProxy: Scanning is enabled
+12-27 15:11:00.384  8698  8901 I WifiScanRequestProxy: Scanning for hidden networks is enabled
+12-27 15:11:00.384  8698  8901 D WifiScanRequestProxy: Sending scan available broadcast: true
+12-27 15:11:00.515  9003  9014 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~8Hv5V0oMA7lWXugnkKsV_A==/com.android.chrome-JmosogFAfERBjr1J6YbDDg==/oat/x86_64/Chrome.odex) is kOatUpToDate with filter 'verify' executable 'false'
+12-27 15:11:00.515  9003  9014 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~8Hv5V0oMA7lWXugnkKsV_A==/com.android.chrome-JmosogFAfERBjr1J6YbDDg==/oat/x86_64/Chrome.odex) is kOatUpToDate with filter 'verify' executable 'false'
