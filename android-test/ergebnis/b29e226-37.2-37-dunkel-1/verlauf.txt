@@ -28,3 +28,7 @@
 16:19:04 [dunkel] bestanden: Menüleiste / Leiste seitlich wischen, Seite bleibt stehen (4s) 
 16:19:31 [dunkel] bestanden: Menüleiste / Zurück-Taste nach einem Sprung (27s) vorher 700, Sprung 4517, zurück 700
 16:19:39 [dunkel] bestanden: Menüleiste / schnelles Wischen: Leiste bleibt oben (8s) 92 Einzelbilder gemessen
+16:19:59 [dunkel] Fehler: Fotos / Fotoreihe wischen (8s) Station 1 → 8 → 7 | Reihe rastet nicht auf dem nächsten Foto ein
+16:20:06 [dunkel] bestanden: Fotos / Foto öffnen, Seite dahinter bleibt stehen, mit × schließen (7s) 
+16:20:14 [dunkel] Fehler: Fotos / Foto mit der Zurück-Taste schließen (8s) „Zurück“ verlässt die Einladung (/kontrolle.html), statt nur das Foto zu schließen
+16:20:28 [dunkel] bestanden: Fotos / Foto im Ablauf (VIP-Pass) öffnen und schließen, auch quer (15s) Querformat hier nicht geprüft (Drehen bringt das simulierte Android zum Absturz)

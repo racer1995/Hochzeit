@@ -117,5 +117,49 @@
    "dunkel-schnell-hoch.jpg"
   ],
   "s": 8
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Fotos",
+  "name": "Fotoreihe wischen",
+  "status": "Fehler",
+  "text": "Station 1 → 8 → 7 | Reihe rastet nicht auf dem nächsten Foto ein",
+  "bilder": [
+   "dunkel-fotos-reihe.jpg"
+  ],
+  "s": 8
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Fotos",
+  "name": "Foto öffnen, Seite dahinter bleibt stehen, mit × schließen",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [
+   "dunkel-foto-gross.jpg"
+  ],
+  "s": 7
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Fotos",
+  "name": "Foto mit der Zurück-Taste schließen",
+  "status": "Fehler",
+  "text": "„Zurück“ verlässt die Einladung (/kontrolle.html), statt nur das Foto zu schließen",
+  "bilder": [
+   "dunkel-foto-zurueck.jpg"
+  ],
+  "s": 8
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Fotos",
+  "name": "Foto im Ablauf (VIP-Pass) öffnen und schließen, auch quer",
+  "status": "bestanden",
+  "text": "Querformat hier nicht geprüft (Drehen bringt das simulierte Android zum Absturz)",
+  "bilder": [
+   "dunkel-vip-gross.jpg"
+  ],
+  "s": 15
  }
 ]
