@@ -71,3 +71,40 @@ cmd: Can't find service: window
 15:52:57 Chrome-Start 6 misslungen: undefined kein Ziel · system_server 30167
 15:53:09 adb-Fehler shell pidof com.android.chrome Command failed: adb shell pidof com.android.chrome
 15:53:09 Neustart misslungen
+15:53:32 Gruppe formular abgebrochen: Zeitüberschreitung Page.navigate
+15:53:32 adb-Fehler shell settings put system user_rotation 0; settings put system font_scale 1.0; wm density  cmd: Can't find service: settings
+cmd: Can't find service: settings
+cmd: Can't find service: window
+
+15:53:32 adb-Fehler shell am force-stop com.android.chrome cmd: Can't find service: activity
+
+15:53:33 adb-Fehler shell cmd package resolve-activity --brief -a android.intent.action.VIEW -d http://localho cmd: Can't find service: package
+
+15:53:41 Chrome-Start 1 misslungen: undefined kein Ziel · system_server 1801 2815
+15:53:53 adb-Fehler shell am force-stop com.android.chrome cmd: Can't find service: activity
+
+15:53:55 adb-Fehler shell cmd package resolve-activity --brief -a android.intent.action.VIEW -d http://localho cmd: Can't find service: package
+
+15:54:03 adb-Fehler shell pidof system_server Command failed: adb shell pidof system_server
+15:54:03 Chrome-Start 2 misslungen: undefined kein Ziel · system_server 
+15:54:15 adb-Fehler shell am force-stop com.android.chrome cmd: Can't find service: activity
+
+15:54:25 adb-Fehler shell pidof system_server Command failed: adb shell pidof system_server
+15:54:25 Chrome-Start 3 misslungen: undefined kein Ziel · system_server 
+15:54:37 adb-Fehler shell am force-stop com.android.chrome Command failed: adb shell am force-stop com.android.chrome
+15:54:38 adb-Fehler shell cmd package resolve-activity --brief -a android.intent.action.VIEW -d http://localho cmd: Can't find service: package
+
+15:54:46 Chrome-Start 4 misslungen: undefined kein Ziel · system_server 7765
+15:54:58 adb-Fehler shell am force-stop com.android.chrome cmd: Can't find service: activity
+
+15:55:00 adb-Fehler shell cmd package resolve-activity --brief -a android.intent.action.VIEW -d http://localho cmd: Can't find service: package
+
+15:55:08 adb-Fehler shell pidof system_server Command failed: adb shell pidof system_server
+15:55:08 Chrome-Start 5 misslungen: undefined kein Ziel · system_server 
+15:55:20 adb-Fehler shell am force-stop com.android.chrome cmd: Can't find service: activity
+
+15:55:22 adb-Fehler shell cmd package resolve-activity --brief -a android.intent.action.VIEW -d http://localho cmd: Can't find service: package
+
+15:55:30 Chrome-Start 6 misslungen: undefined kein Ziel · system_server 11521
+15:55:42 adb-Fehler shell pidof com.android.chrome Command failed: adb shell pidof com.android.chrome
+15:55:42 Neustart misslungen
