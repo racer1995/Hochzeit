@@ -23,3 +23,5 @@ system-images;android-37.2;google_apis_playstore;x86_64
 system-images;android-37.2;google_apis_playstore_ps16k;x86_64
 system-images;android-37.2;google_apis_ps16k;x86_64
 15:21:10 Auftrag: system-images;android-35;google_apis_playstore;x86_64, Grafik swiftshader_indirect
+15:21:12 lade system-images;android-35;google_apis_playstore;x86_64
+15:22:15 Android läuft, warte auf Chrome
