@@ -355,5 +355,13 @@
   "status": "Testproblem",
   "text": "Zeitüberschreitung Page.navigate",
   "bilder": []
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "fotos",
+  "name": "Gruppe abgebrochen",
+  "status": "Testproblem",
+  "text": "Zeitüberschreitung Page.navigate",
+  "bilder": []
  }
 ]
