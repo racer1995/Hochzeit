@@ -13,3 +13,10 @@
 16:27:50 [hell] bestanden: Passwortseite / quer: alles ohne Scrollen sichtbar (9s) 815×328
 16:27:56 [hell] bestanden: Passwortseite / quer: mit Tastatur (6s) 
 16:28:00 Eichung hoch: links 0, oben 282, unten 2275, dpr 2.625, innen 759
+16:28:18 [hell] bestanden: Fotos / Fotoreihe wischen (7s) Station 1 → 2 → 1
+16:28:24 [hell] bestanden: Fotos / Foto öffnen, Seite dahinter bleibt stehen, mit × schließen (6s) 
+16:28:31 [hell] bestanden: Fotos / Foto mit der Zurück-Taste schließen (7s) 
+16:28:56 [hell] bestanden: Fotos / Zurück-Taste: Foto zweimal öffnen, danach normales Zurück (25s) normales Zurück danach: / 699
+16:29:14 Eichung quer: links 135, oben 220, unten 1081, dpr 2.625, innen 328
+16:29:18 [hell] bestanden: Fotos / Foto im Ablauf (VIP-Pass) öffnen und schließen, auch quer (22s) 
+16:29:22 Eichung hoch: links 0, oben 282, unten 2275, dpr 2.625, innen 759
