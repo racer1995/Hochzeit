@@ -36,3 +36,4 @@
 16:22:58 Chrome gestartet (com.android.chrome/com.google.android.apps.chrome.IntentDispatcher), Versuch 2
 16:23:09 Eichung ohne Treffer
 16:23:09 Eichung hoch: links 0, oben 272, unten 2235, dpr 2.625, innen 765
+16:23:14 FERTIG 4 von 7
