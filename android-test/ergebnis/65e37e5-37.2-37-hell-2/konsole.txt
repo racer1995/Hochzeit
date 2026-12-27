@@ -17,3 +17,9 @@
 18:31:15 [hell] bestanden: Anmeldung ohne Link / Kind hinzufügen, Name, Alter, Allergien, Nachricht (20s) 
 18:31:19 [hell] bestanden: Anmeldung ohne Link / Tastatur schließen: kein Leerraum, Seite bleibt (4s) 
 18:31:31 [hell] bestanden: Anmeldung ohne Link / Senden: erst Fehler vom Server, dann erneut (11s) 
+18:31:51 [hell] bestanden: Persönlicher Link / Link öffnen, Willkommenskarte, schließen, wieder öffnen (18s) 
+18:32:17 [hell] bestanden: Persönlicher Link / Fehler vom Server: Meldung ganz im Bild, dann erneut senden (25s) 
+18:32:36 [hell] bestanden: Persönlicher Link / Karte beim ersten Besuch: Zurück ohne vorheriges Antippen (19s) Karte schließt
+18:32:41 [hell] bestanden: Persönlicher Link / Willkommenskarte mit der Zurück-Taste schließen (5s) 
+18:33:06 [hell] bestanden: Persönlicher Link / Familie: Alter des Kindes, Absenden, Antwort ändern (25s) 
+18:33:35 [hell] bestanden: Persönlicher Link / Einzelgast mit Begleitung: Name fehlt, dann eintragen (29s) 
