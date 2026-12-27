@@ -111,5 +111,58 @@
    "hell-schnell-hoch.jpg"
   ],
   "s": 15
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Fotos",
+  "name": "Fotoreihe wischen",
+  "status": "Fehler",
+  "text": "Station 1 → 9 → 9 | Reihe rastet nicht auf dem nächsten Foto ein",
+  "bilder": [
+   "hell-fotos-reihe.jpg"
+  ],
+  "s": 7
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Fotos",
+  "name": "Foto öffnen, Seite dahinter bleibt stehen, mit × schließen",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [
+   "hell-foto-gross.jpg"
+  ],
+  "s": 7
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Fotos",
+  "name": "Foto mit der Zurück-Taste schließen",
+  "status": "Fehler",
+  "text": "„Zurück“ verlässt die Einladung (/kontrolle.html), statt nur das Foto zu schließen",
+  "bilder": [
+   "hell-foto-zurueck.jpg"
+  ],
+  "s": 7
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Fotos",
+  "name": "Foto im Ablauf (VIP-Pass) öffnen und schließen, auch quer",
+  "status": "Testproblem",
+  "text": " keine Verbindung zu Chrome",
+  "bilder": [
+   "hell-vip-gross.jpg",
+   "hell-problem-13.jpg"
+  ],
+  "s": 123
+ },
+ {
+  "modus": "hell",
+  "gruppe": "fotos",
+  "name": "Gruppe abgebrochen",
+  "status": "Testproblem",
+  "text": "keine Verbindung zu Chrome",
+  "bilder": []
  }
 ]

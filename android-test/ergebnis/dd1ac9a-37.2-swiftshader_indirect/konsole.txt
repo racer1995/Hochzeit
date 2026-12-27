@@ -32,3 +32,42 @@ cmd: Can't find service: settings
 15:46:23 [hell] bestanden: Menüleiste / Leiste seitlich wischen, Seite bleibt stehen (3s) 
 15:47:04 [hell] Fehler: Menüleiste / Zurück-Taste nach einem Sprung (41s) vorher 700, Sprung 700, zurück 0 | Seite ist nach „Zurück“ weg (/kontrolle.html)
 15:47:19 [hell] bestanden: Menüleiste / schnelles Wischen: Leiste bleibt oben (15s) 45 Einzelbilder gemessen
+15:47:39 [hell] Fehler: Fotos / Fotoreihe wischen (7s) Station 1 → 9 → 9 | Reihe rastet nicht auf dem nächsten Foto ein
+15:47:46 [hell] bestanden: Fotos / Foto öffnen, Seite dahinter bleibt stehen, mit × schließen (7s) 
+15:47:53 [hell] Fehler: Fotos / Foto mit der Zurück-Taste schließen (7s) „Zurück“ verlässt die Einladung (/kontrolle.html), statt nur das Foto zu schließen
+15:48:30 nach dem Drehen: Zeitüberschreitung Runtime.evaluate
+15:49:17 adb-Fehler shell uiautomator dump /data/local/tmp/u.xml >/dev/null 2>&1 Command failed: adb shell uiautomator dump /data/local/tmp/u.xml >/dev/null 2>&1
+15:49:56 [hell] Testproblem: Fotos / Foto im Ablauf (VIP-Pass) öffnen und schließen, auch quer (123s)  keine Verbindung zu Chrome
+15:49:56 adb-Fehler shell settings put system accelerometer_rotation 0; settings put system user_rotation 0 cmd: Can't find service: settings
+cmd: Can't find service: settings
+
+15:50:19 nach dem Drehen: Zeitüberschreitung Runtime.evaluate
+15:50:58 Gruppe fotos abgebrochen: keine Verbindung zu Chrome
+15:50:58 adb-Fehler shell settings put system user_rotation 0; settings put system font_scale 1.0; wm density  cmd: Can't find service: settings
+cmd: Can't find service: settings
+cmd: Can't find service: window
+
+15:50:58 adb-Fehler shell am force-stop com.android.chrome cmd: Can't find service: activity
+
+15:50:59 adb-Fehler shell cmd package resolve-activity --brief -a android.intent.action.VIEW -d http://localho cmd: Can't find service: package
+
+15:51:07 adb-Fehler shell pidof system_server Command failed: adb shell pidof system_server
+15:51:07 Chrome-Start 1 misslungen: undefined kein Ziel · system_server 
+15:51:19 adb-Fehler shell am force-stop com.android.chrome cmd: Can't find service: activity
+
+15:51:29 adb-Fehler shell pidof system_server Command failed: adb shell pidof system_server
+15:51:29 Chrome-Start 2 misslungen: undefined kein Ziel · system_server 
+15:51:51 Chrome-Start 3 misslungen: undefined kein Ziel · system_server 24927
+15:52:03 adb-Fehler shell am force-stop com.android.chrome cmd: Can't find service: activity
+
+15:52:12 Chrome-Start 4 misslungen: undefined kein Ziel · system_server 25968 27001
+15:52:24 adb-Fehler shell am force-stop com.android.chrome Command failed: adb shell am force-stop com.android.chrome
+15:52:26 adb-Fehler shell cmd package resolve-activity --brief -a android.intent.action.VIEW -d http://localho cmd: Can't find service: package
+
+15:52:34 Chrome-Start 5 misslungen: undefined kein Ziel · system_server 28137
+15:52:47 adb-Fehler shell am force-stop com.android.chrome Command failed: adb shell am force-stop com.android.chrome
+15:52:49 adb-Fehler shell cmd package resolve-activity --brief -a android.intent.action.VIEW -d http://localho cmd: Can't find service: package
+
+15:52:57 Chrome-Start 6 misslungen: undefined kein Ziel · system_server 30167
+15:53:09 adb-Fehler shell pidof com.android.chrome Command failed: adb shell pidof com.android.chrome
+15:53:09 Neustart misslungen
