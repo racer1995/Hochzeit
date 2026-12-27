@@ -184,3 +184,29 @@ cmd: Can't find service: window
 16:14:35 Chrome-Start 6 misslungen: undefined kein Ziel · system_server 16958
 16:14:47 adb-Fehler shell pidof com.android.chrome Command failed: adb shell pidof com.android.chrome
 16:14:47 Neustart misslungen
+16:15:11 Gruppe menue abgebrochen: Zeitüberschreitung Page.navigate
+16:15:11 adb-Fehler shell settings put system user_rotation 0; settings put system font_scale 1.0; wm density  cmd: Can't find service: settings
+cmd: Can't find service: settings
+cmd: Can't find service: window
+
+16:15:11 adb-Fehler shell am force-stop com.android.chrome cmd: Can't find service: activity
+
+16:15:13 adb-Fehler shell cmd package resolve-activity --brief -a android.intent.action.VIEW -d http://localho cmd: Can't find service: package
+
+16:15:21 Chrome-Start 1 misslungen: undefined kein Ziel · system_server 20169 21170
+16:15:36 adb-Fehler shell am start -f 0x10000020 -a android.intent.action.VIEW -d 'http://localhost:8123/kontr Command failed: adb shell am start -f 0x10000020 -a android.intent.action.VIEW -d 'http://localhost:8123/kontrolle.html'
+16:15:44 Chrome-Start 2 misslungen: com.android.chrome/com.google.android.apps.chrome.IntentDispatcher  · system_server 22365
+16:15:57 adb-Fehler shell am force-stop com.android.chrome cmd: Can't find service: activity
+
+16:16:06 adb-Fehler shell pidof system_server Command failed: adb shell pidof system_server
+16:16:06 Chrome-Start 3 misslungen: undefined kein Ziel · system_server 
+16:16:21 adb-Fehler shell am force-stop com.android.chrome Command failed: adb shell am force-stop com.android.chrome
+16:16:23 adb-Fehler shell cmd package resolve-activity --brief -a android.intent.action.VIEW -d http://localho cmd: Can't find service: package
+
+16:16:31 Chrome-Start 4 misslungen: undefined kein Ziel · system_server 25741
+16:16:53 adb-Fehler shell pidof system_server Command failed: adb shell pidof system_server
+16:16:53 Chrome-Start 5 misslungen: undefined kein Ziel · system_server 
+16:17:07 adb-Fehler shell am start -f 0x10000020 -a android.intent.action.VIEW -d 'http://localhost:8123/kontr Command failed: adb shell am start -f 0x10000020 -a android.intent.action.VIEW -d 'http://localhost:8123/kontrolle.html'
+16:17:15 Chrome-Start 6 misslungen: com.android.chrome/com.google.android.apps.chrome.IntentDispatcher  · system_server 29109
+16:17:27 adb-Fehler shell pidof com.android.chrome Command failed: adb shell pidof com.android.chrome
+16:17:27 Neustart misslungen
