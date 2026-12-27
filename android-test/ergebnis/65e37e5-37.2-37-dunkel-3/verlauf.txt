@@ -5,3 +5,12 @@
 18:28:18 Weg für Bildschirmfotos: 1
 18:28:18 Android 17 (API 37) sdk_gphone64_x86_64 · Chrome 149.0.7827.5 · Bildschirm 1080x2400, Physical density: 420 · Bedienung 0 (0 = Knöpfe, 2 = Gesten) · Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Mobile Safari/537.36 · 
 18:28:28 Simulator läuft flüssig
+18:28:44 adb-Fehler shell pidof com.android.chrome Command failed: adb shell pidof com.android.chrome
+18:28:44 Chrome-Start 1 misslungen: com.android.chrome/com.google.android.apps.chrome.IntentDispatcher Starting: Intent { act=android.intent.action.VIEW dat=http://localhost:8123/... flg=0x10000020 cmp=com.android.chrome/com.google.android.apps.chrome.IntentDispatcher } · system_server 8343
+18:29:06 Chrome gestartet (com.android.chrome/com.google.android.apps.chrome.IntentDispatcher), Versuch 2
+18:29:14 Eichung hoch: links 0, oben 210, unten 2273, dpr 2.625, innen 786
+18:29:47 [dunkel] bestanden: Darstellung / ganze Seite: nichts zu breit, überall hell (23s) abgeschnittener Text: B.sr,B.sr | Breite 411
+18:30:22 [dunkel] bestanden: Darstellung / Themen-Knöpfe bei Fragen, Aufklappen, Anrufen (35s) nach „Anrufen“ offen: com.google.android.apps.nexuslauncher
+18:31:06 [dunkel] Testproblem: Darstellung / quer: Breite, Leiste, Drehen verliert keine Eingaben (43s)  Zeitüberschreitung Runtime.evaluate
+18:31:06 wiederhole: quer: Breite, Leiste, Drehen verliert keine Eingaben
+18:31:15 [dunkel] nicht geprüft: Darstellung / quer: Breite, Leiste, Drehen verliert keine Eingaben (0s) Querformat hier nicht geprüft (Drehen bringt das simulierte Android zum Absturz)

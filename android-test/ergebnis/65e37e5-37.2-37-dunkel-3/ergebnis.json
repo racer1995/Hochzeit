@@ -1,0 +1,39 @@
+[
+ {
+  "modus": "dunkel",
+  "gruppe": "Darstellung",
+  "name": "ganze Seite: nichts zu breit, überall hell",
+  "status": "bestanden",
+  "text": "abgeschnittener Text: B.sr,B.sr | Breite 411",
+  "bilder": [
+   "dunkel-abschnitt-1.jpg",
+   "dunkel-abschnitt-2.jpg",
+   "dunkel-abschnitt-3.jpg",
+   "dunkel-abschnitt-4.jpg",
+   "dunkel-abschnitt-5.jpg",
+   "dunkel-abschnitt-6.jpg",
+   "dunkel-abschnitt-7.jpg"
+  ],
+  "s": 23
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Darstellung",
+  "name": "Themen-Knöpfe bei Fragen, Aufklappen, Anrufen",
+  "status": "bestanden",
+  "text": "nach „Anrufen“ offen: com.google.android.apps.nexuslauncher",
+  "bilder": [
+   "dunkel-anrufen.jpg"
+  ],
+  "s": 35
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Darstellung",
+  "name": "quer: Breite, Leiste, Drehen verliert keine Eingaben",
+  "status": "nicht geprüft",
+  "text": "Querformat hier nicht geprüft (Drehen bringt das simulierte Android zum Absturz) | zweiter Anlauf, erster:  Zeitüberschreitung Runtime.evaluate",
+  "bilder": [],
+  "s": 0
+ }
+]
