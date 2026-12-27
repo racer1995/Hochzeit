@@ -25,3 +25,6 @@ system-images;android-37.2;google_apis_ps16k;x86_64
 14:50:36 Reihenfolge: system-images;android-37.2;google_apis;x86_64 system-images;android-37.2;google_apis_playstore;x86_64 system-images;android-37.2;google_apis_playstore_ps16k;x86_64 system-images;android-37.2;google_apis_ps16k;x86_64 system-images;android-37.1;google_apis_playstore_ps16k;x86_64 
 14:50:38 lade system-images;android-37.2;google_apis;x86_64
 14:52:53 Android läuft
+14:52:55 system-images;android-37.2;google_apis;x86_64 hat kein Chrome
+14:53:00 lade system-images;android-37.2;google_apis_playstore;x86_64
+14:54:55 Android läuft
