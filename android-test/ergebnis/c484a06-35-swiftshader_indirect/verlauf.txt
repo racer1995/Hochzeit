@@ -14,3 +14,6 @@
 15:57:09 [hell] Testproblem: Menüleiste / Leiste seitlich wischen, Seite bleibt stehen (80s)  Zeitüberschreitung Runtime.evaluate
 15:58:29 [hell] Testproblem: Menüleiste / Zurück-Taste nach einem Sprung (80s)  Zeitüberschreitung Page.navigate
 15:59:49 [hell] Testproblem: Menüleiste / schnelles Wischen: Leiste bleibt oben (80s)  Zeitüberschreitung Runtime.evaluate
+16:00:11 Gruppe fotos abgebrochen: Zeitüberschreitung Page.navigate
+16:00:21 Chrome gestartet (com.android.chrome/com.google.android.apps.chrome.IntentDispatcher), Versuch 1
+16:00:26 Eichung hoch: links 0, oben 282, unten 2275, dpr 2.625, innen 759
