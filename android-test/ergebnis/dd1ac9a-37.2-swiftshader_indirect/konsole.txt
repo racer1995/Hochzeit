@@ -116,3 +116,7 @@ cmd: Can't find service: window
 15:58:43 [hell] Testproblem: Persönlicher Link / Familie: Alter des Kindes, Absenden, Antwort ändern (60s)  Zeitüberschreitung Page.navigate
 15:59:11 adb-Fehler shell uiautomator dump /data/local/tmp/u.xml >/dev/null 2>&1 Command failed: adb shell uiautomator dump /data/local/tmp/u.xml >/dev/null 2>&1
 15:59:50 [hell] Testproblem: Persönlicher Link / Einzelgast mit Begleitung: Name fehlt, dann eintragen (67s)  Zeitüberschreitung Page.navigate
+16:00:15 Gruppe darstellung abgebrochen: Zeitüberschreitung Page.navigate
+16:00:25 Chrome-Start 1 misslungen: undefined kein Ziel · system_server 3548
+16:00:47 Chrome gestartet (com.android.chrome/com.google.android.apps.chrome.IntentDispatcher), Versuch 2
+16:00:57 Eichung hoch: links 0, oben 210, unten 2273, dpr 2.625, innen 786
