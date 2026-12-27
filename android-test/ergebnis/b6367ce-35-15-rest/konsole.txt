@@ -30,3 +30,4 @@
 16:31:17 [hell] Fehler: Persönlicher Link / Willkommenskarte mit der Zurück-Taste schließen (4s) „Zurück“ verlässt die Einladung (/kontrolle.html)
 16:31:41 [hell] bestanden: Persönlicher Link / Familie: Alter des Kindes, Absenden, Antwort ändern (24s) 
 16:32:07 [hell] bestanden: Persönlicher Link / Einzelgast mit Begleitung: Name fehlt, dann eintragen (25s) 
+16:32:09 FERTIG 16 von 19
