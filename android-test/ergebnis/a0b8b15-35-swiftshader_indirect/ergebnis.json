@@ -112,5 +112,49 @@
    "hell-schnell-hoch.jpg"
   ],
   "s": 15
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Fotos",
+  "name": "Fotoreihe wischen",
+  "status": "bestanden",
+  "text": "Station 1 → 2 → 1",
+  "bilder": [
+   "hell-fotos-reihe.jpg"
+  ],
+  "s": 6
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Fotos",
+  "name": "Foto öffnen, Seite dahinter bleibt stehen, mit × schließen",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [
+   "hell-foto-gross.jpg"
+  ],
+  "s": 6
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Fotos",
+  "name": "Foto mit der Zurück-Taste schließen",
+  "status": "Fehler",
+  "text": "„Zurück“ verlässt die Einladung (/kontrolle.html), statt nur das Foto zu schließen",
+  "bilder": [
+   "hell-foto-zurueck.jpg"
+  ],
+  "s": 6
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Fotos",
+  "name": "Foto im Ablauf (VIP-Pass) öffnen und schließen, auch quer",
+  "status": "Fehler",
+  "text": "quer: öffnet sich nicht",
+  "bilder": [
+   "hell-vip-gross.jpg"
+  ],
+  "s": 29
  }
 ]
