@@ -24,3 +24,4 @@
 18:33:10 Chrome gestartet (com.android.chrome/com.google.android.apps.chrome.IntentDispatcher), Versuch 2
 18:33:21 Eichung hoch: links 0, oben 210, unten 2273, dpr 2.625, innen 786
 18:33:21 [dunkel] bestanden: Dunkelmodus / Chrome dunkelt Webseiten automatisch ab: Einladung bleibt hell (104s) Kontrollseite 34,32,28
+18:33:24 FERTIG 4 von 5
