@@ -1,15 +1,31 @@
-15:08:23 adb-Fehler shell am start -f 0x10000020 -a android.intent.action.VIEW -d 'http://localhost:8123/kontr Error type 3
-Error: Activity class {com.android.chrome/com.google.android.apps.chrome.Main} does not exist.
+15:11:21 Eichung hoch: oben 282, unten 2338, dpr 2.625, innen 783
+node:internal/child_process:1120
+    result.error = new ErrnoException(result.error, 'spawnSync ' + options.file);
+                   ^
 
-15:08:35 adb-Fehler shell cat /data/local/tmp/u.xml cat: /data/local/tmp/u.xml: No such file or directory
-
-file:///home/runner/work/Hochzeit/Hochzeit/android-test/pruefen.mjs:43
-  throw new Error('keine Verbindung zu Chrome');
-        ^
-
-Error: keine Verbindung zu Chrome
-    at verbinden (file:///home/runner/work/Hochzeit/Hochzeit/android-test/pruefen.mjs:43:9)
-    at async chromeStart (file:///home/runner/work/Hochzeit/Hochzeit/android-test/pruefen.mjs:205:249)
-    at async file:///home/runner/work/Hochzeit/Hochzeit/android-test/pruefen.mjs:214:3
+<ref *1> Error: spawnSync convert ENOENT
+    at Object.spawnSync (node:internal/child_process:1120:20)
+    at spawnSync (node:child_process:902:24)
+    at execFileSync (node:child_process:945:15)
+    at bild (file:///home/runner/work/Hochzeit/Hochzeit/android-test/pruefen.mjs:51:36)
+    at file:///home/runner/work/Hochzeit/Hochzeit/android-test/pruefen.mjs:214:30 {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'spawnSync convert',
+  path: 'convert',
+  spawnargs: [
+    '/tmp/aus/bilder/hell-00-start.png',
+    '-quality',
+    '80',
+    '/tmp/aus/bilder/hell-00-start.jpg'
+  ],
+  error: [Circular *1],
+  status: null,
+  signal: null,
+  output: null,
+  pid: 0,
+  stdout: undefined,
+  stderr: undefined
+}
 
 Node.js v22.23.5

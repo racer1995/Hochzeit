@@ -41,3 +41,5 @@ system-images;android-37.2;google_apis_ps16k;x86_64
 15:09:13 Prüfung beendet mit 1
 15:09:32 lade system-images;android-36;google_apis_playstore;x86_64
 15:10:46 Android läuft, warte auf Chrome
+15:11:02 Chrome bereit: system-images;android-36;google_apis_playstore;x86_64
+15:11:22 Prüfung beendet mit 1

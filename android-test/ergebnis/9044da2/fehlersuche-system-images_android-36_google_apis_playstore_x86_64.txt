@@ -1,0 +1,18 @@
+package:/data/app/~~4CUiDrZ81-jC4v74s_ZAGQ==/com.android.chrome--DstLsEC7SOERExO9R8PTA==/Chrome.apk
+package:com.google.android.overlay.googlewebview
+package:com.google.android.webview
+package:com.android.chrome
+    versionName=133.0.6943.137
+    pkgFlags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA UPDATED_SYSTEM_APP ALLOW_BACKUP KILL_AFTER_RESTORE RESTORE_ANY_VERSION ]
+    User 0: ceDataInode=344471 deDataInode=57795 installed=true hidden=false suspended=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false quarantined=false
+    versionName=133.0.6943.137
+    pkgFlags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA ALLOW_BACKUP ]
+    User 0: ceDataInode=0 deDataInode=0 installed=true hidden=false suspended=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false quarantined=false
+RUNNING_UNLOCKED
+  mCurrentFocus=Window{7f74143 u0 com.android.chrome/com.google.android.apps.chrome.Main}
+0000000000000000: 00000002 00000000 00010000 0001 01 19288 @chrome_devtools_remote
+0000000000000000: 00000002 00000000 00010000 0001 01 20169 @stetho_com.google.android.apps.messaging_devtools_remote
+12-27 15:11:22.057  4219  4226 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~4CUiDrZ81-jC4v74s_ZAGQ==/com.android.chrome--DstLsEC7SOERExO9R8PTA==/oat/x86_64/Chrome.odex) is kOatUpToDate with filter 'verify' executable 'false'
+12-27 15:11:22.408  3285  3285 W JobInfo : Job 'com.android.chrome/org.chromium.components.background_task_scheduler.internal.BackgroundTaskJobService#54' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-27 15:11:22.408   656   671 W JobInfo : Job 'com.android.chrome/org.chromium.components.background_task_scheduler.internal.BackgroundTaskJobService#54' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-27 15:11:22.478   656   965 I ActivityManager: Start proc 4237:com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:1/u0ai1 for  {com.android.chrome/org.chromium.content.app.SandboxedProcessService0:1}
