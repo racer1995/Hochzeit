@@ -32,3 +32,4 @@ Vulkan = off
 15:49:37 ruhig: 8, Neustarts: 0
 15:49:41 Chrome bereit: system-images;android-37.2;google_apis_playstore;x86_64
 15:50:35 Prüfung beendet mit 1
+15:50:44 Prüfung kam auf keinem Android zustande
