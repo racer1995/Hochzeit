@@ -34,3 +34,24 @@
 15:46:50 Chrome-Start 6 misslungen: undefined kein Ziel · system_server 
 15:47:02 adb-Fehler shell pidof com.android.chrome Command failed: adb shell pidof com.android.chrome
 15:47:02 Neustart misslungen
+15:47:25 Gruppe menue abgebrochen: Zeitüberschreitung Page.navigate
+15:47:26 adb-Fehler shell settings put system user_rotation 0; settings put system font_scale 1.0; wm density  Command failed: adb shell settings put system user_rotation 0; settings put system font_scale 1.0; wm density reset
+15:47:26 adb-Fehler shell am force-stop com.android.chrome cmd: Can't find service: activity
+
+15:47:28 adb-Fehler shell cmd package resolve-activity --brief -a android.intent.action.VIEW -d http://localho cmd: Can't find service: package
+
+15:47:36 Chrome-Start 1 misslungen: undefined kein Ziel · system_server 16407
+15:47:51 adb-Fehler shell am start -f 0x10000020 -a android.intent.action.VIEW -d 'http://localhost:8123/kontr Command failed: adb shell am start -f 0x10000020 -a android.intent.action.VIEW -d 'http://localhost:8123/kontrolle.html'
+15:47:59 Chrome-Start 2 misslungen: com.android.chrome/com.google.android.apps.chrome.IntentDispatcher  · system_server 18558
+15:48:14 adb-Fehler shell am force-stop com.android.chrome Command failed: adb shell am force-stop com.android.chrome
+15:48:15 adb-Fehler shell cmd package resolve-activity --brief -a android.intent.action.VIEW -d http://localho cmd: Can't find service: package
+
+15:48:23 adb-Fehler shell pidof system_server Command failed: adb shell pidof system_server
+15:48:23 Chrome-Start 3 misslungen: undefined kein Ziel · system_server 
+15:48:36 adb-Fehler shell am force-stop com.android.chrome Command failed: adb shell am force-stop com.android.chrome
+15:48:37 adb-Fehler shell cmd package resolve-activity --brief -a android.intent.action.VIEW -d http://localho cmd: Can't find service: package
+
+15:48:46 Chrome-Start 4 misslungen: undefined kein Ziel · system_server 22381
+15:49:08 Chrome gestartet (com.android.chrome/com.google.android.apps.chrome.IntentDispatcher), Versuch 5
+15:49:16 Eichung ohne Treffer
+15:49:16 Eichung hoch: links 0, oben 210, unten 2273, dpr 2.625, innen 310

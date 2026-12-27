@@ -53,5 +53,13 @@
   "status": "Testproblem",
   "text": "keine Verbindung zu Chrome",
   "bilder": []
+ },
+ {
+  "modus": "hell",
+  "gruppe": "menue",
+  "name": "Gruppe abgebrochen",
+  "status": "Testproblem",
+  "text": "Zeitüberschreitung Page.navigate",
+  "bilder": []
  }
 ]
