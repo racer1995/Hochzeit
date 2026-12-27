@@ -1,0 +1,22 @@
+cmd: Can't find service: package
+cmd: Can't find service: package
+Can't find service: package
+cmd: Can't find service: activity
+Can't find service: window
+12-27 15:12:35.008  2905  3136 I serviceentitlement: (REDACTED) [CredManRegistrationManager] [%s] Data length [%d] to register
+12-27 15:12:35.039  2905  3136 I serviceentitlement: (REDACTED) [CredManRegistrationManager] [%s] register #1
+12-27 15:12:35.040  2905  3136 I serviceentitlement: (REDACTED) [CredManRegistrationManager] [%s] register credential
+12-27 15:12:35.040  2905  3136 I serviceentitlement: (REDACTED) [CredManRegistrationManager] [%s] register #2
+12-27 15:12:35.040  2905  3136 I serviceentitlement: (REDACTED) [CredManRegistrationManager] [%s] register credential
+12-27 15:12:35.994  2930  2930 I adbd    : adbd service requested 'shell,v2,raw:cmd package resolve-activity --brief -a android.intent.action.VIEW -d http://localhost:8123/ -p com.android.chrome'
+12-27 15:12:38.782  2905  3101 I Trustlet_Onbody: (REDACTED) isChromeOsDevice: %s
+12-27 15:12:39.118  2905  2905 I serviceentitlement: (REDACTED) [CredManRegistrationManager] [%s][%s] Success to register credentials
+12-27 15:12:39.481  2362  2927 I Nearby  : (REDACTED) is blocked device type %s, isAuto=%s, isIot=%s, isLatchsky=%s, isChinaWearable=%s, isTv=%s, isWearable=%s (supportWearOs=%s), isChromeOsDevice=%s (supportChromeOs=%s)
+12-27 15:12:39.719  2905  2905 I serviceentitlement: (REDACTED) [CredManRegistrationManager] [%s][%s] Success to register credentials
+12-27 15:12:41.945  2362  3196 I Nearby  : (REDACTED) is blocked device type %s, isAuto=%s, isIot=%s, isLatchsky=%s, isChinaWearable=%s, isTv=%s, isWearable=%s (supportWearOs=%s), isChromeOsDevice=%s (supportChromeOs=%s)
+12-27 15:12:41.982  2905  3616 W SyntheticOperationsLogg: SyntheticOperationsLogger unable to log "com.google.android.gms.chromesync"'s use of "change_component_enabled_state" because installOperationsCollector never executed [CONTEXT service_id=238 ]
+12-27 15:12:42.274  2362  3090 I Nearby  : (REDACTED) is blocked device type %s, isAuto=%s, isIot=%s, isLatchsky=%s, isChinaWearable=%s, isTv=%s, isWearable=%s (supportWearOs=%s), isChromeOsDevice=%s (supportChromeOs=%s)
+12-27 15:12:43.212  2362  3196 I Nearby  : (REDACTED) is blocked device type %s, isAuto=%s, isIot=%s, isLatchsky=%s, isChinaWearable=%s, isTv=%s, isWearable=%s (supportWearOs=%s), isChromeOsDevice=%s (supportChromeOs=%s)
+12-27 15:12:43.586  1769  1813 F libc    : Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 1813 (RegionSampling), pid 1769 (surfaceflinger)
+12-27 15:12:46.239  2930  2930 I adbd    : adbd service requested 'shell,v2,raw:pm path com.android.chrome'
+12-27 15:12:46.304  2930  2930 I adbd    : adbd service requested 'shell,v2,raw:dumpsys package com.android.chrome'
