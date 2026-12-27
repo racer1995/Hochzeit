@@ -241,5 +241,69 @@
    "hell-problem-21.jpg"
   ],
   "s": 3
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Große Schrift",
+  "name": "Schrift 130 %",
+  "status": "Fehler",
+  "text": "Seite 866px breit, dpr 2.625, Text 17px | abgeschnittener Text: B.sr,B.sr | Allergien: Tastatur öffnet sich nicht | Allergien: Feld bei offener Tastatur verdeckt (oben 0, unten 0, sichtbar 61–331) | Allergien: getippt „Nuss“, im Feld steht „“",
+  "bilder": [
+   "hell-gross-Schrift130-passwort.jpg",
+   "hell-gross-Schrift130-start.jpg",
+   "hell-gross-Schrift130-geschichte.jpg",
+   "hell-gross-Schrift130-ablauf.jpg",
+   "hell-gross-Schrift130-rsvp.jpg",
+   "hell-gross-Schrift130-kontakt.jpg",
+   "hell-gross-Schrift130-tastatur.jpg"
+  ],
+  "s": 77
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Große Schrift",
+  "name": "Schrift 200 %",
+  "status": "Fehler",
+  "text": "Seite 866px breit, dpr 2.625, Text 17px | abgeschnittener Text: B.sr,B.sr | Allergien: Tastatur öffnet sich nicht | Allergien: Feld bei offener Tastatur verdeckt (oben 0, unten 0, sichtbar 61–331) | Allergien: getippt „Nuss“, im Feld steht „“",
+  "bilder": [
+   "hell-gross-Schrift200-passwort.jpg",
+   "hell-gross-Schrift200-start.jpg",
+   "hell-gross-Schrift200-geschichte.jpg",
+   "hell-gross-Schrift200-ablauf.jpg",
+   "hell-gross-Schrift200-rsvp.jpg",
+   "hell-gross-Schrift200-kontakt.jpg",
+   "hell-gross-Schrift200-tastatur.jpg"
+  ],
+  "s": 74
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Große Schrift",
+  "name": "Anzeige größte Stufe",
+  "status": "Testproblem",
+  "text": " Chrome startet nicht",
+  "bilder": [
+   "hell-problem-24.jpg"
+  ],
+  "s": 183
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Große Schrift",
+  "name": "Schrift 130 % und größte Anzeige",
+  "status": "Testproblem",
+  "text": " Chrome startet nicht",
+  "bilder": [
+   "hell-problem-25.jpg"
+  ],
+  "s": 185
+ },
+ {
+  "modus": "hell",
+  "gruppe": "gross",
+  "name": "Gruppe abgebrochen",
+  "status": "Testproblem",
+  "text": "Chrome startet nicht",
+  "bilder": []
  }
 ]

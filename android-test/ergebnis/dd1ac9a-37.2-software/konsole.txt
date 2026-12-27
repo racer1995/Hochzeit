@@ -79,3 +79,78 @@
 15:59:07 [hell] Testproblem: Darstellung / quer: Breite, Leiste, Drehen verliert keine Eingaben (3s)  JS: TypeError: Cannot set properties of null (setting 'value')
     at <anonymous>:1:49
     at <anonymous>:1:138
+15:59:22 Chrome gestartet (com.android.chrome/com.google.android.apps.chrome.IntentDispatcher), Versuch 1
+15:59:30 Eichung ohne Treffer
+15:59:30 Eichung hoch: links 0, oben 1404, unten 2273, dpr 2.625, innen 331
+15:59:59 Eichung ohne Treffer
+15:59:59 Eichung hoch: links 0, oben 1404, unten 2273, dpr 2.625, innen 331
+16:00:27 [hell] Fehler: Große Schrift / Schrift 130 % (77s) Seite 866px breit, dpr 2.625, Text 17px | abgeschnittener Text: B.sr,B.sr | Allergien: Tastatur öffnet sich nicht | Allergien: Feld bei offener Tastatur verdeckt (oben 0, unten 0, sichtbar 61–331) | Allergien: getippt „Nuss“, im Feld steht „“
+16:00:42 Chrome gestartet (com.android.chrome/com.google.android.apps.chrome.IntentDispatcher), Versuch 1
+16:00:47 Eichung ohne Treffer
+16:00:47 Eichung hoch: links 0, oben 1404, unten 2273, dpr 2.625, innen 331
+16:01:15 Eichung ohne Treffer
+16:01:15 Eichung hoch: links 0, oben 1404, unten 2273, dpr 2.625, innen 331
+16:01:43 [hell] Fehler: Große Schrift / Schrift 200 % (74s) Seite 866px breit, dpr 2.625, Text 17px | abgeschnittener Text: B.sr,B.sr | Allergien: Tastatur öffnet sich nicht | Allergien: Feld bei offener Tastatur verdeckt (oben 0, unten 0, sichtbar 61–331) | Allergien: getippt „Nuss“, im Feld steht „“
+16:02:00 adb-Fehler shell pidof com.android.chrome Command failed: adb shell pidof com.android.chrome
+16:02:00 adb-Fehler shell pidof system_server Command failed: adb shell pidof system_server
+16:02:00 Chrome-Start 1 misslungen: com.android.chrome/com.google.android.apps.chrome.IntentDispatcher Starting: Intent { act=android.intent.action.VIEW dat=http://localhost:8123/... flg=0x10000020 cmp=com.android.chrome/com.google.android.apps.chrome.IntentDispatcher } · system_server 
+16:02:15 adb-Fehler shell am force-stop com.android.chrome Command failed: adb shell am force-stop com.android.chrome
+16:02:17 adb-Fehler shell cmd package resolve-activity --brief -a android.intent.action.VIEW -d http://localho cmd: Can't find service: package
+
+16:02:25 Chrome-Start 2 misslungen: undefined kein Ziel · system_server 4116
+16:02:47 Chrome-Start 3 misslungen: undefined kein Ziel · system_server 6234
+16:02:59 adb-Fehler shell am force-stop com.android.chrome cmd: Can't find service: activity
+
+16:03:08 Chrome-Start 4 misslungen: undefined kein Ziel · system_server 7222
+16:03:24 adb-Fehler shell am start -f 0x10000020 -a android.intent.action.VIEW -d 'http://localhost:8123/kontr Command failed: adb shell am start -f 0x10000020 -a android.intent.action.VIEW -d 'http://localhost:8123/kontrolle.html'
+16:03:32 Chrome-Start 5 misslungen: com.android.chrome/com.google.android.apps.chrome.IntentDispatcher  · system_server 9412
+16:03:54 Chrome-Start 6 misslungen: undefined kein Ziel · system_server 11399
+16:04:06 adb-Fehler shell pidof com.android.chrome Command failed: adb shell pidof com.android.chrome
+16:04:49 [hell] Testproblem: Große Schrift / Anzeige größte Stufe (183s)  Chrome startet nicht
+16:04:49 adb-Fehler shell wm density reset cmd: Can't find service: window
+
+16:05:00 adb-Fehler shell am start -f 0x10000020 -a android.intent.action.VIEW -d 'http://localhost:8123/kontr Command failed: adb shell am start -f 0x10000020 -a android.intent.action.VIEW -d 'http://localhost:8123/kontrolle.html'
+16:05:08 Chrome-Start 1 misslungen: com.android.chrome/com.google.android.apps.chrome.IntentDispatcher  · system_server 16798
+16:05:30 adb-Fehler shell pidof system_server Command failed: adb shell pidof system_server
+16:05:30 Chrome-Start 2 misslungen: undefined kein Ziel · system_server 
+16:05:42 adb-Fehler shell am force-stop com.android.chrome cmd: Can't find service: activity
+
+16:05:43 adb-Fehler shell cmd package resolve-activity --brief -a android.intent.action.VIEW -d http://localho cmd: Can't find service: package
+
+16:05:51 Chrome-Start 3 misslungen: undefined kein Ziel · system_server 19845 20806
+16:06:06 adb-Fehler shell am force-stop com.android.chrome Command failed: adb shell am force-stop com.android.chrome
+16:06:08 adb-Fehler shell cmd package resolve-activity --brief -a android.intent.action.VIEW -d http://localho cmd: Can't find service: package
+
+16:06:16 Chrome-Start 4 misslungen: undefined kein Ziel · system_server 21930
+16:06:37 adb-Fehler shell pidof system_server Command failed: adb shell pidof system_server
+16:06:37 Chrome-Start 5 misslungen: undefined kein Ziel · system_server 
+16:06:51 adb-Fehler shell am force-stop com.android.chrome Command failed: adb shell am force-stop com.android.chrome
+16:06:53 adb-Fehler shell cmd package resolve-activity --brief -a android.intent.action.VIEW -d http://localho cmd: Can't find service: package
+
+16:07:01 Chrome-Start 6 misslungen: undefined kein Ziel · system_server 25335
+16:07:13 adb-Fehler shell pidof com.android.chrome Command failed: adb shell pidof com.android.chrome
+16:07:56 [hell] Testproblem: Große Schrift / Schrift 130 % und größte Anzeige (185s)  Chrome startet nicht
+16:08:09 adb-Fehler shell pidof system_server Command failed: adb shell pidof system_server
+16:08:09 Chrome-Start 1 misslungen: undefined kein Ziel · system_server 
+16:08:21 adb-Fehler shell am force-stop com.android.chrome Command failed: adb shell am force-stop com.android.chrome
+16:08:23 adb-Fehler shell cmd package resolve-activity --brief -a android.intent.action.VIEW -d http://localho cmd: Can't find service: package
+
+16:08:31 Chrome-Start 2 misslungen: undefined kein Ziel · system_server 31920
+16:08:52 adb-Fehler shell pidof system_server Command failed: adb shell pidof system_server
+16:08:52 Chrome-Start 3 misslungen: undefined kein Ziel · system_server 
+16:09:04 adb-Fehler shell am force-stop com.android.chrome cmd: Can't find service: activity
+
+16:09:06 adb-Fehler shell cmd package resolve-activity --brief -a android.intent.action.VIEW -d http://localho cmd: Can't find service: package
+
+16:09:14 Chrome-Start 4 misslungen: undefined kein Ziel · system_server 2753
+16:09:36 adb-Fehler shell pidof system_server Command failed: adb shell pidof system_server
+16:09:36 Chrome-Start 5 misslungen: undefined kein Ziel · system_server 
+16:09:48 adb-Fehler shell am force-stop com.android.chrome Command failed: adb shell am force-stop com.android.chrome
+16:09:49 adb-Fehler shell cmd package resolve-activity --brief -a android.intent.action.VIEW -d http://localho cmd: Can't find service: package
+
+16:09:58 Chrome-Start 6 misslungen: undefined kein Ziel · system_server 6068
+16:10:10 adb-Fehler shell pidof com.android.chrome Command failed: adb shell pidof com.android.chrome
+16:10:10 Gruppe gross abgebrochen: Chrome startet nicht
+16:10:20 Chrome-Start 1 misslungen: undefined kein Ziel · system_server 7163
+16:10:42 Chrome gestartet (com.android.chrome/com.google.android.apps.chrome.IntentDispatcher), Versuch 2
+16:10:49 Eichung hoch: links 0, oben 210, unten 2273, dpr 2.625, innen 786
