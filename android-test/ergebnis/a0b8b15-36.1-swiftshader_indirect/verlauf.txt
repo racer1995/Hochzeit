@@ -1,0 +1,3 @@
+15:30:46 Chrome gestartet (com.android.chrome/com.google.android.apps.chrome.IntentDispatcher), Versuch 1
+15:30:49 adb-Fehler shell uiautomator dump /data/local/tmp/u.xml >/dev/null 2>&1 Command failed: adb shell uiautomator dump /data/local/tmp/u.xml >/dev/null 2>&1
+15:30:52 Eichung hoch: oben 210, unten 2273, dpr 2.625, innen 786

@@ -1,0 +1,138 @@
+--------- beginning of crash
+12-27 15:30:49.353  5292  5316 E AndroidRuntime: FATAL EXCEPTION: UiAutomation
+12-27 15:30:49.353  5292  5316 E AndroidRuntime: PID: 5292
+12-27 15:30:49.353  5292  5316 E AndroidRuntime: java.lang.RuntimeException: Bad file descriptor
+12-27 15:30:49.353  5292  5316 E AndroidRuntime: 	at android.os.BinderProxy.transactNative(Native Method)
+12-27 15:30:49.353  5292  5316 E AndroidRuntime: 	at android.os.BinderProxy.transact(BinderProxy.java:599)
+12-27 15:30:49.353  5292  5316 E AndroidRuntime: 	at android.accessibilityservice.IAccessibilityServiceConnection$Stub$Proxy.findAccessibilityNodeInfoByAccessibilityId(IAccessibilityServiceConnection.java:1233)
+12-27 15:30:49.353  5292  5316 E AndroidRuntime: 	at android.view.accessibility.AccessibilityInteractionClient.findAccessibilityNodeInfoByAccessibilityId(AccessibilityInteractionClient.java:671)
+12-27 15:30:49.353  5292  5316 E AndroidRuntime: 	at android.view.accessibility.AccessibilityNodeInfo.refresh(AccessibilityNodeInfo.java:1345)
+12-27 15:30:49.353  5292  5316 E AndroidRuntime: 	at android.view.accessibility.AccessibilityCache$AccessibilityNodeRefresher.refreshNode(AccessibilityCache.java:933)
+12-27 15:30:49.353  5292  5316 E AndroidRuntime: 	at android.view.accessibility.AccessibilityCache.onAccessibilityEvent(AccessibilityCache.java:309)
+12-27 15:30:49.353  5292  5316 E AndroidRuntime: 	at android.view.accessibility.AccessibilityInteractionClient.onAccessibilityEvent(AccessibilityInteractionClient.java:1172)
+12-27 15:30:49.353  5292  5316 E AndroidRuntime: 	at android.accessibilityservice.AccessibilityService$IAccessibilityServiceClientWrapper.lambda$onAccessibilityEvent$2(AccessibilityService.java:2993)
+12-27 15:30:49.353  5292  5316 E AndroidRuntime: 	at android.accessibilityservice.AccessibilityService$IAccessibilityServiceClientWrapper.$r8$lambda$BK9U4O9uTvtOrxe1k6nU74w4nWg(Unknown Source:0)
+12-27 15:30:49.353  5292  5316 E AndroidRuntime: 	at android.accessibilityservice.AccessibilityService$IAccessibilityServiceClientWrapper$$ExternalSyntheticLambda8.run(D8$$SyntheticClass:0)
+12-27 15:30:49.353  5292  5316 E AndroidRuntime: 	at android.os.Handler.handleCallback(Handler.java:1070)
+12-27 15:30:49.353  5292  5316 E AndroidRuntime: 	at android.os.Handler.dispatchMessage(Handler.java:125)
+12-27 15:30:49.353  5292  5316 E AndroidRuntime: 	at android.os.Looper.dispatchMessage(Looper.java:333)
+12-27 15:30:49.353  5292  5316 E AndroidRuntime: 	at android.os.Looper.loopOnce(Looper.java:263)
+12-27 15:30:49.353  5292  5316 E AndroidRuntime: 	at android.os.Looper.loop(Looper.java:367)
+12-27 15:30:49.353  5292  5316 E AndroidRuntime: 	at android.os.HandlerThread.run(HandlerThread.java:139)
+12-27 15:30:49.353  5292  5316 E AndroidRuntime: Couldn't report crash. Here's the crash:
+12-27 15:30:49.353  5292  5316 E AndroidRuntime: java.lang.RuntimeException: Bad file descriptor
+12-27 15:30:49.353  5292  5316 E AndroidRuntime: 	at android.os.BinderProxy.transactNative(Native Method)
+12-27 15:30:49.353  5292  5316 E AndroidRuntime: 	at android.os.BinderProxy.transact(BinderProxy.java:599)
+12-27 15:30:49.353  5292  5316 E AndroidRuntime: 	at android.accessibilityservice.IAccessibilityServiceConnection$Stub$Proxy.findAccessibilityNodeInfoByAccessibilityId(IAccessibilityServiceConnection.java:1233)
+12-27 15:30:49.353  5292  5316 E AndroidRuntime: 	at android.view.accessibility.AccessibilityInteractionClient.findAccessibilityNodeInfoByAccessibilityId(AccessibilityInteractionClient.java:671)
+12-27 15:30:49.353  5292  5316 E AndroidRuntime: 	at android.view.accessibility.AccessibilityNodeInfo.refresh(AccessibilityNodeInfo.java:1345)
+12-27 15:30:49.353  5292  5316 E AndroidRuntime: 	at android.view.accessibility.AccessibilityCache$AccessibilityNodeRefresher.refreshNode(AccessibilityCache.java:933)
+12-27 15:30:49.353  5292  5316 E AndroidRuntime: 	at android.view.accessibility.AccessibilityCache.onAccessibilityEvent(AccessibilityCache.java:309)
+12-27 15:30:49.353  5292  5316 E AndroidRuntime: 	at android.view.accessibility.AccessibilityInteractionClient.onAccessibilityEvent(AccessibilityInteractionClient.java:1172)
+12-27 15:30:49.353  5292  5316 E AndroidRuntime: 	at android.accessibilityservice.AccessibilityService$IAccessibilityServiceClientWrapper.lambda$onAccessibilityEvent$2(AccessibilityService.java:2993)
+12-27 15:30:49.353  5292  5316 E AndroidRuntime: 	at android.accessibilityservice.AccessibilityService$IAccessibilityServiceClientWrapper.$r8$lambda$BK9U4O9uTvtOrxe1k6nU74w4nWg(Unknown Source:0)
+12-27 15:30:49.353  5292  5316 E AndroidRuntime: 	at android.accessibilityservice.AccessibilityService$IAccessibilityServiceClientWrapper$$ExternalSyntheticLambda8.run(D8$$SyntheticClass:0)
+12-27 15:30:49.353  5292  5316 E AndroidRuntime: 	at android.os.Handler.handleCallback(Handler.java:1070)
+12-27 15:30:49.353  5292  5316 E AndroidRuntime: 	at android.os.Handler.dispatchMessage(Handler.java:125)
+12-27 15:30:49.353  5292  5316 E AndroidRuntime: 	at android.os.Looper.dispatchMessage(Looper.java:333)
+12-27 15:30:49.353  5292  5316 E AndroidRuntime: 	at android.os.Looper.loopOnce(Looper.java:263)
+12-27 15:30:49.353  5292  5316 E AndroidRuntime: 	at android.os.Looper.loop(Looper.java:367)
+12-27 15:30:49.353  5292  5316 E AndroidRuntime: 	at android.os.HandlerThread.run(HandlerThread.java:139)
+12-27 15:30:49.353  5292  5316 E AndroidRuntime: Error reporting crash. Here's the error:
+12-27 15:30:49.353  5292  5316 E AndroidRuntime: java.lang.RuntimeException: Bad file descriptor
+12-27 15:30:49.353  5292  5316 E AndroidRuntime: 	at android.os.BinderProxy.transactNative(Native Method)
+12-27 15:30:49.353  5292  5316 E AndroidRuntime: 	at android.os.BinderProxy.transact(BinderProxy.java:599)
+12-27 15:30:49.353  5292  5316 E AndroidRuntime: 	at android.app.IActivityManager$Stub$Proxy.handleApplicationCrash(IActivityManager.java:6179)
+12-27 15:30:49.353  5292  5316 E AndroidRuntime: 	at com.android.internal.os.RuntimeInit$KillApplicationHandler.uncaughtException(RuntimeInit.java:165)
+12-27 15:30:49.353  5292  5316 E AndroidRuntime: 	at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1098)
+12-27 15:30:49.353  5292  5316 E AndroidRuntime: 	at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1093)
+12-27 15:30:49.353  5292  5316 E AndroidRuntime: 	at java.lang.Thread.dispatchUncaughtException(Thread.java:3377)
+12-27 15:30:52.943  5378  5378 F libc    : Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 5378 (screencap), pid 5378 (screencap)
+12-27 15:30:53.195  5386  5386 F DEBUG   : *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+12-27 15:30:53.195  5386  5386 F DEBUG   : Build fingerprint: 'google/sdk_gphone64_x86_64/emu64xa:16/BE4B.251210.005/14574095:user/release-keys'
+12-27 15:30:53.195  5386  5386 F DEBUG   : Kernel Release: '6.12.38-android16-5-gbb9513914902-ab13996879'
+12-27 15:30:53.195  5386  5386 F DEBUG   : Revision: '0'
+12-27 15:30:53.195  5386  5386 F DEBUG   : ABI: 'x86_64'
+12-27 15:30:53.195  5386  5386 F DEBUG   : Timestamp: 2026-12-27 15:30:53.026347221+0000
+12-27 15:30:53.195  5386  5386 F DEBUG   : Process uptime: 1s
+12-27 15:30:53.195  5386  5386 F DEBUG   : Executable: /system/bin/screencap
+12-27 15:30:53.195  5386  5386 F DEBUG   : Cmdline: screencap -p
+12-27 15:30:53.195  5386  5386 F DEBUG   : pid: 5378, tid: 5378, name: screencap  >>> screencap <<<
+12-27 15:30:53.195  5386  5386 F DEBUG   : uid: 2000
+12-27 15:30:53.195  5386  5386 F DEBUG   : signal 6 (SIGABRT), code -1 (SI_QUEUE), fault addr --------
+12-27 15:30:53.195  5386  5386 F DEBUG   : Abort message: 'Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma'
+12-27 15:30:53.195  5386  5386 F DEBUG   :     rax 0000000000000000  rbx 0000000000001502  rcx 00007dea76531ce4  rdx 0000000000000006
+12-27 15:30:53.195  5386  5386 F DEBUG   :     r8  00007ffdfb534ac0  r9  00007ffdfb534ac0  r10 00007ffdfb534a80  r11 0000000000000217
+12-27 15:30:53.195  5386  5386 F DEBUG   :     r12 00007dea769e6010  r13 00007260aea8f000  r14 0000000000001502  r15 00007de8ada08d70
+12-27 15:30:53.195  5386  5386 F DEBUG   :     rdi 0000000000001502  rsi 0000000000001502
+12-27 15:30:53.195  5386  5386 F DEBUG   :     rbp 00007ffdfb534b20  rsp 00007ffdfb534a80  rip 00007dea76531ce4  err 0000000000000000
+12-27 15:30:53.195  5386  5386 F DEBUG   : 11 total frames
+12-27 15:30:53.195  5386  5386 F DEBUG   : backtrace:
+12-27 15:30:53.195  5386  5386 F DEBUG   :       #00 pc 000000000006fce4  /apex/com.android.runtime/lib64/bionic/libc.so (abort+196) (BuildId: 3f8afd2a8485f380e843af6d787a9af4)
+12-27 15:30:53.195  5386  5386 F DEBUG   :       #01 pc 000000000000c27d  /system/lib64/liblog.so (__android_log_default_aborter+13) (BuildId: b23f78b6d97e699808c03a27da4c6517)
+12-27 15:30:53.195  5386  5386 F DEBUG   :       #02 pc 000000000000c3eb  /system/lib64/liblog.so (__android_log_assert+315) (BuildId: b23f78b6d97e699808c03a27da4c6517)
+12-27 15:30:53.195  5386  5386 F DEBUG   :       #03 pc 00000000000057b1  /vendor/lib64/hw/mapper.ranchu.so ((anonymous namespace)::GoldfishMapper::readFromHost(cb_handle_t const&) const+449) (BuildId: 36d27c0f6da68e62c2c69e2d16d54c3a)
+12-27 15:30:53.195  5386  5386 F DEBUG   :       #04 pc 00000000000053c2  /vendor/lib64/hw/mapper.ranchu.so ((anonymous namespace)::GoldfishMapper::GoldfishMapper()::'lambda'(native_handle const*, unsigned long, ARect, int, void**)::__invoke(native_handle cons
+12-27 15:30:53.195  5386  5386 F DEBUG   :       #05 pc 000000000004c29f  /system/lib64/libui.so (android::Gralloc5Mapper::lock(native_handle const*, unsigned long, android::Rect const&, int, void**, int*, int*) const+63) (BuildId: 96dec685e3aab7e663a4caac6aa0
+12-27 15:30:53.195  5386  5386 F DEBUG   :       #06 pc 0000000000034a54  /system/lib64/libui.so (android::GraphicBufferMapper::lock(native_handle const*, long, android::Rect const&, android::base::unique_fd_impl<android::base::DefaultCloser>&&)+148) (BuildId:
+12-27 15:30:53.195  5386  5386 F DEBUG   :       #07 pc 00000000000346ee  /system/lib64/libui.so (android::GraphicBuffer::lockAsync(unsigned long, unsigned long, android::Rect const&, void**, int, int*, int*)+286) (BuildId: 96dec685e3aab7e663a4caac6aa05e85)
+12-27 15:30:53.195  5386  5386 F DEBUG   :       #08 pc 0000000000034573  /system/lib64/libui.so (android::GraphicBuffer::lock(unsigned int, void**, int*, int*)+67) (BuildId: 96dec685e3aab7e663a4caac6aa05e85)
+12-27 15:30:53.195  5386  5386 F DEBUG   :       #09 pc 0000000000004f8e  /system/bin/screencap (main+2622) (BuildId: 56c75b138bfe6b0da9a8f977ee1f52fb)
+12-27 15:30:53.195  5386  5386 F DEBUG   :       #10 pc 0000000000064415  /apex/com.android.runtime/lib64/bionic/libc.so (__libc_init+117) (BuildId: 3f8afd2a8485f380e843af6d787a9af4)
+      1 12-27 15:30:52.943 F/libc    ( 5378): Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 5378 (screencap), pid 5378 (screencap)
+      1 12-27 15:30:53.195 F/DEBUG   ( 5386): Abort message: 'Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma'
+package:/data/app/~~_-QC6gfFo4P4rKDLLabUHA==/com.android.chrome-BocsTSPp1v3a_j9lv94vtQ==/Chrome.apk
+package:com.google.android.overlay.googlewebview
+package:com.google.android.webview
+package:com.android.chrome
+    versionName=134.0.6998.135
+    pkgFlags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA UPDATED_SYSTEM_APP ALLOW_BACKUP KILL_AFTER_RESTORE RESTORE_ANY_VERSION ]
+    User 0: ceDataInode=344483 deDataInode=57810 installed=true hidden=false suspended=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false quarantined=false
+    versionName=134.0.6998.135
+    pkgFlags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA ALLOW_BACKUP KILL_AFTER_RESTORE ]
+    User 0: ceDataInode=0 deDataInode=0 installed=true hidden=false suspended=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false quarantined=false
+RUNNING_UNLOCKED
+  mCurrentFocus=Window{2beaa2d u0 com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity}
+0000000000000000: 00000002 00000000 00010000 0001 01 28039 @chrome_devtools_remote
+0000000000000000: 00000002 00000000 00010000 0001 01 24659 @stetho_com.google.android.apps.messaging_devtools_remote
+0000000000000000: 00000002 00000000 00010000 0001 01 25624 @stetho_com.google.android.apps.messaging:rcs_devtools_remote
+12-27 15:30:51.296  1593  1593 I 43-CredManRegistrationM: (REDACTED) [%s][%s] Success to register credentials
+12-27 15:30:51.399  1593  1593 I 43-CredManRegistrationM: (REDACTED) [%s][%s] Success to register credentials
+12-27 15:30:51.467  1593  1593 I 43-CredManRegistrationM: (REDACTED) [%s][%s] Success to register credentials
+12-27 15:30:51.651  1593  1593 I 43-CredManRegistrationM: (REDACTED) [%s][%s] Success to register credentials
+12-27 15:30:51.718  1593  1593 I 43-CredManRegistrationM: (REDACTED) [%s][%s] Success to register credentials
+12-27 15:30:51.831  1593  1593 I 43-CredManRegistrationM: (REDACTED) [%s][%s] Success to register credentials
+12-27 15:30:51.889  1593  1593 I 43-CredManRegistrationM: (REDACTED) [%s][%s] Success to register credentials
+12-27 15:30:51.938  1593  1593 I 43-CredManRegistrationM: (REDACTED) [%s][%s] Success to register credentials
+12-27 15:30:52.030  1593  1593 I 43-CredManRegistrationM: (REDACTED) [%s][%s] Success to register credentials
+12-27 15:30:52.220  1593  1593 I 43-CredManRegistrationM: (REDACTED) [%s][%s] Success to register credentials
+12-27 15:30:52.338  1593  1593 I 43-CredManRegistrationM: (REDACTED) [%s][%s] Success to register credentials
+12-27 15:30:52.369  1593  1593 I 43-CredManRegistrationM: (REDACTED) [%s][%s] Success to register credentials
+12-27 15:30:52.466  1593  1593 I 43-CredManRegistrationM: (REDACTED) [%s][%s] Success to register credentials
+12-27 15:30:52.492  1593  1593 I 43-CredManRegistrationM: (REDACTED) [%s][%s] Success to register credentials
+12-27 15:30:52.537  1593  1593 I 43-CredManRegistrationM: (REDACTED) [%s][%s] Success to register credentials
+12-27 15:30:52.579  1593  1593 I 43-CredManRegistrationM: (REDACTED) [%s][%s] Success to register credentials
+12-27 15:30:52.651  1593  1593 I 43-CredManRegistrationM: (REDACTED) [%s][%s] Success to register credentials
+12-27 15:30:52.722  1593  1593 I 43-CredManRegistrationM: (REDACTED) [%s][%s] Success to register credentials
+12-27 15:30:52.917  1593  1593 I 43-CredManRegistrationM: (REDACTED) [%s][%s] Success to register credentials
+12-27 15:30:52.943  5378  5378 F libc    : Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 5378 (screencap), pid 5378 (screencap)
+12-27 15:30:53.021  1593  1593 I 43-CredManRegistrationM: (REDACTED) [%s][%s] Success to register credentials
+12-27 15:30:53.061  1593  1593 I 43-CredManRegistrationM: (REDACTED) [%s][%s] Success to register credentials
+12-27 15:30:53.086  1593  1593 I 43-CredManRegistrationM: (REDACTED) [%s][%s] Success to register credentials
+12-27 15:30:53.123  1593  1593 I 43-CredManRegistrationM: (REDACTED) [%s][%s] Success to register credentials
+12-27 15:30:53.327  1593  1593 I 43-CredManRegistrationM: (REDACTED) [%s][%s] Success to register credentials
+12-27 15:30:53.507  5060  5060 W JobInfo : Job 'com.android.chrome/org.chromium.components.background_task_scheduler.internal.BackgroundTaskJobService#54' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-27 15:30:53.508   721  2248 W JobInfo : Job 'com.android.chrome/org.chromium.components.background_task_scheduler.internal.BackgroundTaskJobService#54' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-27 15:30:53.566  5060  5060 W JobInfo : Job 'com.android.chrome/org.chromium.components.background_task_scheduler.internal.BackgroundTaskJobService#54' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-27 15:30:53.574   721  2248 W JobInfo : Job 'com.android.chrome/org.chromium.components.background_task_scheduler.internal.BackgroundTaskJobService#54' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-27 15:30:53.608  5410  5410 I Zygote  : Process 5410 created for com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:1
+12-27 15:30:53.647  1593  1593 I 43-CredManRegistrationM: (REDACTED) [%s][%s] Success to register credentials
+12-27 15:30:53.664   721  2251 I ActivityManager: Start proc 5410:com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:1/u0ai1 for  {com.android.chrome/org.chromium.content.app.SandboxedProcessService0:1}
+12-27 15:30:53.697  4954  4955 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~_-QC6gfFo4P4rKDLLabUHA==/com.android.chrome-BocsTSPp1v3a_j9lv94vtQ==/oat/x86_64/Chrome.odex) is kOatUpToDate with filter 'verify' executable 'false'
+12-27 15:30:53.699  5421  5421 I Zygote  : Process 5421 created for com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:2
+12-27 15:30:53.711   721  1820 I ActivityManager: Start proc 5421:com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:2/u0ai2 for  {com.android.chrome/org.chromium.content.app.SandboxedProcessService0:2}
+12-27 15:30:53.758  5421  5421 I LoadedApk: No resource references to update in package com.google.android.trichromelibrary
+12-27 15:30:53.764  5410  5410 I LoadedApk: No resource references to update in package com.google.android.trichromelibrary
+12-27 15:30:53.770  5421  5421 I cr_SplitCompatApp: version=134.0.6998.135 (699813538) minSdkVersion=29 isBundle=false processName=com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:2 isIsolatedProcess=true
+12-27 15:30:53.777  5410  5410 I cr_SplitCompatApp: version=134.0.6998.135 (699813538) minSdkVersion=29 isBundle=false processName=com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:1 isIsolatedProcess=true
+12-27 15:30:53.856  1593  1593 I 43-CredManRegistrationM: (REDACTED) [%s][%s] Success to register credentials
