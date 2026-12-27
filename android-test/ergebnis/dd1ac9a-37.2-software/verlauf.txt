@@ -154,3 +154,20 @@
 16:10:20 Chrome-Start 1 misslungen: undefined kein Ziel · system_server 7163
 16:10:42 Chrome gestartet (com.android.chrome/com.google.android.apps.chrome.IntentDispatcher), Versuch 2
 16:10:49 Eichung hoch: links 0, oben 210, unten 2273, dpr 2.625, innen 786
+16:11:06 Chrome gestartet (com.android.chrome/com.google.android.apps.chrome.IntentDispatcher), Versuch 1
+16:11:11 Eichung hoch: links 0, oben 210, unten 2273, dpr 2.625, innen 786
+16:11:17 [dunkel] bestanden: Passwortseite / hoch: Darstellung, nichts zu breit, bleibt hell (6s) Breite 411
+16:11:42 [dunkel] Fehler: Passwortseite / Feld antippen, Tastatur, falsches und richtiges Passwort (25s) Passwort: Feld bei offener Tastatur verdeckt (oben 619, unten 668, sichtbar 0–464) | Knopf bei offener Tastatur verdeckt (scrollen oder Enter) | Fehlermeldung verdeckt
+16:12:10 nach dem Drehen: Zeitüberschreitung Runtime.evaluate
+16:12:50 adb-Fehler shell uiautomator dump /data/local/tmp/u.xml >/dev/null 2>&1 Command failed: adb shell uiautomator dump /data/local/tmp/u.xml >/dev/null 2>&1
+16:13:29 [dunkel] Testproblem: Passwortseite / quer: alles ohne Scrollen sichtbar (107s)  keine Verbindung zu Chrome
+16:13:56 adb-Fehler shell uiautomator dump /data/local/tmp/u.xml >/dev/null 2>&1 Command failed: adb shell uiautomator dump /data/local/tmp/u.xml >/dev/null 2>&1
+16:14:35 [dunkel] Testproblem: Passwortseite / quer: mit Tastatur (66s)  Zeitüberschreitung Runtime.evaluate
+16:14:35 adb-Fehler shell settings put system accelerometer_rotation 0; settings put system user_rotation 0 cmd: Can't find service: settings
+cmd: Can't find service: settings
+
+16:14:58 nach dem Drehen: Zeitüberschreitung Runtime.evaluate
+16:15:36 Gruppe passwort abgebrochen: keine Verbindung zu Chrome
+16:15:46 Chrome-Start 1 misslungen: undefined kein Ziel · system_server 26645
+16:16:09 Chrome gestartet (com.android.chrome/com.google.android.apps.chrome.IntentDispatcher), Versuch 2
+16:16:18 Eichung hoch: links 0, oben 210, unten 2273, dpr 2.625, innen 786
