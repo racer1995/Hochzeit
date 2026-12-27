@@ -171,3 +171,14 @@ cmd: Can't find service: settings
 16:15:46 Chrome-Start 1 misslungen: undefined kein Ziel · system_server 26645
 16:16:09 Chrome gestartet (com.android.chrome/com.google.android.apps.chrome.IntentDispatcher), Versuch 2
 16:16:18 Eichung hoch: links 0, oben 210, unten 2273, dpr 2.625, innen 786
+16:19:09 [dunkel] Testproblem: Menüleiste / alle Sprungziele, Adressleiste sichtbar (157s) Punkt 1 nicht antippbar | #geschichte: Überschrift nicht zu sehen (803) | #geschichte: nicht markiert | Punkt 2 nicht antippbar | #ablauf: Überschrift nicht zu sehen (2054) | #ablauf: nicht markiert | Punkt 3 nicht antippbar | #orte: Überschrift nicht zu sehen (4534) | #orte: nicht markiert | Punkt 4 nicht antippbar | #rsvp: Überschrift nicht zu sehen (6411) | #rsvp: nicht markiert dauert über 150 s
+16:19:19 Tipp (document.querySelectorAll('nav li a')[1: etwas liegt darüber
+16:19:19 Tipp nav .pfeil.r: etwas liegt darüber
+16:19:20 Tipp (document.querySelectorAll('nav li a')[1: etwas liegt darüber
+16:19:25 Tipp (document.querySelectorAll('nav li a')[6: etwas liegt darüber
+16:19:26 Tipp (document.querySelectorAll('nav li a')[6: etwas liegt darüber
+16:19:51 Tipp (document.querySelectorAll('nav li a')[6: etwas liegt darüber
+16:19:57 [dunkel] Fehler: Menüleiste / alle Sprungziele, Adressleiste eingeklappt (48s) Punkt 2 nicht antippbar | #ablauf: Überschrift nicht zu sehen (-5739) | #ablauf: nicht markiert | Abstand Überschrift zu Leiste: #geschichte 17, #ablauf -5739, #orte 17, #rsvp 17, #geschenke 17, #kontakt 17, #fragen 17
+16:20:01 [dunkel] bestanden: Menüleiste / Leiste seitlich wischen, Seite bleibt stehen (3s) 
+16:20:43 [dunkel] Fehler: Menüleiste / Zurück-Taste nach einem Sprung (42s) vorher 700, Sprung 700, zurück 0 | Seite ist nach „Zurück“ weg (/kontrolle.html)
+16:20:58 [dunkel] bestanden: Menüleiste / schnelles Wischen: Leiste bleibt oben (15s) 15 Einzelbilder gemessen
