@@ -213,6 +213,19 @@
             .staticrypt-remember input { width: 18px; height: 18px; margin: 0; accent-color: #56664f; }
             .staticrypt-decrypt-button { font: inherit; cursor: pointer; border: 0; background: #56664f; color: #fff; border-radius: 6px; padding: 15px; letter-spacing: .18em; text-transform: uppercase; font-size: 13px; font-weight: 400; -webkit-appearance: none; }
             .staticrypt-decrypt-button:hover { filter: brightness(92%); }
+            /* Handy quer: Titel links, Passwortfeld rechts, alles ohne Scrollen sichtbar */
+            @media (orientation: landscape) and (max-height: 500px) and (min-width: 540px) {
+                .page { min-height: 100vh; min-height: 100svh; padding: 10px 24px; }
+                main { max-width: 760px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 32px; align-items: center; }
+                h1 { font-size: clamp(38px, 6.6vw, 56px); }
+                .cd { margin-bottom: 0; }
+                .scene { width: 190px; margin-bottom: 0; }
+                .lbl { display: none; }
+                .hint { font-size: 14px; line-height: 1.35; margin: 6px 0 10px; }
+                form { gap: 8px; }
+                .pw input { padding-block: 11px; }
+                .staticrypt-decrypt-button { padding: 13px; }
+            }
             /* Öffnungs-Animation „Goldene Funkelspur“ */
             #funkeln { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 10; }
             .herz { transition: opacity .25s; }
@@ -246,6 +259,7 @@
 
         <div id="staticrypt_content" class="hidden">
             <div class="page"><main>
+                <div class="links">
                 <h1>Steffi &amp; Moritz</h1>
                 <div class="feat">feat. <b>Sebastian</b></div>
                 <div class="d">28. August 2027</div>
@@ -256,6 +270,8 @@
                     <div><b id="cd-m">–</b><small>Min</small></div>
                     <div><b id="cd-x">–</b><small>Sek</small></div>
                 </div>
+                </div>
+                <div class="rechts">
                 <svg viewBox="0 0 340 150" class="scene" id="szene" aria-hidden="true"><g fill="none" stroke="#56664f" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
 <path d="M10 140h320"/>
 <path d="M40 140V80l30-22 30 22v60"/><path d="M70 58V22"/><path d="M62 30h16"/><path d="M58 40l12-18 12 18"/>
@@ -282,6 +298,7 @@
                     </label>
                     <input type="submit" class="staticrypt-decrypt-button" value="/*[|template_button|]*/0" />
                 </form>
+                </div>
             </main></div>
         </div>
 
@@ -482,7 +499,7 @@
                     window.loginSichtbar = true;
                     if (gastLinkOeffnen()) return;
                     if (window.staticryptFit) window.staticryptFit();
-                    document.getElementById("staticrypt-password").focus();
+                    document.getElementById("staticrypt-password").focus({ preventScroll: true });
 
                     // show the remember me checkbox
                     if (isRememberEnabled) {
