@@ -8,3 +8,12 @@
 15:56:54 [hell] Fehler: Passwortseite / Feld antippen, Tastatur, falsches und richtiges Passwort (24s) Passwort: Feld bei offener Tastatur verdeckt (oben 619, unten 668, sichtbar 0–464) | Feld nur teilweise sichtbar | Knopf bei offener Tastatur verdeckt (scrollen oder Enter) | Fehlermeldung verdeckt
 15:56:58 [hell] nicht geprüft: Passwortseite / quer: alles ohne Scrollen sichtbar (4s) Querformat hier nicht geprüft (Drehen bringt das simulierte Android zum Absturz)
 15:56:58 [hell] nicht geprüft: Passwortseite / quer: mit Tastatur (0s) Querformat hier nicht geprüft (Drehen bringt das simulierte Android zum Absturz)
+15:59:43 [hell] Testproblem: Menüleiste / alle Sprungziele, Adressleiste sichtbar (155s) Punkt 1 nicht antippbar | #geschichte: Überschrift nicht zu sehen (803), Verlauf 0,0,0,0,0 | #geschichte: nicht markiert | Punkt 2 nicht antippbar | #ablauf: Überschrift nicht zu sehen (2054), Verlauf 0,0,0,0,0 | #ablauf: nicht markiert | Punkt 3 nicht antippbar | #orte: Überschrift nicht zu sehen (4534), Verlauf 0,0,0,0,0 | #orte: nicht markiert | Punkt 4 nicht antippbar | #rsvp: Überschrift nicht zu sehen (6411), Verlauf 0,0,0,0,0 | #rsvp: nicht markiert | Punkt 5 nicht antippbar | #geschenke: Überschrift nicht zu sehen (7292), Verlauf 0,0,0,0,0 | #geschenke: nicht markiert dauert über 150 s
+15:59:51 Tipp (document.querySelectorAll('nav li a')[6: Lage um -147px berichtigt
+15:59:52 Tipp (document.querySelectorAll('nav li a')[6: etwas liegt darüber
+16:00:21 Tipp (document.querySelectorAll('nav li a')[6: etwas liegt darüber
+16:00:24 [hell] Fehler: Menüleiste / alle Sprungziele, Adressleiste eingeklappt (41s) #geschichte: Überschrift nicht zu sehen (803), Verlauf 785,785,0,0,0 | Abstand Überschrift zu Leiste: #geschichte 803, #ablauf 17, #orte 17, #rsvp 17, #geschenke 17, #kontakt 17, #fragen 17
+16:01:23 [hell] Fehler: Menüleiste / Sprung zur Anmeldung zehnmal direkt nach dem Wischen (59s) Abstand: 4356, 17, 17, 17, 4349, 17, 4364, 17, 4345, 17 | 4 von 10 Sprüngen bleiben hängen
+16:01:27 [hell] bestanden: Menüleiste / Leiste seitlich wischen, Seite bleibt stehen (4s) 
+16:02:08 [hell] Fehler: Menüleiste / Zurück-Taste nach einem Sprung (41s) vorher 700, Sprung 700, zurück 0 | Seite ist nach „Zurück“ weg (/kontrolle.html)
+16:02:24 [hell] bestanden: Menüleiste / schnelles Wischen: Leiste bleibt oben (16s) 78 Einzelbilder gemessen

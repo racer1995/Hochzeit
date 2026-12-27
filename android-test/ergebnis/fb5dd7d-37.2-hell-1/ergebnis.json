@@ -41,5 +41,82 @@
   "text": "Querformat hier nicht geprüft (Drehen bringt das simulierte Android zum Absturz)",
   "bilder": [],
   "s": 0
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Menüleiste",
+  "name": "alle Sprungziele, Adressleiste sichtbar",
+  "status": "Fehler",
+  "text": "Punkt 1 nicht antippbar | #geschichte: Überschrift nicht zu sehen (803), Verlauf 0,0,0,0,0 | #geschichte: nicht markiert | Punkt 2 nicht antippbar | #ablauf: Überschrift nicht zu sehen (2054), Verlauf 0,0,0,0,0 | #ablauf: nicht markiert | Punkt 3 nicht antippbar | #orte: Überschrift nicht zu sehen (4534), Verlauf 0,0,0,0,0 | #orte: nicht markiert | Punkt 4 nicht antippbar | #rsvp: Überschrift nicht zu sehen (6411), Verlauf 0,0,0,0,0 | #rsvp: nicht markiert | Punkt 5 nicht antippbar | #geschenke: Überschrift nicht zu sehen (7292), Verlauf 0,0,0,0,0 | #geschenke: nicht markiert dauert über 150 s | #kontakt: Überschrift nicht zu sehen (1222), Verlauf 6033,6430,6587,6587,6587 | #kontakt: nicht markiert | Punkt 7 nicht antippbar | #fragen: Überschrift nicht zu sehen (6991), Verlauf 2037,2037,2037,2037,2037 | #fragen: nicht markiert | Abstand Überschrift zu Leiste: #geschichte 803, #ablauf 2055, #orte 4535, #rsvp 6412, #geschenke 7292, #kontakt 1223, #fragen 6992",
+  "bilder": [
+   "hell-menue-aus-1.jpg",
+   "hell-menue-aus-2.jpg",
+   "hell-menue-aus-3.jpg",
+   "hell-menue-aus-4.jpg",
+   "hell-menue-aus-5.jpg",
+   "hell-problem-4.jpg",
+   "hell-menue-aus-6.jpg",
+   "hell-menue-aus-7.jpg"
+  ],
+  "s": 155
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Menüleiste",
+  "name": "alle Sprungziele, Adressleiste eingeklappt",
+  "status": "Fehler",
+  "text": "#geschichte: Überschrift nicht zu sehen (803), Verlauf 785,785,0,0,0 | Abstand Überschrift zu Leiste: #geschichte 803, #ablauf 17, #orte 17, #rsvp 17, #geschenke 17, #kontakt 17, #fragen 17",
+  "bilder": [
+   "hell-menue-ein-4.jpg"
+  ],
+  "s": 41
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Menüleiste",
+  "name": "Sprung zur Anmeldung zehnmal direkt nach dem Wischen",
+  "status": "Fehler",
+  "text": "Abstand: 4356, 17, 17, 17, 4349, 17, 4364, 17, 4345, 17 | 4 von 10 Sprüngen bleiben hängen",
+  "bilder": [
+   "hell-sprung-haenger-0.jpg",
+   "hell-sprung-haenger-4.jpg",
+   "hell-sprung-haenger-6.jpg",
+   "hell-sprung-haenger-8.jpg"
+  ],
+  "s": 59
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Menüleiste",
+  "name": "Leiste seitlich wischen, Seite bleibt stehen",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [
+   "hell-menue-gewischt.jpg"
+  ],
+  "s": 4
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Menüleiste",
+  "name": "Zurück-Taste nach einem Sprung",
+  "status": "Fehler",
+  "text": "vorher 700, Sprung 700, zurück 0 | Seite ist nach „Zurück“ weg (/kontrolle.html)",
+  "bilder": [
+   "hell-menue-zurueck.jpg"
+  ],
+  "s": 41
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Menüleiste",
+  "name": "schnelles Wischen: Leiste bleibt oben",
+  "status": "bestanden",
+  "text": "78 Einzelbilder gemessen",
+  "bilder": [
+   "hell-schnell-runter.jpg",
+   "hell-schnell-hoch.jpg"
+  ],
+  "s": 16
  }
 ]
