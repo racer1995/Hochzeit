@@ -1,0 +1,29 @@
+cmd: Can't find service: package
+cmd: Can't find service: package
+Can't find service: package
+cmd: Can't find service: activity
+Can't find service: window
+12-27 15:05:55.186  2625  3390 I serviceentitlement: (REDACTED) [CredManRegistrationManager] [%s] Data length [%d] to register
+12-27 15:05:55.216  2625  3390 I serviceentitlement: (REDACTED) [CredManRegistrationManager] [%s] register #1
+12-27 15:05:55.220  2625  3390 I serviceentitlement: (REDACTED) [CredManRegistrationManager] [%s] register credential
+12-27 15:05:55.225  2625  3390 I serviceentitlement: (REDACTED) [CredManRegistrationManager] [%s] register #2
+12-27 15:05:55.227  2625  3390 I serviceentitlement: (REDACTED) [CredManRegistrationManager] [%s] register credential
+12-27 15:05:55.368  2274  3485 I Nearby  : (REDACTED) is blocked device type %s, isAuto=%s, isIot=%s, isLatchsky=%s, isChinaWearable=%s, isTv=%s, isWearable=%s (supportWearOs=%s), isChromeOsDevice=%s (supportChromeOs=%s)
+12-27 15:05:56.117  2742  2742 I adbd    : adbd service requested 'shell,v2,raw:cmd package resolve-activity --brief -a android.intent.action.VIEW -d http://localhost:8123/ -p com.android.chrome'
+12-27 15:05:56.940  2094  2514 V SmsProvider: canReadRestrictedMessages=false
+12-27 15:05:58.102  2274  2365 I Nearby  : (REDACTED) is blocked device type %s, isAuto=%s, isIot=%s, isLatchsky=%s, isChinaWearable=%s, isTv=%s, isWearable=%s (supportWearOs=%s), isChromeOsDevice=%s (supportChromeOs=%s)
+12-27 15:05:58.190  2625  2729 I Trustlet_Onbody: (REDACTED) isChromeOsDevice: %s
+12-27 15:05:58.294  2274  2639 I Nearby  : (REDACTED) is blocked device type %s, isAuto=%s, isIot=%s, isLatchsky=%s, isChinaWearable=%s, isTv=%s, isWearable=%s (supportWearOs=%s), isChromeOsDevice=%s (supportChromeOs=%s)
+12-27 15:06:00.195  2625  2625 I serviceentitlement: (REDACTED) [CredManRegistrationManager] [%s][%s] Success to register credentials
+12-27 15:06:00.552  2094  2514 V MmsProvider: canReadRestrictedMessages=false
+12-27 15:06:00.824  2274  2810 I Nearby  : (REDACTED) is blocked device type %s, isAuto=%s, isIot=%s, isLatchsky=%s, isChinaWearable=%s, isTv=%s, isWearable=%s (supportWearOs=%s), isChromeOsDevice=%s (supportChromeOs=%s)
+12-27 15:06:01.042  2274  3573 I Nearby  : (REDACTED) is blocked device type %s, isAuto=%s, isIot=%s, isLatchsky=%s, isChinaWearable=%s, isTv=%s, isWearable=%s (supportWearOs=%s), isChromeOsDevice=%s (supportChromeOs=%s)
+12-27 15:06:01.290  2625  2625 I serviceentitlement: (REDACTED) [CredManRegistrationManager] [%s][%s] Success to register credentials
+12-27 15:06:01.639  2274  3573 I Nearby  : (REDACTED) is blocked device type %s, isAuto=%s, isIot=%s, isLatchsky=%s, isChinaWearable=%s, isTv=%s, isWearable=%s (supportWearOs=%s), isChromeOsDevice=%s (supportChromeOs=%s)
+12-27 15:06:02.852  2123  2191 D WorkspaceItemProcessor: valid target true, marking restored: com.android.chrome, itemType=0, restoreFlag=0
+12-27 15:06:03.037  1699  1734 F libc    : Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 1734 (RegionSampling), pid 1699 (surfaceflinger)
+12-27 15:06:03.772  2625  4002 W SyntheticOperationsLogg: SyntheticOperationsLogger unable to log "com.google.android.gms.chromesync"'s use of "change_component_enabled_state" because installOperationsCollector never executed [CONTEXT service_id=238 ]
+12-27 15:06:04.309  2123  2191 I Launcher.IconCache: Database bulk icon loading failed, using fallback bulk icon loading for: ComponentInfo{com.android.chrome/com.google.android.apps.chrome.Main}
+12-27 15:06:04.849  2123  2186 E AndroidRuntime: FATAL EXCEPTION: UiThreadHelper
+12-27 15:06:06.423  2742  2742 I adbd    : adbd service requested 'shell,v2,raw:pm path com.android.chrome'
+12-27 15:06:06.468  2742  2742 I adbd    : adbd service requested 'shell,v2,raw:dumpsys package com.android.chrome'

@@ -1,14 +1,13 @@
-15:03:21 adb-Fehler shell am start -a android.intent.action.VIEW -d 'http://localhost:8123/kontrolle.html' -p  Error: Activity not started, unable to resolve Intent { act=android.intent.action.VIEW dat=http://localhost:8123/... flg
-15:03:30 adb-Fehler shell uiautomator dump /data/local/tmp/u.xml >/dev/null 2>&1 Command failed: adb shell uiautomator dump /data/local/tmp/u.xml >/dev/null 2>&1
-15:03:30 adb-Fehler shell cat /data/local/tmp/u.xml cat: /data/local/tmp/u.xml: No such file or directory
+15:06:06 adb-Fehler shell wm size cmd: Can't find service: window
 
-file:///home/runner/work/Hochzeit/Hochzeit/android-test/pruefen.mjs:43
-  throw new Error('keine Verbindung zu Chrome');
-        ^
+file:///home/runner/work/Hochzeit/Hochzeit/android-test/pruefen.mjs:212
+  adb('reverse', 'tcp:8123', 'tcp:8123'); const g = sh('wm size').match(/(\d+)x(\d+)/); B = +g[1]; H = +g[2];
+                                                                                              ^
 
-Error: keine Verbindung zu Chrome
-    at verbinden (file:///home/runner/work/Hochzeit/Hochzeit/android-test/pruefen.mjs:43:9)
-    at async chromeStart (file:///home/runner/work/Hochzeit/Hochzeit/android-test/pruefen.mjs:205:199)
-    at async file:///home/runner/work/Hochzeit/Hochzeit/android-test/pruefen.mjs:214:3
+TypeError: Cannot read properties of null (reading '1')
+    at file:///home/runner/work/Hochzeit/Hochzeit/android-test/pruefen.mjs:212:95
+    at ModuleJob.run (node:internal/modules/esm/module_job:343:25)
+    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:681:26)
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:117:5)
 
 Node.js v22.23.5

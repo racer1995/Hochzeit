@@ -6,3 +6,5 @@
 15:03:30 adb-Fehler shell uiautomator dump /data/local/tmp/u.xml >/dev/null 2>&1 Command failed: adb shell uiautomator dump /data/local/tmp/u.xml >/dev/null 2>&1
 15:03:30 adb-Fehler shell cat /data/local/tmp/u.xml cat: /data/local/tmp/u.xml: No such file or directory
 
+15:06:06 adb-Fehler shell wm size cmd: Can't find service: window
+
