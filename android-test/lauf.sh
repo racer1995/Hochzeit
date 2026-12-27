@@ -15,11 +15,11 @@ grep -E "android-$VERSION;google_apis_playstore(_ps16k)?;" /tmp/alle.txt | awk '
 sag "Auftrag: $(cat /tmp/wahl.txt), Grafik $GPU"; $ABLEGEN
 OK=
 while read -r B <&3; do
-  sag "lade $B"; yes 2>/dev/null | sdkmanager --install "$B" > /tmp/sdk.log 2>&1; [ -d "$S/${B//;//}" ] || { sag "Download fehlgeschlagen: $(tr '\r' '\n' < /tmp/sdk.log | tail -2)"; continue; }
+  grep -rhoiE "^(GLDMA2?|ReadColorBufferDma|.*ColorBufferDma.*|GLDirectMem|Vulkan) *=.*" $S/emulator/lib/advancedFeatures.ini >> $I; sag "lade $B"; yes 2>/dev/null | sdkmanager --install "$B" > /tmp/sdk.log 2>&1; [ -d "$S/${B//;//}" ] || { sag "Download fehlgeschlagen: $(tr '\r' '\n' < /tmp/sdk.log | tail -2)"; continue; }
   echo no | avdmanager create avd -f -n t -k "$B" -d pixel_7 > /tmp/avd.log 2>&1 || { tail -3 /tmp/avd.log >> $I; sag "Gerät anlegen fehlgeschlagen"; continue; }
   A=$ANDROID_AVD_HOME/t.avd/config.ini; [ -f "$A" ] || { sag "Gerät nicht am erwarteten Ort: $(find ~ -name 't.ini' 2>/dev/null)"; exit 1; }
   sed -i -E '/^(hw.keyboard|hw.ramSize|disk.dataPartition.size) *=/d' "$A"; { echo hw.keyboard=no; echo hw.ramSize=4096; echo disk.dataPartition.size=6G; } >> "$A" 
-  emulator -avd t -no-window -gpu $GPU -noaudio -no-boot-anim -no-snapshot -cores 4 -camera-back none -camera-front none > /tmp/emu.log 2>&1 & E=$!
+  emulator -avd t -no-window -gpu $GPU $MEHR -noaudio -no-boot-anim -no-snapshot -cores 4 -camera-back none -camera-front none > /tmp/emu.log 2>&1 & E=$!
   for i in $(seq 1 90); do kill -0 $E 2>/dev/null || break; [ "$(adb shell getprop sys.boot_completed 2>/dev/null | tr -d '\r')" = 1 ] && OK=1 && break; sleep 4; done
   if [ -n "$OK" ]; then
     adb shell cmd overlay enable-exclusive --category com.android.internal.systemui.navbar.threebutton; sag "Android läuft, warte auf Chrome ($(convert -version | head -1 | cut -c1-40))"; $ABLEGEN; BEREIT=

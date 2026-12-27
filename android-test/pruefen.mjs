@@ -44,16 +44,19 @@ async function verbinden() {
 }
 const cdp = (method, params = {}) => new Promise((r, x) => { const id = ++nr; const u = setTimeout(() => { delete offen[id]; x(new Error('Zeitüberschreitung ' + method)); }, 20000); offen[id] = d => { clearTimeout(u); d.error ? x(new Error(d.error.message)) : r(d.result); }; ws.send(JSON.stringify({id, method, params})); });
 async function js(c) { const f = `(async()=>{${/\breturn\b/.test(c) ? c : 'return ' + c}})()`; const r = await cdp('Runtime.evaluate', {expression: f, awaitPromise: true, returnByValue: true, userGesture: false}); if (r.exceptionDetails) throw new Error('JS: ' + (r.exceptionDetails.exception?.description || '').slice(0, 200)); return r.result.value; }
-let oben = 0, unten = 0, quer = false, modus = 'hell';
+let oben = 0, unten = 0, links = 0, quer = false, modus = 'hell';
 async function bild(n) {
   const f = `${AUS}/bilder/${modus}-${n}`; let d;
-  if (LOKAL) d = Buffer.from((await cdp('Page.captureScreenshot')).data, 'base64'); else for (let i = 0; i < 4; i++) { // vor dem Bild kann eine Warnung stehen
+  if (LOKAL) d = Buffer.from((await cdp('Page.captureScreenshot')).data, 'base64'); else if (!scWeg) for (let i = 0; i < 2; i++) { // vor dem Bild kann eine Warnung stehen
     try { d = execFileSync('adb', ['exec-out', 'screencap', '-p'], {maxBuffer: 5e7, timeout: 60000}); const k = d.indexOf(Buffer.from([0x89, 0x50, 0x4e, 0x47])); if (k > 0) d = d.subarray(k); if (k >= 0 && d.length > 5000) break; log('Bildschirmfoto unbrauchbar:', d.length, d.subarray(0, 150).toString().replace(/[^ -~]/g, '.')); } catch (e) { log('Bildschirmfoto:', String(e.message).slice(0, 100)); } d = null; await warte(2000);
   }
-  if (!d) throw new Error('kein Bildschirmfoto möglich');
+  if (!d) { // Ersatz 1: Bild direkt vom Emulator, Ersatz 2: nur die Seite über Chrome
+    const o = '/tmp/emubild'; fs.rmSync(o, {recursive: true, force: true}); fs.mkdirSync(o); adb('emu', 'screenrecord', 'screenshot', o); await warte(1200); const l = fs.readdirSync(o);
+    if (l.length) { d = fs.readFileSync(o + '/' + l[0]); scWeg = 1; } else { d = Buffer.from((await cdp('Page.captureScreenshot')).data, 'base64'); scWeg = 2; }
+  }
   fs.writeFileSync(f + '.png', d); execFileSync('convert', [f + '.png', '-quality', '80', f + '.jpg']); const p = f + '.png'; letztes = p; if (vorletztes && vorletztes !== p) fs.rmSync(vorletztes, {force: true}); vorletztes = p; return `${modus}-${n}.jpg`;
 }
-let letztes, vorletztes;
+let letztes, vorletztes, scWeg = 0; // 0 = screencap, 1 = Emulator, 2 = Chrome
 const punktfarbe = (x, y) => execSync(`convert '${letztes}' -format '%[pixel:p{${Math.round(x)},${Math.round(y)}}]' info:`, {encoding: 'utf8'}).match(/[\d.]+/g).slice(0, 3).map(Number);
 const HORCH = `if(!window.__h){window.__h=1;addEventListener('pointerdown',e=>{window.__t={x:e.clientX,y:e.clientY,el:e.target}},true)}`;
 async function tippPx(x, y) { if (LOKAL) { const d = await js('devicePixelRatio'); const p = [{x: x / d, y: y / d}]; await cdp('Input.dispatchTouchEvent', {type: 'touchStart', touchPoints: p}); await cdp('Input.dispatchTouchEvent', {type: 'touchEnd', touchPoints: []}); } else sh(`input tap ${Math.round(x)} ${Math.round(y)}`); }
@@ -80,7 +83,7 @@ async function tipp(s, {mitte = true, anteilY = .5} = {}) {
     await js(HORCH + ';window.__t=null;return 1'); const r = await lage(s); if (!r) throw new Error('nicht gefunden: ' + s);
     if (!LOKAL && !tastaturDa()) oben = unten - r.ih * r.d;
     const cx = (r.l + r.r) / 2, cy = r.o + (r.u - r.o) * anteilY;
-    await tippPx((cx - r.vl) * r.d * r.z, oben + (cy - r.vo) * r.d * r.z); await warte(450);
+    await tippPx(links + (cx - r.vl) * r.d * r.z, oben + (cy - r.vo) * r.d * r.z); await warte(450);
     let t; try { t = await js(`if(!window.__t)return null;const e=${s.startsWith('(') ? s : `document.querySelector(${JSON.stringify(s)})`};return{x:__t.x,y:__t.y,ok:!e||!__t.el.isConnected||(e.contains(__t.el)||__t.el.contains(e))}`); } catch (e) { return true; }
     if (t && t.ok) return true;
     if (t) { const v = (cy - t.y) * r.d; if (Math.abs(v) > 6) { oben += v; log(`Tipp ${s.slice(0, 40)}: Lage um ${v | 0}px berichtigt`); } else { log(`Tipp ${s.slice(0, 40)}: etwas liegt darüber`); if (i) return false; } }
@@ -127,13 +130,13 @@ async function gruppePasswort() {
   await punkt('quer: mit Tastatur', async h => { if (LOKAL) return h.nicht('lokal'); await tipp('#staticrypt-password'); await warte(2000); await h.bild('passwort-quer-tastatur'); const s = await sichtbar('#staticrypt-password'); if (!s.ok) h.fehler(`Feld verdeckt (${s.o | 0}–${s.u | 0}, sichtbar ${s.vo | 0}–${s.vo + s.vh | 0})`); await tastaturWeg(); });
   await drehen(false);
 }
-async function drehen(q) { quer = q; if (LOKAL) await cdp('Emulation.setDeviceMetricsOverride', {width: q ? 915 : 412, height: q ? 412 : 780, deviceScaleFactor: 2.625, mobile: true}); else sh(`settings put system accelerometer_rotation 0; settings put system user_rotation ${q ? 1 : 0}`); await warte(3000); await eichen(); }
+async function drehen(q) { quer = q; if (LOKAL) await cdp('Emulation.setDeviceMetricsOverride', {width: q ? 915 : 412, height: q ? 412 : 780, deviceScaleFactor: 2.625, mobile: true}); else sh(`settings put system accelerometer_rotation 0; settings put system user_rotation ${q ? 1 : 0}`); await warte(3500); try { await eichen(); } catch (e) { log('nach dem Drehen: ' + e.message); await verbinden(); await warte(1500); await eichen(); } }
 async function eichen() { // Lage der Seite auf dem Bildschirm bestimmen
   if (LOKAL) { oben = 0; unten = await js('innerHeight*devicePixelRatio'); return; }
   await js(HORCH + `;window.__t=null;window.__sperr=e=>{e.preventDefault();e.stopImmediatePropagation()};addEventListener('click',__sperr,true);return 1`);
-  const [b, h] = quer ? [H, B] : [B, H]; const y = h * (quer ? .6 : .5); sh(`input tap ${b * .02 + 20 | 0} ${y | 0}`); await warte(700);
-  const r = await js(`removeEventListener('click',__sperr,true);return{t:window.__t&&{y:__t.y},ih:innerHeight,d:devicePixelRatio}`);
-  if (r.t) { oben = y - r.t.y * r.d; unten = oben + r.ih * r.d; } log(`Eichung ${quer ? 'quer' : 'hoch'}: oben ${oben | 0}, unten ${unten | 0}, dpr ${r.d}, innen ${r.ih}`);
+  const [b, h] = quer ? [H, B] : [B, H]; const y = h * (quer ? .6 : .5); const x = b * .3; sh(`input tap ${x | 0} ${y | 0}`); await warte(700);
+  const r = await js(`removeEventListener('click',__sperr,true);return{t:window.__t&&{x:__t.x,y:__t.y},ih:innerHeight,d:devicePixelRatio}`);
+  if (r.t) { oben = y - r.t.y * r.d; unten = oben + r.ih * r.d; links = x - r.t.x * r.d; if (Math.abs(links) < 4) links = 0; } else log('Eichung ohne Treffer'); log(`Eichung ${quer ? 'quer' : 'hoch'}: links ${links | 0}, oben ${oben | 0}, unten ${unten | 0}, dpr ${r.d}, innen ${r.ih}`);
 }
 async function gruppeMenue() {
   gruppe = 'Menüleiste'; await login();
@@ -222,7 +225,7 @@ let chrom;
 if (LOKAL) { const {chromium} = (await import('node:module')).createRequire(import.meta.url)('playwright'); chrom = await chromium.launch({args: ['--remote-debugging-port=9333']}); const c = await chrom.newContext({viewport: {width: 412, height: 780}, isMobile: true, hasTouch: true, deviceScaleFactor: 2.625}); await c.newPage(); B = 1080; H = Math.round(780 * 2.625); await verbinden(); await auf('/kontrolle.html'); await eichen(); }
 else {
   adb('reverse', 'tcp:8123', 'tcp:8123'); const g = sh('wm size').match(/(\d+)x(\d+)/); B = +g[1]; H = +g[2];
-  await chromeStart(); try { await bild('00-start'); } catch (e) { log(e.message); } fs.writeFileSync(AUS + '/geraet.txt', `Android ${sh('getprop ro.build.version.release').trim()} (API ${sh('getprop ro.build.version.sdk').trim()}) ${sh('getprop ro.product.model').trim()}\nChrome ${(sh('dumpsys package com.android.chrome | grep versionName').match(/versionName=(\S+)/) || [])[1]}\nBildschirm ${B}x${H}, ${sh('wm density').trim()}\nBedienung ${sh('settings get secure navigation_mode').trim()} (0 = Knöpfe, 2 = Gesten)\n` + await js('navigator.userAgent') + '\n'); log(fs.readFileSync(AUS + '/geraet.txt', 'utf8').replace(/\n/g, ' · ')); ablegen();
+  await chromeStart(); try { await bild('00-start'); } catch (e) { log(e.message); } log('Weg für Bildschirmfotos: ' + scWeg); fs.writeFileSync(AUS + '/geraet.txt', `Android ${sh('getprop ro.build.version.release').trim()} (API ${sh('getprop ro.build.version.sdk').trim()}) ${sh('getprop ro.product.model').trim()}\nChrome ${(sh('dumpsys package com.android.chrome | grep versionName').match(/versionName=(\S+)/) || [])[1]}\nBildschirm ${B}x${H}, ${sh('wm density').trim()}\nBedienung ${sh('settings get secure navigation_mode').trim()} (0 = Knöpfe, 2 = Gesten)\n` + await js('navigator.userAgent') + '\n'); log(fs.readFileSync(AUS + '/geraet.txt', 'utf8').replace(/\n/g, ' · ')); ablegen();
 }
 const nur = (process.env.NUR || '').split(',').filter(Boolean);
 for (modus of (process.env.MODI || 'hell,dunkel').split(',')) {

@@ -16,12 +16,13 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {version: "37.2", gpu: software}
-          - {version: "36.1", gpu: swiftshader_indirect}
-          - {version: "35", gpu: swiftshader_indirect}
+          - {version: "37.2", gpu: software, mehr: ""}
+          - {version: "36.1", gpu: swiftshader_indirect, mehr: ""}
+          - {version: "37.2", gpu: swiftshader_indirect, mehr: "-feature -ReadColorBufferDma,-GLDMA,-GLDMA2"}
     env:
       VERSION: ${{ matrix.version }}
       GPU: ${{ matrix.gpu }}
+      MEHR: ${{ matrix.mehr }}
       NAME: ${{ matrix.version }}-${{ matrix.gpu }}
     runs-on: ubuntu-24.04
     timeout-minutes: 75
