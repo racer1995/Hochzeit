@@ -217,5 +217,44 @@
    "hell-link-begleitung-danke.jpg"
   ],
   "s": 27
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Darstellung",
+  "name": "ganze Seite: nichts zu breit, überall hell",
+  "status": "bestanden",
+  "text": "abgeschnittener Text: B.sr,B.sr | Breite 412",
+  "bilder": [
+   "hell-abschnitt-1.jpg",
+   "hell-abschnitt-2.jpg",
+   "hell-abschnitt-3.jpg",
+   "hell-abschnitt-4.jpg",
+   "hell-abschnitt-5.jpg",
+   "hell-abschnitt-6.jpg",
+   "hell-abschnitt-7.jpg"
+  ],
+  "s": 17
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Darstellung",
+  "name": "Themen-Knöpfe bei Fragen, Aufklappen, Anrufen",
+  "status": "bestanden",
+  "text": "nach „Anrufen“ offen: com.google.android.dialer",
+  "bilder": [
+   "hell-anrufen.jpg"
+  ],
+  "s": 33
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Darstellung",
+  "name": "quer: Breite, Leiste, Drehen verliert keine Eingaben",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [
+   "hell-quer.jpg"
+  ],
+  "s": 10
  }
 ]

@@ -25,3 +25,9 @@
 16:01:48 [hell] Fehler: Persönlicher Link / Willkommenskarte mit der Zurück-Taste schließen (4s) „Zurück“ verlässt die Einladung (/kontrolle.html)
 16:02:11 [hell] bestanden: Persönlicher Link / Familie: Alter des Kindes, Absenden, Antwort ändern (23s) 
 16:02:38 [hell] bestanden: Persönlicher Link / Einzelgast mit Begleitung: Name fehlt, dann eintragen (27s) 
+16:03:06 [hell] bestanden: Darstellung / ganze Seite: nichts zu breit, überall hell (17s) abgeschnittener Text: B.sr,B.sr | Breite 412
+16:03:40 [hell] bestanden: Darstellung / Themen-Knöpfe bei Fragen, Aufklappen, Anrufen (33s) nach „Anrufen“ offen: com.google.android.dialer
+16:03:44 Eichung quer: links 135, oben 220, unten 1081, dpr 2.625, innen 328
+16:03:50 Eichung ohne Treffer
+16:03:50 Eichung hoch: links 135, oben 220, unten 1081, dpr 2.625, innen 759
+16:03:50 [hell] bestanden: Darstellung / quer: Breite, Leiste, Drehen verliert keine Eingaben (10s) 
