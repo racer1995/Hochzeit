@@ -1,0 +1,1 @@
+15:49:50 Chrome gestartet (com.android.chrome/com.google.android.apps.chrome.IntentDispatcher), Versuch 1
