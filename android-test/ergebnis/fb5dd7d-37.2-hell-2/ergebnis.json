@@ -1,0 +1,49 @@
+[
+ {
+  "modus": "hell",
+  "gruppe": "Anmeldung ohne Link",
+  "name": "Name tippen, Ja antippen bei offener Tastatur",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [
+   "hell-formular-name.jpg",
+   "hell-formular-ja.jpg"
+  ],
+  "s": 13
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Anmeldung ohne Link",
+  "name": "Kind hinzufügen, Name, Alter, Allergien, Nachricht",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [
+   "hell-formular-alter.jpg",
+   "hell-formular-nachricht.jpg"
+  ],
+  "s": 20
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Anmeldung ohne Link",
+  "name": "Tastatur schließen: kein Leerraum, Seite bleibt",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [
+   "hell-formular-tastatur-zu.jpg"
+  ],
+  "s": 4
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Anmeldung ohne Link",
+  "name": "Senden: erst Fehler vom Server, dann erneut",
+  "status": "bestanden",
+  "text": "Fehlermeldung nur teilweise im Bild (28 von 112px)",
+  "bilder": [
+   "hell-formular-serverfehler.jpg",
+   "hell-formular-danke.jpg"
+  ],
+  "s": 11
+ }
+]
