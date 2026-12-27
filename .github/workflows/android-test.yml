@@ -11,19 +11,24 @@ concurrency:
   group: android-test-${{ github.sha }}
 jobs:
   chrome:
-    name: Android ${{ matrix.version }} (${{ matrix.gpu }})
+    name: Android ${{ matrix.version }} (${{ matrix.teil }})
     strategy:
       fail-fast: false
       matrix:
         include:
-          - {version: "37.2", gpu: swiftshader_indirect, ohne: "1", mehr: "-feature -ReadColorBufferDma,-GLDMA,-GLDMA2"}
-          - {version: "35", gpu: swiftshader_indirect, ohne: "", mehr: ""}
+          - {teil: hell-1, modi: hell, nur: "passwort,menue,fotos", version: "37.2", gpu: swiftshader_indirect, ohne: "1", mehr: "-feature -ReadColorBufferDma,-GLDMA,-GLDMA2"}
+          - {teil: hell-2, modi: hell, nur: "formular,link", version: "37.2", gpu: swiftshader_indirect, ohne: "1", mehr: "-feature -ReadColorBufferDma,-GLDMA,-GLDMA2"}
+          - {teil: hell-3, modi: hell, nur: "darstellung,gross", version: "37.2", gpu: swiftshader_indirect, ohne: "1", mehr: "-feature -ReadColorBufferDma,-GLDMA,-GLDMA2"}
+          - {teil: dunkel-1, modi: dunkel, nur: "passwort,menue,fotos", version: "37.2", gpu: swiftshader_indirect, ohne: "1", mehr: "-feature -ReadColorBufferDma,-GLDMA,-GLDMA2"}
+          - {teil: dunkel-2, modi: dunkel, nur: "formular,link,darstellung,dunkel", version: "37.2", gpu: swiftshader_indirect, ohne: "1", mehr: "-feature -ReadColorBufferDma,-GLDMA,-GLDMA2"}
     env:
       VERSION: ${{ matrix.version }}
       GPU: ${{ matrix.gpu }}
       MEHR: ${{ matrix.mehr }}
       OHNE_DREHEN: ${{ matrix.ohne }}
-      NAME: ${{ matrix.version }}-${{ matrix.gpu }}
+      NAME: ${{ matrix.version }}-${{ matrix.teil }}
+      MODI: ${{ matrix.modi }}
+      NUR: ${{ matrix.nur }}
     runs-on: ubuntu-24.04
     timeout-minutes: 75
     steps:

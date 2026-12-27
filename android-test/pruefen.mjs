@@ -209,7 +209,17 @@ async function gruppeDunkelExtra() {
   await punkt('Wechsel hell/dunkel bei offener Seite', async h => { await login(); await js(`document.getElementById('name').value='Bleibt';document.getElementById('rsvp').scrollIntoView({behavior:'instant'});return 1`); if (LOKAL) return h.nicht('lokal'); for (const m of ['no', 'yes']) { sh(`cmd uimode night ${m}`); await warte(3000); await h.bild('wechsel-' + (m === 'yes' ? 'dunkel' : 'hell')); if (punktfarbe(B * .01 + 4, H * .5)[0] < 215) h.fehler(`Seite dunkel nach Wechsel (${m})`); } if (await js(`document.getElementById('name').value`) !== 'Bleibt') h.fehler('Eingabe weg'); });
   await punkt('Chrome dunkelt Webseiten automatisch ab: Einladung bleibt hell', async h => { if (LOKAL) return h.nicht('lokal'); await chromeStart('--enable-features=WebContentsForceDark --blink-settings=forceDarkModeEnabled=true'); await auf('/kontrolle.html'); await h.bild('abdunkeln-kontrolle'); const k = punktfarbe(B * .5, H * .7); if (k[0] > 128) h.nicht(`Abdunkeln ließ sich nicht einschalten (Kontrollseite bleibt hell: ${k}). `); await auf('/', {frisch: true}); await h.bild('abdunkeln-passwort'); const p = punktfarbe(B * .03, H * .5); await login(); await js(`document.getElementById('rsvp').scrollIntoView({behavior:'instant'});return 1`); await warte(900); await h.bild('abdunkeln-seite'); const s = punktfarbe(B * .01 + 4, H * .5); if (p[0] < 215 || s[0] < 215) h.fehler(`wird abgedunkelt (Passwortseite ${p}, Seite ${s})`); h.info(`Kontrollseite ${k}`); await chromeStart(); });
 }
+// Startet Chrome und verbindet; bleibt Chrome im Hintergrund hängen, wird es neu gestartet statt aufzugeben.
 async function chromeStart(mehr = '') {
+  for (let n = 1; ; n++) {
+    try { return await chromeEinmal(mehr); } catch (e) {
+      log(`Chrome-Anlauf ${n}: ${e.message} · vorn: ${sh('dumpsys activity activities | grep -m1 -i ResumedActivity').trim().slice(0, 160)} · Chrome ${sh('pidof com.android.chrome').trim()}`);
+      if (n >= 5) throw e;
+      sh('input keyevent KEYCODE_WAKEUP; wm dismiss-keyguard; input keyevent KEYCODE_HOME'); await warte(15000);
+    }
+  }
+}
+async function chromeEinmal(mehr) {
   sh(`echo "_ --disable-fre --no-first-run --no-default-browser-check --disable-search-engine-choice-screen --enable-automation --disable-features=Translate,TranslateUI,TranslateMessageUI ${mehr}" > /data/local/tmp/chrome-command-line; chmod 644 /data/local/tmp/chrome-command-line`);
   for (let v = 1; v <= 6; v++) {
     sh('am force-stop com.android.chrome'); await warte(1500);
