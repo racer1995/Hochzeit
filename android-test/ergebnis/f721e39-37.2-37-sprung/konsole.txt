@@ -19,3 +19,9 @@
 17:23:25 [hell] Testproblem: Menüleiste / Sprung zur Anmeldung zehnmal direkt nach dem Wischen (156s)  dauert über 150 s
 17:24:42 [hell] Fehler: Menüleiste / jeder Sprung, wenn die Leiste nachrücken muss, auch nach „Zurück“ (76s) Abstand zuerst: -1253,17,17,17,17,17,17 | nach Zurück: 17,17,17,17,17,17,17 | Sprung bleibt hängen | Punkt nicht markiert oder nicht im Bild: 1
 17:25:25 [hell] Fehler: Menüleiste / Zurück-Taste nach einem Sprung (44s) vorher 700, Sprung 700, zurück 0 | Seite ist nach „Zurück“ weg (/kontrolle.html)
+17:26:04 Tippen nach 0,3 s Punkt 1: Lücke 569–737 · Lücke 1522–1704 · Lücke 2382–2570 · Lücke 3527–3710 · Lücke 4557–4708 · Lücke 5558–5741 · Lücke 6480–6684 · Lücke 7467–7646 · Lücke 8574–8810 · Lücke 9444–9618 · Lücke 10529–10741 · Lücke 11517–11720 · Lücke 12545–12716 · Lücke 13468–13651 · Lücke 16550–16703
+17:26:24 Tippen nach 0,3 s Punkt 2: Lücke 980–1149 · Lücke 1987–2154 · Lücke 2870–3043 · Lücke 3962–4135 · Lücke 4957–5119 · Lücke 6025–6234 · Lücke 7000–7180 · Lücke 8063–8257 · Lücke 9010–9201 · Lücke 10030–10219 · Lücke 11055–11231 · Lücke 12060–12260 · Lücke 13052–13214 · Lücke 13907–14082 · Lücke 14919–15072 · Lücke 15985–16147
+17:28:14 [hell] Testproblem: Diagnose / Tippen nach 0,3 s (157s)  dauert über 150 s
+17:28:43 Tippen nach 2 s Punkt 1: Lücke 696–874 · Lücke 1647–1844 · Lücke 2636–2825 · Lücke 3769–3951 · Lücke 4676–4832 · Lücke 5683–5891 · Lücke 6670–6836 · Lücke 7630–7803 · Lücke 8532–8778 · Lücke 9574–9766 · Lücke 11703–11941 · Lücke 12608–12794 · Lücke 13712–13919 · Lücke 14703–14901 · Lücke 16690–16852
+17:29:05 Tippen nach 2 s Punkt 2: Lücke 2639–2812 · Lücke 3578–3793 · Lücke 5669–5827 · Lücke 6660–6843 · Lücke 7583–7837 · Lücke 8640–8865 · Lücke 9499–9683 · Lücke 10604–10759 · Lücke 11609–11839 · Lücke 13679–13881 · Lücke 14657–14808 · Lücke 15495–15676 · Lücke 16634–16791
+17:30:50 [hell] Testproblem: Diagnose / Tippen nach 2 s (156s)  dauert über 150 s

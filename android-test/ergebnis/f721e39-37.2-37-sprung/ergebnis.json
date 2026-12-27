@@ -74,5 +74,31 @@
    "hell-menue-zurueck.jpg"
   ],
   "s": 44
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Diagnose",
+  "name": "Tippen nach 0,3 s",
+  "status": "Testproblem",
+  "text": " dauert über 150 s",
+  "bilder": [
+   "hell-diagnose-0-0.jpg",
+   "hell-diagnose-0-1.jpg",
+   "hell-problem-5.jpg"
+  ],
+  "s": 157
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Diagnose",
+  "name": "Tippen nach 2 s",
+  "status": "Testproblem",
+  "text": " dauert über 150 s",
+  "bilder": [
+   "hell-diagnose-1-0.jpg",
+   "hell-diagnose-1-1.jpg",
+   "hell-problem-6.jpg"
+  ],
+  "s": 156
  }
 ]
