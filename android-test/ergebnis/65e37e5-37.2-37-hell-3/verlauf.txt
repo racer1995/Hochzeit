@@ -31,3 +31,5 @@
 18:35:37 Eichung hoch: links 0, oben 353, unten 2233, dpr 3.4125001430511475, innen 551
 18:36:12 Eichung hoch: links 0, oben 272, unten 2235, dpr 3.4125001430511475, innen 575
 18:36:24 [hell] Fehler: Große Schrift / Schrift 130 % und größte Anzeige (91s) Seite 316px breit, dpr 3.4125001430511475, Text 17px | abgeschnittener Text: B.sr,B.sr | Allergien: Feld bei offener Tastatur verdeckt (oben 260, unten 314, sichtbar 62–212)
+18:36:40 Chrome gestartet (com.android.chrome/com.google.android.apps.chrome.IntentDispatcher), Versuch 1
+18:36:45 Eichung hoch: links 0, oben 210, unten 2273, dpr 2.625, innen 786
