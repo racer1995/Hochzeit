@@ -41,5 +41,87 @@
   "text": "Querformat hier nicht geprüft (Drehen bringt das simulierte Android zum Absturz)",
   "bilder": [],
   "s": 0
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Menüleiste",
+  "name": "alle Sprungziele, Adressleiste sichtbar",
+  "status": "Fehler",
+  "text": "Punkt 1 nicht antippbar | #geschichte: Überschrift nicht zu sehen (803), Verlauf 0,0,0,0,0 | #geschichte: nicht markiert | Punkt 2 nicht antippbar | #ablauf: Überschrift nicht zu sehen (2054), Verlauf 0,0,0,0,0 | #ablauf: nicht markiert | Punkt 3 nicht antippbar | #orte: Überschrift nicht zu sehen (4534), Verlauf 0,0,0,0,0 | #orte: nicht markiert | Punkt 4 nicht antippbar | #rsvp: Überschrift nicht zu sehen (6411), Verlauf 0,0,0,0,0 | #rsvp: nicht markiert dauert über 150 s | Punkt 5 nicht antippbar | #geschenke: Überschrift nicht zu sehen (5792), Verlauf 1500,1500,1500,1500,1500 | #geschenke: nicht markiert | Punkt 6 nicht antippbar | #kontakt: Überschrift nicht zu sehen (6310), Verlauf 1500,1500,1500,1500,1500 | #kontakt: nicht markiert | Punkt 7 nicht antippbar | #fragen: Überschrift nicht zu sehen (7528), Verlauf 1500,1500,1500,1500,1500 | #fragen: nicht markiert | Abstand Überschrift zu Leiste: #geschichte 803, #ablauf 2055, #orte 4535, #rsvp 6412, #geschenke 5792, #kontakt 6311, #fragen 7529",
+  "bilder": [
+   "dunkel-menue-aus-1.jpg",
+   "dunkel-menue-aus-2.jpg",
+   "dunkel-menue-aus-3.jpg",
+   "dunkel-menue-aus-4.jpg",
+   "dunkel-problem-4.jpg",
+   "dunkel-menue-aus-5.jpg",
+   "dunkel-menue-aus-6.jpg",
+   "dunkel-menue-aus-7.jpg"
+  ],
+  "s": 177
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Menüleiste",
+  "name": "alle Sprungziele, Adressleiste eingeklappt",
+  "status": "Fehler",
+  "text": "Punkt 1 nicht antippbar | #geschichte: Überschrift nicht zu sehen (-696), Verlauf 1500,1500,1500,1500,1500 | #geschichte: nicht markiert | Punkt 2 nicht antippbar | #ablauf: Überschrift nicht zu sehen (2054), Verlauf 0,0,0,0,0 | #ablauf: nicht markiert | Punkt 3 nicht antippbar | #orte: Überschrift nicht zu sehen (3034), Verlauf 1500,1500,1500,1500,1500 | #orte: nicht markiert | Punkt 4 nicht antippbar dauert über 150 s | #rsvp: Überschrift nicht zu sehen (6411), Verlauf 0,0,0,0,0 | #rsvp: nicht markiert | Punkt 5 nicht antippbar | #geschenke: Überschrift nicht zu sehen (5792), Verlauf 1500,1500,1500,1500,1500 | #geschenke: nicht markiert | Punkt 6 nicht antippbar | #kontakt: Überschrift nicht zu sehen (6310), Verlauf 1500,1500,1500,1500,1500 | #kontakt: nicht markiert",
+  "bilder": [
+   "dunkel-menue-ein-1.jpg",
+   "dunkel-menue-ein-2.jpg",
+   "dunkel-menue-ein-3.jpg",
+   "dunkel-problem-5.jpg",
+   "dunkel-menue-ein-4.jpg",
+   "dunkel-menue-ein-5.jpg",
+   "dunkel-menue-ein-6.jpg"
+  ],
+  "s": 176
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Menüleiste",
+  "name": "Sprung zur Anmeldung zehnmal direkt nach dem Wischen",
+  "status": "Testproblem",
+  "text": " dauert über 150 s",
+  "bilder": [
+   "dunkel-sprung-haenger-0.jpg",
+   "dunkel-sprung-haenger-1.jpg",
+   "dunkel-sprung-haenger-2.jpg",
+   "dunkel-problem-6.jpg",
+   "dunkel-sprung-haenger-3.jpg",
+   "dunkel-sprung-haenger-4.jpg"
+  ],
+  "s": 173
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Menüleiste",
+  "name": "Leiste seitlich wischen, Seite bleibt stehen",
+  "status": "Fehler",
+  "text": "Leiste bewegt sich nicht | Seite scrollt mit",
+  "bilder": [
+   "dunkel-menue-gewischt.jpg"
+  ],
+  "s": 25
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Menüleiste",
+  "name": "Zurück-Taste nach einem Sprung",
+  "status": "bestanden",
+  "text": "vorher 700, Sprung 700, zurück 700",
+  "bilder": [],
+  "s": 36
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Menüleiste",
+  "name": "schnelles Wischen: Leiste bleibt oben",
+  "status": "Testproblem",
+  "text": " Zeitüberschreitung Runtime.evaluate",
+  "bilder": [
+   "dunkel-problem-9.jpg"
+  ],
+  "s": 81
  }
 ]
