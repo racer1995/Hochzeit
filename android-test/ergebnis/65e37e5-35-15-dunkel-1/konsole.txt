@@ -20,3 +20,12 @@
 18:31:37 [dunkel] bestanden: Menüleiste / Leiste seitlich wischen, Seite bleibt stehen (3s) 
 18:32:04 [dunkel] bestanden: Menüleiste / Zurück-Taste nach einem Sprung (26s) vorher 699, Sprung 4491, zurück 699
 18:32:10 [dunkel] bestanden: Menüleiste / schnelles Wischen: Leiste bleibt oben (6s) 52 Einzelbilder gemessen
+18:32:43 [dunkel] bestanden: Fotos / Fotoreihe wischen (17s) Stationen 1 → 2 → 3 → 2 → 3 → 2
+18:32:53 [dunkel] bestanden: Fotos / Fotoreihe: kräftig wischen, je Wischer ein Foto (10s) Stationen 1 → 2 → 3 → 4 → 5
+18:33:06 [dunkel] Fehler: Fotos / Fotoreihe: schnell nacheinander wischen, dann Pfeil und Punkte (13s) drei schnelle Wischer: 1 → 5 | Stationen 1 → 5 (drei Wischer) → 7 (Wischer + Pfeil) → 8 (Punkt 8) | Klicks: g2-p r@1563, BUTTON@1563 | Rollenden: 1251, 1563, 1876, 1563, 2189
+18:33:13 [dunkel] bestanden: Fotos / Foto öffnen, Seite dahinter bleibt stehen, mit × schließen (6s) 
+18:33:19 [dunkel] bestanden: Fotos / Foto mit der Zurück-Taste schließen (7s) 
+18:33:44 [dunkel] bestanden: Fotos / Zurück-Taste: Foto zweimal öffnen, danach normales Zurück (25s) normales Zurück danach: / 699
+18:34:02 Eichung quer: links 135, oben 220, unten 1081, dpr 2.625, innen 328
+18:34:06 [dunkel] bestanden: Fotos / Foto im Ablauf (VIP-Pass) öffnen und schließen, auch quer (22s) 
+18:34:10 Eichung hoch: links 0, oben 282, unten 2275, dpr 2.625, innen 759
