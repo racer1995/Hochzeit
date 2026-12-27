@@ -75,3 +75,7 @@
 16:14:06 [dunkel] bestanden: Anmeldung ohne Link / Kind hinzufügen, Name, Alter, Allergien, Nachricht (20s) 
 16:14:10 [dunkel] bestanden: Anmeldung ohne Link / Tastatur schließen: kein Leerraum, Seite bleibt (3s) 
 16:14:20 [dunkel] Fehler: Anmeldung ohne Link / Senden: erst Fehler vom Server, dann erneut (10s) Fehlermeldung nicht im Bild
+16:14:42 [dunkel] bestanden: Persönlicher Link / Link öffnen, Willkommenskarte, schließen, wieder öffnen (20s) 
+16:14:45 [dunkel] Fehler: Persönlicher Link / Willkommenskarte mit der Zurück-Taste schließen (4s) „Zurück“ verlässt die Einladung (/kontrolle.html)
+16:15:09 [dunkel] bestanden: Persönlicher Link / Familie: Alter des Kindes, Absenden, Antwort ändern (23s) 
+16:15:36 [dunkel] bestanden: Persönlicher Link / Einzelgast mit Begleitung: Name fehlt, dann eintragen (27s) 
