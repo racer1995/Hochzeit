@@ -1,0 +1,68 @@
+[
+ {
+  "modus": "hell",
+  "gruppe": "Diagnose",
+  "name": "Tippen nach 0,3 s",
+  "status": "Fehler",
+  "text": "Abstand: 17,2028,17,18,18,17,18,776,6386,2028 | 4 von 10 hängen",
+  "bilder": [
+   "hell-diagnose-0-1.jpg",
+   "hell-diagnose-0-0.jpg"
+  ],
+  "s": 52
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Diagnose",
+  "name": "Tippen nach 2 s",
+  "status": "Fehler",
+  "text": "Abstand: 17,2028,4508,18,6386,17,2028,17,6386,2028 | 6 von 10 hängen",
+  "bilder": [
+   "hell-diagnose-1-1.jpg",
+   "hell-diagnose-1-2.jpg"
+  ],
+  "s": 69
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Diagnose",
+  "name": "click() nach 0,3 s",
+  "status": "bestanden",
+  "text": "Abstand: 17,18,17,18,18,17,18,17,18,18",
+  "bilder": [],
+  "s": 36
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Diagnose",
+  "name": "Tippen nach 0,3 s, Leiste nicht rollbar",
+  "status": "Fehler",
+  "text": "Abstand: 17,18,4508,6386,18,17,2028,776,6386,18 | 5 von 10 hängen",
+  "bilder": [
+   "hell-diagnose-3-2.jpg",
+   "hell-diagnose-3-3.jpg"
+  ],
+  "s": 51
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Diagnose",
+  "name": "Tippen nach 0,3 s, ohne Deckel",
+  "status": "Fehler",
+  "text": "Abstand: 17,2028,17,6386,6386,17,18,17,6386,2028 | 5 von 10 hängen",
+  "bilder": [
+   "hell-diagnose-4-1.jpg",
+   "hell-diagnose-4-3.jpg"
+  ],
+  "s": 52
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Diagnose",
+  "name": "Tippen nach 0,3 s, mit Nachhilfe",
+  "status": "bestanden",
+  "text": "Abstand: 17,18,17,18,18,17,18,17,18,18",
+  "bilder": [],
+  "s": 46
+ }
+]

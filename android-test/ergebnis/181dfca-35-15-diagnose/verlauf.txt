@@ -2,3 +2,28 @@
 16:50:29 Eichung hoch: links 0, oben 282, unten 2275, dpr 2.625, innen 759
 16:50:31 Weg für Bildschirmfotos: 0
 16:50:31 Android 15 (API 35) sdk_gphone64_x86_64 · Chrome 124.0.6367.219 · Bildschirm 1080x2400, Physical density: 420 · Bedienung 0 (0 = Knöpfe, 2 = Gesten) · Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36 · 
+16:50:34 Bilder pro Sekunde: 61
+16:50:41 Simulator läuft flüssig
+16:51:03 Tippen nach 0,3 s Punkt 1 gut: Lücke 333–529 · 717 touchstart · 729 touchend · 732 click · 733 popstate · 735 hashchange · 882 y=21 · 1729 scrollend:#document · 1730 scrollTo UL · Lücke 1365–1732 · Lücke 1732–1987
+16:51:06 Tippen nach 0,3 s Punkt 2: 301 scrollend:#document · 301 y=0 · 437 touchstart · 447 touchend · 454 click · 459 popstate · 471 scrollend:#document · 476 hashchange · Lücke 473–738 · Lücke 738–973 · Lücke 2500–2669
+16:51:32 Tippen nach 0,3 s Punkt 1: Lücke 232–387 · 690 touchstart · 694 touchend · 711 click · 713 popstate · 720 hashchange · 751 scrollend:#document · 751 scrollTo UL · Lücke 1151–1305 · Lücke 1693–1902
+16:51:42 [hell] Fehler: Diagnose / Tippen nach 0,3 s (52s) Abstand: 17,2028,17,18,18,17,18,776,6386,2028 | 4 von 10 hängen
+16:51:56 Tippen nach 2 s Punkt 1 gut: 520 touchstart · 521 touchend · 529 click · 537 popstate · 549 hashchange · 790 y=3 · 1504 scrollend:#document · 1505 scrollTo UL · Lücke 1742–1925 · Lücke 2108–2321 · Lücke 2371–2536 · Lücke 2742–2975
+16:52:02 Tippen nach 2 s Punkt 2: 662 touchstart · 669 touchend · 672 click · 673 popstate · 675 hashchange · 680 scrollend:#document
+16:52:10 Tippen nach 2 s Punkt 3: 523 touchstart · 524 touchend · 527 click · 530 popstate · 534 scrollend:#document · 539 hashchange
+16:52:51 [hell] Fehler: Diagnose / Tippen nach 2 s (69s) Abstand: 17,2028,4508,18,6386,17,2028,17,6386,2028 | 6 von 10 hängen
+16:53:03 click() nach 0,3 s Punkt 1 gut: 11 click · 12 popstate · 12 hashchange · 166 y=3 · Lücke 366–519 · 824 scrollend:#document · 824 scrollTo UL · Lücke 948–1139
+16:53:06 click() nach 0,3 s Punkt 2 gut: 10 click · 10 popstate · 11 hashchange · 210 y=9 · Lücke 636–841 · 871 scrollend:#document
+16:53:27 [hell] bestanden: Diagnose / click() nach 0,3 s (36s) Abstand: 17,18,17,18,18,17,18,17,18,18
+16:53:40 Tippen nach 0,3 s, Leiste nicht rollbar Punkt 1 gut: 580 touchstart · 583 touchend · 589 click · 593 popstate · 611 hashchange · 745 y=7 · 1481 scrollend:#document · 1481 scrollTo UL · Lücke 1545–1784 · Lücke 1863–2064
+16:53:43 Tippen nach 0,3 s, Leiste nicht rollbar Punkt 2 gut: 579 touchstart · 587 touchend · 593 click · 601 popstate · 602 hashchange · 773 y=20 · Lücke 773–957 · Lücke 1161–1320 · 1461 scrollend:#document
+16:53:47 Tippen nach 0,3 s, Leiste nicht rollbar Punkt 3: 643 touchstart · 643 touchend · 649 click · 656 popstate · 657 hashchange · 679 scrollend:#document
+16:53:53 Tippen nach 0,3 s, Leiste nicht rollbar Punkt 4: 506 touchstart · 506 touchend · 515 click · 516 popstate · 517 hashchange · 523 scrollend:#document · 523 scrollTo UL · Lücke 523–703 · 1011 scrollend:UL
+16:54:18 [hell] Fehler: Diagnose / Tippen nach 0,3 s, Leiste nicht rollbar (51s) Abstand: 17,18,4508,6386,18,17,2028,776,6386,18 | 5 von 10 hängen
+16:54:31 Tippen nach 0,3 s, ohne Deckel Punkt 1 gut: 521 touchstart · 522 touchend · 527 click · 528 popstate · 533 hashchange · 682 y=7 · 1406 scrollend:#document · 1407 scrollTo UL · Lücke 1508–1734
+16:54:34 Tippen nach 0,3 s, ohne Deckel Punkt 2: 458 touchstart · 458 touchend · 461 click · 466 popstate · 467 hashchange · 483 scrollend:#document · Lücke 1746–1898
+16:54:45 Tippen nach 0,3 s, ohne Deckel Punkt 4: 463 touchstart · 463 touchend · 474 click · 475 popstate · 477 scrollend:#document · 480 scrollTo UL · 486 hashchange · 971 scrollend:UL
+16:55:10 [hell] Fehler: Diagnose / Tippen nach 0,3 s, ohne Deckel (52s) Abstand: 17,2028,17,6386,6386,17,18,17,6386,2028 | 5 von 10 hängen
+16:55:23 Tippen nach 0,3 s, mit Nachhilfe Punkt 1 gut: Lücke 348–513 · 616 touchstart · 626 touchend · 635 click · 638 popstate · 645 hashchange · 749 y=13 · 1399 scrollend:#document · 1400 scrollTo UL · Lücke 1490–1745 · Lücke 2231–2397
+16:55:26 Tippen nach 0,3 s, mit Nachhilfe Punkt 2 gut: 471 touchstart · 474 touchend · 478 click · 480 popstate · 481 hashchange · 501 scrollend:#document · Nachhilfe · 933 scrollIntoView SECTION · 954 scrollend:#document · 954 y=2011
+16:55:56 [hell] bestanden: Diagnose / Tippen nach 0,3 s, mit Nachhilfe (46s) Abstand: 17,18,17,18,18,17,18,17,18,18
