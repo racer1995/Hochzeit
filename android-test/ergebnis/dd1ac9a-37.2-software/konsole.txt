@@ -200,3 +200,8 @@ cmd: Can't find service: settings
 16:26:14 [dunkel] bestanden: Persönlicher Link / Willkommenskarte mit der Zurück-Taste schließen (4s) 
 16:26:41 [dunkel] bestanden: Persönlicher Link / Familie: Alter des Kindes, Absenden, Antwort ändern (27s) 
 16:27:10 [dunkel] bestanden: Persönlicher Link / Einzelgast mit Begleitung: Name fehlt, dann eintragen (29s) 
+16:27:41 [dunkel] bestanden: Darstellung / ganze Seite: nichts zu breit, überall hell (18s) abgeschnittener Text: B.sr,B.sr | Breite 411
+16:27:54 adb-Fehler shell am start -n com.android.chrome/com.google.android.apps.chrome.Main cmd: Can't find service: activity
+
+16:27:55 [dunkel] bestanden: Darstellung / Themen-Knöpfe bei Fragen, Aufklappen, Anrufen (14s) nach „Anrufen“ offen: com.google.android.dialer
+16:28:59 [dunkel] Testproblem: Darstellung / quer: Breite, Leiste, Drehen verliert keine Eingaben (64s)  Zeitüberschreitung Runtime.evaluate
