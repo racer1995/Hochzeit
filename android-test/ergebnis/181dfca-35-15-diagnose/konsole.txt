@@ -27,3 +27,4 @@
 16:55:23 Tippen nach 0,3 s, mit Nachhilfe Punkt 1 gut: Lücke 348–513 · 616 touchstart · 626 touchend · 635 click · 638 popstate · 645 hashchange · 749 y=13 · 1399 scrollend:#document · 1400 scrollTo UL · Lücke 1490–1745 · Lücke 2231–2397
 16:55:26 Tippen nach 0,3 s, mit Nachhilfe Punkt 2 gut: 471 touchstart · 474 touchend · 478 click · 480 popstate · 481 hashchange · 501 scrollend:#document · Nachhilfe · 933 scrollIntoView SECTION · 954 scrollend:#document · 954 y=2011
 16:55:56 [hell] bestanden: Diagnose / Tippen nach 0,3 s, mit Nachhilfe (46s) Abstand: 17,18,17,18,18,17,18,17,18,18
+16:56:05 FERTIG 2 von 6
