@@ -1,0 +1,4 @@
+14:55:01 adb-Fehler shell am start -a android.intent.action.VIEW -d 'http://localhost:8123/kontrolle.html' com Error: Activity not started, unable to resolve Intent { act=android.intent.action.VIEW dat=http://localhost:8123/... flg
+14:55:10 adb-Fehler shell uiautomator dump /sdcard/u.xml >/dev/null 2>&1 Command failed: adb shell uiautomator dump /sdcard/u.xml >/dev/null 2>&1
+14:55:11 adb-Fehler shell cat /sdcard/u.xml cat: /sdcard/u.xml: Transport endpoint is not connected
+
