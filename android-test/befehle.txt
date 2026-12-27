@@ -1,0 +1,8 @@
+settings put secure show_ime_with_hard_keyboard 1
+settings put system accelerometer_rotation 0; settings put system user_rotation 0
+pm grant com.android.chrome android.permission.POST_NOTIFICATIONS
+cmd uimode night no
+svc power stayon true
+input keyevent WAKEUP; wm dismiss-keyguard
+am force-stop com.android.chrome
+am set-debug-app --persistent com.android.chrome

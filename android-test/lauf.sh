@@ -10,7 +10,7 @@ yes 2>/dev/null | sdkmanager --licenses >/dev/null 2>&1
 sdkmanager --install emulator platform-tools > /tmp/sdk.log 2>&1; tail -c 300 /tmp/sdk.log | tr '\r' '\n' | tail -2 >> $I; sag "Emulator: $(emulator -version 2>&1 | grep -i version | head -1)"
 sdkmanager --list 2>/dev/null | grep -oE 'system-images;android-[0-9.]+;google_apis(_playstore)?(_ps16k)?;x86_64' | sort -u > /tmp/alle.txt; tail -20 /tmp/alle.txt >> $I
 # Nur die Ausgaben mit Play Store enthalten Chrome (geprüft bei 37.2); je Version eine, neueste zuerst
-for v in 37.2 37.1 37.0 36.1 36; do grep -E "android-$v;google_apis_playstore(_ps16k)?;" /tmp/alle.txt | awk '{print length($0), $0}' | sort -n | head -1 | cut -d' ' -f2; done > /tmp/wahl.txt
+for v in 37.2 36.1; do grep -E "android-$v;google_apis_playstore(_ps16k)?;" /tmp/alle.txt | awk '{print length($0), $0}' | sort -n | head -1 | cut -d' ' -f2; done > /tmp/wahl.txt
 sag "Reihenfolge: $(tr '\n' ' ' < /tmp/wahl.txt)"; $ABLEGEN
 OK=
 while read -r B <&3; do
@@ -24,9 +24,15 @@ while read -r B <&3; do
     sag "Android läuft, warte auf Chrome"; $ABLEGEN; BEREIT=
     for i in $(seq 1 80); do
       adb shell am get-started-user-state 0 2>/dev/null | grep -q RUNNING_UNLOCKED && adb shell 'ls /sdcard/Download' >/dev/null 2>&1 && adb shell cmd package resolve-activity --brief -a android.intent.action.VIEW -d http://localhost:8123/ -p com.android.chrome 2>/dev/null | grep -q '^com.android.chrome/' && BEREIT=1 && break; sleep 4; done
-    if [ -n "$BEREIT" ]; then sleep 10; sag "Chrome bereit: $B"; timeout 3000 node pruefen.mjs > /tmp/aus/konsole.txt 2>&1; sag "Prüfung beendet mit $?"; [ -s /tmp/aus/ergebnis.json ] && exit 0; else sag "Chrome nicht bereit: $B"; fi
+    if [ -n "$BEREIT" ]; then
+      (adb logcat -v time > /tmp/logcat.txt 2>&1 &)
+      # Einstellungen einzeln, dabei beobachten, ob Android neu startet
+      while read -r K <&4; do adb shell "$K" >/dev/null 2>&1; sleep 4; sag "system_server $(adb shell pidof system_server | tr -d '\r') nach: $K"; done 4< befehle.txt
+      # erst weiter, wenn Android 40 s am Stück ruhig läuft
+      R=0; P=; for i in $(seq 1 60); do N=$(adb shell pidof system_server | tr -d '\r'); if [ -n "$N" ] && [ "$N" = "$P" ] && adb shell am get-started-user-state 0 | grep -q RUNNING_UNLOCKED; then R=$((R+1)); else R=0; fi; P=$N; [ $R -ge 8 ] && break; sleep 5; done; sag "ruhig: $R, system_server $P"
+      sag "Chrome bereit: $B"; timeout 3000 node pruefen.mjs > /tmp/aus/konsole.txt 2>&1; sag "Prüfung beendet mit $?"; [ -s /tmp/aus/ergebnis.json ] && exit 0; else sag "Chrome nicht bereit: $B"; fi
     # Fehlersuche
-    { adb shell pm path com.android.chrome; adb shell pm list packages | grep -iE 'chrome|browser|webview|trichrome'; adb shell dumpsys package com.android.chrome | grep -E 'versionName|enabled=|installed=|pkgFlags' | head; adb shell am get-started-user-state 0; adb shell dumpsys window | grep mCurrentFocus; adb shell 'cat /proc/net/unix | grep -i devtools'; adb logcat -d -t 4000 | grep -iE 'chrome|FATAL|ANR' | tail -40; } > "/tmp/aus/fehlersuche-$(echo $B | tr ';' _).txt" 2>&1
+    { grep -nE 'FATAL EXCEPTION|WATCHDOG|Watchdog|system_server.*(died|exit)|Zygote.*(exit|system)|lowmemorykiller.*[Kk]ill|Force stopping' /tmp/logcat.txt | cut -c1-220 | tail -40; grep -A14 'FATAL EXCEPTION IN SYSTEM' /tmp/logcat.txt | cut -c1-220 | head -40; adb shell pm path com.android.chrome; adb shell pm list packages | grep -iE 'chrome|browser|webview|trichrome'; adb shell dumpsys package com.android.chrome | grep -E 'versionName|enabled=|installed=|pkgFlags' | head; adb shell am get-started-user-state 0; adb shell dumpsys window | grep mCurrentFocus; adb shell 'cat /proc/net/unix | grep -i devtools'; adb logcat -d -t 4000 | grep -iE 'chrome|FATAL|ANR' | tail -40; } > "/tmp/aus/fehlersuche-$(echo $B | tr ';' _).txt" 2>&1
     adb exec-out screencap -p > /tmp/b.png && convert /tmp/b.png -resize 50% "/tmp/aus/fehlersuche-$(echo $B | tr ';' _).jpg"; $ABLEGEN; OK=
   else sag "$B startet nicht"; tail -5 /tmp/emu.log >> $I; fi
   adb emu kill >/dev/null 2>&1; sleep 5; kill $E 2>/dev/null; wait $E 2>/dev/null; adb kill-server; sleep 2

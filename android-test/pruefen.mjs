@@ -201,8 +201,17 @@ async function gruppeDunkelExtra() {
   await punkt('Chrome dunkelt Webseiten automatisch ab: Einladung bleibt hell', async h => { if (LOKAL) return h.nicht('lokal'); await chromeStart('--enable-features=WebContentsForceDark --blink-settings=forceDarkModeEnabled=true'); await auf('/kontrolle.html'); await h.bild('abdunkeln-kontrolle'); const k = punktfarbe(B * .5, H * .7); if (k[0] > 128) h.nicht(`Abdunkeln ließ sich nicht einschalten (Kontrollseite bleibt hell: ${k}). `); await auf('/', {frisch: true}); await h.bild('abdunkeln-passwort'); const p = punktfarbe(B * .03, H * .5); await login(); await js(`document.getElementById('rsvp').scrollIntoView({behavior:'instant'});return 1`); await warte(900); await h.bild('abdunkeln-seite'); const s = punktfarbe(B * .01 + 4, H * .5); if (p[0] < 215 || s[0] < 215) h.fehler(`wird abgedunkelt (Passwortseite ${p}, Seite ${s})`); h.info(`Kontrollseite ${k}`); await chromeStart(); });
 }
 async function chromeStart(mehr = '') {
-  sh('am force-stop com.android.chrome'); sh(`echo "_ --disable-fre --no-first-run --no-default-browser-check --disable-search-engine-choice-screen ${mehr}" > /data/local/tmp/chrome-command-line; chmod 644 /data/local/tmp/chrome-command-line; am set-debug-app --persistent com.android.chrome`);
-  await warte(800); sh(`am start -f 0x10000020 -a android.intent.action.VIEW -d '${BASIS}/kontrolle.html' -n com.android.chrome/com.google.android.apps.chrome.Main`); await warte(9000); for (let i = 0; i < 6 && dialogWeg(); i++) await warte(2500); await verbinden(); await cdp('Page.navigate', {url: BASIS + '/kontrolle.html'}); await warte(2000); await eichen();
+  sh(`echo "_ --disable-fre --no-first-run --no-default-browser-check --disable-search-engine-choice-screen ${mehr}" > /data/local/tmp/chrome-command-line; chmod 644 /data/local/tmp/chrome-command-line`);
+  for (let v = 1; v <= 6; v++) {
+    sh('am force-stop com.android.chrome'); await warte(1500);
+    const ziel = sh(`cmd package resolve-activity --brief -a android.intent.action.VIEW -d ${BASIS}/ -p com.android.chrome`).split('\n').map(z => z.trim()).find(z => /^com\.android\.chrome\//.test(z));
+    const r = ziel ? sh(`am start -f 0x10000020 -a android.intent.action.VIEW -d '${BASIS}/kontrolle.html' -n '${ziel}' 2>&1`) : 'kein Ziel';
+    await warte(8000); if (/Starting/.test(r) && !/Error/.test(r) && sh('pidof com.android.chrome').trim()) { log(`Chrome gestartet (${ziel}), Versuch ${v}`); break; }
+    log(`Chrome-Start ${v} misslungen: ${ziel} ${r.trim().slice(0, 200)} · system_server ${sh('pidof system_server').trim()}`); await warte(12000);
+  }
+  if (!sh('pidof com.android.chrome').trim()) throw new Error('Chrome startet nicht');
+  adb('reverse', 'tcp:8123', 'tcp:8123');
+  for (let i = 0; i < 6 && dialogWeg(); i++) await warte(2500); await verbinden(); await cdp('Page.navigate', {url: BASIS + '/kontrolle.html'}); await warte(2000); await eichen();
 }
 
 // ---------- Ablauf ----------
@@ -210,7 +219,6 @@ let chrom;
 if (LOKAL) { const {chromium} = (await import('node:module')).createRequire(import.meta.url)('playwright'); chrom = await chromium.launch({args: ['--remote-debugging-port=9333']}); const c = await chrom.newContext({viewport: {width: 412, height: 780}, isMobile: true, hasTouch: true, deviceScaleFactor: 2.625}); await c.newPage(); B = 1080; H = Math.round(780 * 2.625); await verbinden(); await auf('/kontrolle.html'); await eichen(); }
 else {
   adb('reverse', 'tcp:8123', 'tcp:8123'); const g = sh('wm size').match(/(\d+)x(\d+)/); B = +g[1]; H = +g[2];
-  sh('settings put secure show_ime_with_hard_keyboard 1; settings put global window_animation_scale 1; settings put system accelerometer_rotation 0; settings put system user_rotation 0; pm grant com.android.chrome android.permission.POST_NOTIFICATIONS; cmd uimode night no; svc power stayon true; input keyevent WAKEUP; wm dismiss-keyguard');
   await chromeStart(); await bild('00-start'); fs.writeFileSync(AUS + '/geraet.txt', `Android ${sh('getprop ro.build.version.release').trim()} (API ${sh('getprop ro.build.version.sdk').trim()}) ${sh('getprop ro.product.model').trim()}\nChrome ${(sh('dumpsys package com.android.chrome | grep versionName').match(/versionName=(\S+)/) || [])[1]}\nBildschirm ${B}x${H}, ${sh('wm density').trim()}\nBedienung ${sh('settings get secure navigation_mode').trim()} (0 = Knöpfe, 2 = Gesten)\n` + await js('navigator.userAgent') + '\n'); log(fs.readFileSync(AUS + '/geraet.txt', 'utf8').replace(/\n/g, ' · ')); ablegen();
 }
 const nur = (process.env.NUR || '').split(',').filter(Boolean);
