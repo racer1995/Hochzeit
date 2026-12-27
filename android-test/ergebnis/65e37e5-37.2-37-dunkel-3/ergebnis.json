@@ -35,5 +35,30 @@
   "text": "Querformat hier nicht geprüft (Drehen bringt das simulierte Android zum Absturz) | zweiter Anlauf, erster:  Zeitüberschreitung Runtime.evaluate",
   "bilder": [],
   "s": 0
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Dunkelmodus",
+  "name": "Wechsel hell/dunkel bei offener Seite",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [
+   "dunkel-wechsel-hell.jpg",
+   "dunkel-wechsel-dunkel.jpg"
+  ],
+  "s": 19
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Dunkelmodus",
+  "name": "Chrome dunkelt Webseiten automatisch ab: Einladung bleibt hell",
+  "status": "bestanden",
+  "text": "Kontrollseite 34,32,28",
+  "bilder": [
+   "dunkel-abdunkeln-kontrolle.jpg",
+   "dunkel-abdunkeln-passwort.jpg",
+   "dunkel-abdunkeln-seite.jpg"
+  ],
+  "s": 104
  }
 ]
