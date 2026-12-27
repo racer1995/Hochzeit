@@ -5,3 +5,6 @@
 17:08:14 Bildschirmfoto unbrauchbar: 72 Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma.Aborted .
 17:08:18 Weg für Bildschirmfotos: 1
 17:08:18 Android 17 (API 37) sdk_gphone64_x86_64 · Chrome 149.0.7827.5 · Bildschirm 1080x2400, Physical density: 420 · Bedienung 0 (0 = Knöpfe, 2 = Gesten) · Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Mobile Safari/537.36 · 
+17:08:21 Bilder pro Sekunde: 61
+17:08:28 Simulator läuft flüssig
+17:08:55 [hell] bestanden: Fotos / Fotoreihe wischen (18s) Stationen 1 → 2 → 6 → 5 → 7 → 6
