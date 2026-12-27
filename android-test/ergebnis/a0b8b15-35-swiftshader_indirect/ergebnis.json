@@ -508,5 +508,52 @@
    "dunkel-vip-gross.jpg"
   ],
   "s": 29
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Anmeldung ohne Link",
+  "name": "Name tippen, Ja antippen bei offener Tastatur",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [
+   "dunkel-formular-name.jpg",
+   "dunkel-formular-ja.jpg"
+  ],
+  "s": 8
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Anmeldung ohne Link",
+  "name": "Kind hinzufügen, Name, Alter, Allergien, Nachricht",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [
+   "dunkel-formular-alter.jpg",
+   "dunkel-formular-nachricht.jpg"
+  ],
+  "s": 17
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Anmeldung ohne Link",
+  "name": "Tastatur schließen: kein Leerraum, Seite bleibt",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [
+   "dunkel-formular-tastatur-zu.jpg"
+  ],
+  "s": 3
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Anmeldung ohne Link",
+  "name": "Senden: erst Fehler vom Server, dann erneut",
+  "status": "bestanden",
+  "text": "Fehlermeldung nur teilweise im Bild (69 von 112px)",
+  "bilder": [
+   "dunkel-formular-serverfehler.jpg",
+   "dunkel-formular-danke.jpg"
+  ],
+  "s": 8
  }
 ]

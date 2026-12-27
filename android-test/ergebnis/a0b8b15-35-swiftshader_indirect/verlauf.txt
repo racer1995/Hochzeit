@@ -74,3 +74,7 @@
 15:47:42 Eichung quer: oben 282, unten 2275, dpr 2.625, innen 328
 15:47:54 [dunkel] Fehler: Fotos / Foto im Ablauf (VIP-Pass) öffnen und schließen, auch quer (29s) quer: öffnet sich nicht
 15:47:58 Eichung hoch: oben 282, unten 2275, dpr 2.625, innen 759
+15:48:17 [dunkel] bestanden: Anmeldung ohne Link / Name tippen, Ja antippen bei offener Tastatur (8s) 
+15:48:34 [dunkel] bestanden: Anmeldung ohne Link / Kind hinzufügen, Name, Alter, Allergien, Nachricht (17s) 
+15:48:37 [dunkel] bestanden: Anmeldung ohne Link / Tastatur schließen: kein Leerraum, Seite bleibt (3s) 
+15:48:45 [dunkel] bestanden: Anmeldung ohne Link / Senden: erst Fehler vom Server, dann erneut (8s) Fehlermeldung nur teilweise im Bild (69 von 112px)
