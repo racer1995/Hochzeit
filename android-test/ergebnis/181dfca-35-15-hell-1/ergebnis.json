@@ -117,5 +117,59 @@
    "hell-schnell-hoch.jpg"
   ],
   "s": 6
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Fotos",
+  "name": "Fotoreihe wischen",
+  "status": "bestanden",
+  "text": "Station 1 → 2 → 1",
+  "bilder": [
+   "hell-fotos-reihe.jpg"
+  ],
+  "s": 7
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Fotos",
+  "name": "Foto öffnen, Seite dahinter bleibt stehen, mit × schließen",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [
+   "hell-foto-gross.jpg"
+  ],
+  "s": 6
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Fotos",
+  "name": "Foto mit der Zurück-Taste schließen",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [
+   "hell-foto-zurueck.jpg"
+  ],
+  "s": 7
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Fotos",
+  "name": "Zurück-Taste: Foto zweimal öffnen, danach normales Zurück",
+  "status": "bestanden",
+  "text": "normales Zurück danach: / 699",
+  "bilder": [],
+  "s": 25
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Fotos",
+  "name": "Foto im Ablauf (VIP-Pass) öffnen und schließen, auch quer",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [
+   "hell-vip-gross.jpg",
+   "hell-vip-quer.jpg"
+  ],
+  "s": 22
  }
 ]
