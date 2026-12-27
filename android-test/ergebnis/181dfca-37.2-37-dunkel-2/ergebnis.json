@@ -98,5 +98,75 @@
    "dunkel-formular-danke.jpg"
   ],
   "s": 11
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Persönlicher Link",
+  "name": "Link öffnen, Willkommenskarte, schließen, wieder öffnen",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [
+   "dunkel-link-oeffnet.jpg",
+   "dunkel-link-karte.jpg",
+   "dunkel-link-start.jpg"
+  ],
+  "s": 18
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Persönlicher Link",
+  "name": "Fehler vom Server: Meldung ganz im Bild, dann erneut senden",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [
+   "dunkel-link-serverfehler.jpg"
+  ],
+  "s": 26
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Persönlicher Link",
+  "name": "Karte beim ersten Besuch: Zurück ohne vorheriges Antippen",
+  "status": "bestanden",
+  "text": "Karte schließt",
+  "bilder": [],
+  "s": 20
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Persönlicher Link",
+  "name": "Willkommenskarte mit der Zurück-Taste schließen",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [
+   "dunkel-link-karte-zurueck.jpg"
+  ],
+  "s": 5
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Persönlicher Link",
+  "name": "Familie: Alter des Kindes, Absenden, Antwort ändern",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [
+   "dunkel-link-alter.jpg",
+   "dunkel-link-danke.jpg",
+   "dunkel-link-aendern.jpg"
+  ],
+  "s": 25
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Persönlicher Link",
+  "name": "Einzelgast mit Begleitung: Name fehlt, dann eintragen",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [
+   "dunkel-link-begleitung-fehlt.jpg",
+   "dunkel-link-begleitung.jpg",
+   "dunkel-link-begleitung-danke.jpg"
+  ],
+  "s": 29
  }
 ]
