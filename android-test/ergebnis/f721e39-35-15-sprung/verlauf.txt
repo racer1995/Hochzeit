@@ -32,3 +32,4 @@
 17:16:42 Tippen nach 2 s Punkt 1 gut: 572 touchstart · 573 touchend · 583 click · 587 popstate · 588 hashchange · 816 y=42 · 1453 scrollend:#document · 1453 scrollTo UL · Lücke 1551–1741
 17:16:48 Tippen nach 2 s Punkt 2 gut: 560 touchstart · 560 touchend · 568 click · 570 popstate · 571 hashchange · 591 scrollend:#document · 1024 scrollIntoView SECTION · 1057 scrollend:#document · 1057 y=2011
 17:17:30 [dunkel] bestanden: Diagnose / Tippen nach 2 s (62s) Abstand: 17,18,17,18,18,17,18,17,18,18
+17:17:32 FERTIG 14 von 14
