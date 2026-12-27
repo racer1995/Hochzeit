@@ -23,3 +23,39 @@ system-images;android-37.2;google_apis_playstore;x86_64
 system-images;android-37.2;google_apis_playstore_ps16k;x86_64
 system-images;android-37.2;google_apis_ps16k;x86_64
 14:40:57 Reihenfolge: system-images;android-37.2;google_apis;x86_64 system-images;android-37.2;google_apis_playstore;x86_64 system-images;android-37.2;google_apis_playstore_ps16k;x86_64 system-images;android-37.2;google_apis_ps16k;x86_64 system-images;android-37.1;google_apis_playstore_ps16k;x86_64 
+14:40:58 lade system-images;android-37.2;google_apis;x86_64
+14:42:16 system-images;android-37.2;google_apis;x86_64 startet nicht
+INFO         | Android emulator version 37.3.10.0 (build_id 16970787) (CL:N/A)
+INFO         | Graphics backend: gfxstream
+ERROR        | Unknown AVD name [t], use -list-avds to see valid list.
+ERROR        | HOME is defined but there is no file t.ini in $HOME/.android/avd
+ERROR        | (Note: Directories are searched in the order $ANDROID_AVD_HOME, $ANDROID_SDK_HOME/avd and $HOME/.android/avd)
+14:42:21 lade system-images;android-37.2;google_apis_playstore;x86_64
+14:43:18 system-images;android-37.2;google_apis_playstore;x86_64 startet nicht
+INFO         | Android emulator version 37.3.10.0 (build_id 16970787) (CL:N/A)
+INFO         | Graphics backend: gfxstream
+ERROR        | Unknown AVD name [t], use -list-avds to see valid list.
+ERROR        | HOME is defined but there is no file t.ini in $HOME/.android/avd
+ERROR        | (Note: Directories are searched in the order $ANDROID_AVD_HOME, $ANDROID_SDK_HOME/avd and $HOME/.android/avd)
+14:43:23 lade system-images;android-37.2;google_apis_playstore_ps16k;x86_64
+14:44:41 system-images;android-37.2;google_apis_playstore_ps16k;x86_64 startet nicht
+INFO         | Android emulator version 37.3.10.0 (build_id 16970787) (CL:N/A)
+INFO         | Graphics backend: gfxstream
+ERROR        | Unknown AVD name [t], use -list-avds to see valid list.
+ERROR        | HOME is defined but there is no file t.ini in $HOME/.android/avd
+ERROR        | (Note: Directories are searched in the order $ANDROID_AVD_HOME, $ANDROID_SDK_HOME/avd and $HOME/.android/avd)
+14:44:46 lade system-images;android-37.2;google_apis_ps16k;x86_64
+14:45:59 system-images;android-37.2;google_apis_ps16k;x86_64 startet nicht
+INFO         | Android emulator version 37.3.10.0 (build_id 16970787) (CL:N/A)
+INFO         | Graphics backend: gfxstream
+ERROR        | Unknown AVD name [t], use -list-avds to see valid list.
+ERROR        | HOME is defined but there is no file t.ini in $HOME/.android/avd
+ERROR        | (Note: Directories are searched in the order $ANDROID_AVD_HOME, $ANDROID_SDK_HOME/avd and $HOME/.android/avd)
+14:46:04 lade system-images;android-37.1;google_apis_playstore_ps16k;x86_64
+14:47:17 system-images;android-37.1;google_apis_playstore_ps16k;x86_64 startet nicht
+INFO         | Android emulator version 37.3.10.0 (build_id 16970787) (CL:N/A)
+INFO         | Graphics backend: gfxstream
+ERROR        | Unknown AVD name [t], use -list-avds to see valid list.
+ERROR        | HOME is defined but there is no file t.ini in $HOME/.android/avd
+ERROR        | (Note: Directories are searched in the order $ANDROID_AVD_HOME, $ANDROID_SDK_HOME/avd and $HOME/.android/avd)
+14:47:22 kein Android gestartet
