@@ -17,3 +17,7 @@
 16:00:11 Gruppe fotos abgebrochen: Zeitüberschreitung Page.navigate
 16:00:21 Chrome gestartet (com.android.chrome/com.google.android.apps.chrome.IntentDispatcher), Versuch 1
 16:00:26 Eichung hoch: links 0, oben 282, unten 2275, dpr 2.625, innen 759
+16:00:49 [hell] bestanden: Anmeldung ohne Link / Name tippen, Ja antippen bei offener Tastatur (13s) 
+16:01:09 [hell] bestanden: Anmeldung ohne Link / Kind hinzufügen, Name, Alter, Allergien, Nachricht (20s) 
+16:01:13 [hell] bestanden: Anmeldung ohne Link / Tastatur schließen: kein Leerraum, Seite bleibt (4s) 
+16:01:22 [hell] Fehler: Anmeldung ohne Link / Senden: erst Fehler vom Server, dann erneut (10s) Fehlermeldung nicht im Bild
