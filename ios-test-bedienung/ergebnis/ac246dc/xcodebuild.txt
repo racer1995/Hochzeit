@@ -1,0 +1,15 @@
+Test Case '-[UITests.T test0Adaptiv]' started.
+Test Case '-[UITests.T test0Adaptiv]' passed (2.220 seconds).
+Test Case '-[UITests.T test1Form]' started.
+/Users/runner/work/Hochzeit/Hochzeit/ios-test-bedienung/Tests/T.swift:85: error: -[UITests.T test1Form] : Failed to get matching snapshot: No matches found for first query match sequence: `Descendants matching type WebView` -> `Descendants matching type Any` -> `Elements matching predicate 'label == "Senden"'`, given input App element pid: 13196
+Test Case '-[UITests.T test1Form]' failed (78.444 seconds).
+Test Case '-[UITests.T test2Menue]' started.
+Test Case '-[UITests.T test2Menue]' passed (182.650 seconds).
+Test Case '-[UITests.T test3Geschichte]' started.
+Test Case '-[UITests.T test3Geschichte]' passed (151.781 seconds).
+Test Case '-[UITests.T test4Umschlag]' started.
+Test Case '-[UITests.T test4Umschlag]' passed (50.316 seconds).
+Test Case '-[UITests.T test5Zugang]' started.
+Test Case '-[UITests.T test5Zugang]' passed (132.739 seconds).
+Test Case '-[UITests.T test6Streifen]' started.
+Test Case '-[UITests.T test6Streifen]' passed (190.409 seconds).

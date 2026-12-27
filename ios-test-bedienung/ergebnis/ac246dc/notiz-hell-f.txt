@@ -1,0 +1,4 @@
+19:50:58 AUF seite.html?gast&zu&f
+19:51:04 FEHLT Punkt 4
+19:51:09 BILD hell-f-01-form-sprung oben [242, 242, 247] mitte [242, 242, 247]
+19:51:13 ZIEH 0.03,0.75 -> 0.03,0.7

@@ -1,0 +1,12 @@
+19:57:49 AUF seite.html?gast&u
+19:57:49 BILD hell-u-01-willkommen oben [251, 248, 242] mitte [251, 248, 242]
+19:57:53 ZIEH 0.03,0.8 -> 0.03,0.4
+19:57:55 TIPP Weiter 201,568
+19:57:58 BILD hell-u-02-willkommen-zu oben [251, 248, 242] mitte [251, 248, 242]
+19:58:02 ZIEH 0.5,0.7 -> 0.5,0.4
+19:58:03 BILD hell-u-03-danach-scrollen oben [251, 248, 242] mitte [255, 255, 255]
+19:58:05 TIPP Umschlag 373,156
+19:58:07 BILD hell-u-04-umschlag-auf oben [251, 248, 242] mitte [251, 248, 242]
+19:58:09 TIPP Zu 341,287
+19:58:15 ZIEH 0.5,0.7 -> 0.5,0.4
+19:58:16 BILD hell-u-05-umschlag-zu oben [251, 248, 242] mitte [244, 233, 213]

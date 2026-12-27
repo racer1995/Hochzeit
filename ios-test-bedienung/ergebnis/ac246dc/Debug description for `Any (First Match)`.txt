@@ -1,0 +1,6 @@
+Query chain:
+ →Find: Application 'com.apple.mobilesafari'
+  ↪︎Find: Descendants matching type WebView
+    ↪︎Find: Descendants matching type Any
+      ↪︎Find: Elements matching predicate 'label == "Punkt 4"'
+        ↪︎Find: First Match
