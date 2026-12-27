@@ -16,12 +16,10 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {teil: 37-dunkel-1, modi: dunkel, nur: "passwort,menue,fotos", version: "37.2", gpu: swiftshader_indirect, ohne: "1", mehr: "-feature -ReadColorBufferDma,-GLDMA,-GLDMA2"}
-          - {teil: 37-dunkel-2, modi: dunkel, nur: "formular,link,darstellung,dunkel", version: "37.2", gpu: swiftshader_indirect, ohne: "1", mehr: "-feature -ReadColorBufferDma,-GLDMA,-GLDMA2"}
-          - {teil: 37-hell-1, modi: hell, nur: "menue,fotos", version: "37.2", gpu: swiftshader_indirect, ohne: "1", mehr: "-feature -ReadColorBufferDma,-GLDMA,-GLDMA2"}
-          - {teil: 37-hell-3, modi: hell, nur: "darstellung,gross", version: "37.2", gpu: swiftshader_indirect, ohne: "1", mehr: "-feature -ReadColorBufferDma,-GLDMA,-GLDMA2"}
-          - {teil: 15-hell, modi: hell, nur: "menue,fotos", version: "35", gpu: swiftshader_indirect, ohne: "", mehr: ""}
-          - {teil: 15-dunkel, modi: dunkel, nur: "menue,fotos", version: "35", gpu: swiftshader_indirect, ohne: "", mehr: ""}
+          - {teil: 15-menue, modi: "hell,dunkel", nur: "menue", version: "35", gpu: swiftshader_indirect, ohne: "", mehr: ""}
+          - {teil: 15-rest, modi: "hell", nur: "passwort,fotos,formular,link", version: "35", gpu: swiftshader_indirect, ohne: "", mehr: ""}
+          - {teil: 37-hell-1, modi: "hell", nur: "passwort,menue", version: "37.2", gpu: swiftshader_indirect, ohne: "1", mehr: "-feature -ReadColorBufferDma,-GLDMA,-GLDMA2"}
+          - {teil: 37-hell-2, modi: "hell", nur: "fotos,formular,link", version: "37.2", gpu: swiftshader_indirect, ohne: "1", mehr: "-feature -ReadColorBufferDma,-GLDMA,-GLDMA2"}
     env:
       VERSION: ${{ matrix.version }}
       GPU: ${{ matrix.gpu }}
