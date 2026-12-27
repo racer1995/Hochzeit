@@ -41,5 +41,81 @@
   "text": "Querformat hier nicht geprüft (Drehen bringt das simulierte Android zum Absturz)",
   "bilder": [],
   "s": 0
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Menüleiste",
+  "name": "alle Sprungziele, Adressleiste sichtbar",
+  "status": "Testproblem",
+  "text": " Zeitüberschreitung Runtime.evaluate",
+  "bilder": [
+   "dunkel-menue-aus-4.jpg",
+   "dunkel-problem-4.jpg"
+  ],
+  "s": 135
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Menüleiste",
+  "name": "alle Sprungziele, Adressleiste eingeklappt",
+  "status": "Fehler",
+  "text": "#geschichte: Überschrift nicht zu sehen (-1002), Verlauf 1805,1805,1805,1805,1805 | Abstand Überschrift zu Leiste: #geschichte -1002, #ablauf 17, #orte 17, #rsvp 17, #geschenke 17, #kontakt 17, #fragen 17",
+  "bilder": [
+   "dunkel-menue-ein-1.jpg",
+   "dunkel-menue-ein-4.jpg"
+  ],
+  "s": 44
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Menüleiste",
+  "name": "Sprung zur Anmeldung zehnmal direkt nach dem Wischen",
+  "status": "bestanden",
+  "text": "Abstand: 17, 17, 17, 17, 4346, 17, 17, 17, 17, 17 | 1-mal hat das Tippen nur das Ausrollen gestoppt (normal bei Android)",
+  "bilder": [
+   "dunkel-sprung-haenger-4.jpg"
+  ],
+  "s": 55
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Menüleiste",
+  "name": "Ursache: jeder Sprung mit und ohne Nachrücken der Leiste",
+  "status": "bestanden",
+  "text": "Abstand mit Nachrücken: 17,17,17,17,17,17,17 | ohne: 17,17,17,17,17,17,17",
+  "bilder": [],
+  "s": 65
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Menüleiste",
+  "name": "Leiste seitlich wischen, Seite bleibt stehen",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [
+   "dunkel-menue-gewischt.jpg"
+  ],
+  "s": 4
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Menüleiste",
+  "name": "Zurück-Taste nach einem Sprung",
+  "status": "bestanden",
+  "text": "vorher 700, Sprung 4517, zurück 700",
+  "bilder": [],
+  "s": 27
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Menüleiste",
+  "name": "schnelles Wischen: Leiste bleibt oben",
+  "status": "bestanden",
+  "text": "92 Einzelbilder gemessen",
+  "bilder": [
+   "dunkel-schnell-runter.jpg",
+   "dunkel-schnell-hoch.jpg"
+  ],
+  "s": 8
  }
 ]

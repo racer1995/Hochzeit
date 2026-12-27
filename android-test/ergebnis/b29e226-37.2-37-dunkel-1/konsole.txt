@@ -17,3 +17,14 @@
 16:13:46 [dunkel] Fehler: Passwortseite / Feld antippen, Tastatur, falsches und richtiges Passwort (39s) Passwort: Feld bei offener Tastatur verdeckt (oben 619, unten 668, sichtbar 0–464) | Feld nur teilweise sichtbar | Knopf bei offener Tastatur verdeckt (scrollen oder Enter) | Fehlermeldung verdeckt
 16:13:50 [dunkel] nicht geprüft: Passwortseite / quer: alles ohne Scrollen sichtbar (5s) Querformat hier nicht geprüft (Drehen bringt das simulierte Android zum Absturz)
 16:13:50 [dunkel] nicht geprüft: Passwortseite / quer: mit Tastatur (0s) Querformat hier nicht geprüft (Drehen bringt das simulierte Android zum Absturz)
+16:15:53 nach Problem: Chrome neu starten
+16:16:03 Chrome gestartet (com.android.chrome/com.google.android.apps.chrome.IntentDispatcher), Versuch 1
+16:16:08 Eichung hoch: links 0, oben 210, unten 2273, dpr 2.625, innen 786
+16:16:17 [dunkel] Testproblem: Menüleiste / alle Sprungziele, Adressleiste sichtbar (135s)  Zeitüberschreitung Runtime.evaluate
+16:16:58 Tipp (document.querySelectorAll('nav li a')[6: etwas liegt darüber
+16:17:01 [dunkel] Fehler: Menüleiste / alle Sprungziele, Adressleiste eingeklappt (44s) #geschichte: Überschrift nicht zu sehen (-1002), Verlauf 1805,1805,1805,1805,1805 | Abstand Überschrift zu Leiste: #geschichte -1002, #ablauf 17, #orte 17, #rsvp 17, #geschenke 17, #kontakt 17, #fragen 17
+16:17:56 [dunkel] bestanden: Menüleiste / Sprung zur Anmeldung zehnmal direkt nach dem Wischen (55s) Abstand: 17, 17, 17, 17, 4346, 17, 17, 17, 17, 17 | 1-mal hat das Tippen nur das Ausrollen gestoppt (normal bei Android)
+16:19:00 [dunkel] bestanden: Menüleiste / Ursache: jeder Sprung mit und ohne Nachrücken der Leiste (65s) Abstand mit Nachrücken: 17,17,17,17,17,17,17 | ohne: 17,17,17,17,17,17,17
+16:19:04 [dunkel] bestanden: Menüleiste / Leiste seitlich wischen, Seite bleibt stehen (4s) 
+16:19:31 [dunkel] bestanden: Menüleiste / Zurück-Taste nach einem Sprung (27s) vorher 700, Sprung 4517, zurück 700
+16:19:39 [dunkel] bestanden: Menüleiste / schnelles Wischen: Leiste bleibt oben (8s) 92 Einzelbilder gemessen
