@@ -11,6 +11,20 @@ concurrency:
   group: android-test-${{ github.sha }}
 jobs:
   chrome:
+    name: Android ${{ matrix.version }} (${{ matrix.gpu }})
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {version: "37.2", gpu: swiftshader_indirect}
+          - {version: "37.2", gpu: software}
+          - {version: "36.1", gpu: swiftshader_indirect}
+          - {version: "36", gpu: swiftshader_indirect}
+          - {version: "35", gpu: swiftshader_indirect}
+    env:
+      VERSION: ${{ matrix.version }}
+      GPU: ${{ matrix.gpu }}
+      NAME: ${{ matrix.version }}-${{ matrix.gpu }}
     runs-on: ubuntu-24.04
     timeout-minutes: 75
     steps:
