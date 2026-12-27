@@ -407,5 +407,62 @@
    "dunkel-passwort-quer-tastatur.jpg"
   ],
   "s": 15
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Menüleiste",
+  "name": "alle Sprungziele, Adressleiste sichtbar",
+  "status": "Fehler",
+  "text": "Punkt 1 nicht antippbar | #geschichte: Überschrift nicht zu sehen (776) | #geschichte: nicht markiert | Punkt 2 nicht antippbar | #ablauf: Überschrift nicht zu sehen (2028) | #ablauf: nicht markiert | Punkt 3 nicht antippbar | #orte: Überschrift nicht zu sehen (4508) | #orte: nicht markiert | #rsvp: Überschrift nicht zu sehen (6386) | #fragen: Überschrift nicht zu sehen (9003) | Abstand Überschrift zu Leiste: #geschichte 776, #ablauf 2028, #orte 4508, #rsvp 6386, #geschenke 18, #kontakt 17, #fragen 9004",
+  "bilder": [
+   "dunkel-menue-aus-1.jpg",
+   "dunkel-menue-aus-2.jpg",
+   "dunkel-menue-aus-3.jpg",
+   "dunkel-menue-aus-4.jpg"
+  ],
+  "s": 76
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Menüleiste",
+  "name": "alle Sprungziele, Adressleiste eingeklappt",
+  "status": "Fehler",
+  "text": "#rsvp: Überschrift nicht zu sehen (4323) | Abstand Überschrift zu Leiste: #geschichte 17, #ablauf 18, #orte 17, #rsvp 4323, #geschenke 18, #kontakt 17, #fragen 17",
+  "bilder": [
+   "dunkel-menue-ein-4.jpg"
+  ],
+  "s": 48
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Menüleiste",
+  "name": "Leiste seitlich wischen, Seite bleibt stehen",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [
+   "dunkel-menue-gewischt.jpg"
+  ],
+  "s": 2
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Menüleiste",
+  "name": "Zurück-Taste nach einem Sprung",
+  "status": "bestanden",
+  "text": "vorher 699, Sprung 4491, zurück 699",
+  "bilder": [],
+  "s": 27
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Menüleiste",
+  "name": "schnelles Wischen: Leiste bleibt oben",
+  "status": "bestanden",
+  "text": "22 Einzelbilder gemessen",
+  "bilder": [
+   "dunkel-schnell-runter.jpg",
+   "dunkel-schnell-hoch.jpg"
+  ],
+  "s": 5
  }
 ]

@@ -61,3 +61,10 @@
 15:43:48 [dunkel] bestanden: Passwortseite / quer: alles ohne Scrollen sichtbar (8s) 815×328
 15:44:03 [dunkel] bestanden: Passwortseite / quer: mit Tastatur (15s) 
 15:44:07 Eichung hoch: oben 282, unten 2275, dpr 2.625, innen 759
+15:45:33 [dunkel] Fehler: Menüleiste / alle Sprungziele, Adressleiste sichtbar (76s) Punkt 1 nicht antippbar | #geschichte: Überschrift nicht zu sehen (776) | #geschichte: nicht markiert | Punkt 2 nicht antippbar | #ablauf: Überschrift nicht zu sehen (2028) | #ablauf: nicht markiert | Punkt 3 nicht antippbar | #orte: Überschrift nicht zu sehen (4508) | #orte: nicht markiert | #rsvp: Überschrift nicht zu sehen (6386) | #fragen: Überschrift nicht zu sehen (9003) | Abstand Überschrift zu Leiste: #geschichte 776, #ablauf 2028, #orte 4508, #rsvp 6386, #geschenke 18, #kontakt 17, #fragen 9004
+15:45:36 Tipp nav .pfeil.l: etwas liegt darüber
+15:46:19 Tipp (document.querySelectorAll('nav li a')[6: etwas liegt darüber
+15:46:22 [dunkel] Fehler: Menüleiste / alle Sprungziele, Adressleiste eingeklappt (48s) #rsvp: Überschrift nicht zu sehen (4323) | Abstand Überschrift zu Leiste: #geschichte 17, #ablauf 18, #orte 17, #rsvp 4323, #geschenke 18, #kontakt 17, #fragen 17
+15:46:24 [dunkel] bestanden: Menüleiste / Leiste seitlich wischen, Seite bleibt stehen (2s) 
+15:46:50 [dunkel] bestanden: Menüleiste / Zurück-Taste nach einem Sprung (27s) vorher 699, Sprung 4491, zurück 699
+15:46:56 [dunkel] bestanden: Menüleiste / schnelles Wischen: Leiste bleibt oben (5s) 22 Einzelbilder gemessen
