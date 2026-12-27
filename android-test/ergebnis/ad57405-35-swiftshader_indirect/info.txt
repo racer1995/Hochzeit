@@ -28,3 +28,4 @@ system-images;android-37.2;google_apis_ps16k;x86_64
 15:23:11 ruhig: 8, Neustarts: 0
 15:23:13 Chrome bereit: system-images;android-35;google_apis_playstore;x86_64
 15:23:29 Prüfung beendet mit 1
+15:23:39 Prüfung kam auf keinem Android zustande
