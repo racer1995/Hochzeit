@@ -65,3 +65,9 @@
 16:11:50 [dunkel] bestanden: Menüleiste / Leiste seitlich wischen, Seite bleibt stehen (3s) 
 16:12:17 [dunkel] bestanden: Menüleiste / Zurück-Taste nach einem Sprung (27s) vorher 699, Sprung 4491, zurück 699
 16:12:25 [dunkel] bestanden: Menüleiste / schnelles Wischen: Leiste bleibt oben (8s) 45 Einzelbilder gemessen
+16:12:44 [dunkel] Fehler: Fotos / Fotoreihe wischen (7s) Station 1 → 4 → 1 | Reihe rastet nicht auf dem nächsten Foto ein
+16:12:51 [dunkel] bestanden: Fotos / Foto öffnen, Seite dahinter bleibt stehen, mit × schließen (7s) 
+16:12:58 [dunkel] Fehler: Fotos / Foto mit der Zurück-Taste schließen (7s) „Zurück“ verlässt die Einladung (/kontrolle.html), statt nur das Foto zu schließen
+16:13:16 Eichung quer: links 135, oben 220, unten 1081, dpr 2.625, innen 328
+16:13:21 [dunkel] bestanden: Fotos / Foto im Ablauf (VIP-Pass) öffnen und schließen, auch quer (23s) 
+16:13:25 Eichung hoch: links 0, oben 282, unten 2275, dpr 2.625, innen 759
