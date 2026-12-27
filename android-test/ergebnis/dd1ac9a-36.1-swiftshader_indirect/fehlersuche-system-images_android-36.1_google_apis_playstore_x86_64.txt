@@ -1,0 +1,132 @@
+--------- beginning of crash
+12-27 15:37:07.420   591   642 F libc    : Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 642 (RegionSampling), pid 591 (surfaceflinger)
+12-27 15:37:08.254  1828  1828 F DEBUG   : *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+12-27 15:37:08.254  1828  1828 F DEBUG   : Build fingerprint: 'google/sdk_gphone64_x86_64/emu64xa:16/BE4B.251210.005/14574095:user/release-keys'
+12-27 15:37:08.254  1828  1828 F DEBUG   : Kernel Release: '6.12.38-android16-5-gbb9513914902-ab13996879'
+12-27 15:37:08.254  1828  1828 F DEBUG   : Revision: '0'
+12-27 15:37:08.254  1828  1828 F DEBUG   : ABI: 'x86_64'
+12-27 15:37:08.254  1828  1828 F DEBUG   : Timestamp: 2026-12-27 15:37:08.090813854+0000
+12-27 15:37:08.254  1828  1828 F DEBUG   : Process uptime: 27s
+12-27 15:37:08.254  1828  1828 F DEBUG   : Executable: /system/bin/surfaceflinger
+12-27 15:37:08.254  1828  1828 F DEBUG   : Cmdline: /system/bin/surfaceflinger
+12-27 15:37:08.254  1828  1828 F DEBUG   : pid: 591, tid: 642, name: RegionSampling  >>> /system/bin/surfaceflinger <<<
+12-27 15:37:08.254  1828  1828 F DEBUG   : uid: 1000
+12-27 15:37:08.254  1828  1828 F DEBUG   : signal 6 (SIGABRT), code -1 (SI_QUEUE), fault addr --------
+12-27 15:37:08.254  1828  1828 F DEBUG   : Abort message: 'Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma'
+12-27 15:37:08.254  1828  1828 F DEBUG   :     rax 0000000000000000  rbx 000000000000024f  rcx 00007c6df74cace4  rdx 0000000000000006
+12-27 15:37:08.254  1828  1828 F DEBUG   :     r8  00007c6b5ebece00  r9  00007c6b5ebece00  r10 00007c6b5ebecdc0  r11 0000000000000207
+12-27 15:37:08.254  1828  1828 F DEBUG   :     r12 00007c6b5fa17010  r13 000071088cdbc000  r14 0000000000000282  r15 00007c6d43e12a70
+12-27 15:37:08.254  1828  1828 F DEBUG   :     rdi 000000000000024f  rsi 0000000000000282
+12-27 15:37:08.254  1828  1828 F DEBUG   :     rbp 00007c6b5ebece60  rsp 00007c6b5ebecdc0  rip 00007c6df74cace4  err 0000000000000000
+12-27 15:37:08.254  1828  1828 F DEBUG   : 13 total frames
+12-27 15:37:08.259  1828  1828 F DEBUG   : backtrace:
+12-27 15:37:08.259  1828  1828 F DEBUG   :       #00 pc 000000000006fce4  /apex/com.android.runtime/lib64/bionic/libc.so (abort+196) (BuildId: 3f8afd2a8485f380e843af6d787a9af4)
+12-27 15:37:08.259  1828  1828 F DEBUG   :       #01 pc 000000000000c27d  /system/lib64/liblog.so (__android_log_default_aborter+13) (BuildId: b23f78b6d97e699808c03a27da4c6517)
+12-27 15:37:08.259  1828  1828 F DEBUG   :       #02 pc 000000000000c3eb  /system/lib64/liblog.so (__android_log_assert+315) (BuildId: b23f78b6d97e699808c03a27da4c6517)
+12-27 15:37:08.259  1828  1828 F DEBUG   :       #03 pc 00000000000057b1  /vendor/lib64/hw/mapper.ranchu.so ((anonymous namespace)::GoldfishMapper::readFromHost(cb_handle_t const&) const+449) (BuildId: 36d27c0f6da68e62c2c69e2d16d54c3a)
+12-27 15:37:08.259  1828  1828 F DEBUG   :       #04 pc 00000000000053c2  /vendor/lib64/hw/mapper.ranchu.so ((anonymous namespace)::GoldfishMapper::GoldfishMapper()::'lambda'(native_handle const*, unsigned long, ARect, int, void**)::__invoke(native_handle cons
+12-27 15:37:08.259  1828  1828 F DEBUG   :       #05 pc 000000000004c29f  /system/lib64/libui.so (android::Gralloc5Mapper::lock(native_handle const*, unsigned long, android::Rect const&, int, void**, int*, int*) const+63) (BuildId: 96dec685e3aab7e663a4caac6aa0
+12-27 15:37:08.259  1828  1828 F DEBUG   :       #06 pc 0000000000034a54  /system/lib64/libui.so (android::GraphicBufferMapper::lock(native_handle const*, long, android::Rect const&, android::base::unique_fd_impl<android::base::DefaultCloser>&&)+148) (BuildId:
+12-27 15:37:08.259  1828  1828 F DEBUG   :       #07 pc 00000000000346ee  /system/lib64/libui.so (android::GraphicBuffer::lockAsync(unsigned long, unsigned long, android::Rect const&, void**, int, int*, int*)+286) (BuildId: 96dec685e3aab7e663a4caac6aa05e85)
+12-27 15:37:08.259  1828  1828 F DEBUG   :       #08 pc 0000000000034573  /system/lib64/libui.so (android::GraphicBuffer::lock(unsigned int, void**, int*, int*)+67) (BuildId: 96dec685e3aab7e663a4caac6aa05e85)
+12-27 15:37:08.259  1828  1828 F DEBUG   :       #09 pc 000000000027056a  /system/bin/surfaceflinger (android::RegionSamplingThread::threadMain()+2154) (BuildId: 5239b8d8cca37dcfe4bf398dac7dcbda)
+12-27 15:37:08.259  1828  1828 F DEBUG   :       #10 pc 00000000004bcea7  /system/bin/surfaceflinger (void* std::__1::__thread_proxy[abi:nn210000]<std::__1::tuple<std::__1::unique_ptr<std::__1::__thread_struct, std::__1::default_delete<std::__1::__thread_struc
+12-27 15:37:08.259  1828  1828 F DEBUG   :       #11 pc 0000000000080daf  /apex/com.android.runtime/lib64/bionic/libc.so (__pthread_start(void*) (.__uniq.67847048707805468364044055584648682506)+63) (BuildId: 3f8afd2a8485f380e843af6d787a9af4)
+12-27 15:37:08.259  1828  1828 F DEBUG   :       #12 pc 00000000000734fd  /apex/com.android.runtime/lib64/bionic/libc.so (__start_thread+61) (BuildId: 3f8afd2a8485f380e843af6d787a9af4)
+12-27 15:37:37.464  1907  1955 F libc    : Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 1955 (RegionSampling), pid 1907 (surfaceflinger)
+12-27 15:37:38.460  3888  3888 F DEBUG   : *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+12-27 15:37:38.512  3888  3888 F DEBUG   : Build fingerprint: 'google/sdk_gphone64_x86_64/emu64xa:16/BE4B.251210.005/14574095:user/release-keys'
+12-27 15:37:38.512  3888  3888 F DEBUG   : Kernel Release: '6.12.38-android16-5-gbb9513914902-ab13996879'
+12-27 15:37:38.512  3888  3888 F DEBUG   : Revision: '0'
+12-27 15:37:38.512  3888  3888 F DEBUG   : ABI: 'x86_64'
+12-27 15:37:38.512  3888  3888 F DEBUG   : Timestamp: 2026-12-27 15:37:37.723981736+0000
+12-27 15:37:38.512  3888  3888 F DEBUG   : Process uptime: 30s
+12-27 15:37:38.512  3888  3888 F DEBUG   : Executable: /system/bin/surfaceflinger
+12-27 15:37:38.512  3888  3888 F DEBUG   : Cmdline: /system/bin/surfaceflinger
+12-27 15:37:38.512  3888  3888 F DEBUG   : pid: 1907, tid: 1955, name: RegionSampling  >>> /system/bin/surfaceflinger <<<
+12-27 15:37:38.512  3888  3888 F DEBUG   : uid: 1000
+12-27 15:37:38.512  3888  3888 F DEBUG   : signal 6 (SIGABRT), code -1 (SI_QUEUE), fault addr --------
+12-27 15:37:38.512  3888  3888 F DEBUG   : Abort message: 'Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma'
+12-27 15:37:38.512  3888  3888 F DEBUG   :     rax 0000000000000000  rbx 0000000000000773  rcx 00007900ea33dce4  rdx 0000000000000006
+12-27 15:37:38.512  3888  3888 F DEBUG   :     r8  000078fe542b3e00  r9  000078fe542b3e00  r10 000078fe542b3dc0  r11 0000000000000207
+12-27 15:37:38.512  3888  3888 F DEBUG   :     r12 000078fe5512d010  r13 000071088cdbc000  r14 00000000000007a3  r15 000078feb860e5f0
+12-27 15:37:38.512  3888  3888 F DEBUG   :     rdi 0000000000000773  rsi 00000000000007a3
+12-27 15:37:38.512  3888  3888 F DEBUG   :     rbp 000078fe542b3e60  rsp 000078fe542b3dc0  rip 00007900ea33dce4  err 0000000000000000
+12-27 15:37:38.512  3888  3888 F DEBUG   : 13 total frames
+12-27 15:37:38.512  3888  3888 F DEBUG   : backtrace:
+12-27 15:37:38.512  3888  3888 F DEBUG   :       #00 pc 000000000006fce4  /apex/com.android.runtime/lib64/bionic/libc.so (abort+196) (BuildId: 3f8afd2a8485f380e843af6d787a9af4)
+12-27 15:37:38.512  3888  3888 F DEBUG   :       #01 pc 000000000000c27d  /system/lib64/liblog.so (__android_log_default_aborter+13) (BuildId: b23f78b6d97e699808c03a27da4c6517)
+12-27 15:37:38.512  3888  3888 F DEBUG   :       #02 pc 000000000000c3eb  /system/lib64/liblog.so (__android_log_assert+315) (BuildId: b23f78b6d97e699808c03a27da4c6517)
+12-27 15:37:38.512  3888  3888 F DEBUG   :       #03 pc 00000000000057b1  /vendor/lib64/hw/mapper.ranchu.so ((anonymous namespace)::GoldfishMapper::readFromHost(cb_handle_t const&) const+449) (BuildId: 36d27c0f6da68e62c2c69e2d16d54c3a)
+12-27 15:37:38.512  3888  3888 F DEBUG   :       #04 pc 00000000000053c2  /vendor/lib64/hw/mapper.ranchu.so ((anonymous namespace)::GoldfishMapper::GoldfishMapper()::'lambda'(native_handle const*, unsigned long, ARect, int, void**)::__invoke(native_handle cons
+12-27 15:37:38.512  3888  3888 F DEBUG   :       #05 pc 000000000004c29f  /system/lib64/libui.so (android::Gralloc5Mapper::lock(native_handle const*, unsigned long, android::Rect const&, int, void**, int*, int*) const+63) (BuildId: 96dec685e3aab7e663a4caac6aa0
+12-27 15:37:38.512  3888  3888 F DEBUG   :       #06 pc 0000000000034a54  /system/lib64/libui.so (android::GraphicBufferMapper::lock(native_handle const*, long, android::Rect const&, android::base::unique_fd_impl<android::base::DefaultCloser>&&)+148) (BuildId:
+12-27 15:37:38.512  3888  3888 F DEBUG   :       #07 pc 00000000000346ee  /system/lib64/libui.so (android::GraphicBuffer::lockAsync(unsigned long, unsigned long, android::Rect const&, void**, int, int*, int*)+286) (BuildId: 96dec685e3aab7e663a4caac6aa05e85)
+12-27 15:37:38.512  3888  3888 F DEBUG   :       #08 pc 0000000000034573  /system/lib64/libui.so (android::GraphicBuffer::lock(unsigned int, void**, int*, int*)+67) (BuildId: 96dec685e3aab7e663a4caac6aa05e85)
+12-27 15:37:38.512  3888  3888 F DEBUG   :       #09 pc 000000000027056a  /system/bin/surfaceflinger (android::RegionSamplingThread::threadMain()+2154) (BuildId: 5239b8d8cca37dcfe4bf398dac7dcbda)
+12-27 15:37:38.512  3888  3888 F DEBUG   :       #10 pc 00000000004bcea7  /system/bin/surfaceflinger (void* std::__1::__thread_proxy[abi:nn210000]<std::__1::tuple<std::__1::unique_ptr<std::__1::__thread_struct, std::__1::default_delete<std::__1::__thread_struc
+12-27 15:37:38.512  3888  3888 F DEBUG   :       #11 pc 0000000000080daf  /apex/com.android.runtime/lib64/bionic/libc.so (__pthread_start(void*) (.__uniq.67847048707805468364044055584648682506)+63) (BuildId: 3f8afd2a8485f380e843af6d787a9af4)
+12-27 15:37:38.512  3888  3888 F DEBUG   :       #12 pc 00000000000734fd  /apex/com.android.runtime/lib64/bionic/libc.so (__start_thread+61) (BuildId: 3f8afd2a8485f380e843af6d787a9af4)
+12-27 15:37:42.995  4270  4270 E AndroidRuntime: FATAL EXCEPTION: main
+12-27 15:37:42.995  4270  4270 E AndroidRuntime: PID: 4270
+12-27 15:37:42.995  4270  4270 E AndroidRuntime: java.lang.SecurityException: com.android.shell was not granted  this permission: android.permission.WRITE_SETTINGS.
+12-27 15:37:42.995  4270  4270 E AndroidRuntime: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3373)
+12-27 15:37:42.995  4270  4270 E AndroidRuntime: 	at android.os.Parcel.createException(Parcel.java:3357)
+12-27 15:37:42.995  4270  4270 E AndroidRuntime: 	at android.os.Parcel.readException(Parcel.java:3340)
+12-27 15:37:42.995  4270  4270 E AndroidRuntime: 	at android.os.Parcel.readException(Parcel.java:3282)
+12-27 15:37:42.995  4270  4270 E AndroidRuntime: 	at android.os.IPowerManager$Stub$Proxy.setStayOnSetting(IPowerManager.java:2356)
+12-27 15:37:42.995  4270  4270 E AndroidRuntime: 	at com.android.commands.svc.PowerCommand.run(PowerCommand.java:92)
+12-27 15:37:42.995  4270  4270 E AndroidRuntime: 	at com.android.commands.svc.Svc.main(Svc.java:41)
+12-27 15:37:42.995  4270  4270 E AndroidRuntime: 	at com.android.internal.os.RuntimeInit.nativeFinishInit(Native Method)
+12-27 15:37:42.995  4270  4270 E AndroidRuntime: 	at com.android.internal.os.RuntimeInit.main(RuntimeInit.java:366)
+12-27 15:37:42.995  4270  4270 E AndroidRuntime: Caused by: android.os.RemoteException: Remote stack trace:
+12-27 15:37:42.995  4270  4270 E AndroidRuntime: 	at android.provider.Settings.isCallingPackageAllowedToPerformAppOpsProtectedOperation(Settings.java:22633)
+12-27 15:37:42.995  4270  4270 E AndroidRuntime: 	at android.provider.Settings.checkAndNoteWriteSettingsOperation(Settings.java:22521)
+12-27 15:37:42.995  4270  4270 E AndroidRuntime: 	at com.android.server.power.PowerManagerService$BinderService.setStayOnSetting(PowerManagerService.java:7204)
+12-27 15:37:42.995  4270  4270 E AndroidRuntime: 	at android.os.IPowerManager$Stub.onTransact(IPowerManager.java:1219)
+12-27 15:37:42.995  4270  4270 E AndroidRuntime: 	at android.os.Binder.execTransactInternal(Binder.java:1473)
+12-27 15:37:42.995  4270  4270 E AndroidRuntime: 
+12-27 15:37:42.996  4270  4270 E AndroidRuntime: Couldn't report crash. Here's the crash:
+12-27 15:37:42.996  4270  4270 E AndroidRuntime: java.lang.SecurityException: com.android.shell was not granted  this permission: android.permission.WRITE_SETTINGS.
+cut: write error: Broken pipe
+      1 12-27 15:37:07.420 F/libc    (  591): Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 642 (RegionSampling), pid 591 (surfaceflinger)
+      1 12-27 15:37:08.254 F/DEBUG   ( 1828): Abort message: 'Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma'
+      1 12-27 15:37:37.464 F/libc    ( 1907): Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 1955 (RegionSampling), pid 1907 (surfaceflinger)
+      1 12-27 15:37:38.512 F/DEBUG   ( 3888): Abort message: 'Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma'
+      1 12-27 15:38:06.470 F/libc    ( 4050): Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 4103 (RegionSampling), pid 4050 (surfaceflinger)
+      1 12-27 15:38:07.033 F/DEBUG   ( 6019): Abort message: 'Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma'
+      1 12-27 15:38:35.237 F/libc    ( 6068): Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 6123 (RegionSampling), pid 6068 (surfaceflinger)
+      1 12-27 15:38:35.645 F/DEBUG   ( 8183): Abort message: 'Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma'
+      1 12-27 15:39:05.671 F/libc    ( 8209): Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 8260 (RegionSampling), pid 8209 (surfaceflinger)
+      1 12-27 15:39:06.319 F/DEBUG   (10274): Abort message: 'Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma'
+      1 12-27 15:39:33.720 F/libc    (10337): Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 10383 (RegionSampling), pid 10337 (surfaceflinger)
+      1 12-27 15:39:34.287 F/DEBUG   (12203): Abort message: 'Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma'
+      1 12-27 15:40:02.842 F/libc    (12252): Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 12305 (RegionSampling), pid 12252 (surfaceflinger)
+      1 12-27 15:40:03.287 F/DEBUG   (14293): Abort message: 'Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma'
+package:/data/app/~~9-SLVVAus3QIsg_5WFLvGg==/com.android.chrome-NnUrzHS8zK3GJDJSPv94zA==/Chrome.apk
+package:com.google.android.overlay.googlewebview
+package:com.google.android.webview
+package:com.android.chrome
+    versionName=134.0.6998.135
+    pkgFlags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA UPDATED_SYSTEM_APP ALLOW_BACKUP KILL_AFTER_RESTORE RESTORE_ANY_VERSION ]
+    User 0: ceDataInode=344483 deDataInode=66006 installed=true hidden=false suspended=false distractionFlags=0 stopped=true notLaunched=false enabled=0 instant=false virtual=false quarantined=false
+    versionName=134.0.6998.135
+    pkgFlags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA ALLOW_BACKUP KILL_AFTER_RESTORE ]
+    User 0: ceDataInode=0 deDataInode=0 installed=true hidden=false suspended=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false quarantined=false
+BOOTING
+  mCurrentFocus=Window{798f89e u0 com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}
+12-27 15:40:08.077 14401 14607 D WifiScanRequestProxy: Sending scan available broadcast: true
+12-27 15:40:08.078 14401 14607 I WifiScanRequestProxy: Scanning is enabled
+12-27 15:40:08.078 14401 14607 I WifiScanRequestProxy: Scanning for hidden networks is enabled
+12-27 15:40:08.381 14401 14522 W PinnerService: Could not find pinlist.meta for "/data/app/~~phbp7cFy4egEWb90cMaL0w==/com.google.android.trichromelibrary_699813538-Wks_cU2qMCttGihTlHA2cw==/TrichromeLibrary.apk": pinning as blob
+12-27 15:40:08.494 14712 14712 V WebViewLibraryLoader: RelroFileCreator (64bit = true), package: com.google.android.webview library: libmonochrome_64.so
+12-27 15:40:08.497 14712 14712 D nativeloader: Configuring clns-9 for other apk /data/app/~~phbp7cFy4egEWb90cMaL0w==/com.google.android.trichromelibrary_699813538-Wks_cU2qMCttGihTlHA2cw==/TrichromeLibrary.apk. target_sdk_version=35, uses_libraries=ALL, library_path=/data/app/~~co46aticoXR-yxLxMOo4TQ==/com.google.android.webview-uKiUAJBC2h1h3NFMDrRwtg==/lib/x86_64:/data/app/~~co46aticoXR-yxLxMOo4TQ==/com.google.android.webview-uKiUAJBC2h1h3NFMDrRwtg==/WebViewGoogle.apk!/lib/x86_64:/data/app/~~phbp7cFy4egEWb90cMaL0w==/com.google.android.trichromelibrary_699813538-Wks_cU2qMCttGihTlHA2cw==/TrichromeLibrary.apk!/lib/x86_64, permitted_path=/data:/mnt/expand
+12-27 15:40:08.499 14712 14712 D nativeloader: Configuring clns-10 for other apk /data/app/~~co46aticoXR-yxLxMOo4TQ==/com.google.android.webview-uKiUAJBC2h1h3NFMDrRwtg==/WebViewGoogle.apk. target_sdk_version=35, uses_libraries=, library_path=/data/app/~~co46aticoXR-yxLxMOo4TQ==/com.google.android.webview-uKiUAJBC2h1h3NFMDrRwtg==/lib/x86_64:/data/app/~~co46aticoXR-yxLxMOo4TQ==/com.google.android.webview-uKiUAJBC2h1h3NFMDrRwtg==/WebViewGoogle.apk!/lib/x86_64:/data/app/~~phbp7cFy4egEWb90cMaL0w==/com.google.android.trichromelibrary_699813538-Wks_cU2qMCttGihTlHA2cw==/TrichromeLibrary.apk!/lib/x86_64, permitted_path=/data:/mnt/expand
+12-27 15:40:08.618 14745 14745 D nativeloader: Configuring clns-9 for other apk /data/app/~~phbp7cFy4egEWb90cMaL0w==/com.google.android.trichromelibrary_699813538-Wks_cU2qMCttGihTlHA2cw==/TrichromeLibrary.apk. target_sdk_version=35, uses_libraries=ALL, library_path=/data/app/~~co46aticoXR-yxLxMOo4TQ==/com.google.android.webview-uKiUAJBC2h1h3NFMDrRwtg==/lib/x86_64:/data/app/~~co46aticoXR-yxLxMOo4TQ==/com.google.android.webview-uKiUAJBC2h1h3NFMDrRwtg==/WebViewGoogle.apk!/lib/x86_64:/data/app/~~phbp7cFy4egEWb90cMaL0w==/com.google.android.trichromelibrary_699813538-Wks_cU2qMCttGihTlHA2cw==/TrichromeLibrary.apk!/lib/x86_64, permitted_path=/data:/mnt/expand
+12-27 15:40:08.620 14745 14745 D nativeloader: Configuring clns-10 for other apk /data/app/~~co46aticoXR-yxLxMOo4TQ==/com.google.android.webview-uKiUAJBC2h1h3NFMDrRwtg==/WebViewGoogle.apk. target_sdk_version=35, uses_libraries=, library_path=/data/app/~~co46aticoXR-yxLxMOo4TQ==/com.google.android.webview-uKiUAJBC2h1h3NFMDrRwtg==/lib/x86_64:/data/app/~~co46aticoXR-yxLxMOo4TQ==/com.google.android.webview-uKiUAJBC2h1h3NFMDrRwtg==/WebViewGoogle.apk!/lib/x86_64:/data/app/~~phbp7cFy4egEWb90cMaL0w==/com.google.android.trichromelibrary_699813538-Wks_cU2qMCttGihTlHA2cw==/TrichromeLibrary.apk!/lib/x86_64, permitted_path=/data:/mnt/expand
+12-27 15:40:08.634 14745 14745 D nativeloader: Load /data/app/~~phbp7cFy4egEWb90cMaL0w==/com.google.android.trichromelibrary_699813538-Wks_cU2qMCttGihTlHA2cw==/TrichromeLibrary.apk!/lib/x86_64/libmonochrome_64.so using class loader ns clns-10 (caller=/data/app/~~co46aticoXR-yxLxMOo4TQ==/com.google.android.webview-uKiUAJBC2h1h3NFMDrRwtg==/WebViewGoogle.apk): ok
+12-27 15:40:08.852 14401 14794 E StatsCompanionService: Could not get installer for package: com.google.android.trichromelibrary
+12-27 15:40:08.852 14401 14794 E StatsCompanionService: android.content.pm.PackageManager$NameNotFoundException: com.google.android.trichromelibrary
+12-27 15:40:08.915 14401 14401 V StorageManagerService: Package com.android.chrome does not have legacy storage
+12-27 15:40:09.220 14692 14692 V WifiManager: registerScanResultsCallback: callback=com.android.systemui.statusbar.pipeline.wifi.data.repository.prod.WifiRepositoryImpl$wifiScanResults$1$callback$1@5e0b867, executor=java.util.concurrent.ScheduledThreadPoolExecutor@c4bb56a[Running, pool size = 4, active threads = 0, queued tasks = 0, completed tasks = 138]
+12-27 15:40:09.880 14993 14998 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~9-SLVVAus3QIsg_5WFLvGg==/com.android.chrome-NnUrzHS8zK3GJDJSPv94zA==/oat/x86_64/Chrome.odex) is kOatUpToDate with filter 'verify' executable 'false'
