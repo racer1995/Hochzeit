@@ -1,0 +1,57 @@
+[
+ {
+  "modus": "hell",
+  "gruppe": "Passwortseite",
+  "name": "hoch: Darstellung, nichts zu breit, bleibt hell",
+  "status": "bestanden",
+  "text": "Breite 411",
+  "bilder": [
+   "hell-passwort-hoch.jpg"
+  ],
+  "s": 8
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Passwortseite",
+  "name": "Feld antippen, Tastatur, falsches und richtiges Passwort",
+  "status": "Fehler",
+  "text": "Knopf bei offener Tastatur verdeckt (scrollen oder Enter) | Fehlermeldung verdeckt",
+  "bilder": [
+   "hell-passwort-tastatur.jpg",
+   "hell-passwort-falsch.jpg",
+   "hell-passwort-funkelspur.jpg",
+   "hell-start.jpg"
+  ],
+  "s": 36
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Passwortseite",
+  "name": "quer: alles ohne Scrollen sichtbar",
+  "status": "Testproblem",
+  "text": " keine Verbindung zu Chrome",
+  "bilder": [
+   "hell-problem-2.jpg"
+  ],
+  "s": 114
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Passwortseite",
+  "name": "quer: mit Tastatur",
+  "status": "Testproblem",
+  "text": " Zeitüberschreitung Runtime.evaluate",
+  "bilder": [
+   "hell-problem-3.jpg"
+  ],
+  "s": 68
+ },
+ {
+  "modus": "hell",
+  "gruppe": "passwort",
+  "name": "Gruppe abgebrochen",
+  "status": "Testproblem",
+  "text": "keine Verbindung zu Chrome",
+  "bilder": []
+ }
+]

@@ -6,3 +6,31 @@
 15:39:49 Bildschirmfoto unbrauchbar: 72 Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma.Aborted .
 15:39:53 Weg für Bildschirmfotos: 1
 15:39:53 Android 17 (API 37) sdk_gphone64_x86_64 · Chrome 149.0.7827.5 · Bildschirm 1080x2400, Physical density: 420 · Bedienung 0 (0 = Knöpfe, 2 = Gesten) · Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Mobile Safari/537.36 · 
+15:40:04 [hell] bestanden: Passwortseite / hoch: Darstellung, nichts zu breit, bleibt hell (8s) Breite 411
+15:40:40 [hell] Fehler: Passwortseite / Feld antippen, Tastatur, falsches und richtiges Passwort (36s) Knopf bei offener Tastatur verdeckt (scrollen oder Enter) | Fehlermeldung verdeckt
+15:40:50 adb-Fehler shell input tap 720 648 Command failed: adb shell input tap 720 648
+15:41:11 nach dem Drehen: Zeitüberschreitung Runtime.evaluate
+15:42:34 [hell] Testproblem: Passwortseite / quer: alles ohne Scrollen sichtbar (114s)  keine Verbindung zu Chrome
+15:43:03 adb-Fehler shell uiautomator dump /data/local/tmp/u.xml >/dev/null 2>&1 Command failed: adb shell uiautomator dump /data/local/tmp/u.xml >/dev/null 2>&1
+15:43:41 [hell] Testproblem: Passwortseite / quer: mit Tastatur (68s)  Zeitüberschreitung Runtime.evaluate
+15:44:06 nach dem Drehen: Zeitüberschreitung Runtime.evaluate
+15:44:44 Gruppe passwort abgebrochen: keine Verbindung zu Chrome
+15:44:46 adb-Fehler shell settings put system user_rotation 0; settings put system font_scale 1.0; wm density  Command failed: adb shell settings put system user_rotation 0; settings put system font_scale 1.0; wm density reset
+15:44:46 adb-Fehler shell am force-stop com.android.chrome cmd: Can't find service: activity
+
+15:44:48 adb-Fehler shell cmd package resolve-activity --brief -a android.intent.action.VIEW -d http://localho cmd: Can't find service: package
+
+15:44:56 Chrome-Start 1 misslungen: undefined kein Ziel · system_server 2923
+15:45:12 adb-Fehler shell am start -f 0x10000020 -a android.intent.action.VIEW -d 'http://localhost:8123/kontr Command failed: adb shell am start -f 0x10000020 -a android.intent.action.VIEW -d 'http://localhost:8123/kontrolle.html'
+15:45:21 Chrome-Start 2 misslungen: com.android.chrome/com.google.android.apps.chrome.IntentDispatcher  · system_server 5170
+15:45:33 adb-Fehler shell am force-stop com.android.chrome Command failed: adb shell am force-stop com.android.chrome
+15:45:34 adb-Fehler shell cmd package resolve-activity --brief -a android.intent.action.VIEW -d http://localho cmd: Can't find service: package
+
+15:45:42 Chrome-Start 3 misslungen: undefined kein Ziel · system_server 6962
+15:45:58 adb-Fehler shell am start -f 0x10000020 -a android.intent.action.VIEW -d 'http://localhost:8123/kontr Command failed: adb shell am start -f 0x10000020 -a android.intent.action.VIEW -d 'http://localhost:8123/kontrolle.html'
+15:46:06 Chrome-Start 4 misslungen: com.android.chrome/com.google.android.apps.chrome.IntentDispatcher  · system_server 9072
+15:46:28 Chrome-Start 5 misslungen: undefined kein Ziel · system_server 11269
+15:46:50 adb-Fehler shell pidof system_server Command failed: adb shell pidof system_server
+15:46:50 Chrome-Start 6 misslungen: undefined kein Ziel · system_server 
+15:47:02 adb-Fehler shell pidof com.android.chrome Command failed: adb shell pidof com.android.chrome
+15:47:02 Neustart misslungen
