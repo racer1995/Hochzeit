@@ -7,3 +7,13 @@
 16:12:08 Bildschirmfoto unbrauchbar: 72 Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma.Aborted .
 16:12:12 Weg für Bildschirmfotos: 1
 16:12:12 Android 17 (API 37) sdk_gphone64_x86_64 · Chrome 149.0.7827.5 · Bildschirm 1080x2400, Physical density: 420 · Bedienung 0 (0 = Knöpfe, 2 = Gesten) · Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Mobile Safari/537.36 · 
+16:12:28 adb-Fehler shell pidof com.android.chrome Command failed: adb shell pidof com.android.chrome
+16:12:28 adb-Fehler shell pidof system_server Command failed: adb shell pidof system_server
+16:12:28 Chrome-Start 1 misslungen: com.android.chrome/com.google.android.apps.chrome.IntentDispatcher Starting: Intent { act=android.intent.action.VIEW dat=http://localhost:8123/... flg=0x10000020 cmp=com.android.chrome/com.google.android.apps.chrome.IntentDispatcher } · system_server 
+16:12:51 Chrome gestartet (com.android.chrome/com.google.android.apps.chrome.IntentDispatcher), Versuch 2
+16:12:58 Eichung ohne Treffer
+16:12:58 Eichung hoch: links 0, oben 210, unten 2273, dpr 2.625, innen 765
+16:13:07 [dunkel] bestanden: Passwortseite / hoch: Darstellung, nichts zu breit, bleibt hell (9s) Breite 411
+16:13:46 [dunkel] Fehler: Passwortseite / Feld antippen, Tastatur, falsches und richtiges Passwort (39s) Passwort: Feld bei offener Tastatur verdeckt (oben 619, unten 668, sichtbar 0–464) | Feld nur teilweise sichtbar | Knopf bei offener Tastatur verdeckt (scrollen oder Enter) | Fehlermeldung verdeckt
+16:13:50 [dunkel] nicht geprüft: Passwortseite / quer: alles ohne Scrollen sichtbar (5s) Querformat hier nicht geprüft (Drehen bringt das simulierte Android zum Absturz)
+16:13:50 [dunkel] nicht geprüft: Passwortseite / quer: mit Tastatur (0s) Querformat hier nicht geprüft (Drehen bringt das simulierte Android zum Absturz)
