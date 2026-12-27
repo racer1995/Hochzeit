@@ -123,5 +123,13 @@
    "dunkel-problem-9.jpg"
   ],
   "s": 81
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "fotos",
+  "name": "Gruppe abgebrochen",
+  "status": "Testproblem",
+  "text": "Zeitüberschreitung Page.navigate",
+  "bilder": []
  }
 ]
