@@ -1,0 +1,20 @@
+package:/data/app/~~RSolhD31WYACAlbGfoul2Q==/com.android.chrome-9EZ6wbwh_Cu3WcV3lG0Kpg==/Chrome.apk
+package:com.google.android.overlay.googlewebview
+package:com.google.android.webview
+package:com.android.chrome
+    versionName=134.0.6998.135
+    pkgFlags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA UPDATED_SYSTEM_APP ALLOW_BACKUP KILL_AFTER_RESTORE RESTORE_ANY_VERSION ]
+    User 0: ceDataInode=344483 deDataInode=66009 installed=true hidden=false suspended=false distractionFlags=0 stopped=true notLaunched=false enabled=0 instant=false virtual=false quarantined=false
+    versionName=134.0.6998.135
+    pkgFlags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA ALLOW_BACKUP KILL_AFTER_RESTORE ]
+    User 0: ceDataInode=0 deDataInode=0 installed=true hidden=false suspended=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false quarantined=false
+RUNNING_UNLOCKED
+  mCurrentFocus=Window{ac0337c u0 com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}
+12-27 15:16:57.149 15336 15572 I Trustlet_Onbody: (REDACTED) isChromeOsDevice: %s
+12-27 15:16:58.422 15336 15790 I 43-CredManRegistrationM: (REDACTED) [%s] start to register
+12-27 15:16:58.747 15336 15790 I 43-CredManRegistrationM: (REDACTED) [%s] Data length [%d] to register
+12-27 15:16:58.756 15336 15790 I 43-CredManRegistrationM: (REDACTED) [%s] register #1
+12-27 15:16:58.756 15336 15790 I 43-CredManRegistrationM: (REDACTED) [%s] register credential
+12-27 15:16:58.756 15336 15790 I 43-CredManRegistrationM: (REDACTED) [%s] register #2
+12-27 15:16:58.756 15336 15790 I 43-CredManRegistrationM: (REDACTED) [%s] register credential
+12-27 15:16:59.690 15936 15977 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~RSolhD31WYACAlbGfoul2Q==/com.android.chrome-9EZ6wbwh_Cu3WcV3lG0Kpg==/oat/x86_64/Chrome.odex) is kOatUpToDate with filter 'verify' executable 'false'
