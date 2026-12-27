@@ -1,0 +1,27 @@
+# Testet die Seite in Chrome auf einem simulierten Android-Handy, nur mit der Platzhalterseite aus android-test/seite.
+# Keine Secrets, keine echten Inhalte: Logs und Bilder sind öffentlich. Nicht nach main mergen.
+name: Android-Test
+on:
+  push:
+    branches: ["claude/project-thread-9f75td"]
+    paths: ["android-test/start.txt"]
+permissions:
+  contents: write
+concurrency:
+  group: android-test
+jobs:
+  chrome:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - name: Emulator starten und prüfen
+        continue-on-error: true
+        timeout-minutes: 65
+        run: bash android-test/lauf.sh
+      - name: Ergebnis ablegen
+        if: always()
+        run: bash android-test/ablegen.sh || true
