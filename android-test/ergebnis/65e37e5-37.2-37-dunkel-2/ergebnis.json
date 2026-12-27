@@ -1,0 +1,75 @@
+[
+ {
+  "modus": "dunkel",
+  "gruppe": "Fotos",
+  "name": "Fotoreihe wischen",
+  "status": "Fehler",
+  "text": "Wischen ohne Wirkung (2 → 2) | Stationen 1 → 2 → 2 → 1 → 2 → 1",
+  "bilder": [
+   "dunkel-fotos-reihe.jpg"
+  ],
+  "s": 18
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Fotos",
+  "name": "Fotoreihe: kräftig wischen, je Wischer ein Foto",
+  "status": "bestanden",
+  "text": "Stationen 1 → 2 → 3 → 4 → 5",
+  "bilder": [],
+  "s": 10
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Fotos",
+  "name": "Fotoreihe: schnell nacheinander wischen, dann Pfeil und Punkte",
+  "status": "Fehler",
+  "text": "drei schnelle Wischer: 1 → 5 | Stationen 1 → 5 (drei Wischer) → 7 (Wischer + Pfeil) → 8 (Punkt 8) | Klicks: g2-p r@1561, BUTTON@1561 | Rollenden: 1249, 1561, 1873, 1561, 2185",
+  "bilder": [
+   "dunkel-fotos-schnell.jpg"
+  ],
+  "s": 15
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Fotos",
+  "name": "Foto öffnen, Seite dahinter bleibt stehen, mit × schließen",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [
+   "dunkel-foto-gross.jpg"
+  ],
+  "s": 7
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Fotos",
+  "name": "Foto mit der Zurück-Taste schließen",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [
+   "dunkel-foto-zurueck.jpg"
+  ],
+  "s": 8
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Fotos",
+  "name": "Zurück-Taste: Foto zweimal öffnen, danach normales Zurück",
+  "status": "bestanden",
+  "text": "normales Zurück danach: / 700",
+  "bilder": [],
+  "s": 25
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Fotos",
+  "name": "Foto im Ablauf (VIP-Pass) öffnen und schließen, auch quer",
+  "status": "bestanden",
+  "text": "Querformat hier nicht geprüft (Drehen bringt das simulierte Android zum Absturz)",
+  "bilder": [
+   "dunkel-vip-gross.jpg"
+  ],
+  "s": 15
+ }
+]
