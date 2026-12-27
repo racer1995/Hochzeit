@@ -1,0 +1,41 @@
+[
+ {
+  "modus": "dunkel",
+  "gruppe": "Darstellung",
+  "name": "ganze Seite: nichts zu breit, überall hell",
+  "status": "bestanden",
+  "text": "abgeschnittener Text: B.sr,B.sr | Breite 411",
+  "bilder": [
+   "dunkel-abschnitt-1.jpg",
+   "dunkel-abschnitt-2.jpg",
+   "dunkel-abschnitt-3.jpg",
+   "dunkel-abschnitt-4.jpg",
+   "dunkel-abschnitt-5.jpg",
+   "dunkel-abschnitt-6.jpg",
+   "dunkel-abschnitt-7.jpg"
+  ],
+  "s": 24
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Darstellung",
+  "name": "Themen-Knöpfe bei Fragen, Aufklappen, Anrufen",
+  "status": "bestanden",
+  "text": "nach „Anrufen“ offen: com.google.android.apps.nexuslauncher",
+  "bilder": [
+   "dunkel-anrufen.jpg"
+  ],
+  "s": 38
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Darstellung",
+  "name": "quer: Breite, Leiste, Drehen verliert keine Eingaben",
+  "status": "Testproblem",
+  "text": " JS: TypeError: Cannot set properties of null (setting 'value')\n    at <anonymous>:1:49\n    at <anonymous>:1:138 | zweiter Anlauf, erster:  Zeitüberschreitung Runtime.evaluate",
+  "bilder": [
+   "dunkel-problem-2.jpg"
+  ],
+  "s": 4
+ }
+]
