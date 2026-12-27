@@ -1,0 +1,164 @@
+--------- beginning of crash
+12-27 15:22:33.491   517   613 F libc    : Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 613 (RegionSampling), pid 517 (surfaceflinger)
+12-27 15:22:33.982  1794  1794 F DEBUG   : *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+12-27 15:22:33.982  1794  1794 F DEBUG   : Build fingerprint: 'google/sdk_gphone64_x86_64/emu64xa:17/CE4A.260930.018/17096306:user/release-keys'
+12-27 15:22:33.982  1794  1794 F DEBUG   : Kernel Release: '6.12.81-android16-6-g4f69fc7b210c-ab16167562'
+12-27 15:22:33.982  1794  1794 F DEBUG   : Revision: '0'
+12-27 15:22:33.982  1794  1794 F DEBUG   : ABI: 'x86_64'
+12-27 15:22:33.982  1794  1794 F DEBUG   : Timestamp: 2026-12-27 15:22:33.712196444+0000
+12-27 15:22:33.982  1794  1794 F DEBUG   : Process uptime: 30s
+12-27 15:22:33.982  1794  1794 F DEBUG   : Executable: /system/bin/surfaceflinger
+12-27 15:22:33.982  1794  1794 F DEBUG   : Cmdline: /system/bin/surfaceflinger
+12-27 15:22:33.982  1794  1794 F DEBUG   : pid: 517, ppid: 1, tid: 613, name: RegionSampling  >>> /system/bin/surfaceflinger <<<
+12-27 15:22:33.982  1794  1794 F DEBUG   : uid: 1000
+12-27 15:22:33.982  1794  1794 F DEBUG   : signal 6 (SIGABRT), code -1 (SI_QUEUE), fault addr --------
+12-27 15:22:33.982  1794  1794 F DEBUG   : Abort message: 'Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma'
+12-27 15:22:33.982  1794  1794 F DEBUG   : 
+12-27 15:22:33.982  1794  1794 F DEBUG   :     rax 0000000000000000  rbx 0000000000000205  rcx 000077bbc047406d  rdx 0000000000000006
+12-27 15:22:33.982  1794  1794 F DEBUG   :     r8  000077b9267c68a0  r9  000077b9267c68a0  r10 000077b9267c6840  r11 0000000000000207
+12-27 15:22:33.982  1794  1794 F DEBUG   :     r12 0000000000000000  r13 000077b927493010  r14 0000000000000265  r15 000077b9267c6840
+12-27 15:22:33.982  1794  1794 F DEBUG   :     rdi 0000000000000205  rsi 0000000000000265
+12-27 15:22:33.982  1794  1794 F DEBUG   :     rbp 000077b9267c68f0  rsp 000077b9267c6840  rip 000077bbc047406d  err 0000000000000000
+12-27 15:22:33.982  1794  1794 F DEBUG   : 
+12-27 15:22:33.982  1794  1794 F DEBUG   : 14 total frames
+12-27 15:22:33.982  1794  1794 F DEBUG   : backtrace:
+12-27 15:22:33.982  1794  1794 F DEBUG   :       #00 pc 000000000005b06d  /apex/com.android.runtime/lib64/bionic/libc.so (abort+189) (BuildId: a22f4ef369369f1114fac7c57b71e9af)
+12-27 15:22:33.982  1794  1794 F DEBUG   :       #01 pc 000000000000b8cd  /system/lib64/liblog.so (__android_log_default_aborter+13) (BuildId: d5afe7f5f82612f6cd4468dd13c93729)
+12-27 15:22:33.982  1794  1794 F DEBUG   :       #02 pc 000000000000bbdb  /system/lib64/liblog.so (__android_log_assert+315) (BuildId: d5afe7f5f82612f6cd4468dd13c93729)
+12-27 15:22:33.982  1794  1794 F DEBUG   :       #03 pc 0000000000005aef  /vendor/lib64/hw/mapper.ranchu.so ((anonymous namespace)::GoldfishMapper::readFromHost(cb_handle_t const&) const+543) (BuildId: c8e68b7e8729ffa345751186c065222f)
+12-27 15:22:33.982  1794  1794 F DEBUG   :       #04 pc 00000000000055c0  /vendor/lib64/hw/mapper.ranchu.so ((anonymous namespace)::GoldfishMapper::GoldfishMapper()::'lambda'(native_handle const*, unsigned long, ARect, int, void**)::__invoke(native_handle cons
+12-27 15:22:33.982  1794  1794 F DEBUG   :       #05 pc 000000000004e31e  /system/lib64/libui.so (android::Gralloc5Mapper::lock(native_handle const*, unsigned long, android::Rect const&, int, void**, int*, int*) const+62) (BuildId: abad99c159a287189a3d0e7c7891
+12-27 15:22:33.982  1794  1794 F DEBUG   :       #06 pc 00000000000334e2  /system/lib64/libui.so (android::GraphicBufferMapper::lock(native_handle const*, long, android::Rect const&, android::base::unique_fd_impl<android::base::DefaultCloser>&&)+194) (BuildId:
+12-27 15:22:33.982  1794  1794 F DEBUG   :       #07 pc 0000000000032d84  /system/lib64/libui.so (android::GraphicBuffer::lockAsync(unsigned long, unsigned long, android::Rect const&, void**, int, int*, int*)+484) (BuildId: abad99c159a287189a3d0e7c7891cec1)
+12-27 15:22:33.982  1794  1794 F DEBUG   :       #08 pc 0000000000032b43  /system/lib64/libui.so (android::GraphicBuffer::lock(unsigned int, void**, int*, int*)+67) (BuildId: abad99c159a287189a3d0e7c7891cec1)
+12-27 15:22:33.982  1794  1794 F DEBUG   :       #09 pc 000000000038348e  /system/bin/surfaceflinger (android::RegionSamplingThread::sampleBuffer(android::sp<android::GraphicBuffer> const&, android::Point const&, std::__1::vector<android::RegionSamplingThread:
+12-27 15:22:33.982  1794  1794 F DEBUG   :       #10 pc 0000000000382d2c  /system/bin/surfaceflinger (android::RegionSamplingThread::threadMain()+1660) (BuildId: da157d0c68158e3a12253b5faca40d3a)
+12-27 15:22:33.982  1794  1794 F DEBUG   :       #11 pc 0000000000579bf7  /system/bin/surfaceflinger (void* std::__1::__thread_proxy[abi:nn220000]<std::__1::tuple<std::__1::unique_ptr<std::__1::__thread_struct, std::__1::default_delete<std::__1::__thread_struc
+12-27 15:22:33.982  1794  1794 F DEBUG   :       #12 pc 00000000000937df  /apex/com.android.runtime/lib64/bionic/libc.so (__pthread_start(void*) (.__uniq.67847048707805468364044055584648682506)+63) (BuildId: a22f4ef369369f1114fac7c57b71e9af)
+12-27 15:22:33.982  1794  1794 F DEBUG   :       #13 pc 000000000008574d  /apex/com.android.runtime/lib64/bionic/libc.so (__start_thread+45) (BuildId: a22f4ef369369f1114fac7c57b71e9af)
+12-27 15:22:33.982  1794  1794 F DEBUG   : 
+12-27 15:22:33.982  1794  1794 F DEBUG   : Note: To display stack pointer information, use the pbtombstone tool:
+12-27 15:22:33.982  1794  1794 F DEBUG   :         pbtombstone --display-sp tombstone_XX.pb
+12-27 15:22:43.120  1827  1887 F libc    : Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 1887 (RegionSampling), pid 1827 (surfaceflinger)
+12-27 15:22:43.299  2711  2711 F DEBUG   : *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+12-27 15:22:43.301  2711  2711 F DEBUG   : Build fingerprint: 'google/sdk_gphone64_x86_64/emu64xa:17/CE4A.260930.018/17096306:user/release-keys'
+12-27 15:22:43.301  2711  2711 F DEBUG   : Kernel Release: '6.12.81-android16-6-g4f69fc7b210c-ab16167562'
+12-27 15:22:43.301  2711  2711 F DEBUG   : Revision: '0'
+12-27 15:22:43.301  2711  2711 F DEBUG   : ABI: 'x86_64'
+12-27 15:22:43.301  2711  2711 F DEBUG   : Timestamp: 2026-12-27 15:22:43.201584888+0000
+12-27 15:22:43.301  2711  2711 F DEBUG   : Process uptime: 10s
+12-27 15:22:43.301  2711  2711 F DEBUG   : Executable: /system/bin/surfaceflinger
+12-27 15:22:43.301  2711  2711 F DEBUG   : Cmdline: /system/bin/surfaceflinger
+12-27 15:22:43.301  2711  2711 F DEBUG   : pid: 1827, ppid: 1, tid: 1887, name: RegionSampling  >>> /system/bin/surfaceflinger <<<
+12-27 15:22:43.301  2711  2711 F DEBUG   : uid: 1000
+12-27 15:22:43.301  2711  2711 F DEBUG   : signal 6 (SIGABRT), code -1 (SI_QUEUE), fault addr --------
+12-27 15:22:43.301  2711  2711 F DEBUG   : Abort message: 'Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma'
+12-27 15:22:43.301  2711  2711 F DEBUG   : 
+12-27 15:22:43.301  2711  2711 F DEBUG   :     rax 0000000000000000  rbx 0000000000000723  rcx 00007f294f50f06d  rdx 0000000000000006
+12-27 15:22:43.301  2711  2711 F DEBUG   :     r8  00007f26bac2b8a0  r9  00007f26bac2b8a0  r10 00007f26bac2b840  r11 0000000000000207
+12-27 15:22:43.301  2711  2711 F DEBUG   :     r12 0000000000000000  r13 00007f26bb9b5010  r14 000000000000075f  r15 00007f26bac2b840
+12-27 15:22:43.301  2711  2711 F DEBUG   :     rdi 0000000000000723  rsi 000000000000075f
+12-27 15:22:43.301  2711  2711 F DEBUG   :     rbp 00007f26bac2b8f0  rsp 00007f26bac2b840  rip 00007f294f50f06d  err 0000000000000000
+12-27 15:22:43.301  2711  2711 F DEBUG   : 
+12-27 15:22:43.301  2711  2711 F DEBUG   : 14 total frames
+12-27 15:22:43.301  2711  2711 F DEBUG   : backtrace:
+12-27 15:22:43.301  2711  2711 F DEBUG   :       #00 pc 000000000005b06d  /apex/com.android.runtime/lib64/bionic/libc.so (abort+189) (BuildId: a22f4ef369369f1114fac7c57b71e9af)
+12-27 15:22:43.301  2711  2711 F DEBUG   :       #01 pc 000000000000b8cd  /system/lib64/liblog.so (__android_log_default_aborter+13) (BuildId: d5afe7f5f82612f6cd4468dd13c93729)
+12-27 15:22:43.301  2711  2711 F DEBUG   :       #02 pc 000000000000bbdb  /system/lib64/liblog.so (__android_log_assert+315) (BuildId: d5afe7f5f82612f6cd4468dd13c93729)
+12-27 15:22:43.301  2711  2711 F DEBUG   :       #03 pc 0000000000005aef  /vendor/lib64/hw/mapper.ranchu.so ((anonymous namespace)::GoldfishMapper::readFromHost(cb_handle_t const&) const+543) (BuildId: c8e68b7e8729ffa345751186c065222f)
+12-27 15:22:43.301  2711  2711 F DEBUG   :       #04 pc 00000000000055c0  /vendor/lib64/hw/mapper.ranchu.so ((anonymous namespace)::GoldfishMapper::GoldfishMapper()::'lambda'(native_handle const*, unsigned long, ARect, int, void**)::__invoke(native_handle cons
+12-27 15:22:43.301  2711  2711 F DEBUG   :       #05 pc 000000000004e31e  /system/lib64/libui.so (android::Gralloc5Mapper::lock(native_handle const*, unsigned long, android::Rect const&, int, void**, int*, int*) const+62) (BuildId: abad99c159a287189a3d0e7c7891
+12-27 15:22:43.301  2711  2711 F DEBUG   :       #06 pc 00000000000334e2  /system/lib64/libui.so (android::GraphicBufferMapper::lock(native_handle const*, long, android::Rect const&, android::base::unique_fd_impl<android::base::DefaultCloser>&&)+194) (BuildId:
+12-27 15:22:43.301  2711  2711 F DEBUG   :       #07 pc 0000000000032d84  /system/lib64/libui.so (android::GraphicBuffer::lockAsync(unsigned long, unsigned long, android::Rect const&, void**, int, int*, int*)+484) (BuildId: abad99c159a287189a3d0e7c7891cec1)
+12-27 15:22:43.301  2711  2711 F DEBUG   :       #08 pc 0000000000032b43  /system/lib64/libui.so (android::GraphicBuffer::lock(unsigned int, void**, int*, int*)+67) (BuildId: abad99c159a287189a3d0e7c7891cec1)
+12-27 15:22:43.301  2711  2711 F DEBUG   :       #09 pc 000000000038348e  /system/bin/surfaceflinger (android::RegionSamplingThread::sampleBuffer(android::sp<android::GraphicBuffer> const&, android::Point const&, std::__1::vector<android::RegionSamplingThread:
+12-27 15:22:43.301  2711  2711 F DEBUG   :       #10 pc 0000000000382d2c  /system/bin/surfaceflinger (android::RegionSamplingThread::threadMain()+1660) (BuildId: da157d0c68158e3a12253b5faca40d3a)
+12-27 15:22:43.301  2711  2711 F DEBUG   :       #11 pc 0000000000579bf7  /system/bin/surfaceflinger (void* std::__1::__thread_proxy[abi:nn220000]<std::__1::tuple<std::__1::unique_ptr<std::__1::__thread_struct, std::__1::default_delete<std::__1::__thread_struc
+12-27 15:22:43.301  2711  2711 F DEBUG   :       #12 pc 00000000000937df  /apex/com.android.runtime/lib64/bionic/libc.so (__pthread_start(void*) (.__uniq.67847048707805468364044055584648682506)+63) (BuildId: a22f4ef369369f1114fac7c57b71e9af)
+12-27 15:22:43.301  2711  2711 F DEBUG   :       #13 pc 000000000008574d  /apex/com.android.runtime/lib64/bionic/libc.so (__start_thread+45) (BuildId: a22f4ef369369f1114fac7c57b71e9af)
+12-27 15:22:43.301  2711  2711 F DEBUG   : 
+12-27 15:22:43.301  2711  2711 F DEBUG   : Note: To display stack pointer information, use the pbtombstone tool:
+12-27 15:22:43.301  2711  2711 F DEBUG   :         pbtombstone --display-sp tombstone_XX.pb
+12-27 15:22:52.191  2728  2784 F libc    : Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 2784 (RegionSampling), pid 2728 (surfaceflinger)
+12-27 15:22:52.510  3585  3585 F DEBUG   : *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+12-27 15:22:52.510  3585  3585 F DEBUG   : Build fingerprint: 'google/sdk_gphone64_x86_64/emu64xa:17/CE4A.260930.018/17096306:user/release-keys'
+12-27 15:22:52.510  3585  3585 F DEBUG   : Kernel Release: '6.12.81-android16-6-g4f69fc7b210c-ab16167562'
+12-27 15:22:52.510  3585  3585 F DEBUG   : Revision: '0'
+12-27 15:22:52.510  3585  3585 F DEBUG   : ABI: 'x86_64'
+12-27 15:22:52.510  3585  3585 F DEBUG   : Timestamp: 2026-12-27 15:22:52.350359092+0000
+12-27 15:22:52.510  3585  3585 F DEBUG   : Process uptime: 9s
+12-27 15:22:52.511  3585  3585 F DEBUG   : Executable: /system/bin/surfaceflinger
+cut: write error: Broken pipe
+      1 12-27 15:22:33.491 F/libc    (  517): Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 613 (RegionSampling), pid 517 (surfaceflinger)
+      1 12-27 15:22:33.982 F/DEBUG   ( 1794): Abort message: 'Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma'
+      1 12-27 15:22:43.120 F/libc    ( 1827): Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 1887 (RegionSampling), pid 1827 (surfaceflinger)
+      1 12-27 15:22:43.301 F/DEBUG   ( 2711): Abort message: 'Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma'
+      1 12-27 15:22:52.191 F/libc    ( 2728): Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 2784 (RegionSampling), pid 2728 (surfaceflinger)
+      1 12-27 15:22:52.511 F/DEBUG   ( 3585): Abort message: 'Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma'
+      1 12-27 15:23:00.792 F/libc    ( 3617): Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 3673 (RegionSampling), pid 3617 (surfaceflinger)
+      1 12-27 15:23:01.599 F/DEBUG   ( 4496): Abort message: 'Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma'
+      1 12-27 15:23:09.866 F/libc    ( 4605): Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 4656 (RegionSampling), pid 4605 (surfaceflinger)
+      1 12-27 15:23:10.057 F/DEBUG   ( 5434): Abort message: 'Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma'
+      1 12-27 15:23:18.722 F/libc    ( 5464): Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 5524 (RegionSampling), pid 5464 (surfaceflinger)
+      1 12-27 15:23:19.087 F/DEBUG   ( 6371): Abort message: 'Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma'
+      1 12-27 15:23:28.487 F/libc    ( 6399): Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 6464 (RegionSampling), pid 6399 (surfaceflinger)
+      1 12-27 15:23:28.675 F/DEBUG   ( 7346): Abort message: 'Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma'
+      1 12-27 15:23:37.709 F/libc    ( 7365): Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 7390 (RegionSampling), pid 7365 (surfaceflinger)
+      1 12-27 15:23:37.913 F/DEBUG   ( 8275): Abort message: 'Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma'
+      1 12-27 15:23:47.924 F/libc    ( 8289): Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 8347 (RegionSampling), pid 8289 (surfaceflinger)
+      1 12-27 15:23:48.158 F/DEBUG   ( 9398): Abort message: 'Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma'
+      1 12-27 15:25:19.455 F/libc    (14024): Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 14024 (screencap), pid 14024 (screencap)
+      1 12-27 15:25:19.708 F/DEBUG   (14033): Abort message: 'Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma'
+package:/data/app/~~atjs1GcyOiaFV-PlS879eQ==/com.android.chrome-TQ53j-Bl8X3bjdkpIiuveg==/Chrome.apk
+package:com.google.android.overlay.googlewebview
+package:com.google.android.webview
+package:com.android.chrome
+    versionName=149.0.7827.5
+    pkgFlags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA UPDATED_SYSTEM_APP ALLOW_BACKUP KILL_AFTER_RESTORE RESTORE_ANY_VERSION ]
+    User 0: ceDataInode=344504 deDataInode=49647 pccCeDataInode=0 pccDeDataInode=0 installed=true hidden=false suspended=false appLockEnabled=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false quarantined=false
+    versionName=149.0.7827.5
+    pkgFlags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA ALLOW_BACKUP KILL_AFTER_RESTORE ]
+    User 0: ceDataInode=0 deDataInode=0 pccCeDataInode=0 pccDeDataInode=0 installed=true hidden=false suspended=false appLockEnabled=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false quarantined=false
+RUNNING_UNLOCKED
+  mCurrentFocus=Window{c45412b u0 com.android.chrome/org.chromium.chrome.browser.ChromeTabbedActivity}
+0000000000000000: 00000002 00000000 00010000 0001 01 68160 @chrome_devtools_remote
+12-27 15:25:12.808  9533  9737 D ShortcutService: changing package: com.android.chrome userId=0
+12-27 15:25:12.824  9915 10150 D SatelliteController: packageStateChanged: package:com.android.chrome defaultSmsPackageName: com.google.android.apps.messaging satelliteGatewayServicePackageName: 
+12-27 15:25:12.824  9915 10150 I SatelliteAppTracker: onPackageModified : com.android.chrome
+12-27 15:25:12.824  9533 11124 W PackageInfo: Large parcel: size=31816 pkg=com.android.chrome uid=10181 serv=23648(91) prevAllowSquashing=false
+12-27 15:25:12.832  9915 10150 D SatelliteAppTracker: packageName: com.android.chrome, value: null
+12-27 15:25:12.877 10539 11453 I AiAiEcho: AppIndexer Package:[com.android.chrome] UserProfile:[0] Enabled:[true].
+12-27 15:25:12.877 10539 11453 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.android.chrome], userId:[0], reason:[package is updated.].
+12-27 15:25:12.914  9915 10239 D ImsResolver: maybeAddedImsService, packageName: com.android.chrome
+12-27 15:25:12.914  9915 10239 V ImsResolver: searchForImsServices: package=com.android.chrome, users=[UserHandle{0}]
+12-27 15:25:12.915  9915 10239 V ImsResolver: searchForImsServices: package=com.android.chrome, users=[UserHandle{0}]
+12-27 15:25:13.008  9921  9983 D AlphabeticIndexCompat: computeSectionName: cs: Chrome sectionName: C
+12-27 15:25:13.033 13548 13552 I .android.chrome: Background concurrent mark compact GC freed 12MB AllocSpace bytes, 84(3912KB) LOS objects, 49% free, 5963KB/11MB, paused 59us,587us total 112.161ms
+12-27 15:25:13.801  9533  9595 I AppsFilter: interaction: PackageSetting{3b6dd65 com.android.microdroid.empty_payload/10208} -> PackageSetting{aea5a98 com.android.chrome/10181} BLOCKED
+12-27 15:25:13.804  9533  9737 D ShortcutService: changing package: com.android.chrome userId=0
+12-27 15:25:13.805  9915  9915 D CarrierSvcBindHelper: onPackageModified: com.android.chrome
+12-27 15:25:13.814  9915 10070 V MessagingReadRestrictionAllowlistMonitor: onBroadcastReceived: No AppOp changes for package: com.android.chrome
+12-27 15:25:13.826  9915 10150 D SatelliteController: packageStateChanged: package:com.android.chrome defaultSmsPackageName: com.google.android.apps.messaging satelliteGatewayServicePackageName: 
+12-27 15:25:13.826  9915 10150 I SatelliteAppTracker: onPackageModified : com.android.chrome
+12-27 15:25:13.832  9533 10876 W PackageInfo: Large parcel: size=31816 pkg=com.android.chrome uid=10181 serv=23648(91) prevAllowSquashing=false
+12-27 15:25:13.835  9915 10150 D SatelliteAppTracker: packageName: com.android.chrome, value: null
+12-27 15:25:13.855  9915 10239 D ImsResolver: maybeAddedImsService, packageName: com.android.chrome
+12-27 15:25:13.855  9915 10239 V ImsResolver: searchForImsServices: package=com.android.chrome, users=[UserHandle{0}]
+12-27 15:25:13.856  9915 10239 V ImsResolver: searchForImsServices: package=com.android.chrome, users=[UserHandle{0}]
+12-27 15:25:13.904 10539 11584 I AiAiEcho: AppIndexer Package:[com.android.chrome] UserProfile:[0] Enabled:[true].
+12-27 15:25:13.904 10539 11584 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.android.chrome], userId:[0], reason:[package is updated.].
+12-27 15:25:13.976  9921  9983 D AlphabeticIndexCompat: computeSectionName: cs: Chrome sectionName: C
+12-27 15:25:14.072 13806 13806 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@17b0c; boundsInParent: Rect(0, 0 - 1080, 5); boundsInScreen: Rect(0, 211 - 1080, 216); boundsInWindow: Rect(0, 211 - 1080, 216); packageName: com.android.chrome; className: android.widget.ImageView; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: com.android.chrome:id/progress_bar_animating_view; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; granularScrollingSupported: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-27 15:25:14.072 13806 13806 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@1ef6b; boundsInParent: Rect(0, 0 - 1080, 0); boundsInScreen: Rect(0, 2274 - 1080, 2274); boundsInWindow: Rect(0, 2274 - 1080, 2274); packageName: com.android.chrome; className: android.widget.FrameLayout; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; granularScrollingSupported: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-27 15:25:14.072 13806 13806 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@1c25f; boundsInParent: Rect(0, 0 - 1080, 0); boundsInScreen: Rect(0, 2274 - 1080, 2274); boundsInWindow: Rect(0, 2274 - 1080, 2274); packageName: com.android.chrome; className: android.view.View; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; granularScrollingSupported: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-27 15:25:14.072 13806 13806 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@1be9e; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(0, 2274 - 0, 2274); boundsInWindow: Rect(0, 2274 - 0, 2274); packageName: com.android.chrome; className: android.view.View; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: com.android.chrome:id/menu_anchor_stub; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; granularScrollingSupported: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-27 15:25:14.974  9921  9983 D AlphabeticIndexCompat: computeSectionName: cs: Chrome sectionName: C
+12-27 15:25:15.846 13548 13548 W JobInfo : Job 'com.android.chrome/org.chromium.components.background_task_scheduler.internal.BackgroundTaskJobService#71300' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-27 15:25:15.850  9533 10867 W JobInfo : Job 'com.android.chrome/org.chromium.components.background_task_scheduler.internal.BackgroundTaskJobService#71300' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-27 15:25:16.570 13548 13548 W JobInfo : Job 'com.android.chrome/org.chromium.components.background_task_scheduler.internal.BackgroundTaskJobService#71300' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-27 15:25:16.582  9533 10046 W JobInfo : Job 'com.android.chrome/org.chromium.components.background_task_scheduler.internal.BackgroundTaskJobService#71300' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-27 15:25:19.455 14024 14024 F libc    : Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 14024 (screencap), pid 14024 (screencap)
+12-27 15:25:19.951  9458  9458 I adbd    : adbd service requested 'shell,v2,raw:pm path com.android.chrome'
+12-27 15:25:20.109  9458  9458 I adbd    : adbd service requested 'shell,v2,raw:dumpsys package com.android.chrome'
+12-27 15:25:20.297 14083 14093 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~atjs1GcyOiaFV-PlS879eQ==/com.android.chrome-TQ53j-Bl8X3bjdkpIiuveg==/oat/x86_64/Chrome.odex) is kOatUpToDate with filter 'verify' executable 'false'
+12-27 15:25:20.297 14083 14093 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~atjs1GcyOiaFV-PlS879eQ==/com.android.chrome-TQ53j-Bl8X3bjdkpIiuveg==/oat/x86_64/Chrome.odex) is kOatUpToDate with filter 'verify' executable 'false'

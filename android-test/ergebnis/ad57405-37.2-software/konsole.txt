@@ -1,0 +1,32 @@
+15:25:11 Chrome gestartet (com.android.chrome/com.google.android.apps.chrome.IntentDispatcher), Versuch 1
+15:25:19 Eichung hoch: oben 210, unten 2273, dpr 2.625, innen 786
+node:internal/child_process:1120
+    result.error = new ErrnoException(result.error, 'spawnSync ' + options.file);
+                   ^
+
+<ref *1> Error: spawnSync convert ENOENT
+    at Object.spawnSync (node:internal/child_process:1120:20)
+    at spawnSync (node:child_process:902:24)
+    at execFileSync (node:child_process:945:15)
+    at bild (file:///home/runner/work/Hochzeit/Hochzeit/android-test/pruefen.mjs:51:36)
+    at file:///home/runner/work/Hochzeit/Hochzeit/android-test/pruefen.mjs:222:30 {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'spawnSync convert',
+  path: 'convert',
+  spawnargs: [
+    '/tmp/aus/bilder/hell-00-start.png',
+    '-quality',
+    '80',
+    '/tmp/aus/bilder/hell-00-start.jpg'
+  ],
+  error: [Circular *1],
+  status: null,
+  signal: null,
+  output: null,
+  pid: 0,
+  stdout: undefined,
+  stderr: undefined
+}
+
+Node.js v22.23.5
