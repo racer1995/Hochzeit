@@ -265,3 +265,11 @@ cmd: Can't find service: window
 16:22:25 Chrome-Start 6 misslungen: undefined kein Ziel · system_server 18914
 16:22:37 adb-Fehler shell pidof com.android.chrome Command failed: adb shell pidof com.android.chrome
 16:22:37 Neustart misslungen
+16:23:02 adb-Fehler shell uiautomator dump /data/local/tmp/u.xml >/dev/null 2>&1 Command failed: adb shell uiautomator dump /data/local/tmp/u.xml >/dev/null 2>&1
+16:23:40 [dunkel] Testproblem: Persönlicher Link / Link öffnen, Willkommenskarte, schließen, wieder öffnen (60s)  Zeitüberschreitung Page.navigate
+16:24:08 adb-Fehler shell uiautomator dump /data/local/tmp/u.xml >/dev/null 2>&1 Command failed: adb shell uiautomator dump /data/local/tmp/u.xml >/dev/null 2>&1
+16:24:46 [dunkel] Testproblem: Persönlicher Link / Willkommenskarte mit der Zurück-Taste schließen (67s)  Zeitüberschreitung Runtime.evaluate
+16:25:08 adb-Fehler shell uiautomator dump /data/local/tmp/u.xml >/dev/null 2>&1 Command failed: adb shell uiautomator dump /data/local/tmp/u.xml >/dev/null 2>&1
+16:25:46 [dunkel] Testproblem: Persönlicher Link / Familie: Alter des Kindes, Absenden, Antwort ändern (60s)  Zeitüberschreitung Page.navigate
+16:26:08 adb-Fehler shell uiautomator dump /data/local/tmp/u.xml >/dev/null 2>&1 Command failed: adb shell uiautomator dump /data/local/tmp/u.xml >/dev/null 2>&1
+16:26:46 [dunkel] Testproblem: Persönlicher Link / Einzelgast mit Begleitung: Name fehlt, dann eintragen (60s)  Zeitüberschreitung Page.navigate
