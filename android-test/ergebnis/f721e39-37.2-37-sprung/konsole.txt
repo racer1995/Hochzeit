@@ -25,3 +25,4 @@
 17:28:43 Tippen nach 2 s Punkt 1: Lücke 696–874 · Lücke 1647–1844 · Lücke 2636–2825 · Lücke 3769–3951 · Lücke 4676–4832 · Lücke 5683–5891 · Lücke 6670–6836 · Lücke 7630–7803 · Lücke 8532–8778 · Lücke 9574–9766 · Lücke 11703–11941 · Lücke 12608–12794 · Lücke 13712–13919 · Lücke 14703–14901 · Lücke 16690–16852
 17:29:05 Tippen nach 2 s Punkt 2: Lücke 2639–2812 · Lücke 3578–3793 · Lücke 5669–5827 · Lücke 6660–6843 · Lücke 7583–7837 · Lücke 8640–8865 · Lücke 9499–9683 · Lücke 10604–10759 · Lücke 11609–11839 · Lücke 13679–13881 · Lücke 14657–14808 · Lücke 15495–15676 · Lücke 16634–16791
 17:30:50 [hell] Testproblem: Diagnose / Tippen nach 2 s (156s)  dauert über 150 s
+17:30:52 FERTIG 0 von 7
