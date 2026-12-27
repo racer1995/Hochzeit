@@ -64,3 +64,9 @@
 15:53:21 Chrome gestartet (com.android.chrome/com.google.android.apps.chrome.IntentDispatcher), Versuch 1
 15:53:29 Eichung ohne Treffer
 15:53:29 Eichung hoch: links 0, oben 1404, unten 2273, dpr 2.625, innen 331
+15:54:24 [hell] Fehler: Anmeldung ohne Link / Name tippen, Ja antippen bei offener Tastatur (35s) Name: Tastatur öffnet sich nicht | „Ja“ wirkt nicht
+15:54:41 [hell] Testproblem: Anmeldung ohne Link / Kind hinzufügen, Name, Alter, Allergien, Nachricht (17s) Plus-Knopf zählt nicht auf 1 JS: TypeError: Cannot read properties of null (reading 'getBoundingClientRect')
+    at <anonymous>:1:68
+    at <anonymous>:1:232
+15:54:43 [hell] Fehler: Anmeldung ohne Link / Tastatur schließen: kein Leerraum, Seite bleibt (2s) Tastatur war schon zu | Eingaben weg
+15:55:13 [hell] Fehler: Anmeldung ohne Link / Senden: erst Fehler vom Server, dann erneut (29s) keine Fehlermeldung | Fehlermeldung nur teilweise im Bild (331 von 0px) | kein Dank | 0 statt 2 Sendungen

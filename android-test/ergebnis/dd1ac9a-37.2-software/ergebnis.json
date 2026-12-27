@@ -111,5 +111,51 @@
   "status": "Testproblem",
   "text": "keine Verbindung zu Chrome",
   "bilder": []
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Anmeldung ohne Link",
+  "name": "Name tippen, Ja antippen bei offener Tastatur",
+  "status": "Fehler",
+  "text": "Name: Tastatur öffnet sich nicht | „Ja“ wirkt nicht",
+  "bilder": [
+   "hell-formular-name.jpg",
+   "hell-formular-ja.jpg"
+  ],
+  "s": 35
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Anmeldung ohne Link",
+  "name": "Kind hinzufügen, Name, Alter, Allergien, Nachricht",
+  "status": "Testproblem",
+  "text": "Plus-Knopf zählt nicht auf 1 JS: TypeError: Cannot read properties of null (reading 'getBoundingClientRect')\n    at <anonymous>:1:68\n    at <anonymous>:1:232",
+  "bilder": [
+   "hell-problem-12.jpg"
+  ],
+  "s": 17
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Anmeldung ohne Link",
+  "name": "Tastatur schließen: kein Leerraum, Seite bleibt",
+  "status": "Fehler",
+  "text": "Tastatur war schon zu | Eingaben weg",
+  "bilder": [
+   "hell-formular-tastatur-zu.jpg"
+  ],
+  "s": 2
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Anmeldung ohne Link",
+  "name": "Senden: erst Fehler vom Server, dann erneut",
+  "status": "Fehler",
+  "text": "keine Fehlermeldung | Fehlermeldung nur teilweise im Bild (331 von 0px) | kein Dank | 0 statt 2 Sendungen",
+  "bilder": [
+   "hell-formular-serverfehler.jpg",
+   "hell-formular-danke.jpg"
+  ],
+  "s": 29
  }
 ]
