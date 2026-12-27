@@ -555,5 +555,55 @@
    "dunkel-formular-danke.jpg"
   ],
   "s": 8
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Persönlicher Link",
+  "name": "Link öffnen, Willkommenskarte, schließen, wieder öffnen",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [
+   "dunkel-link-oeffnet.jpg",
+   "dunkel-link-karte.jpg",
+   "dunkel-link-start.jpg"
+  ],
+  "s": 16
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Persönlicher Link",
+  "name": "Willkommenskarte mit der Zurück-Taste schließen",
+  "status": "Fehler",
+  "text": "„Zurück“ verlässt die Einladung (/kontrolle.html)",
+  "bilder": [
+   "dunkel-link-karte-zurueck.jpg"
+  ],
+  "s": 3
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Persönlicher Link",
+  "name": "Familie: Alter des Kindes, Absenden, Antwort ändern",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [
+   "dunkel-link-alter.jpg",
+   "dunkel-link-danke.jpg",
+   "dunkel-link-aendern.jpg"
+  ],
+  "s": 20
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Persönlicher Link",
+  "name": "Einzelgast mit Begleitung: Name fehlt, dann eintragen",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [
+   "dunkel-link-begleitung-fehlt.jpg",
+   "dunkel-link-begleitung.jpg",
+   "dunkel-link-begleitung-danke.jpg"
+  ],
+  "s": 24
  }
 ]
