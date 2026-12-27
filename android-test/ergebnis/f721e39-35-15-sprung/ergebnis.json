@@ -114,5 +114,23 @@
   "text": "vorher 699, Sprung 4491, zurück 699",
   "bilder": [],
   "s": 27
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Diagnose",
+  "name": "Tippen nach 0,3 s",
+  "status": "bestanden",
+  "text": "Abstand: 17,18,17,18,18,17,18,17,18,18",
+  "bilder": [],
+  "s": 46
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Diagnose",
+  "name": "Tippen nach 2 s",
+  "status": "bestanden",
+  "text": "Abstand: 17,18,17,18,18,17,18,17,18,18",
+  "bilder": [],
+  "s": 62
  }
 ]
