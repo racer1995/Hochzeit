@@ -31,3 +31,9 @@ Vulkan = off
 16:10:25 Android läuft, warte auf Chrome (Version: ImageMagick 6.9.12-98 Q16 x86_6)
 16:12:14 ruhig: 0, Neustarts: 6
 16:12:19 Chrome nicht bereit: system-images;android-37.2;google_apis_playstore;x86_64
+GLDMA = on
+GLDMA2 = on
+GLDirectMem = off
+Vulkan = off
+16:12:37 lade system-images;android-37.2;google_apis_playstore;x86_64
+16:13:41 Android läuft, warte auf Chrome (Version: ImageMagick 6.9.12-98 Q16 x86_6)
