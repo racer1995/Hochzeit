@@ -12,3 +12,7 @@
 16:00:48 [dunkel] Testproblem: Anmeldung ohne Link / Kind hinzufügen, Name, Alter, Allergien, Nachricht (90s) Alter: Tastatur öffnet sich nicht Zeitüberschreitung Runtime.evaluate
 16:02:11 [dunkel] Testproblem: Anmeldung ohne Link / Tastatur schließen: kein Leerraum, Seite bleibt (82s)  Zeitüberschreitung Runtime.evaluate
 16:03:32 [dunkel] Testproblem: Anmeldung ohne Link / Senden: erst Fehler vom Server, dann erneut (81s)  Zeitüberschreitung Runtime.evaluate
+16:04:56 [dunkel] Testproblem: Persönlicher Link / Link öffnen, Willkommenskarte, schließen, wieder öffnen (81s)  Zeitüberschreitung Page.navigate
+16:06:18 [dunkel] Testproblem: Persönlicher Link / Willkommenskarte mit der Zurück-Taste schließen (81s)  Zeitüberschreitung Runtime.evaluate
+16:07:39 [dunkel] Testproblem: Persönlicher Link / Familie: Alter des Kindes, Absenden, Antwort ändern (81s)  Zeitüberschreitung Page.navigate
+16:09:00 [dunkel] Testproblem: Persönlicher Link / Einzelgast mit Begleitung: Name fehlt, dann eintragen (81s)  Zeitüberschreitung Page.navigate

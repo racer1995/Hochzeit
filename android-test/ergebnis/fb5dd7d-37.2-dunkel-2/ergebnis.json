@@ -43,5 +43,49 @@
    "dunkel-problem-3.jpg"
   ],
   "s": 81
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Persönlicher Link",
+  "name": "Link öffnen, Willkommenskarte, schließen, wieder öffnen",
+  "status": "Testproblem",
+  "text": " Zeitüberschreitung Page.navigate",
+  "bilder": [
+   "dunkel-problem-4.jpg"
+  ],
+  "s": 81
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Persönlicher Link",
+  "name": "Willkommenskarte mit der Zurück-Taste schließen",
+  "status": "Testproblem",
+  "text": " Zeitüberschreitung Runtime.evaluate",
+  "bilder": [
+   "dunkel-problem-5.jpg"
+  ],
+  "s": 81
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Persönlicher Link",
+  "name": "Familie: Alter des Kindes, Absenden, Antwort ändern",
+  "status": "Testproblem",
+  "text": " Zeitüberschreitung Page.navigate",
+  "bilder": [
+   "dunkel-problem-6.jpg"
+  ],
+  "s": 81
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Persönlicher Link",
+  "name": "Einzelgast mit Begleitung: Name fehlt, dann eintragen",
+  "status": "Testproblem",
+  "text": " Zeitüberschreitung Page.navigate",
+  "bilder": [
+   "dunkel-problem-7.jpg"
+  ],
+  "s": 81
  }
 ]
