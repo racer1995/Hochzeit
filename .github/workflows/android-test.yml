@@ -16,13 +16,13 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {version: "37.2", gpu: software, mehr: ""}
-          - {version: "36.1", gpu: swiftshader_indirect, mehr: ""}
-          - {version: "37.2", gpu: swiftshader_indirect, mehr: "-feature -ReadColorBufferDma,-GLDMA,-GLDMA2"}
+          - {version: "37.2", gpu: swiftshader_indirect, ohne: "1", mehr: "-feature -ReadColorBufferDma,-GLDMA,-GLDMA2"}
+          - {version: "35", gpu: swiftshader_indirect, ohne: "", mehr: ""}
     env:
       VERSION: ${{ matrix.version }}
       GPU: ${{ matrix.gpu }}
       MEHR: ${{ matrix.mehr }}
+      OHNE_DREHEN: ${{ matrix.ohne }}
       NAME: ${{ matrix.version }}-${{ matrix.gpu }}
     runs-on: ubuntu-24.04
     timeout-minutes: 75
