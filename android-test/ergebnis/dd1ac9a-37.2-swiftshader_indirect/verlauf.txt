@@ -26,3 +26,9 @@ cmd: Can't find service: settings
 15:43:52 Chrome-Start 1 misslungen: undefined kein Ziel · system_server 30995
 15:44:15 Chrome gestartet (com.android.chrome/com.google.android.apps.chrome.IntentDispatcher), Versuch 2
 15:44:22 Eichung hoch: links 0, oben 210, unten 2273, dpr 2.625, innen 786
+15:45:38 [hell] Fehler: Menüleiste / alle Sprungziele, Adressleiste sichtbar (63s) Punkt 1 nicht antippbar | #geschichte: Überschrift nicht zu sehen (803) | #geschichte: nicht markiert | Punkt 2 nicht antippbar | #ablauf: Überschrift nicht zu sehen (2054) | #ablauf: nicht markiert | #rsvp: Überschrift nicht zu sehen (2437) | Abstand Überschrift zu Leiste: #geschichte 803, #ablauf 2055, #orte 17, #rsvp 2437, #geschenke 17, #kontakt 17, #fragen 17
+15:46:17 Tipp (document.querySelectorAll('nav li a')[6: etwas liegt darüber
+15:46:20 [hell] bestanden: Menüleiste / alle Sprungziele, Adressleiste eingeklappt (42s) Abstand Überschrift zu Leiste: #geschichte 17, #ablauf 17, #orte 17, #rsvp 17, #geschenke 17, #kontakt 17, #fragen 17
+15:46:23 [hell] bestanden: Menüleiste / Leiste seitlich wischen, Seite bleibt stehen (3s) 
+15:47:04 [hell] Fehler: Menüleiste / Zurück-Taste nach einem Sprung (41s) vorher 700, Sprung 700, zurück 0 | Seite ist nach „Zurück“ weg (/kontrolle.html)
+15:47:19 [hell] bestanden: Menüleiste / schnelles Wischen: Leiste bleibt oben (15s) 45 Einzelbilder gemessen

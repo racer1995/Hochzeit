@@ -53,5 +53,63 @@
   "status": "Testproblem",
   "text": "keine Verbindung zu Chrome",
   "bilder": []
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Menüleiste",
+  "name": "alle Sprungziele, Adressleiste sichtbar",
+  "status": "Fehler",
+  "text": "Punkt 1 nicht antippbar | #geschichte: Überschrift nicht zu sehen (803) | #geschichte: nicht markiert | Punkt 2 nicht antippbar | #ablauf: Überschrift nicht zu sehen (2054) | #ablauf: nicht markiert | #rsvp: Überschrift nicht zu sehen (2437) | Abstand Überschrift zu Leiste: #geschichte 803, #ablauf 2055, #orte 17, #rsvp 2437, #geschenke 17, #kontakt 17, #fragen 17",
+  "bilder": [
+   "hell-menue-aus-1.jpg",
+   "hell-menue-aus-2.jpg",
+   "hell-menue-aus-4.jpg"
+  ],
+  "s": 63
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Menüleiste",
+  "name": "alle Sprungziele, Adressleiste eingeklappt",
+  "status": "bestanden",
+  "text": "Abstand Überschrift zu Leiste: #geschichte 17, #ablauf 17, #orte 17, #rsvp 17, #geschenke 17, #kontakt 17, #fragen 17",
+  "bilder": [
+   "hell-menue-ein-4.jpg"
+  ],
+  "s": 42
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Menüleiste",
+  "name": "Leiste seitlich wischen, Seite bleibt stehen",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [
+   "hell-menue-gewischt.jpg"
+  ],
+  "s": 3
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Menüleiste",
+  "name": "Zurück-Taste nach einem Sprung",
+  "status": "Fehler",
+  "text": "vorher 700, Sprung 700, zurück 0 | Seite ist nach „Zurück“ weg (/kontrolle.html)",
+  "bilder": [
+   "hell-menue-zurueck.jpg"
+  ],
+  "s": 41
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Menüleiste",
+  "name": "schnelles Wischen: Leiste bleibt oben",
+  "status": "bestanden",
+  "text": "45 Einzelbilder gemessen",
+  "bilder": [
+   "hell-schnell-runter.jpg",
+   "hell-schnell-hoch.jpg"
+  ],
+  "s": 15
  }
 ]
