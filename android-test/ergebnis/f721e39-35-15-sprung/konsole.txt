@@ -17,3 +17,12 @@
 17:10:35 Tippen nach 2 s Punkt 1 gut: 542 touchstart · 542 touchend · 557 click · 558 popstate · 574 hashchange · 674 y=31 · 1296 scrollend:#document · 1297 scrollTo UL · Lücke 1430–1600
 17:10:40 Tippen nach 2 s Punkt 2 gut: 531 touchstart · 532 touchend · 536 click · 542 popstate · 544 hashchange · 563 scrollend:#document · 987 scrollIntoView SECTION · 995 scrollend:#document · 995 y=2011
 17:11:23 [hell] bestanden: Diagnose / Tippen nach 2 s (62s) Abstand: 17,18,17,18,18,17,18,17,18,18
+17:11:38 Chrome gestartet (com.android.chrome/com.google.android.apps.chrome.IntentDispatcher), Versuch 1
+17:11:43 Eichung hoch: links 0, oben 282, unten 2275, dpr 2.625, innen 759
+17:12:20 [dunkel] bestanden: Menüleiste / alle Sprungziele, Adressleiste sichtbar (28s) Abstand Überschrift zu Leiste: #geschichte 17, #ablauf 18, #orte 17, #rsvp 18, #geschenke 18, #kontakt 17, #fragen 17
+17:12:57 Tipp (document.querySelectorAll('nav li a')[6: etwas liegt darüber
+17:13:00 [dunkel] bestanden: Menüleiste / alle Sprungziele, Adressleiste eingeklappt (40s) Abstand Überschrift zu Leiste: #geschichte 17, #ablauf 18, #orte 17, #rsvp 18, #geschenke 18, #kontakt 17, #fragen 17
+17:13:12 Tipp (document.querySelectorAll('nav li a')[3: Lage um -147px berichtigt
+17:13:53 [dunkel] bestanden: Menüleiste / Sprung zur Anmeldung zehnmal direkt nach dem Wischen (53s) Abstand: 18, 18, 18, 18, 18, 18, 18, 18, 18, 18
+17:15:05 [dunkel] bestanden: Menüleiste / jeder Sprung, wenn die Leiste nachrücken muss, auch nach „Zurück“ (72s) Abstand zuerst: 17,18,17,18,18,17,17 | nach Zurück: 17,18,17,18,18,17,17
+17:15:32 [dunkel] bestanden: Menüleiste / Zurück-Taste nach einem Sprung (27s) vorher 699, Sprung 4491, zurück 699

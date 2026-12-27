@@ -65,5 +65,54 @@
   "text": "Abstand: 17,18,17,18,18,17,18,17,18,18",
   "bilder": [],
   "s": 62
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Menüleiste",
+  "name": "alle Sprungziele, Adressleiste sichtbar",
+  "status": "bestanden",
+  "text": "Abstand Überschrift zu Leiste: #geschichte 17, #ablauf 18, #orte 17, #rsvp 18, #geschenke 18, #kontakt 17, #fragen 17",
+  "bilder": [
+   "dunkel-menue-aus-4.jpg"
+  ],
+  "s": 28
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Menüleiste",
+  "name": "alle Sprungziele, Adressleiste eingeklappt",
+  "status": "bestanden",
+  "text": "Abstand Überschrift zu Leiste: #geschichte 17, #ablauf 18, #orte 17, #rsvp 18, #geschenke 18, #kontakt 17, #fragen 17",
+  "bilder": [
+   "dunkel-menue-ein-4.jpg"
+  ],
+  "s": 40
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Menüleiste",
+  "name": "Sprung zur Anmeldung zehnmal direkt nach dem Wischen",
+  "status": "bestanden",
+  "text": "Abstand: 18, 18, 18, 18, 18, 18, 18, 18, 18, 18",
+  "bilder": [],
+  "s": 53
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Menüleiste",
+  "name": "jeder Sprung, wenn die Leiste nachrücken muss, auch nach „Zurück“",
+  "status": "bestanden",
+  "text": "Abstand zuerst: 17,18,17,18,18,17,17 | nach Zurück: 17,18,17,18,18,17,17",
+  "bilder": [],
+  "s": 72
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Menüleiste",
+  "name": "Zurück-Taste nach einem Sprung",
+  "status": "bestanden",
+  "text": "vorher 699, Sprung 4491, zurück 699",
+  "bilder": [],
+  "s": 27
  }
 ]
