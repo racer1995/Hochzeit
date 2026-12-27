@@ -70,3 +70,7 @@
     at <anonymous>:1:232
 15:54:43 [hell] Fehler: Anmeldung ohne Link / Tastatur schließen: kein Leerraum, Seite bleibt (2s) Tastatur war schon zu | Eingaben weg
 15:55:13 [hell] Fehler: Anmeldung ohne Link / Senden: erst Fehler vom Server, dann erneut (29s) keine Fehlermeldung | Fehlermeldung nur teilweise im Bild (331 von 0px) | kein Dank | 0 statt 2 Sendungen
+15:55:52 [hell] Fehler: Persönlicher Link / Link öffnen, Willkommenskarte, schließen, wieder öffnen (37s) Karte schließt nicht
+15:55:56 [hell] Fehler: Persönlicher Link / Willkommenskarte mit der Zurück-Taste schließen (4s) „Zurück“ verlässt die Einladung (/kontrolle.html)
+15:57:06 [hell] Fehler: Persönlicher Link / Familie: Alter des Kindes, Absenden, Antwort ändern (70s) Alter: Tastatur öffnet sich nicht | Alter: Feld bei offener Tastatur verdeckt (oben 0, unten 0, sichtbar 61–331) | Alter: getippt „5“, im Feld steht „“ | keine Bestätigung | gesendet: null | Knopf „Antwort ändern“ fehlt
+15:57:41 [hell] Fehler: Persönlicher Link / Einzelgast mit Begleitung: Name fehlt, dann eintragen (35s) Namensfeld erscheint nicht

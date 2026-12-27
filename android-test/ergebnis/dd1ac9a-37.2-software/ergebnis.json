@@ -157,5 +157,50 @@
    "hell-formular-danke.jpg"
   ],
   "s": 29
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Persönlicher Link",
+  "name": "Link öffnen, Willkommenskarte, schließen, wieder öffnen",
+  "status": "Fehler",
+  "text": "Karte schließt nicht",
+  "bilder": [
+   "hell-link-oeffnet.jpg",
+   "hell-link-karte.jpg",
+   "hell-link-start.jpg"
+  ],
+  "s": 37
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Persönlicher Link",
+  "name": "Willkommenskarte mit der Zurück-Taste schließen",
+  "status": "Fehler",
+  "text": "„Zurück“ verlässt die Einladung (/kontrolle.html)",
+  "bilder": [
+   "hell-link-karte-zurueck.jpg"
+  ],
+  "s": 4
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Persönlicher Link",
+  "name": "Familie: Alter des Kindes, Absenden, Antwort ändern",
+  "status": "Fehler",
+  "text": "Alter: Tastatur öffnet sich nicht | Alter: Feld bei offener Tastatur verdeckt (oben 0, unten 0, sichtbar 61–331) | Alter: getippt „5“, im Feld steht „“ | keine Bestätigung | gesendet: null | Knopf „Antwort ändern“ fehlt",
+  "bilder": [
+   "hell-link-alter.jpg",
+   "hell-link-danke.jpg"
+  ],
+  "s": 70
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Persönlicher Link",
+  "name": "Einzelgast mit Begleitung: Name fehlt, dann eintragen",
+  "status": "Fehler",
+  "text": "Namensfeld erscheint nicht",
+  "bilder": [],
+  "s": 35
  }
 ]
