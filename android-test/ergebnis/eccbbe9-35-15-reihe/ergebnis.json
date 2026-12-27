@@ -9,5 +9,16 @@
    "hell-fotos-reihe.jpg"
   ],
   "s": 17
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Fotos",
+  "name": "Fotoreihe wischen",
+  "status": "bestanden",
+  "text": "Stationen 1 → 2 → 3 → 2 → 4 → 2",
+  "bilder": [
+   "dunkel-fotos-reihe.jpg"
+  ],
+  "s": 17
  }
 ]
