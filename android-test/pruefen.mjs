@@ -65,7 +65,7 @@ const tastaturDa = () => LOKAL ? false : /mInputShown=true/.test(sh('dumpsys inp
 const tastaturWeg = async () => { if (tastaturDa()) { await taste('BACK'); await warte(1200); } };
 // Fenster von Chrome/Android wegtippen, die sich über die Seite legen
 function dialogWeg() {
-  if (LOKAL) return ''; sh('uiautomator dump /sdcard/u.xml >/dev/null 2>&1'); const x = sh('cat /sdcard/u.xml'); if (!x) return '';
+  if (LOKAL) return ''; sh('uiautomator dump /data/local/tmp/u.xml >/dev/null 2>&1'); const x = sh('cat /data/local/tmp/u.xml'); if (!x) return '';
   for (const w of ['No thanks', 'Never', 'Not now', 'Got it', 'No, thanks', 'Skip', 'Use without an account', 'Close app', 'Wait', "Don't allow", 'Don’t allow', 'Dismiss', 'OK']) {
     const m = x.match(new RegExp(`text="${w}"[^>]*bounds="\\[(\\d+),(\\d+)\\]\\[(\\d+),(\\d+)\\]"`, 'i')); if (m) { sh(`input tap ${(+m[1] + +m[3]) / 2 | 0} ${(+m[2] + +m[4]) / 2 | 0}`); log('Fenster weggetippt:', w); return w; } }
   return '';
@@ -202,7 +202,7 @@ async function gruppeDunkelExtra() {
 }
 async function chromeStart(mehr = '') {
   sh('am force-stop com.android.chrome'); sh(`echo "_ --disable-fre --no-first-run --no-default-browser-check --disable-search-engine-choice-screen ${mehr}" > /data/local/tmp/chrome-command-line; chmod 644 /data/local/tmp/chrome-command-line; am set-debug-app --persistent com.android.chrome`);
-  await warte(800); sh(`am start -a android.intent.action.VIEW -d '${BASIS}/kontrolle.html' com.android.chrome`); await warte(7000); for (let i = 0; i < 4 && dialogWeg(); i++) await warte(2500); await verbinden(); await cdp('Page.navigate', {url: BASIS + '/kontrolle.html'}); await warte(2000); await eichen();
+  await warte(800); sh(`am start -a android.intent.action.VIEW -d '${BASIS}/kontrolle.html' -p com.android.chrome`); await warte(9000); for (let i = 0; i < 6 && dialogWeg(); i++) await warte(2500); await verbinden(); await cdp('Page.navigate', {url: BASIS + '/kontrolle.html'}); await warte(2000); await eichen();
 }
 
 // ---------- Ablauf ----------

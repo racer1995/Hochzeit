@@ -9,8 +9,8 @@ export ANDROID_AVD_HOME=$HOME/.android/avd; mkdir -p "$ANDROID_AVD_HOME"; S=$AND
 yes 2>/dev/null | sdkmanager --licenses >/dev/null 2>&1
 sdkmanager --install emulator platform-tools > /tmp/sdk.log 2>&1; tail -c 300 /tmp/sdk.log | tr '\r' '\n' | tail -2 >> $I; sag "Emulator: $(emulator -version 2>&1 | grep -i version | head -1)"
 sdkmanager --list 2>/dev/null | grep -oE 'system-images;android-[0-9.]+;google_apis(_playstore)?(_ps16k)?;x86_64' | sort -u > /tmp/alle.txt; tail -20 /tmp/alle.txt >> $I
-# neueste zuerst; je Version zuerst die normale Google-Ausgabe
-sed -E 's/.*android-([0-9.]+);(.*);x86_64/\1 \2 &/' /tmp/alle.txt | awk '{split($1,v,"."); p=($2=="google_apis")?3:($2=="google_apis_playstore")?2:1; printf "%03d%03d %d %s\n", v[1], v[2], p, $3}' | sort -k1,1r -k2,2nr | awk '{print $3}' | head -5 > /tmp/wahl.txt
+# Nur die Ausgaben mit Play Store enthalten Chrome (geprüft bei 37.2); je Version eine, neueste zuerst
+for v in 37.2 37.1 37.0 36.1 36; do grep -E "android-$v;google_apis_playstore(_ps16k)?;" /tmp/alle.txt | awk '{print length($0), $0}' | sort -n | head -1 | cut -d' ' -f2; done > /tmp/wahl.txt
 sag "Reihenfolge: $(tr '\n' ' ' < /tmp/wahl.txt)"; $ABLEGEN
 OK=
 while read -r B <&3; do
@@ -20,9 +20,15 @@ while read -r B <&3; do
   sed -i -E '/^(hw.keyboard|hw.ramSize|disk.dataPartition.size) *=/d' "$A"; { echo hw.keyboard=no; echo hw.ramSize=4096; echo disk.dataPartition.size=6G; } >> "$A" 
   emulator -avd t -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -no-snapshot -cores 4 -camera-back none -camera-front none > /tmp/emu.log 2>&1 & E=$!
   for i in $(seq 1 90); do kill -0 $E 2>/dev/null || break; [ "$(adb shell getprop sys.boot_completed 2>/dev/null | tr -d '\r')" = 1 ] && OK=1 && break; sleep 4; done
-  if [ -n "$OK" ]; then sleep 20; sag "Android läuft"; $ABLEGEN; if adb shell pm path com.android.chrome | grep -q package; then sag "gestartet mit $B"; break; fi; sag "$B hat kein Chrome"; OK=; else sag "$B startet nicht"; tail -5 /tmp/emu.log >> $I; fi
-  adb emu kill >/dev/null 2>&1; sleep 5; kill $E 2>/dev/null
+  if [ -n "$OK" ]; then
+    sag "Android läuft, warte auf Chrome"; $ABLEGEN; BEREIT=
+    for i in $(seq 1 45); do
+      adb shell 'ls /sdcard/Download' >/dev/null 2>&1 && adb shell cmd package resolve-activity --brief -a android.intent.action.VIEW -d http://localhost:8123/ -p com.android.chrome 2>/dev/null | grep -q '^com.android.chrome/' && BEREIT=1 && break; sleep 4; done
+    if [ -n "$BEREIT" ]; then sleep 10; sag "Chrome bereit: $B"; timeout 3000 node pruefen.mjs > /tmp/aus/konsole.txt 2>&1; sag "Prüfung beendet mit $?"; [ -s /tmp/aus/ergebnis.json ] && exit 0; else sag "Chrome nicht bereit: $B"; fi
+    # Fehlersuche
+    { adb shell pm path com.android.chrome; adb shell pm list packages | grep -iE 'chrome|browser|webview|trichrome'; adb shell dumpsys package com.android.chrome | grep -E 'versionName|enabled=|installed=|pkgFlags' | head; adb shell am get-started-user-state 0; adb shell dumpsys window | grep mCurrentFocus; adb shell 'cat /proc/net/unix | grep -i devtools'; adb logcat -d -t 4000 | grep -iE 'chrome|FATAL|ANR' | tail -40; } > "/tmp/aus/fehlersuche-$(echo $B | tr ';' _).txt" 2>&1
+    adb exec-out screencap -p > /tmp/b.png && convert /tmp/b.png -resize 50% "/tmp/aus/fehlersuche-$(echo $B | tr ';' _).jpg"; $ABLEGEN; OK=
+  else sag "$B startet nicht"; tail -5 /tmp/emu.log >> $I; fi
+  adb emu kill >/dev/null 2>&1; sleep 5; kill $E 2>/dev/null; wait $E 2>/dev/null; adb kill-server; sleep 2
 done 3< /tmp/wahl.txt
-[ -n "$OK" ] || { sag "kein Android gestartet"; exit 1; }
-$ABLEGEN
-timeout 3000 node pruefen.mjs > /tmp/aus/konsole.txt 2>&1; sag "Prüfung beendet mit $?"
+sag "Prüfung kam auf keinem Android zustande"; exit 1
