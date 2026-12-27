@@ -2,3 +2,13 @@
 16:39:38 Eichung hoch: links 0, oben 282, unten 2275, dpr 2.625, innen 759
 16:39:39 Weg für Bildschirmfotos: 0
 16:39:39 Android 15 (API 35) sdk_gphone64_x86_64 · Chrome 124.0.6367.219 · Bildschirm 1080x2400, Physical density: 420 · Bedienung 0 (0 = Knöpfe, 2 = Gesten) · Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36 · 
+16:39:41 Bilder pro Sekunde: 61
+16:39:48 Simulator läuft flüssig
+16:40:31 [hell] Fehler: Menüleiste / alle Sprungziele, Adressleiste sichtbar (34s) #ablauf: Überschrift nicht zu sehen (2028), Verlauf 0,0,0,0,0 | #orte: Überschrift nicht zu sehen (4508), Verlauf 0,0,0,0,0 | #rsvp: Überschrift nicht zu sehen (6386), Verlauf 0,0,0,0,0 | #geschenke: Überschrift nicht zu sehen (7267), Verlauf 0,0,0,0,0 | #fragen: Überschrift nicht zu sehen (9003), Verlauf 0,0,0,0,0 | Abstand Überschrift zu Leiste: #geschichte 17, #ablauf 2028, #orte 4508, #rsvp 6386, #geschenke 7267, #kontakt 17, #fragen 9004
+16:41:07 Tipp (document.querySelectorAll('nav li a')[6: etwas liegt darüber
+16:41:10 [hell] bestanden: Menüleiste / alle Sprungziele, Adressleiste eingeklappt (39s) Abstand Überschrift zu Leiste: #geschichte 17, #ablauf 18, #orte 17, #rsvp 18, #geschenke 18, #kontakt 17, #fragen 17
+16:42:05 [hell] Fehler: Menüleiste / Sprung zur Anmeldung zehnmal direkt nach dem Wischen (55s) Abstand: 4330, 18, 18, 18, 4331, 18, 4337, 18, 4323, 18 | 3-mal hat das Tippen nur das Ausrollen gestoppt (normal bei Android) | 1 von 10 Sprüngen: Punkt markiert, Seite bleibt aber stehen
+16:43:17 [hell] bestanden: Menüleiste / jeder Sprung, wenn die Leiste nachrücken muss, auch nach „Zurück“ (72s) Abstand zuerst: 17,18,17,18,18,17,17 | nach Zurück: 17,18,17,18,18,17,17
+16:43:20 [hell] bestanden: Menüleiste / Leiste seitlich wischen, Seite bleibt stehen (3s) 
+16:43:46 [hell] bestanden: Menüleiste / Zurück-Taste nach einem Sprung (26s) vorher 699, Sprung 4491, zurück 699
+16:43:52 [hell] bestanden: Menüleiste / schnelles Wischen: Leiste bleibt oben (6s) 52 Einzelbilder gemessen

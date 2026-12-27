@@ -1,0 +1,79 @@
+[
+ {
+  "modus": "hell",
+  "gruppe": "Menüleiste",
+  "name": "alle Sprungziele, Adressleiste sichtbar",
+  "status": "Fehler",
+  "text": "#ablauf: Überschrift nicht zu sehen (2028), Verlauf 0,0,0,0,0 | #orte: Überschrift nicht zu sehen (4508), Verlauf 0,0,0,0,0 | #rsvp: Überschrift nicht zu sehen (6386), Verlauf 0,0,0,0,0 | #geschenke: Überschrift nicht zu sehen (7267), Verlauf 0,0,0,0,0 | #fragen: Überschrift nicht zu sehen (9003), Verlauf 0,0,0,0,0 | Abstand Überschrift zu Leiste: #geschichte 17, #ablauf 2028, #orte 4508, #rsvp 6386, #geschenke 7267, #kontakt 17, #fragen 9004",
+  "bilder": [
+   "hell-menue-aus-4.jpg"
+  ],
+  "s": 34
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Menüleiste",
+  "name": "alle Sprungziele, Adressleiste eingeklappt",
+  "status": "bestanden",
+  "text": "Abstand Überschrift zu Leiste: #geschichte 17, #ablauf 18, #orte 17, #rsvp 18, #geschenke 18, #kontakt 17, #fragen 17",
+  "bilder": [
+   "hell-menue-ein-4.jpg"
+  ],
+  "s": 39
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Menüleiste",
+  "name": "Sprung zur Anmeldung zehnmal direkt nach dem Wischen",
+  "status": "Fehler",
+  "text": "Abstand: 4330, 18, 18, 18, 4331, 18, 4337, 18, 4323, 18 | 3-mal hat das Tippen nur das Ausrollen gestoppt (normal bei Android) | 1 von 10 Sprüngen: Punkt markiert, Seite bleibt aber stehen",
+  "bilder": [
+   "hell-sprung-haenger-0.jpg",
+   "hell-sprung-haenger-4.jpg",
+   "hell-sprung-haenger-6.jpg",
+   "hell-sprung-haenger-8.jpg"
+  ],
+  "s": 55
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Menüleiste",
+  "name": "jeder Sprung, wenn die Leiste nachrücken muss, auch nach „Zurück“",
+  "status": "bestanden",
+  "text": "Abstand zuerst: 17,18,17,18,18,17,17 | nach Zurück: 17,18,17,18,18,17,17",
+  "bilder": [],
+  "s": 72
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Menüleiste",
+  "name": "Leiste seitlich wischen, Seite bleibt stehen",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [
+   "hell-menue-gewischt.jpg"
+  ],
+  "s": 3
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Menüleiste",
+  "name": "Zurück-Taste nach einem Sprung",
+  "status": "bestanden",
+  "text": "vorher 699, Sprung 4491, zurück 699",
+  "bilder": [],
+  "s": 26
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Menüleiste",
+  "name": "schnelles Wischen: Leiste bleibt oben",
+  "status": "bestanden",
+  "text": "52 Einzelbilder gemessen",
+  "bilder": [
+   "hell-schnell-runter.jpg",
+   "hell-schnell-hoch.jpg"
+  ],
+  "s": 6
+ }
+]
