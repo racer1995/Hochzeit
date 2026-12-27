@@ -2,7 +2,8 @@
 set -u
 cd "$(dirname "$0")"; mkdir -p /tmp/aus; export AUS=/tmp/aus ABLEGEN="bash $PWD/ablegen.sh"
 I=/tmp/aus/info.txt; sag() { echo "$(date -u +%H:%M:%S) $*" | tee -a $I; }
-which convert >/dev/null || sudo apt-get install -y -qq imagemagick >/dev/null
+command -v convert >/dev/null || { sudo apt-get update -qq; sudo apt-get install -y -qq imagemagick; } > /tmp/aus/apt.txt 2>&1
+command -v convert >/dev/null || { sag "convert fehlt"; exit 1; }
 echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules >/dev/null
 sudo udevadm control --reload-rules; sudo udevadm trigger --name-match=kvm; ls -l /dev/kvm >> $I
 export ANDROID_AVD_HOME=$HOME/.android/avd; mkdir -p "$ANDROID_AVD_HOME"; S=$ANDROID_HOME; export PATH="$(ls -d $S/cmdline-tools/*/bin | tail -1):$S/platform-tools:$S/emulator:$PATH"
@@ -21,7 +22,7 @@ while read -r B <&3; do
   emulator -avd t -no-window -gpu $GPU -noaudio -no-boot-anim -no-snapshot -cores 4 -camera-back none -camera-front none > /tmp/emu.log 2>&1 & E=$!
   for i in $(seq 1 90); do kill -0 $E 2>/dev/null || break; [ "$(adb shell getprop sys.boot_completed 2>/dev/null | tr -d '\r')" = 1 ] && OK=1 && break; sleep 4; done
   if [ -n "$OK" ]; then
-    adb shell cmd overlay enable-exclusive --category com.android.internal.systemui.navbar.threebutton; sag "Android läuft, warte auf Chrome"; $ABLEGEN; BEREIT=
+    adb shell cmd overlay enable-exclusive --category com.android.internal.systemui.navbar.threebutton; sag "Android läuft, warte auf Chrome ($(convert -version | head -1 | cut -c1-40))"; $ABLEGEN; BEREIT=
     for i in $(seq 1 80); do
       adb shell am get-started-user-state 0 2>/dev/null | grep -q RUNNING_UNLOCKED && adb shell 'ls /sdcard/Download' >/dev/null 2>&1 && adb shell cmd package resolve-activity --brief -a android.intent.action.VIEW -d http://localhost:8123/ -p com.android.chrome 2>/dev/null | grep -q '^com.android.chrome/' && BEREIT=1 && break; sleep 4; done
     if [ -n "$BEREIT" ]; then

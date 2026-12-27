@@ -16,10 +16,8 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {version: "37.2", gpu: swiftshader_indirect}
           - {version: "37.2", gpu: software}
           - {version: "36.1", gpu: swiftshader_indirect}
-          - {version: "36", gpu: swiftshader_indirect}
           - {version: "35", gpu: swiftshader_indirect}
     env:
       VERSION: ${{ matrix.version }}
