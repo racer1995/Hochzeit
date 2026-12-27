@@ -35,5 +35,22 @@
   "text": "Querformat hier nicht geprüft (Drehen bringt das simulierte Android zum Absturz) | zweiter Anlauf, erster:  Zeitüberschreitung Runtime.evaluate",
   "bilder": [],
   "s": 0
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Große Schrift",
+  "name": "Schrift 130 %",
+  "status": "bestanden",
+  "text": "Seite 411px breit, dpr 2.625, Text 17px | abgeschnittener Text: B.sr,B.sr",
+  "bilder": [
+   "hell-gross-Schrift130-passwort.jpg",
+   "hell-gross-Schrift130-start.jpg",
+   "hell-gross-Schrift130-geschichte.jpg",
+   "hell-gross-Schrift130-ablauf.jpg",
+   "hell-gross-Schrift130-rsvp.jpg",
+   "hell-gross-Schrift130-kontakt.jpg",
+   "hell-gross-Schrift130-tastatur.jpg"
+  ],
+  "s": 64
  }
 ]
