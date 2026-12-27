@@ -1,0 +1,51 @@
+crw-rw-rw- 1 root kvm 10, 232 Dec 27 15:11 /dev/kvm
+
+
+15:12:02 Emulator: 
+system-images;android-35;google_apis_playstore_ps16k;x86_64
+system-images;android-35;google_apis_ps16k;x86_64
+system-images;android-36.1;google_apis;x86_64
+system-images;android-36.1;google_apis_playstore;x86_64
+system-images;android-36.1;google_apis_playstore_ps16k;x86_64
+system-images;android-36.1;google_apis_ps16k;x86_64
+system-images;android-36;google_apis;x86_64
+system-images;android-36;google_apis_playstore;x86_64
+system-images;android-36;google_apis_playstore_ps16k;x86_64
+system-images;android-36;google_apis_ps16k;x86_64
+system-images;android-37.0;google_apis;x86_64
+system-images;android-37.0;google_apis_playstore;x86_64
+system-images;android-37.0;google_apis_playstore_ps16k;x86_64
+system-images;android-37.0;google_apis_ps16k;x86_64
+system-images;android-37.1;google_apis_playstore_ps16k;x86_64
+system-images;android-37.1;google_apis_ps16k;x86_64
+system-images;android-37.2;google_apis;x86_64
+system-images;android-37.2;google_apis_playstore;x86_64
+system-images;android-37.2;google_apis_playstore_ps16k;x86_64
+system-images;android-37.2;google_apis_ps16k;x86_64
+15:12:04 Reihenfolge: system-images;android-37.2;google_apis_playstore;x86_64 system-images;android-36.1;google_apis_playstore;x86_64 
+15:12:05 lade system-images;android-37.2;google_apis_playstore;x86_64
+15:13:46 Android läuft, warte auf Chrome
+15:14:17 system_server 6427 nach: settings put secure show_ime_with_hard_keyboard 1
+15:14:21 system_server 6427 nach: settings put system accelerometer_rotation 0; settings put system user_rotation 0
+15:14:25 system_server 6427 nach: pm grant com.android.chrome android.permission.POST_NOTIFICATIONS
+15:14:29 system_server 7805 nach: cmd uimode night no
+15:14:34 system_server 7805 nach: svc power stayon true
+15:14:38 system_server 7805 nach: input keyevent WAKEUP; wm dismiss-keyguard
+15:14:43 system_server 8991 nach: am force-stop com.android.chrome
+15:14:47 system_server 8991 nach: am set-debug-app --persistent com.android.chrome
+15:19:51 ruhig: 0, system_server 4645
+15:19:51 Chrome bereit: system-images;android-37.2;google_apis_playstore;x86_64
+15:19:52 Prüfung beendet mit 1
+15:20:09 lade system-images;android-36.1;google_apis_playstore;x86_64
+15:21:28 Android läuft, warte auf Chrome
+15:21:57 system_server 3677 nach: settings put secure show_ime_with_hard_keyboard 1
+15:22:01 system_server 5830 nach: settings put system accelerometer_rotation 0; settings put system user_rotation 0
+15:22:05 system_server 5830 nach: pm grant com.android.chrome android.permission.POST_NOTIFICATIONS
+15:22:09 system_server 5830 nach: cmd uimode night no
+15:22:14 system_server 5830 nach: svc power stayon true
+15:22:19 system_server 5830 nach: input keyevent WAKEUP; wm dismiss-keyguard
+15:22:23 system_server 5830 nach: am force-stop com.android.chrome
+15:22:27 system_server 7984 nach: am set-debug-app --persistent com.android.chrome
+15:27:37 ruhig: 2, system_server 32661
+15:27:37 Chrome bereit: system-images;android-36.1;google_apis_playstore;x86_64
+15:29:48 Prüfung beendet mit 1

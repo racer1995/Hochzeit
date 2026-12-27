@@ -1,0 +1,62 @@
+403572:12-27 15:29:28.219 I/Zygote  (10650): Process 12679 exited due to signal 9 (Killed)
+404895:12-27 15:29:30.632 D/SystemServerTiming(12930): StartWatchdog
+405072:12-27 15:29:31.235 I/Watchdog(12930): Pausing HandlerChecker: main thread for reason: packagemanagermain. Pause count: 1
+405684:12-27 15:29:31.713 I/Watchdog(12930): Resuming HandlerChecker: main thread for reason: packagemanagermain. Pause count: 0
+405756:12-27 15:29:31.739 D/SystemServerTiming(12930): InitWatchdog
+405821:12-27 15:29:31.916 I/PackageWatchdog(12930): Syncing state, reason: added new observer
+405822:12-27 15:29:31.916 I/PackageWatchdog(12930): Not pruning observers, elapsed time: 0ms
+405823:12-27 15:29:31.916 I/PackageWatchdog(12930): Cancelling state sync, nothing to sync
+405824:12-27 15:29:31.916 I/PackageWatchdog(12930): Saving observer state to file
+406248:12-27 15:29:32.198 I/Watchdog(12930): Pausing HandlerChecker: main thread for reason: dexopt. Pause count: 1
+406249:12-27 15:29:32.198 I/Watchdog(12930): Resuming HandlerChecker: main thread for reason: dexopt. Pause count: 0
+407775:12-27 15:29:32.854 I/PackageWatchdog(12930): Syncing state, reason: added new observer
+407776:12-27 15:29:32.854 I/PackageWatchdog(12930): Not pruning observers, elapsed time: 0ms
+407778:12-27 15:29:32.854 I/PackageWatchdog(12930): Saving observer state to file
+407779:12-27 15:29:32.854 I/PackageWatchdog(12930): Cancelling state sync, nothing to sync
+408432:12-27 15:29:33.116 I/Zygote  (13214): Process 13214 created for com.android.systemui
+408677:12-27 15:29:33.232 I/Zygote  (12853): Process 13231 exited cleanly (0)
+408982:12-27 15:29:33.406 I/PackageWatchdog(12930): Syncing state, reason: health check state enabled
+408983:12-27 15:29:33.406 I/PackageWatchdog(12930): Not pruning observers, elapsed time: 0ms
+408984:12-27 15:29:33.406 I/PackageWatchdog(12930): Cancelling state sync, nothing to sync
+409000:12-27 15:29:33.407 I/PackageWatchdog(12930): Saving observer state to file
+410177:12-27 15:29:33.640 D/SystemServerTiming(12930): UpdateWatchdogTimeout
+410178:12-27 15:29:33.641 I/Watchdog(12930): Watchdog timeout updated to 60000 millis
+410243:12-27 15:29:33.685 I/Watchdog(12930): Interesting Java process com.android.phone started. Pid 13364
+410405:12-27 15:29:33.768 I/PackageWatchdog(12930): Syncing health check requests for packages: {}
+410917:12-27 15:29:34.123 I/PackageWatchdog(12930): Syncing health check requests for packages: {}
+410923:12-27 15:29:34.135 D/PackageWatchdog(12930): Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+413870:12-27 15:29:42.096 I/Watchdog(12930): Pausing of HandlerChecker: monitor thread for reason: vold#commitChanges might be slow. Pause end time: 574646
+413871:12-27 15:29:42.096 I/Watchdog(12930): Pausing of HandlerChecker: display thread for reason: vold#commitChanges might be slow. Pause end time: 574646
+413977:12-27 15:29:42.220 I/Watchdog(12930): Pausing of HandlerChecker: monitor thread for reason: #onReset might be slow. Pause end time: 574770
+414871:12-27 15:29:43.224 I/Watchdog(12930): Pausing of HandlerChecker: monitor thread for reason: #mount might be slow. Pause end time: 575773
+414961:12-27 15:29:43.253 I/Watchdog(12930): Interesting Java process com.google.android.providers.media.module started. Pid 13881
+418331:12-27 15:29:47.071 D/SystemServerTiming(14365): StartWatchdog
+418505:12-27 15:29:47.263 I/Watchdog(14365): Pausing HandlerChecker: main thread for reason: packagemanagermain. Pause count: 1
+419158:12-27 15:29:47.724 I/Watchdog(14365): Resuming HandlerChecker: main thread for reason: packagemanagermain. Pause count: 0
+419189:12-27 15:29:47.743 D/SystemServerTiming(14365): InitWatchdog
+419268:12-27 15:29:47.929 I/PackageWatchdog(14365): Syncing state, reason: added new observer
+419269:12-27 15:29:47.929 I/PackageWatchdog(14365): Not pruning observers, elapsed time: 0ms
+419270:12-27 15:29:47.930 I/PackageWatchdog(14365): Cancelling state sync, nothing to sync
+419271:12-27 15:29:47.930 I/PackageWatchdog(14365): Saving observer state to file
+package:/data/app/~~QJpdKVr5-IZgaFfeguVdMw==/com.android.chrome-UVYBy5zxJQI9fCzUgIqPQw==/Chrome.apk
+package:com.google.android.overlay.googlewebview
+package:com.google.android.webview
+package:com.android.chrome
+    versionName=134.0.6998.135
+    pkgFlags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA UPDATED_SYSTEM_APP ALLOW_BACKUP KILL_AFTER_RESTORE RESTORE_ANY_VERSION ]
+    User 0: ceDataInode=344483 deDataInode=57807 installed=true hidden=false suspended=false distractionFlags=0 stopped=true notLaunched=false enabled=0 instant=false virtual=false quarantined=false
+    versionName=134.0.6998.135
+    pkgFlags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA ALLOW_BACKUP KILL_AFTER_RESTORE ]
+    User 0: ceDataInode=0 deDataInode=0 installed=true hidden=false suspended=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false quarantined=false
+BOOTING
+  mCurrentFocus=null
+12-27 15:29:45.329 12859 12921 F libc    : Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 12921 (RegionSampling), pid 12859 (surfaceflinger)
+12-27 15:29:45.584 13856 14080 I Trustlet_Onbody: (REDACTED) isChromeOsDevice: %s
+12-27 15:29:47.329 14365 14365 W PackageSettings: Missing permission state for package com.android.chrome on user 0
+12-27 15:29:47.330 14365 14365 W PackageSettings: Missing permission state for package com.google.android.trichromelibrary_699813538 on user 0
+12-27 15:29:47.607 14365 14365 W PackageManager: Failed to parse /product/app/Chrome: Missing base APK in /product/app/Chrome
+12-27 15:29:47.607 14365 14365 W PackageManager: Failed to scan /product/app/Chrome-Stub: Package com.android.chrome at /product/app/Chrome-Stub ignored: updated version 699813538 better than this 699813538
+12-27 15:29:47.618 14365 14365 W PackageManager: Failed to parse /product/app/TrichromeLibrary: Missing base APK in /product/app/TrichromeLibrary
+12-27 15:29:47.618 14365 14365 W PackageManager: Failed to scan /product/app/TrichromeLibrary-Stub: Package com.google.android.trichromelibrary_699813538 at /product/app/TrichromeLibrary-Stub ignored: updated version 699813538 better than this 699813538
+12-27 15:29:47.659 14365 14365 W PackageManager: Relax SCAN_REQUIRE_KNOWN requirement for package com.google.android.trichromelibrary_699813538
+12-27 15:29:47.661 14365 14365 W PackageManager: Relax SCAN_REQUIRE_KNOWN requirement for package com.android.chrome

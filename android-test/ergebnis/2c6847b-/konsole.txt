@@ -1,0 +1,25 @@
+15:27:47 Chrome-Start 1 misslungen: undefined kein Ziel · system_server 2352
+15:27:59 adb-Fehler shell am force-stop com.android.chrome cmd: Can't find service: activity
+
+15:28:09 Chrome-Start 2 misslungen: undefined kein Ziel · system_server 4464
+15:28:21 adb-Fehler shell am force-stop com.android.chrome Command failed: adb shell am force-stop com.android.chrome
+15:28:22 adb-Fehler shell cmd package resolve-activity --brief -a android.intent.action.VIEW -d http://localho cmd: Can't find service: package
+
+15:28:30 Chrome-Start 3 misslungen: undefined kein Ziel · system_server 6535
+15:28:44 adb-Fehler shell cmd package resolve-activity --brief -a android.intent.action.VIEW -d http://localho cmd: Can't find service: package
+
+15:28:52 Chrome-Start 4 misslungen: undefined kein Ziel · system_server 8662
+15:29:06 adb-Fehler shell cmd package resolve-activity --brief -a android.intent.action.VIEW -d http://localho Command failed: adb shell cmd package resolve-activity --brief -a android.intent.action.VIEW -d http://localhost:8123/ -
+15:29:14 Chrome-Start 5 misslungen: undefined kein Ziel · system_server 10730
+15:29:36 adb-Fehler shell pidof com.android.chrome Command failed: adb shell pidof com.android.chrome
+15:29:36 Chrome-Start 6 misslungen: com.android.chrome/com.google.android.apps.chrome.IntentDispatcher Starting: Intent { act=android.intent.action.VIEW dat=http://localhost:8123/... flg=0x10000020 cmp=com.android.chrome/com.google.android.apps.chrome.IntentDispatcher } · system_server 12930
+15:29:48 adb-Fehler shell pidof com.android.chrome Command failed: adb shell pidof com.android.chrome
+file:///home/runner/work/Hochzeit/Hochzeit/android-test/pruefen.mjs:212
+  if (!sh('pidof com.android.chrome').trim()) throw new Error('Chrome startet nicht');
+                                                    ^
+
+Error: Chrome startet nicht
+    at chromeStart (file:///home/runner/work/Hochzeit/Hochzeit/android-test/pruefen.mjs:212:53)
+    at async file:///home/runner/work/Hochzeit/Hochzeit/android-test/pruefen.mjs:222:3
+
+Node.js v22.23.5
