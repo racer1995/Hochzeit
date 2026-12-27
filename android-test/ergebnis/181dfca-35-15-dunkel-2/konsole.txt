@@ -16,3 +16,9 @@
 16:53:10 [dunkel] bestanden: Persönlicher Link / Willkommenskarte mit der Zurück-Taste schließen (5s) 
 16:53:32 [dunkel] bestanden: Persönlicher Link / Familie: Alter des Kindes, Absenden, Antwort ändern (22s) 
 16:53:58 [dunkel] bestanden: Persönlicher Link / Einzelgast mit Begleitung: Name fehlt, dann eintragen (26s) 
+16:54:25 [dunkel] bestanden: Darstellung / ganze Seite: nichts zu breit, überall hell (16s) abgeschnittener Text: B.sr,B.sr | Breite 412
+16:54:58 [dunkel] bestanden: Darstellung / Themen-Knöpfe bei Fragen, Aufklappen, Anrufen (33s) nach „Anrufen“ offen: com.google.android.dialer
+16:55:02 Eichung quer: links 135, oben 220, unten 1081, dpr 2.625, innen 328
+16:55:08 Eichung ohne Treffer
+16:55:08 Eichung hoch: links 135, oben 220, unten 1081, dpr 2.625, innen 759
+16:55:08 [dunkel] bestanden: Darstellung / quer: Breite, Leiste, Drehen verliert keine Eingaben (10s) 
