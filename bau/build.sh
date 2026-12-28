@@ -38,6 +38,12 @@ python3 - "$1" "$2" <<'PY'
 import os, re, sys
 ziel, art = sys.argv[1], sys.argv[2]
 s = open('src/index.html', encoding='utf-8').read()
+# Abschnittsnamen stehen in der Adresse (#ablauf) an derselben Stelle wie persönliche Codes (#CODE). Alle Namen, die
+# die Passwortseite für einen ganzen oder abgeschnittenen Code halten könnte (z. B. #geschichte), bekommt sie als Ausnahme
+# (SEITEN_ANKER in login-template.html). So kann auch ein neuer Abschnitt nicht als ungültiger Link gemeldet werden.
+namen = set(re.findall(r'\bid=["\']?([\w-]+)', s)) | set(re.findall(r'href=["\']#([\w-]+)', s))
+wie_code = sorted(n for n in namen if re.fullmatch(r'[A-Za-z0-9]{10}|(?=.*[A-Z0-9])[A-Za-z0-9]{5,16}', n))
+open(ziel + '.anker', 'w', encoding='utf-8').write(','.join('"' + n + '"' for n in wie_code))
 def weg(marke):
     global s
     s = re.sub(r'(?:/\*|<!--) ' + marke + r'-START.*?' + marke + r'-END (?:\*/|-->)\n?', '', s, flags=re.S)
@@ -87,8 +93,10 @@ if [ -n "${PASSWORT:-}" ]; then
   # Persönliche Gäste-Links auch auf der Gästeseite eingeschaltet (Mo, 23.12.2026, Beta-Test).
   # Welche Links funktionieren, entscheidet das Google-Skript: solange LINKS_FUER_ALLE = false nur Testzeilen.
   sed -e "s#__SITE_URL__#${SITE_URL}#g" \
+      -e "s#window.SEITEN_ANKER = \[\];#window.SEITEN_ANKER = [$(cat "$tmp/index.html.anker")];#" \
       -e 's#window.GAESTELINKS = false;#window.GAESTELINKS = true;#' \
       -e "s#__GAST_API__#${GAST_API}#" login-template.html > "$tmp/login-template.html"
+  grep -q 'window.SEITEN_ANKER = \[' "$tmp/login-template.html" || { echo "Vorlage: Abschnittsnamen nicht eingesetzt" >&2; exit 1; }
   grep -q 'window.GAESTELINKS = true;' "$tmp/login-template.html" || { echo "Vorlage: Gäste-Links-Schalter nicht gefunden" >&2; exit 1; }
   $STATICRYPT "$tmp/index.html" -p "$PASSWORT" -d site --short --remember 90 --template "$tmp/login-template.html" \
     --template-title "Steffi & Moritz: 28.08.2027" \
@@ -111,9 +119,11 @@ if [ -n "${VORSCHAU_PASSWORT:-}" ]; then
       -e 's#"staticrypt_expiration"#"staticrypt_vorschau_expiration"#' \
       -e 's#"staticrypt_passphrase"#"staticrypt_vorschau_passphrase"#' \
       -e "s#__SITE_URL__#${SITE_URL}#g" \
+      -e "s#window.SEITEN_ANKER = \[\];#window.SEITEN_ANKER = [$(cat "$tmp/vorschau/index.html.anker")];#" \
       -e 's#window.GAESTELINKS = false;#window.GAESTELINKS = true;#' \
       -e 's#window.GAST_SEITE = "gaeste";#window.GAST_SEITE = "vorschau";#' \
       -e "s#__GAST_API__#${GAST_API}#" login-template.html > "$tmp/vorschau-template.html"
+  grep -q 'window.SEITEN_ANKER = \[' "$tmp/vorschau-template.html" || { echo "Vorlage: Abschnittsnamen nicht eingesetzt" >&2; exit 1; }
   grep -q 'window.GAESTELINKS = true;' "$tmp/vorschau-template.html" || { echo "Vorlage: Gäste-Links-Schalter nicht gefunden" >&2; exit 1; }
   grep -q staticrypt_vorschau_passphrase "$tmp/vorschau-template.html" || { echo "Vorlage: Speicherschlüssel nicht gefunden" >&2; exit 1; }
   $STATICRYPT "$tmp/vorschau/index.html" -p "$VORSCHAU_PASSWORT" -d site/vorschau --short --remember 90 --template "$tmp/vorschau-template.html" \
