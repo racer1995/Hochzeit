@@ -414,6 +414,8 @@
             // build.sh schaltet das je Seite ein (GAESTELINKS) und setzt die Skript-Adresse; sonst passiert hier nichts.
             window.GAESTELINKS = false;
             window.GAST_SEITE = "gaeste";
+            // Abschnittsnamen der Seite, die wie ein Code aussehen (z. B. geschichte), setzt build.sh ein
+            window.SEITEN_ANKER = [];
             window.GAST_API = "__GAST_API__";
             window.gastCodeNeu = null;
             window.gastAnfrage = null;
@@ -428,10 +430,15 @@
             };
             (function () {
                 if (!window.GAESTELINKS) return;
-                // Satzzeichen am Ende (z. B. Punkt aus dem Nachrichtentext mitkopiert) stören nicht
-                var m = location.hash.match(/^#([A-Za-z0-9]{10})[^A-Za-z0-9]*$/);
+                // Satzzeichen am Ende (z. B. Punkt aus dem Nachrichtentext mitkopiert) stören nicht.
+                // Nur Zeichen, die das Skript für Codes nutzt (ohne I, O, 0, 1): Ein Abschnitt der Seite
+                // wie #geschichte (auch 10 Buchstaben) ist nie ein Code, auch nicht beim Neuladen.
+                var anker = window.SEITEN_ANKER.indexOf(location.hash.slice(1)) >= 0;
+                var m = !anker && location.hash.match(/^#([A-HJ-NP-Z2-9]{10})[^A-Z0-9]*$/i);
                 var gemerkt = null, offen = null;
                 try { gemerkt = localStorage.getItem("gl_code_" + window.GAST_SEITE); offen = sessionStorage.getItem("gl_code_offen_" + window.GAST_SEITE); } catch (e) {}
+                // Von der früheren Fassung fälschlich gemerkter Abschnittsname („GESCHICHTE“): nicht als Link prüfen
+                if (!/^[A-HJ-NP-Z2-9]{10}$/.test(offen || "")) offen = null;
                 if (m) {
                     window.gastCodeNeu = m[1].toUpperCase();
                     // Derselbe, schon bekannte Link: Funkelspur mit den gemerkten Daten, dann öffnen (ohne auf Google zu warten).
@@ -442,7 +449,7 @@
                     if (window.gastAusLink) try { sessionStorage.setItem("gl_code_offen_" + window.GAST_SEITE, window.gastCodeNeu); } catch (e) {}
                     // Code nicht in der Adresszeile stehen lassen
                     try { history.replaceState(null, "", location.pathname + location.search); } catch (e) {}
-                } else if (/^#(?=[^#]*[A-Z0-9])[A-Za-z0-9]{5,16}[^A-Za-z0-9]*$/.test(location.hash)) {
+                } else if (!anker && /^#(?=[^#]*[A-Z0-9])[A-Za-z0-9]{5,16}[^A-Za-z0-9]*$/.test(location.hash)) {
                     // Sieht aus wie ein abgeschnittener oder zu langer persönlicher Link
                     window.gastLinkKaputt = true;
                     try { history.replaceState(null, "", location.pathname + location.search); } catch (e) {}
