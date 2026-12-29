@@ -16,3 +16,4 @@
 04:55:15 [hell] bestanden: Zoom-Sperre / Kontakte: kein Zoom, Scrollen geht weiter (6s) 
 04:55:25 [hell] bestanden: Zoom-Sperre / Seite schon gezoomt: auf dem Foto kommt man wieder heraus (10s) 5.00 → 1.00
 04:55:32 [hell] bestanden: Zoom-Sperre / Foto groß geöffnet: kein Zoom, schließt normal (7s) 
+04:55:34 FERTIG 13 von 13
