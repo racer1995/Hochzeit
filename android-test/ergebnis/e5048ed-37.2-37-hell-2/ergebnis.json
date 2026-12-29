@@ -1,0 +1,86 @@
+[
+ {
+  "modus": "hell",
+  "gruppe": "Fotos",
+  "name": "Fotoreihe wischen",
+  "status": "Fehler",
+  "text": "Wischen ohne Wirkung (1 → 1) | Stationen 1 → 1 → 2 → 1 → 2 → 1",
+  "bilder": [
+   "hell-fotos-reihe.jpg"
+  ],
+  "s": 18
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Fotos",
+  "name": "Fotoreihe: kräftig wischen, je Wischer ein Foto",
+  "status": "bestanden",
+  "text": "Stationen 1 → 2 → 3 → 4 → 5",
+  "bilder": [],
+  "s": 10
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Fotos",
+  "name": "Fotoreihe: schnell nacheinander wischen, dann Pfeil und Punkte",
+  "status": "bestanden",
+  "text": "Stationen 1 → 4 (drei Wischer) → 6 (Wischer + Pfeil) → 8 (Punkt 8) | Klicks: [object SVGAnimatedString]@1249, BUTTON@1249 | Rollenden: 936, 1249, 1561, 1249, 2185",
+  "bilder": [
+   "hell-fotos-schnell.jpg"
+  ],
+  "s": 15
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Fotos",
+  "name": "Foto öffnen, Seite dahinter bleibt stehen, mit × schließen",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [
+   "hell-foto-gross.jpg"
+  ],
+  "s": 7
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Fotos",
+  "name": "Grafik „Wie alles begann“ groß öffnen, × und Zurück-Taste",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [
+   "hell-grafik-gross.jpg"
+  ],
+  "s": 11
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Fotos",
+  "name": "Foto mit der Zurück-Taste schließen",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [
+   "hell-foto-zurueck.jpg"
+  ],
+  "s": 8
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Fotos",
+  "name": "Zurück-Taste: Foto zweimal öffnen, danach normales Zurück",
+  "status": "bestanden",
+  "text": "normales Zurück danach: / 700",
+  "bilder": [],
+  "s": 25
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Fotos",
+  "name": "Foto im Ablauf (VIP-Pass) öffnen und schließen, auch quer",
+  "status": "bestanden",
+  "text": "Querformat hier nicht geprüft (Drehen bringt das simulierte Android zum Absturz)",
+  "bilder": [
+   "hell-vip-gross.jpg"
+  ],
+  "s": 15
+ }
+]
