@@ -5,3 +5,4 @@
 04:52:20 Bildschirmfoto unbrauchbar: 72 Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma.Aborted .
 04:52:23 Weg für Bildschirmfotos: 1
 04:52:24 Android 17 (API 37) sdk_gphone64_x86_64 · Chrome 149.0.7827.5 · Bildschirm 1080x2400, Physical density: 420 · Bedienung 0 (0 = Knöpfe, 2 = Gesten) · Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Mobile Safari/537.36 · 
+04:52:51 Simulator läuft flüssig
