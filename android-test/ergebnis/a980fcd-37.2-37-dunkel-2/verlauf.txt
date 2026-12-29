@@ -33,3 +33,4 @@
 05:04:37 [dunkel] bestanden: Persönlicher Link / Link: dreimal Abriss beim Ändern, Hinweis, dann erneut (25s) 
 05:05:04 [dunkel] bestanden: Persönlicher Link / Link: Google braucht 14 Sekunden, Animation läuft durch (27s) Lichter 3→5, 14 Bilder/s
 05:05:34 [dunkel] bestanden: Persönlicher Link / Einzelgast mit Begleitung: Name fehlt, dann eintragen (30s) 
+05:05:37 FERTIG 23 von 24
