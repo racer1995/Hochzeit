@@ -1,0 +1,68 @@
+05:52:03 AUF light.html
+05:52:03 light.html Mitte [41, 39, 33]
+05:52:03 ADAPTIV BEWIESEN
+05:52:11 AUF seite.html?gast&zu&p1
+05:52:16 TIPP Punkt 4 316,107
+05:52:22 TIPP Ja A 118,577
+05:52:25 OK alle: 4 Personen kommen: 2 Erwachsene, 2 Kinder
+05:52:25 NICHT IM BILD 4 Personen kommen: 2 Erwachsene, 2 Kinder 1047-1066
+05:52:25 BILD adaptiv-p-01-personen-alle oben [139, 138, 135] mitte [255, 255, 255]
+05:52:31 TIPP Gast A 201,699
+05:52:39 ZIEH 0.03,0.75 -> 0.03,0.6164302059496567
+05:52:41 TIPP Gast B 201,407
+05:52:47 TIPP Kind D 126,604
+05:52:50 OK nur ein Kind: 1 Person kommt: 0 Erwachsene, 1 Kind
+05:52:55 TIPP Kind C 126,532
+05:52:57 OK niemand: Summe leer
+05:53:03 ZIEH 0.03,0.75 -> 0.03,0.38988558352402736
+05:53:05 TIPP Senden 201,513
+05:53:08 OK Meldung niemand: Fehler niemand
+05:53:09 BILD adaptiv-p-02-personen-niemand oben [139, 138, 135] mitte [251, 248, 242]
+05:53:17 ZIEH 0.03,0.35 -> 0.03,0.7706649675522025
+05:53:19 TIPP Gast A 201,405
+05:53:21 OK eine Person: 1 Person kommt: 1 Erwachsener, 0 Kinder
+05:53:22 BILD adaptiv-p-03-personen-eine oben [139, 138, 135] mitte [251, 248, 242]
+05:53:26 ZIEH 0.03,0.75 -> 0.03,0.31819595162328373
+05:53:28 TIPP Senden 201,666
+05:53:35 OK Bestätigung mit Namen: Danke Gast A
+05:53:35 BILD adaptiv-p-04-personen-eine-danke oben [139, 138, 135] mitte [255, 255, 255]
+05:53:39 TIPP Aendern 201,513
+05:53:42 OK Anrede beim Ändern: Frage ihr
+05:53:50 AUF seite.html?gast&zu&solo=1&p2
+05:53:57 TIPP Punkt 4 316,107
+05:54:00 OK Einzelgast: Frage du
+05:54:04 TIPP Ja A 118,546
+05:54:07 OK Einzelgast allein: 1 Person kommt: 1 Erwachsener
+05:54:08 BILD adaptiv-p-05-solo-allein oben [139, 138, 135] mitte [255, 255, 255]
+05:54:12 TIPP Gast A 75,431
+05:54:17 TIPP xxx xxxxxx xxxx xxxxxxxxxx xxx 201,735
+05:54:24 FALSCH nur Begleitung: 1 Person kommt: 1 Erwachsener
+05:54:28 ZIEH 0.03,0.75 -> 0.03,0.18279176201373004
+05:54:30 TIPP Senden 201,672
+05:54:37 FALSCH Meldung nur Begleitung: Fehler Begleitung
+05:54:37 BILD adaptiv-p-06-solo-nur-begleitung oben [139, 138, 135] mitte [255, 255, 255]
+05:54:46 ZIEH 0.03,0.35 -> 0.03,0.8
+05:54:49 ZIEH 0.03,0.35 -> 0.03,0.8
+05:54:54 ZIEH 0.03,0.35 -> 0.03,0.8
+05:54:57 ZIEH 0.03,0.35 -> 0.03,0.8
+05:55:01 ZIEH 0.03,0.35 -> 0.03,0.8
+05:55:04 ZIEH 0.03,0.35 -> 0.03,0.8
+05:55:08 ZIEH 0.03,0.35 -> 0.03,0.8
+05:55:12 ZIEH 0.03,0.35 -> 0.03,0.8
+05:55:15 ZIEH 0.03,0.35 -> 0.03,0.8
+05:55:18 ZIEH 0.03,0.35 -> 0.03,0.8
+05:55:18 AUSSERHALB Gast A (67.0, -1810.490966796875, 268.0, 55.05499267578125)
+05:55:24 FALSCH zusammen: 2 Personen kommen: 2 Erwachsene
+05:55:34 FEHLT xxx xxxxxx xxxx xxxxxxxxxx xxx
+05:55:40 FEHLT Senden
+05:55:50 FALSCH Bestätigung Einzelgast: Danke du
+05:55:50 BILD adaptiv-p-07-solo-danke oben [139, 138, 135] mitte [255, 254, 254]
+05:55:56 ZIEH 0.03,0.75 -> 0.03,0.17
+05:56:02 ZIEH 0.03,0.75 -> 0.03,0.17
+05:56:07 ZIEH 0.03,0.75 -> 0.03,0.17
+05:56:12 ZIEH 0.03,0.75 -> 0.03,0.17
+05:56:17 ZIEH 0.03,0.75 -> 0.03,0.17
+05:56:22 ZIEH 0.03,0.75 -> 0.03,0.17
+05:56:24 TIPP Aendern 201,721
+05:56:27 OK Einzelgast ändert, weiter du: Frage du
+05:56:28 BILD adaptiv-p-08-solo-aendern oben [139, 138, 135] mitte [61, 58, 53]

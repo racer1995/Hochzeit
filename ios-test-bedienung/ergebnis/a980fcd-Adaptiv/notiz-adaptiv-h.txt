@@ -1,0 +1,53 @@
+05:44:48 AUF light.html
+05:44:49 light.html Mitte [0, 0, 0]
+05:44:49 ADAPTIV BEWIESEN
+05:44:56 AUF seite.html?gast&zu&helfer=1&halt&h1
+05:45:02 TIPP Punkt 4 316,107
+05:45:05 BILD adaptiv-h-01-helfer-leer oben [139, 138, 135] mitte [255, 255, 255]
+05:45:06 OK Helfer ohne Zu- und Absage
+05:45:12 ZIEH 0.03,0.75 -> 0.03,0.6267276887871853
+05:45:14 TIPP Senden H 201,412
+05:45:19 FEHLT Sendet
+05:45:19 BILD adaptiv-h-02-helfer-sendet oben [139, 138, 135] mitte [251, 248, 242]
+05:45:21 DA Fertig nach 1 s
+05:45:22 BILD adaptiv-h-03-herz-helfer oben [139, 138, 135] mitte [243, 236, 224]
+05:45:32 OK leeres Feld heißt keine: keine
+05:45:32 BILD adaptiv-h-04-helfer-uebersicht oben [139, 138, 135] mitte [255, 255, 255]
+05:45:35 TIPP Aendern 201,512
+05:45:42 FEHLT Feld H
+05:45:44 Tastatur da: false
+05:45:49 KEINE TASTATUR fuer Verworfe
+05:45:49 BILD adaptiv-h-05-helfer-tastatur oben [139, 138, 135] mitte [255, 255, 255]
+05:45:49 Tastatur war schon zu
+05:45:53 TIPP Abbrechen 306,218
+05:45:56 OK Abbrechen verwirft: keine
+05:45:59 TIPP Aendern 201,512
+05:46:06 FEHLT Feld H
+05:46:08 Tastatur da: false
+05:46:13 KEINE TASTATUR fuer Soja
+05:46:13 Tastatur war schon zu
+05:46:13 BILD adaptiv-h-06-helfer-aendern oben [139, 138, 135] mitte [255, 255, 255]
+05:46:17 TIPP Speichern H 201,469
+05:46:35 FALSCH geändert: Soja
+05:46:35 BILD adaptiv-h-07-helfer-geaendert oben [139, 138, 135] mitte [255, 255, 255]
+05:46:42 AUF seite.html?gast&zu&helfer=1&h2&abriss=3
+05:46:49 TIPP Punkt 4 316,107
+05:46:57 FEHLT Feld H
+05:47:00 Tastatur da: false
+05:47:05 KEINE TASTATUR fuer Milch
+
+05:47:06 BILD adaptiv-h-08-helfer-ab-1 oben [139, 138, 135] mitte [255, 255, 255]
+05:47:37 KOMMT NICHT Nochmal nach 31 s
+05:47:43 FEHLT Hinweis Kasten
+05:47:48 FEHLT Nochmal
+05:47:48 BILD adaptiv-h-09-helfer-hinweis oben [139, 138, 135] mitte [255, 255, 255]
+05:47:53 FEHLT Nochmal
+05:48:07 FALSCH zweiter Versuch: Milch
+05:48:07 BILD adaptiv-h-10-helfer-nochmal oben [139, 138, 135] mitte [255, 255, 255]
+05:48:15 AUF seite.html?gast&zu&halt&h3
+05:48:20 TIPP Punkt 4 316,107
+05:48:26 TIPP Nein A 284,577
+05:48:34 ZIEH 0.03,0.75 -> 0.03,0.5535011441647597
+05:48:36 TIPP Senden 201,490
+05:48:38 DA Fertig nach 2 s
+05:48:39 BILD adaptiv-h-11-herz-gast oben [139, 138, 135] mitte [255, 255, 255]

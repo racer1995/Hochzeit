@@ -1,0 +1,29 @@
+Test Case '-[UITests.T test0Adaptiv]' started.
+Test Case '-[UITests.T test0Adaptiv]' passed (50.400 seconds).
+Test Case '-[UITests.T test1Form]' started.
+Test Case '-[UITests.T test1Form]' passed (169.738 seconds).
+Test Case '-[UITests.T test1Helfer]' started.
+Test Case '-[UITests.T test1Helfer]' passed (256.041 seconds).
+Test Case '-[UITests.T test1Links]' started.
+Test Case '-[UITests.T test1Links]' passed (180.831 seconds).
+Test Case '-[UITests.T test1Personen]' started.
+Test Case '-[UITests.T test1Personen]' passed (287.375 seconds).
+Test Case '-[UITests.T test1Senden]' started.
+Test Case '-[UITests.T test1Senden]' passed (285.961 seconds).
+Test Case '-[UITests.T test2Menue]' started.
+Test Case '-[UITests.T test2Menue]' passed (159.668 seconds).
+Test Case '-[UITests.T test3Geschichte]' started.
+Test Case '-[UITests.T test3Geschichte]' passed (156.179 seconds).
+Test Case '-[UITests.T test4Umschlag]' started.
+Test Case '-[UITests.T test4Umschlag]' passed (56.643 seconds).
+Test Case '-[UITests.T test5Zugang]' started.
+Test Case '-[UITests.T test5Zugang]' passed (145.744 seconds).
+Test Case '-[UITests.T test6Streifen]' started.
+Test Case '-[UITests.T test6Streifen]' passed (189.400 seconds).
+Test Case '-[UITests.T test7Zoom]' started.
+/Users/runner/work/Hochzeit/Hochzeit/ios-test-bedienung/Tests/T.swift:219: error: -[UITests.T test7Zoom] : Invalid parameter not satisfying: point.x != INFINITY && point.y != INFINITY (NSInternalInconsistencyException)
+Test Case '-[UITests.T test7Zoom]' failed (42.393 seconds).
+Test Case '-[UITests.T test8Neuladen]' started.
+Test Case '-[UITests.T test8Neuladen]' passed (452.608 seconds).
+Test Case '-[UITests.T test9Leiste]' started.
+Test Case '-[UITests.T test9Leiste]' passed (753.515 seconds).

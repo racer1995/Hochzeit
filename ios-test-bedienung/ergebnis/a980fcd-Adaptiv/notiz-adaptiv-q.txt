@@ -1,0 +1,6 @@
+06:13:26 AUF light.html
+06:13:27 light.html Mitte [41, 39, 33]
+06:13:27 ADAPTIV BEWIESEN
+06:13:34 AUF seite.html?gast&zu&z0
+06:13:40 TIPP Punkt 4 316,107
+06:13:43 ZOOM kontrolle-text
