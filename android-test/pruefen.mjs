@@ -326,15 +326,16 @@ async function gruppeHelfer() {
 }
 // Menüleiste und Flimmern: dichte Bildfolge während des Rollens, Auswertung mit leiste_mass.py und flimmer.py
 async function gruppeLeiste() {
-  gruppe = 'Menüleiste und Flimmern'; const py = (...a) => { const r = spawnSync('python3', ['-I', HIER + '/' + a[0], ...a.slice(1)], {encoding: 'utf8', timeout: 170000}); return {c: r.status, t: ((r.stdout || '') + (r.stderr || '').slice(-300)).trim()}; };
+  gruppe = 'Menüleiste und Flimmern'; const py = (...a) => { const r = spawnSync('python3', ['-P', HIER + '/' + a[0], ...a.slice(1)], {encoding: 'utf8', timeout: 170000}); return {c: r.status, t: ((r.stdout || '') + (r.stderr || '').slice(-300)).trim()}; };
   const TEMPO = [['langsam', 2600, 4], ['normal', 700, 6], ['schnell', 160, 8], ['wisch', 70, 8]];
   const aufnahme = async (name, tu) => { const o = `/tmp/film-${modus}-${name}`; fs.rmSync(o, {recursive: true, force: true}); fs.mkdirSync(o, {recursive: true}); let n = 0;
-    aufBild = p => { fs.writeFileSync(`${o}/${String(++n).padStart(5, '0')}.jpg`, Buffer.from(p.data, 'base64')); cdp('Page.screencastFrameAck', {sessionId: p.sessionId}).catch(() => 0); }; await cdp('Page.startScreencast', {format: 'jpeg', quality: 85, maxWidth: 780, maxHeight: 1700, everyNthFrame: 1});
+    aufBild = p => { fs.writeFileSync(`${o}/${String(++n).padStart(5, '0')}.jpg`, Buffer.from(p.data, 'base64')); cdp('Page.screencastFrameAck', {sessionId: p.sessionId}).catch(() => 0); }; await cdp('Page.startScreencast', {format: 'jpeg', quality: 75, maxWidth: 412, maxHeight: 900, everyNthFrame: 1});
     try { await tu(); } finally { await cdp('Page.stopScreencast').catch(() => 0); aufBild = () => {}; } return {o, n}; };
   const rollen = async (ms, mal) => { for (const r of [-1, 1]) for (let i = 0; i < mal; i++) { await wisch(.05, r < 0 ? .78 : .32, .05, r < 0 ? .32 : .78, ms); await warte(ms < 200 ? 350 : 60); } };
   // Markierung und Lage der Leiste bei jedem gezeichneten Bild
   const HORCHE = `const nr=window.lauf=(window.lauf||0)+1;window.spur=[];window.lage=[1e9,-1e9];let v='';(function m(){const a=[...document.querySelectorAll('nav a')].findIndex(x=>x.classList.contains('on')),n=document.querySelector('nav').getBoundingClientRect(),t=n.top;if(scrollY>0){lage[0]=Math.min(lage[0],t);lage[1]=Math.max(lage[1],t)}if(a!==v){v=a;spur.push([performance.now(),a])}if(window.lauf===nr)requestAnimationFrame(m)})();return 1`;
-  await login(); await js(`for(let y=0;y<9000;y+=500){scrollTo({top:y,behavior:'instant'});await new Promise(r=>setTimeout(r,120))}return 1`); await warte(1500);
+  // ohne Neuladen durch Ziehen am Seitenanfang
+  await login(); await js(`document.documentElement.style.overscrollBehaviorY=document.body.style.overscrollBehaviorY='contain';for(let y=0;y<9000;y+=500){scrollTo({top:y,behavior:'instant'});await new Promise(r=>setTimeout(r,120))}return 1`); await warte(1500);
   for (const [n, ms, mal] of TEMPO) await punkt(`Rollen ${n}: nichts flimmert, Leiste bleibt oben`, async h => { await js(`scrollTo({top:0,behavior:'instant'});return 1`); await warte(700); await js(HORCHE); const f = await aufnahme(n, () => rollen(ms, mal)); const m = await js(`window.lauf++;return{spur,lage}`);
     const hin = m.spur.filter((x, i) => i > 1 && x[1] === m.spur[i - 2][1] && x[0] - m.spur[i - 1][0] < 250).length; if (hin) h.fehler(`Markierung springt ${hin}-mal kurz hin und zurück`); if (m.lage[1] - m.lage[0] > 1 && m.lage[1] > 1) h.fehler(`Leiste wandert: ${m.lage}`);
     const r = py('flimmer.py', f.o, AUS + '/flimmern', '0,8'); h.info(r.t.split('\n').filter((z, i, l) => i < 4 || i === l.length - 1).join(' ')); if (r.c === 1) h.fehler('Flimmern, Bilder unter flimmern/ ansehen'); else if (r.c !== 0) h.nicht(' Auswertung ohne Ergebnis'); if (f.n < 40) h.info(`nur ${f.n} Bilder, Aussage schwach`); });
