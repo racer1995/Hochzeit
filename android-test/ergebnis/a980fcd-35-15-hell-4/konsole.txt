@@ -29,3 +29,4 @@
 04:57:18 [hell] Testproblem: Menüleiste und Flimmern / Farbstreifen hinter der Leiste: keine Lücke, keine Überdeckung (29s)  JS: TypeError: Cannot read properties of null (reading 'remove')
     at <anonymous>:1:42
     at <anonymous>:1:62
+04:57:21 FERTIG 5 von 10
