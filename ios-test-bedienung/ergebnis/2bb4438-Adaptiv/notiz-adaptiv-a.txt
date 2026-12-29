@@ -1,8 +1,0 @@
-06:46:24 AUF light.html
-06:46:24 light.html Mitte [251, 248, 242]
-06:46:26 BILD adaptiv-a-01-angebot-1 oben [139, 138, 135] mitte [251, 248, 242]
-06:46:40 BILD adaptiv-a-02-nach-einschalten-1 oben [41, 39, 33] mitte [41, 39, 33]
-06:46:48 AUF light.html
-06:46:48 light.html Mitte [41, 39, 33]
-06:46:48 ADAPTIV BEWIESEN
-06:46:48 BILD adaptiv-a-03-adaptiv-an oben [41, 39, 33] mitte [41, 39, 33]
