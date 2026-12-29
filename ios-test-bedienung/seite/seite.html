@@ -1699,7 +1699,7 @@ document.querySelectorAll(".karte-platz").forEach(p => p.querySelector("button")
           ${aendern ? `<div class="gl-band">✏️ ${s ? "xx xxxxxxx xxxxx" : "xxx xxxxxx xxxx"} xxxxxxx xxx <b>${esc(a.datum)}</b>. xxxx xxxxxxxxx xxxxxx xxx xxxxxxx. <a href="#rsvp" id="gl-abbr">Abbrechen</a></div>` : ""}
           <div class="field"><span class="legend">Angemeldet</span><div class="gl-fix">${esc(namen)}</div></div>
           <div class="field"><label for="gl-h-essen">Feld H</label>
-            <input type="text" id="gl-h-essen" placeholder="xxx" maxlength="500" autocomplete="off" value="${esc((a && a.essen) || "")}"></div>
+            <input type="text" id="gl-h-essen" aria-label="Feld H" placeholder="xxx" maxlength="500" autocomplete="off" value="${esc((a && a.essen) || "")}"></div>
           <div class="submit-row"><button type="submit" class="btn" id="gl-h-senden">${aendern ? "Speichern H" : "Senden H"}</button></div>
         </form>
         ${aendern ? "" : `<p class="hint" style="margin:18px 0 0">xxxxxx? ${s ? "xxxxx xxxx" : "xxxxxx xxxx"} xxxxxxx xxx xxx xxxx xxxxxxx xxxxxxxxxx.</p>`}</div>`);

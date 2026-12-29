@@ -125,7 +125,7 @@ final class T: XCTestCase {
   }
   // Personenzeile, Meldungen und du/ihr (PR 92). Erwartete Texte sind Platzhalter, Wortlaut prüft der allgemeine Test.
   func text(_ t: String) -> XCUIElement { s.webViews.descendants(matching: .any).matching(NSPredicate(format: "label ==[c] %@", t)).firstMatch }
-  func person(_ n: String) { if el(n).waitForExistence(timeout: 3) { tippe(el(n), n, holen: true) } else { tippe(anf(n), n, holen: true) }; sleep(1) }
+  func person(_ n: String) { let q = s.webViews.descendants(matching: .any).matching(NSPredicate(format: "label == %@", n)); if q.firstMatch.waitForExistence(timeout: 3) { tippe(q.element(boundBy: max(0, q.count - 1)), n, holen: true) } else { tippe(anf(n), n, holen: true) }; sleep(1) }
   func soll(_ t: String, _ wo: String) { let da = text(t).waitForExistence(timeout: 4); sag("\(da ? "OK" : "FALSCH") \(wo): \(t)"); if da, let b = try? text(t).snapshot() { let f = b.frame; if f.minY < 100 || f.maxY > s.frame.height { sag("NICHT IM BILD \(t) \(Int(f.minY))-\(Int(f.maxY))") } } }
   func personen() {
     auf("seite.html?gast&zu&p1"); punkt(4); tippe(el("Ja A"), "Ja A", holen: true); sleep(2)
@@ -144,7 +144,7 @@ final class T: XCTestCase {
   // Helfer-Anmeldung im Gästedesign (PR 102)
   func helfer() {
     auf("seite.html?gast&zu&helfer=1&halt&h1"); punkt(4); sleep(1); bild("helfer-leer"); sag("\(el("Ja A").exists ? "FALSCH" : "OK") Helfer ohne Zu- und Absage")
-    tippe(el("Senden H"), "Senden H", holen: true); sleep(1); lage("Sendet"); bild("helfer-sendet"); warteAuf("Fertig", 15); sleep(1); bild("herz-helfer"); sleep(8)
+    tippe(el("Senden H"), "Senden H", holen: true); lage("Sendet"); bild("helfer-sendet"); warteAuf("Fertig", 15); sleep(1); bild("herz-helfer"); sleep(8)
     soll("keine", "leeres Feld heißt keine"); bild("helfer-uebersicht")
     tippe(el("Aendern"), "Aendern", holen: true); sleep(2); tippe(el("Feld H"), "Feld H", holen: true, unten: 0.5); bereit(); taste("Verworfen"); bild("helfer-tastatur"); tastaturZu()
     tippe(el("Abbrechen"), "Abbrechen", holen: true); sleep(2); soll("keine", "Abbrechen verwirft")
@@ -216,7 +216,7 @@ final class T: XCTestCase {
   // Zoom-Sperre auf Fotos. Vergrößerung steht als vs in messung.txt, werkzeug/zoom.py ordnet sie zu. Text ist die Kontrolle.
   func kneif(_ e: XCUIElement, _ n: String) {
     if !e.waitForExistence(timeout: 4) { sag("FEHLT " + n); return }
-    sag("ZOOM \(n)"); e.pinch(withScale: 2.5, velocity: 3); sleep(2); bild("zoom-\(n)"); sag("ZOOMENDE \(n)")
+    sag("ZOOM \(n)"); s.webViews.firstMatch.pinch(withScale: 2.5, velocity: 3); sleep(2); bild("zoom-\(n)"); sag("ZOOMENDE \(n)")
     s.webViews.firstMatch.pinch(withScale: 0.3, velocity: -3.0); sleep(1); sag("ZURUECK \(n)")
   }
   func doppel(_ e: XCUIElement, _ n: String) { sag("ZOOM doppelt \(n)"); e.doubleTap(); sleep(2); bild("doppelt-\(n)"); sag("ZOOMENDE doppelt \(n)") }
@@ -232,7 +232,7 @@ final class T: XCTestCase {
       auf("seite.html?gast&zu&ziel=\(n)&x\(i + 2)", 4); zieh(0.5, 0.52, 0.5, 0.32); bild("zoom-\(n)-scrollen")
     }
     // Schon gezoomt: auf dem Foto muss man wieder herauskommen
-    auf("seite.html?gast&zu&z8"); punkt(4); el("Senden").pinch(withScale: 2.0, velocity: 3); sleep(1); auf("seite.html?gast&zu&ziel=ort-1&z8b", 4); s.webViews.firstMatch.pinch(withScale: 2.0, velocity: 3); sleep(1); bild("zoom-heraus-vorher"); s.webViews.firstMatch.pinch(withScale: 0.3, velocity: -3.0); sleep(2); bild("zoom-heraus-nachher")
+    auf("seite.html?gast&zu&z8"); punkt(4); s.webViews.firstMatch.pinch(withScale: 2.0, velocity: 3); sleep(1); auf("seite.html?gast&zu&ziel=ort-1&z8b", 4); s.webViews.firstMatch.pinch(withScale: 2.0, velocity: 3); sleep(1); bild("zoom-heraus-vorher"); s.webViews.firstMatch.pinch(withScale: 0.3, velocity: -3.0); sleep(2); bild("zoom-heraus-nachher")
     auf("seite.html?gast&zu&z9"); punkt(1); tippe(el("Zahl 3"), "Zahl 3", holen: true); sleep(3); p(0.5, 0.42).tap(); sleep(2)
     sag("ZOOM gross"); s.webViews.firstMatch.pinch(withScale: 2.5, velocity: 3); sleep(2); bild("zoom-gross"); sag("ZOOMENDE gross")
     if el("Foto zu").exists { tippe(el("Foto zu"), "Foto zu"); sleep(1); bild("zoom-gross-zu") } else { sag("Foto nach Geste schon zu") }

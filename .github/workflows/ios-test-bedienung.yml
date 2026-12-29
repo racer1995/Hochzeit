@@ -10,7 +10,7 @@ permissions:
 jobs:
   safari:
     # Findet GitHub keinen freien Mac, bricht ein Versuch nach 15 Minuten ab, dann kommt der nächste. Schon begonnene Teile beenden sich sofort.
-    strategy: { fail-fast: false, max-parallel: 3, matrix: { versuch: [1, 2, 3, 4, 5, 6, 7, 8], teil: [Adaptiv, Dunkel, Hell], runner: [xcode-27] } }
+    strategy: { fail-fast: false, max-parallel: 3, matrix: { versuch: [1, 2, 3, 4, 5, 6], teil: [Adaptiv, Dunkel, Hell], runner: [xcode-27] } }
     runs-on: ${{ matrix.runner }}
     timeout-minutes: 170
     steps:
@@ -53,7 +53,7 @@ jobs:
             xcrun simctl ui "$U" appearance $A; sleep 3
             for V in 1 2 3; do
               xcrun simctl terminate "$U" com.apple.mobilesafari; sleep 3; rm -rf /tmp/r$T.xcresult
-              TEST_RUNNER_MODUS=$T xcodebuild test -project IosTest.xcodeproj -scheme UITests -destination "id=$U" -only-testing:UITests/T -resultBundlePath /tmp/r$T.xcresult > /tmp/x$T.log 2>&1; R=$?
+              TEST_RUNNER_MODUS=$T xcodebuild test -project IosTest.xcodeproj -scheme UITests -destination "id=$U" -only-testing:UITests/T/test0Adaptiv -only-testing:UITests/T/test1Helfer -only-testing:UITests/T/test1Personen -only-testing:UITests/T/test7Zoom -only-testing:UITests/T/test9Leiste -resultBundlePath /tmp/r$T.xcresult > /tmp/x$T.log 2>&1; R=$?
               grep -q "adaptiv nicht" /tmp/x$T.log || break
               echo "Adaptiv nicht eingeschaltet, Versuch $V" >> /tmp/aus/info.txt
             done

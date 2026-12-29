@@ -10,6 +10,7 @@ def gast():
 # Bildschirmaufnahme: …&film=<name> beginnt, …&filmende beendet und wertet nebenher aus (Menüleiste, Flimmern)
 AUS = os.path.dirname(os.path.abspath(sys.argv[1])); FILM = {}; FL = threading.Lock()
 def film(name):
+    if FILM.get('p') and FILM.get('name') == name: LOG.write('NEU GELADEN beim Filmen\n'); return
     ende()
     f = f'/tmp/{name}.mp4'; FILM.update(name=name, p=subprocess.Popen(['xcrun', 'simctl', 'io', 'booted', 'recordVideo', '--codec', 'h264', '--force', f], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)); LOG.write('FILM ' + name + '\n'); time.sleep(2)
 def ende():
