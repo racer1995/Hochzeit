@@ -56,5 +56,50 @@
    "dunkel-unterkunft.jpg"
   ],
   "s": 7
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Menüleiste und Flimmern",
+  "name": "Rollen langsam: nichts flimmert, Leiste bleibt oben",
+  "status": "Fehler",
+  "text": "Traceback (most recent call last):   File \"/home/runner/work/Hochzeit/Hochzeit/android-test/flimmer.py\", line 5, in <module>     import cv2,numpy as np ModuleNotFoundError: No module named 'cv2' | Flimmern, Bilder unter flimmern/ ansehen | nur 25 Bilder, Aussage schwach",
+  "bilder": [],
+  "s": 23
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Menüleiste und Flimmern",
+  "name": "Rollen normal: nichts flimmert, Leiste bleibt oben",
+  "status": "Fehler",
+  "text": "Traceback (most recent call last):   File \"/home/runner/work/Hochzeit/Hochzeit/android-test/flimmer.py\", line 5, in <module>     import cv2,numpy as np ModuleNotFoundError: No module named 'cv2' | Flimmern, Bilder unter flimmern/ ansehen | nur 36 Bilder, Aussage schwach",
+  "bilder": [],
+  "s": 11
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Menüleiste und Flimmern",
+  "name": "Rollen schnell: nichts flimmert, Leiste bleibt oben",
+  "status": "Fehler",
+  "text": "Traceback (most recent call last):   File \"/home/runner/work/Hochzeit/Hochzeit/android-test/flimmer.py\", line 5, in <module>     import cv2,numpy as np ModuleNotFoundError: No module named 'cv2' | Flimmern, Bilder unter flimmern/ ansehen",
+  "bilder": [],
+  "s": 12
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Menüleiste und Flimmern",
+  "name": "Rollen wisch: nichts flimmert, Leiste bleibt oben",
+  "status": "Fehler",
+  "text": "Traceback (most recent call last):   File \"/home/runner/work/Hochzeit/Hochzeit/android-test/flimmer.py\", line 5, in <module>     import cv2,numpy as np ModuleNotFoundError: No module named 'cv2' | Flimmern, Bilder unter flimmern/ ansehen",
+  "bilder": [],
+  "s": 10
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Menüleiste und Flimmern",
+  "name": "Farbstreifen hinter der Leiste: keine Lücke, keine Überdeckung",
+  "status": "Fehler",
+  "text": "Traceback (most recent call last):   File \"/home/runner/work/Hochzeit/Hochzeit/android-test/leiste_mass.py\", line 6, in <module>     import cv2,numpy as np | Lücke oder Überdeckung",
+  "bilder": [],
+  "s": 26
  }
 ]
