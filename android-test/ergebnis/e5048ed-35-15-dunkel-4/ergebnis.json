@@ -1,0 +1,47 @@
+[
+ {
+  "modus": "dunkel",
+  "gruppe": "Menüleiste und Flimmern",
+  "name": "Rollen langsam: nichts flimmert, Leiste bleibt oben",
+  "status": "Fehler",
+  "text": "film-dunkel-langsam: 25 Bilder, 25 verschiedene, größter Rollweg je Bild 44 % der Höhe, nicht vergleichbar 0   FLIMMERN bei 00008.jpg, 3 Bild(er) lang, 158 Punkte bei x 50 % y 43 %, rollender Inhalt   FLIMMERN bei 00011.jpg, 2 Bild(er) lang, 40 Punkte bei x 95 % y 54 %, rollender Inhalt   FLIMMERN bei 00013.jpg, 1 Bild(er) lang, 859 Punkte bei x 41 % y 61 %, rollender Inhalt   Ergebnis: 4 Fundstellen | Flimmern, Bilder unter flimmern/ ansehen | nur 25 Bilder, Aussage schwach",
+  "bilder": [],
+  "s": 31
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Menüleiste und Flimmern",
+  "name": "Rollen normal: nichts flimmert, Leiste bleibt oben",
+  "status": "bestanden",
+  "text": "film-dunkel-normal: 41 Bilder, 41 verschiedene, größter Rollweg je Bild 44 % der Höhe, nicht vergleichbar 0   Ergebnis: 0 Fundstellen",
+  "bilder": [],
+  "s": 28
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Menüleiste und Flimmern",
+  "name": "Rollen schnell: nichts flimmert, Leiste bleibt oben",
+  "status": "Fehler",
+  "text": "film-dunkel-schnell: 93 Bilder, 93 verschiedene, größter Rollweg je Bild 44 % der Höhe, nicht vergleichbar 0   FLIMMERN bei 00011.jpg, 3 Bild(er) lang, 59 Punkte bei x 18 % y 61 %, rollender Inhalt   FLIMMERN bei 00012.jpg, 1 Bild(er) lang, 311 Punkte bei x 57 % y 54 %, rollender Inhalt   FLIMMERN bei 00013.jpg, 2 Bild(er) lang, 63 Punkte bei x 41 % y 33 %, rollender Inhalt   Ergebnis: 24 Fundstellen | Flimmern, Bilder unter flimmern/ ansehen",
+  "bilder": [],
+  "s": 41
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Menüleiste und Flimmern",
+  "name": "Rollen wisch: nichts flimmert, Leiste bleibt oben",
+  "status": "Fehler",
+  "text": "film-dunkel-wisch: 99 Bilder, 99 verschiedene, größter Rollweg je Bild 44 % der Höhe, nicht vergleichbar 0   FLIMMERN bei 00005.jpg, 1 Bild(er) lang, 4734 Punkte bei x 50 % y 55 %, rollender Inhalt   FLIMMERN bei 00027.jpg, 5 Bild(er) lang, 149 Punkte bei x 24 % y 12 %, rollender Inhalt   FLIMMERN bei 00028.jpg, 2 Bild(er) lang, 373 Punkte bei x 24 % y 10 %, rollender Inhalt   Ergebnis: 13 Fundstellen | Flimmern, Bilder unter flimmern/ ansehen",
+  "bilder": [],
+  "s": 44
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Menüleiste und Flimmern",
+  "name": "Farbstreifen hinter der Leiste: keine Lücke, keine Überdeckung",
+  "status": "Fehler",
+  "text": "film-dunkel-streifen: 131 Bilder, Leiste endet bei 59.0 bis 59.0, ohne Leiste (Laden, Wechsel) 0   Lücke darüber: 0 Bilder, größte 0.0 px | Überdeckung darunter: 45 Bilder, größte 116.8 px     bei 00056.jpg: Lücke 0.0, Überdeckung 116.8 | Lücke oder Überdeckung",
+  "bilder": [],
+  "s": 28
+ }
+]
