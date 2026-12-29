@@ -1,0 +1,88 @@
+06:54:38 AUF light.html
+06:54:38 light.html Mitte [41, 39, 33]
+06:54:38 ADAPTIV BEWIESEN
+06:54:45 AUF seite.html?gast&zu&z0
+06:54:50 TIPP Punkt 4 316,107
+06:54:54 ZOOM kontrolle-text
+06:54:57 BILD adaptiv-q-01-zoom-kontrolle-text oben [139, 138, 135] mitte [255, 255, 255]
+06:54:57 ZOOMENDE kontrolle-text
+06:55:01 ZURUECK kontrolle-text
+06:55:10 AUF seite.html?gast&zu&z1
+06:55:16 TIPP Punkt 1 45,107
+06:55:21 TIPP Zahl 3 74,443
+06:55:26 ZOOM fotoreihe
+06:55:29 BILD adaptiv-q-02-zoom-fotoreihe oben [139, 138, 135] mitte [198, 40, 40]
+06:55:29 ZOOMENDE fotoreihe
+06:55:32 ZURUECK fotoreihe
+06:55:34 ZIEH 0.5,0.45 -> 0.51,0.25
+06:55:35 BILD adaptiv-q-03-zoom-fotoreihe-scrollen oben [147, 148, 151] mitte [251, 248, 242]
+06:55:43 AUF seite.html?gast&zu&ziel=ort-1&z2
+06:55:43 ZOOM ort-1
+06:55:49 BILD adaptiv-q-04-zoom-ort-1 oben [139, 138, 135] mitte [198, 40, 40]
+06:55:49 ZOOMENDE ort-1
+06:55:55 AUF seite.html?gast&zu&ziel=ort-1&y2
+06:55:55 ZOOM doppelt ort-1
+06:55:58 BILD adaptiv-q-05-doppelt-ort-1 oben [139, 138, 135] mitte [198, 40, 40]
+06:55:58 ZOOMENDE doppelt ort-1
+06:56:04 AUF seite.html?gast&zu&ziel=ort-1&x2
+06:56:09 ZIEH 0.5,0.52 -> 0.5,0.32
+06:56:09 BILD adaptiv-q-06-zoom-ort-1-scrollen oben [139, 138, 135] mitte [243, 236, 224]
+06:56:15 AUF seite.html?gast&zu&ziel=ort-2&z3
+06:56:15 ZOOM ort-2
+06:56:21 BILD adaptiv-q-07-zoom-ort-2 oben [139, 138, 135] mitte [198, 40, 40]
+06:56:21 ZOOMENDE ort-2
+06:56:27 AUF seite.html?gast&zu&ziel=ort-2&y3
+06:56:27 ZOOM doppelt ort-2
+06:56:30 BILD adaptiv-q-08-doppelt-ort-2 oben [139, 138, 135] mitte [198, 40, 40]
+06:56:30 ZOOMENDE doppelt ort-2
+06:56:37 AUF seite.html?gast&zu&ziel=ort-2&x3
+06:56:41 ZIEH 0.5,0.52 -> 0.5,0.32
+06:56:41 BILD adaptiv-q-09-zoom-ort-2-scrollen oben [139, 138, 135] mitte [243, 240, 234]
+06:56:48 AUF seite.html?gast&zu&ziel=vip&z4
+06:56:48 ZOOM vip
+06:56:52 TIPP Foto zu 367,127
+06:56:56 BILD adaptiv-q-10-zoom-vip oben [139, 138, 135] mitte [251, 248, 245]
+06:56:56 ZOOMENDE vip
+06:57:03 AUF seite.html?gast&zu&ziel=vip&y4
+06:57:10 AUF seite.html?gast&zu&ziel=vip&x4
+06:57:14 ZIEH 0.5,0.52 -> 0.5,0.32
+06:57:15 BILD adaptiv-q-11-zoom-vip-scrollen oben [139, 138, 135] mitte [255, 255, 255]
+06:57:21 AUF seite.html?gast&zu&ziel=kontakt&z5
+06:57:21 ZOOM kontakt
+06:57:27 BILD adaptiv-q-12-zoom-kontakt oben [139, 138, 135] mitte [255, 255, 255]
+06:57:27 ZOOMENDE kontakt
+06:57:34 AUF seite.html?gast&zu&ziel=kontakt&y5
+06:57:34 ZOOM doppelt kontakt
+06:57:37 BILD adaptiv-q-13-doppelt-kontakt oben [139, 138, 135] mitte [255, 255, 255]
+06:57:37 ZOOMENDE doppelt kontakt
+06:57:43 AUF seite.html?gast&zu&ziel=kontakt&x5
+06:57:47 ZIEH 0.5,0.52 -> 0.5,0.32
+06:57:47 BILD adaptiv-q-14-zoom-kontakt-scrollen oben [139, 138, 135] mitte [235, 228, 216]
+06:57:55 AUF seite.html?gast&zu&z8
+06:58:01 TIPP Punkt 4 316,107
+06:58:12 AUF seite.html?gast&zu&ziel=ort-1&z8b
+06:58:14 BILD adaptiv-q-15-zoom-heraus-vorher oben [139, 138, 135] mitte [198, 40, 40]
+06:58:19 BILD adaptiv-q-16-zoom-heraus-nachher oben [148, 149, 152] mitte [255, 255, 255]
+06:58:26 AUF seite.html?gast&zu&z9
+06:58:34 TIPP Punkt 1 45,107
+06:58:39 TIPP Zahl 3 74,443
+06:58:45 ZOOM gross
+06:58:49 BILD adaptiv-q-17-zoom-gross oben [139, 138, 135] mitte [198, 40, 40]
+06:58:49 ZOOMENDE gross
+06:58:50 TIPP Foto zu 367,127
+06:58:52 BILD adaptiv-q-18-zoom-gross-zu oben [139, 138, 135] mitte [198, 40, 40]
+06:58:59 AUF seite.html?gast&zu&gr
+06:59:05 TIPP Punkt 1 45,107
+06:59:14 ZIEH 0.03,0.6499999999999999 -> 0.03,0.2208466819221967
+06:59:16 TIPP Grafik 197,368
+06:59:18 BILD adaptiv-q-19-grafik-gross oben [139, 138, 135] mitte [248, 238, 220]
+06:59:18 OK Grafik offen
+06:59:18 ZOOM grafik
+06:59:22 ZOOMENDE grafik
+06:59:22 BILD adaptiv-q-20-grafik-nach-zoom oben [139, 138, 135] mitte [248, 238, 220]
+06:59:27 BILD adaptiv-q-21-grafik-quer oben [30, 28, 25] mitte [246, 237, 219]
+06:59:32 TIPP Foto zu 367,127
+06:59:34 BILD adaptiv-q-22-grafik-zu oben [139, 138, 135] mitte [244, 234, 214]
+06:59:36 TIPP Karte rechts 372,425
+06:59:41 BILD adaptiv-q-23-grafik-danach-foto oben [139, 138, 135] mitte [198, 40, 40]
+06:59:43 TIPP Foto zu 367,127
