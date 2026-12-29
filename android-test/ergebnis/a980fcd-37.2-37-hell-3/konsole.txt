@@ -7,3 +7,8 @@
 04:56:09 Weg für Bildschirmfotos: 1
 04:56:09 Android 17 (API 37) sdk_gphone64_x86_64 · Chrome 149.0.7827.5 · Bildschirm 1080x2400, Physical density: 420 · Bedienung 0 (0 = Knöpfe, 2 = Gesten) · Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Mobile Safari/537.36 · 
 04:56:19 Simulator läuft flüssig
+04:56:53 [hell] bestanden: Darstellung / ganze Seite: nichts zu breit, überall hell (24s) abgeschnittener Text: B.sr,B.sr | Breite 411
+04:57:31 [hell] bestanden: Darstellung / Themen-Knöpfe bei Fragen, Aufklappen, Anrufen (39s) nach „Anrufen“ offen: com.google.android.apps.nexuslauncher
+04:58:20 [hell] Testproblem: Darstellung / quer: Breite, Leiste, Drehen verliert keine Eingaben (49s)  Zeitüberschreitung Runtime.evaluate
+04:58:20 wiederhole: quer: Breite, Leiste, Drehen verliert keine Eingaben
+04:58:29 [hell] nicht geprüft: Darstellung / quer: Breite, Leiste, Drehen verliert keine Eingaben (0s) Querformat hier nicht geprüft (Drehen bringt das simulierte Android zum Absturz)
