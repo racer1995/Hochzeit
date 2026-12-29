@@ -34,3 +34,4 @@
 05:03:45 [hell] bestanden: Große Schrift / Schrift 130 % und größte Anzeige (88s) Seite 316px breit, dpr 3.4125001430511475, Text 17px | abgeschnittener Text: B.sr,B.sr
 05:03:59 Chrome gestartet (com.android.chrome/com.google.android.apps.chrome.IntentDispatcher), Versuch 1
 05:04:04 Eichung hoch: links 0, oben 210, unten 2273, dpr 2.625, innen 786
+05:04:06 FERTIG 6 von 7
