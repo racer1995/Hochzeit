@@ -18,3 +18,4 @@
 04:55:09 [dunkel] bestanden: Zoom-Sperre / Kontakte: kein Zoom, Scrollen geht weiter (6s) 
 04:55:18 [dunkel] bestanden: Zoom-Sperre / Seite schon gezoomt: auf dem Foto kommt man wieder heraus (9s) 5.00 → 1.00
 04:55:26 [dunkel] bestanden: Zoom-Sperre / Foto groß geöffnet: kein Zoom, schließt normal (7s) 
+04:55:48 FERTIG 13 von 13
