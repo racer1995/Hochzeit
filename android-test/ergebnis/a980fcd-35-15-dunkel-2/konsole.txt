@@ -21,3 +21,9 @@
 04:58:47 [dunkel] bestanden: Persönlicher Link / Link: dreimal Abriss beim Ändern, Hinweis, dann erneut (24s) 
 04:59:15 [dunkel] bestanden: Persönlicher Link / Link: Google braucht 14 Sekunden, Animation läuft durch (28s) Lichter 3→5, 17 Bilder/s
 04:59:43 [dunkel] bestanden: Persönlicher Link / Einzelgast mit Begleitung: Name fehlt, dann eintragen (28s) 
+05:00:11 [dunkel] bestanden: Darstellung / ganze Seite: nichts zu breit, überall hell (16s) abgeschnittener Text: B.sr,B.sr | Breite 412
+05:00:44 [dunkel] bestanden: Darstellung / Themen-Knöpfe bei Fragen, Aufklappen, Anrufen (33s) nach „Anrufen“ offen: com.google.android.dialer
+05:00:49 Eichung quer: links 135, oben 220, unten 1081, dpr 2.625, innen 328
+05:00:55 Eichung ohne Treffer
+05:00:55 Eichung hoch: links 135, oben 220, unten 1081, dpr 2.625, innen 759
+05:00:55 [dunkel] bestanden: Darstellung / quer: Breite, Leiste, Drehen verliert keine Eingaben (10s) 
