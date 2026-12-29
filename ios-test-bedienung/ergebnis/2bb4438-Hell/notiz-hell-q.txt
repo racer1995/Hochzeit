@@ -1,0 +1,85 @@
+06:56:53 AUF seite.html?gast&zu&z0
+06:57:02 TIPP Punkt 4 316,107
+06:57:06 ZOOM kontrolle-text
+06:57:09 BILD hell-q-01-zoom-kontrolle-text oben [251, 248, 242] mitte [255, 255, 255]
+06:57:09 ZOOMENDE kontrolle-text
+06:57:13 ZURUECK kontrolle-text
+06:57:21 AUF seite.html?gast&zu&z1
+06:57:29 TIPP Punkt 1 45,107
+06:57:35 TIPP Zahl 3 74,443
+06:57:39 ZOOM fotoreihe
+06:57:43 BILD hell-q-02-zoom-fotoreihe oben [251, 248, 242] mitte [198, 40, 40]
+06:57:43 ZOOMENDE fotoreihe
+06:57:45 ZURUECK fotoreihe
+06:57:48 ZIEH 0.5,0.45 -> 0.51,0.25
+06:57:48 BILD hell-q-03-zoom-fotoreihe-scrollen oben [253, 254, 253] mitte [255, 255, 255]
+06:57:56 AUF seite.html?gast&zu&ziel=ort-1&z2
+06:57:56 ZOOM ort-1
+06:58:04 BILD hell-q-04-zoom-ort-1 oben [251, 248, 242] mitte [198, 40, 40]
+06:58:04 ZOOMENDE ort-1
+06:58:10 AUF seite.html?gast&zu&ziel=ort-1&y2
+06:58:10 ZOOM doppelt ort-1
+06:58:14 BILD hell-q-05-doppelt-ort-1 oben [251, 248, 242] mitte [198, 40, 40]
+06:58:14 ZOOMENDE doppelt ort-1
+06:58:20 AUF seite.html?gast&zu&ziel=ort-1&x2
+06:58:24 ZIEH 0.5,0.52 -> 0.5,0.32
+06:58:25 BILD hell-q-06-zoom-ort-1-scrollen oben [251, 248, 242] mitte [243, 236, 224]
+06:58:31 AUF seite.html?gast&zu&ziel=ort-2&z3
+06:58:31 ZOOM ort-2
+06:58:37 BILD hell-q-07-zoom-ort-2 oben [251, 248, 242] mitte [198, 40, 40]
+06:58:37 ZOOMENDE ort-2
+06:58:43 AUF seite.html?gast&zu&ziel=ort-2&y3
+06:58:43 ZOOM doppelt ort-2
+06:58:47 BILD hell-q-08-doppelt-ort-2 oben [251, 248, 242] mitte [198, 40, 40]
+06:58:47 ZOOMENDE doppelt ort-2
+06:58:54 AUF seite.html?gast&zu&ziel=ort-2&x3
+06:58:58 ZIEH 0.5,0.52 -> 0.5,0.32
+06:58:58 BILD hell-q-09-zoom-ort-2-scrollen oben [251, 248, 242] mitte [243, 236, 224]
+06:59:05 AUF seite.html?gast&zu&ziel=vip&z4
+06:59:05 ZOOM vip
+06:59:09 TIPP Foto zu 367,127
+06:59:13 BILD hell-q-10-zoom-vip oben [251, 248, 242] mitte [251, 248, 245]
+06:59:13 ZOOMENDE vip
+06:59:20 AUF seite.html?gast&zu&ziel=vip&y4
+06:59:27 AUF seite.html?gast&zu&ziel=vip&x4
+06:59:31 ZIEH 0.5,0.52 -> 0.5,0.32
+06:59:32 BILD hell-q-11-zoom-vip-scrollen oben [251, 248, 242] mitte [255, 255, 255]
+06:59:38 AUF seite.html?gast&zu&ziel=kontakt&z5
+06:59:38 ZOOM kontakt
+06:59:44 BILD hell-q-12-zoom-kontakt oben [251, 248, 242] mitte [255, 255, 255]
+06:59:44 ZOOMENDE kontakt
+06:59:50 AUF seite.html?gast&zu&ziel=kontakt&y5
+06:59:50 ZOOM doppelt kontakt
+06:59:53 BILD hell-q-13-doppelt-kontakt oben [251, 248, 242] mitte [255, 255, 255]
+06:59:53 ZOOMENDE doppelt kontakt
+07:00:00 AUF seite.html?gast&zu&ziel=kontakt&x5
+07:00:05 ZIEH 0.5,0.52 -> 0.5,0.32
+07:00:05 BILD hell-q-14-zoom-kontakt-scrollen oben [251, 248, 242] mitte [235, 228, 216]
+07:00:12 AUF seite.html?gast&zu&z8
+07:00:18 TIPP Punkt 4 316,107
+07:00:28 AUF seite.html?gast&zu&ziel=ort-1&z8b
+07:00:32 BILD hell-q-15-zoom-heraus-vorher oben [251, 248, 242] mitte [198, 40, 40]
+07:00:38 BILD hell-q-16-zoom-heraus-nachher oben [240, 232, 220] mitte [135, 134, 130]
+07:00:47 AUF seite.html?gast&zu&z9
+07:01:14 TIPP Punkt 1 45,107
+07:01:23 TIPP Zahl 3 74,443
+07:01:33 ZOOM gross
+07:01:43 BILD hell-q-17-zoom-gross oben [251, 248, 242] mitte [198, 40, 40]
+07:01:43 ZOOMENDE gross
+07:02:19 TIPP Foto zu 367,127
+07:02:21 BILD hell-q-18-zoom-gross-zu oben [251, 248, 242] mitte [198, 40, 40]
+07:02:29 AUF seite.html?gast&zu&gr
+07:02:36 TIPP Punkt 1 45,107
+07:02:45 ZIEH 0.03,0.6499999999999999 -> 0.03,0.2208466819221967
+07:02:47 TIPP Grafik 197,371
+07:02:49 BILD hell-q-19-grafik-gross oben [251, 248, 242] mitte [248, 238, 220]
+07:02:49 OK Grafik offen
+07:02:49 ZOOM grafik
+07:02:53 ZOOMENDE grafik
+07:02:53 BILD hell-q-20-grafik-nach-zoom oben [251, 248, 242] mitte [248, 238, 220]
+07:02:58 BILD hell-q-21-grafik-quer oben [30, 28, 25] mitte [246, 237, 219]
+07:03:03 TIPP Foto zu 367,127
+07:03:04 BILD hell-q-22-grafik-zu oben [251, 248, 242] mitte [255, 255, 255]
+07:03:07 TIPP Karte rechts 372,316
+07:03:13 BILD hell-q-23-grafik-danach-foto oben [251, 248, 242] mitte [198, 40, 40]
+07:03:15 TIPP Foto zu 367,127

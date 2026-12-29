@@ -1,0 +1,10 @@
+Test Case '-[UITests.T test0Adaptiv]' started.
+Test Case '-[UITests.T test0Adaptiv]' passed (1.823 seconds).
+Test Case '-[UITests.T test1Helfer]' started.
+Test Case '-[UITests.T test1Helfer]' passed (238.653 seconds).
+Test Case '-[UITests.T test1Personen]' started.
+Test Case '-[UITests.T test1Personen]' passed (269.979 seconds).
+Test Case '-[UITests.T test7Zoom]' started.
+Test Case '-[UITests.T test7Zoom]' passed (419.335 seconds).
+Test Case '-[UITests.T test9Leiste]' started.
+Test Case '-[UITests.T test9Leiste]' passed (720.160 seconds).
