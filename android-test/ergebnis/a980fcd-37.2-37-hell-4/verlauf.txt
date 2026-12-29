@@ -18,3 +18,4 @@
 04:58:52 [hell] bestanden: Zoom-Sperre / Kontakte: kein Zoom, Scrollen geht weiter (6s) 
 04:58:55 [hell] nicht geprüft: Zoom-Sperre / Seite schon gezoomt: auf dem Foto kommt man wieder heraus (3s) Geste ohne Wirkung
 04:59:02 [hell] bestanden: Zoom-Sperre / Foto groß geöffnet: kein Zoom, schließt normal (7s) 
+04:59:05 FERTIG 12 von 13
