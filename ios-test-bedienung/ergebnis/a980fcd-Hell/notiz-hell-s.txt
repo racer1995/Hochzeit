@@ -1,0 +1,58 @@
+06:40:06 AUF seite.html?gast&zu&s
+06:40:07 BILD hell-s-01-gruss-wiederkommen oben [251, 248, 242] mitte [244, 239, 229]
+06:40:14 BILD hell-s-02-wisch-ab1-1 oben [251, 248, 242] mitte [61, 58, 53]
+06:40:15 BILD hell-s-03-wisch-ab1-2 oben [251, 248, 242] mitte [61, 58, 53]
+06:40:15 BILD hell-s-04-wisch-ab1-3 oben [251, 248, 242] mitte [61, 58, 53]
+06:40:18 BILD hell-s-05-wisch-ab2-1 oben [251, 248, 242] mitte [243, 236, 224]
+06:40:19 BILD hell-s-06-wisch-ab2-2 oben [251, 248, 242] mitte [243, 236, 224]
+06:40:19 BILD hell-s-07-wisch-ab2-3 oben [251, 248, 242] mitte [243, 236, 224]
+06:40:22 BILD hell-s-08-wisch-ab3-1 oben [251, 248, 242] mitte [242, 239, 233]
+06:40:22 BILD hell-s-09-wisch-ab3-2 oben [251, 248, 242] mitte [242, 239, 233]
+06:40:22 BILD hell-s-10-wisch-ab3-3 oben [251, 248, 242] mitte [242, 239, 233]
+06:40:23 BILD hell-s-11-wisch-ab4-1 oben [251, 248, 242] mitte [242, 239, 233]
+06:40:23 BILD hell-s-12-wisch-ab4-2 oben [251, 248, 242] mitte [242, 239, 233]
+06:40:24 BILD hell-s-13-wisch-ab4-3 oben [251, 248, 242] mitte [242, 239, 233]
+06:40:26 BILD hell-s-14-eingeklappt oben [251, 248, 242] mitte [242, 239, 233]
+06:40:29 ZIEH 0.03,0.75 -> 0.03,0.35
+06:40:33 TIPP Menue links 23,93
+06:40:39 TIPP Punkt 2 131,107
+06:40:42 BILD hell-s-15-sprung-eingeklappt-2 oben [251, 248, 242] mitte [83, 79, 72]
+06:40:46 ZIEH 0.03,0.75 -> 0.03,0.35
+06:40:51 TIPP Punkt 4 311,107
+06:40:53 BILD hell-s-16-sprung-eingeklappt-4 oben [251, 248, 242] mitte [255, 255, 255]
+06:40:57 ZIEH 0.03,0.75 -> 0.03,0.35
+06:41:01 TIPP Menue rechts 379,93
+06:41:07 TIPP Punkt 6 266,107
+06:41:09 BILD hell-s-17-sprung-eingeklappt-6 oben [251, 248, 242] mitte [255, 255, 255]
+06:41:14 ZIEH 0.03,0.75 -> 0.03,0.35
+06:41:18 TIPP Menue links 23,93
+06:41:23 TIPP Menue links 23,93
+06:41:29 TIPP Punkt 1 45,107
+06:41:32 BILD hell-s-18-sprung-eingeklappt-1 oben [251, 248, 242] mitte [253, 253, 253]
+06:41:44 BILD hell-s-19-wisch-auf1-1 oben [251, 248, 242] mitte [243, 236, 224]
+06:41:44 BILD hell-s-20-wisch-auf1-2 oben [251, 248, 242] mitte [243, 236, 224]
+06:41:45 BILD hell-s-21-wisch-auf1-3 oben [251, 248, 242] mitte [243, 236, 224]
+06:41:48 BILD hell-s-22-wisch-auf2-1 oben [251, 248, 242] mitte [243, 236, 224]
+06:41:49 BILD hell-s-23-wisch-auf2-2 oben [251, 248, 242] mitte [243, 236, 224]
+06:41:49 BILD hell-s-24-wisch-auf2-3 oben [251, 248, 242] mitte [243, 236, 224]
+06:41:52 BILD hell-s-25-wisch-auf3-1 oben [251, 248, 242] mitte [244, 239, 229]
+06:41:52 BILD hell-s-26-wisch-auf3-2 oben [251, 248, 242] mitte [244, 239, 229]
+06:41:52 BILD hell-s-27-wisch-auf3-3 oben [251, 248, 242] mitte [244, 239, 229]
+06:42:00 AUF seite.html?gast&zu&s&rot
+06:42:00 BILD hell-s-28-rot-oben oben [251, 248, 242] mitte [244, 239, 229]
+06:42:04 BILD hell-s-29-rot-ab1-1 oben [251, 248, 242] mitte [61, 58, 53]
+06:42:06 BILD hell-s-30-rot-ab1-2 oben [251, 248, 242] mitte [61, 58, 53]
+06:42:10 BILD hell-s-31-rot-ab2-1 oben [251, 248, 242] mitte [243, 236, 224]
+06:42:12 BILD hell-s-32-rot-ab2-2 oben [251, 248, 242] mitte [243, 236, 224]
+06:42:15 BILD hell-s-33-rot-ab3-1 oben [251, 248, 242] mitte [242, 239, 233]
+06:42:17 BILD hell-s-34-rot-ab3-2 oben [251, 248, 242] mitte [242, 239, 233]
+06:42:18 BILD hell-s-35-rot-ab4-1 oben [251, 248, 242] mitte [242, 239, 233]
+06:42:21 BILD hell-s-36-rot-ab4-2 oben [251, 248, 242] mitte [242, 239, 233]
+06:42:22 BILD hell-s-37-rot-ab5-1 oben [251, 248, 242] mitte [251, 248, 242]
+06:42:24 BILD hell-s-38-rot-ab5-2 oben [251, 248, 242] mitte [251, 248, 242]
+06:42:28 BILD hell-s-39-rot-auf1-1 oben [251, 248, 242] mitte [243, 236, 224]
+06:42:30 BILD hell-s-40-rot-auf1-2 oben [251, 248, 242] mitte [243, 236, 224]
+06:42:34 BILD hell-s-41-rot-auf2-1 oben [251, 248, 242] mitte [184, 178, 168]
+06:42:36 BILD hell-s-42-rot-auf2-2 oben [251, 248, 242] mitte [184, 178, 168]
+06:42:39 BILD hell-s-43-rot-auf3-1 oben [251, 248, 242] mitte [244, 239, 229]
+06:42:42 BILD hell-s-44-rot-auf3-2 oben [251, 248, 242] mitte [244, 239, 229]
