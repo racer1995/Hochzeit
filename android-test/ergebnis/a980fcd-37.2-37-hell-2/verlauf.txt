@@ -30,3 +30,4 @@
 05:03:46 [hell] bestanden: Persönlicher Link / Link: dreimal Abriss beim Ändern, Hinweis, dann erneut (25s) 
 05:04:13 [hell] bestanden: Persönlicher Link / Link: Google braucht 14 Sekunden, Animation läuft durch (27s) Lichter 3→5, 13 Bilder/s
 05:04:44 [hell] bestanden: Persönlicher Link / Einzelgast mit Begleitung: Name fehlt, dann eintragen (30s) 
+05:04:47 FERTIG 21 von 24
