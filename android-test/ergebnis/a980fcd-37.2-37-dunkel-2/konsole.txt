@@ -22,3 +22,14 @@
 04:59:05 [dunkel] bestanden: Anmeldung ohne Link / Tastatur schließen: kein Leerraum, Seite bleibt (4s) 
 04:59:17 [dunkel] bestanden: Anmeldung ohne Link / Senden: erst Fehler vom Server, dann erneut (12s) 
 04:59:46 [dunkel] bestanden: Anmeldung ohne Link / Ohne Link: Verbindung reißt dreimal ab, Hinweis, dann erneut (29s) 
+05:00:07 [dunkel] bestanden: Persönlicher Link / Link öffnen, Willkommenskarte, schließen, wieder öffnen (17s) 
+05:00:34 [dunkel] bestanden: Persönlicher Link / Fehler vom Server: Meldung ganz im Bild, dann erneut senden (27s) 
+05:02:36 [dunkel] bestanden: Persönlicher Link / Neu laden: jeder Abschnitt dreimal, Einladung bleibt offen und an derselben Stelle (122s) #geschichte 0→0,0,0, #ablauf 0→0,0,0, #orte 0→0,0,0, #rsvp 0→0,0,0, #geschenke 0→0,0,0, #kontakt 0→0,0,0, #fragen 0→0,0,0
+05:02:54 [dunkel] bestanden: Persönlicher Link / Neu laden: gleich danach selbst scrollen springt nicht zurück (18s) 4548 → 3923 → 3923
+05:03:13 [dunkel] bestanden: Persönlicher Link / Karte beim ersten Besuch: Zurück ohne vorheriges Antippen (20s) Karte schließt
+05:03:18 [dunkel] bestanden: Persönlicher Link / Willkommenskarte mit der Zurück-Taste schließen (5s) 
+05:03:45 [dunkel] bestanden: Persönlicher Link / Familie: Alter des Kindes, Absenden, Antwort ändern (27s) 
+05:04:11 [dunkel] bestanden: Persönlicher Link / Link: ein Aussetzer, Seite wiederholt von selbst (26s) 
+05:04:37 [dunkel] bestanden: Persönlicher Link / Link: dreimal Abriss beim Ändern, Hinweis, dann erneut (25s) 
+05:05:04 [dunkel] bestanden: Persönlicher Link / Link: Google braucht 14 Sekunden, Animation läuft durch (27s) Lichter 3→5, 14 Bilder/s
+05:05:34 [dunkel] bestanden: Persönlicher Link / Einzelgast mit Begleitung: Name fehlt, dann eintragen (30s) 
