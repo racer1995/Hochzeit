@@ -58,5 +58,131 @@
    "dunkel-reise-ohne-danke.jpg"
   ],
   "s": 27
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Persönlicher Link",
+  "name": "Link öffnen, Willkommenskarte, schließen, wieder öffnen",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [
+   "dunkel-link-oeffnet.jpg",
+   "dunkel-link-karte.jpg",
+   "dunkel-link-start.jpg"
+  ],
+  "s": 18
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Persönlicher Link",
+  "name": "Fehler vom Server: Meldung ganz im Bild, dann erneut senden",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [
+   "dunkel-link-serverfehler.jpg"
+  ],
+  "s": 27
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Persönlicher Link",
+  "name": "Neu laden: jeder Abschnitt dreimal, Einladung bleibt offen und an derselben Stelle",
+  "status": "bestanden",
+  "text": "#geschichte 0→0,0,0, #ablauf 0→0,0,0, #orte 0→0,0,0, #rsvp 0→0,0,0, #geschenke 0→0,0,0, #kontakt 0→0,0,1, #fragen 0→0,0,1",
+  "bilder": [
+   "dunkel-neuladen.jpg"
+  ],
+  "s": 121
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Persönlicher Link",
+  "name": "Neu laden: gleich danach selbst scrollen springt nicht zurück",
+  "status": "bestanden",
+  "text": "4549 → 3922 → 3922",
+  "bilder": [],
+  "s": 18
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Persönlicher Link",
+  "name": "Karte beim ersten Besuch: Zurück ohne vorheriges Antippen",
+  "status": "bestanden",
+  "text": "verlässt die Einladung (bekannte Grenze älterer Browser)",
+  "bilder": [],
+  "s": 22
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Persönlicher Link",
+  "name": "Willkommenskarte mit der Zurück-Taste schließen",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [
+   "dunkel-link-karte-zurueck.jpg"
+  ],
+  "s": 6
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Persönlicher Link",
+  "name": "Familie: Alter des Kindes, Absenden, Antwort ändern",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [
+   "dunkel-link-alter.jpg",
+   "dunkel-link-danke.jpg",
+   "dunkel-link-aendern.jpg"
+  ],
+  "s": 25
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Persönlicher Link",
+  "name": "Link: ein Aussetzer, Seite wiederholt von selbst",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [
+   "dunkel-reise-link-hakt.jpg",
+   "dunkel-reise-link-danke.jpg"
+  ],
+  "s": 26
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Persönlicher Link",
+  "name": "Link: dreimal Abriss beim Ändern, Hinweis, dann erneut",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [
+   "dunkel-reise-link-fliegt.jpg",
+   "dunkel-reise-link-hinweis.jpg",
+   "dunkel-reise-link-danke.jpg"
+  ],
+  "s": 24
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Persönlicher Link",
+  "name": "Link: Google braucht 14 Sekunden, Animation läuft durch",
+  "status": "bestanden",
+  "text": "Lichter 3→5, 17 Bilder/s",
+  "bilder": [
+   "dunkel-reise-link-lang.jpg"
+  ],
+  "s": 28
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Persönlicher Link",
+  "name": "Einzelgast mit Begleitung: Name fehlt, dann eintragen",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [
+   "dunkel-link-begleitung-fehlt.jpg",
+   "dunkel-link-begleitung.jpg",
+   "dunkel-link-begleitung-danke.jpg"
+  ],
+  "s": 28
  }
 ]
