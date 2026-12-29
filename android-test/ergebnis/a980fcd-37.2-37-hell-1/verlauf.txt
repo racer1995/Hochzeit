@@ -18,3 +18,4 @@
 04:57:28 [hell] bestanden: Menüleiste / Leiste seitlich wischen, Seite bleibt stehen (4s) 
 04:57:55 [hell] bestanden: Menüleiste / Zurück-Taste nach einem Sprung (27s) vorher 700, Sprung 5279, zurück 700
 04:58:04 [hell] bestanden: Menüleiste / schnelles Wischen: Leiste bleibt oben (8s) 75 Einzelbilder gemessen
+04:58:12 FERTIG 9 von 11
