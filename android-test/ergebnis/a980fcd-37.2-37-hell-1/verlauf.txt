@@ -10,3 +10,11 @@
 04:53:52 [hell] bestanden: Passwortseite / Feld antippen, Tastatur, falsches und richtiges Passwort (27s) Feld ganz sichtbar | Knopf neben Tastatur sichtbar
 04:53:56 [hell] nicht geprüft: Passwortseite / quer: alles ohne Scrollen sichtbar (4s) Querformat hier nicht geprüft (Drehen bringt das simulierte Android zum Absturz)
 04:53:56 [hell] nicht geprüft: Passwortseite / quer: mit Tastatur (0s) Querformat hier nicht geprüft (Drehen bringt das simulierte Android zum Absturz)
+04:54:36 [hell] bestanden: Menüleiste / alle Sprungziele, Adressleiste sichtbar (30s) Abstand Überschrift zu Leiste: #geschichte 18, #ablauf 16, #orte 17, #rsvp 17, #geschenke 17, #kontakt 17, #fragen 17
+04:55:16 Tipp (document.querySelectorAll('nav li a')[6: etwas liegt darüber
+04:55:19 [hell] bestanden: Menüleiste / alle Sprungziele, Adressleiste eingeklappt (42s) Abstand Überschrift zu Leiste: #geschichte 17, #ablauf 17, #orte 17, #rsvp 17, #geschenke 17, #kontakt 17, #fragen 17
+04:56:12 [hell] bestanden: Menüleiste / Sprung zur Anmeldung zehnmal direkt nach dem Wischen (53s) Abstand: 17, 17, 17, 17, 17, 17, 17, 17, 17, 17
+04:57:24 [hell] bestanden: Menüleiste / jeder Sprung, wenn die Leiste nachrücken muss, auch nach „Zurück“ (73s) Abstand zuerst: 17,17,17,17,17,17,17 | nach Zurück: 17,17,17,17,17,17,17
+04:57:28 [hell] bestanden: Menüleiste / Leiste seitlich wischen, Seite bleibt stehen (4s) 
+04:57:55 [hell] bestanden: Menüleiste / Zurück-Taste nach einem Sprung (27s) vorher 700, Sprung 5279, zurück 700
+04:58:04 [hell] bestanden: Menüleiste / schnelles Wischen: Leiste bleibt oben (8s) 75 Einzelbilder gemessen
