@@ -9,3 +9,12 @@
 04:57:17 [hell] bestanden: Personen und Anrede / Einzelgast: allein, nur Begleitung, zusammen, ändern (43s) 
 04:57:44 [hell] bestanden: Personen und Anrede / Mehrere mit Begleitung: nur die Begleitung geht nicht (28s) 
 04:57:58 [hell] bestanden: Personen und Anrede / Plus, Fotopfeile und Buchstabe sitzen mittig (14s) {"plus":[0,0],"links":[0,0],"rechts":[0,0]}
+04:58:17 [hell] bestanden: Zoom-Sperre / Kontrolle: auf Text wirkt die Zwei-Finger-Geste (8s) Vergrößerung 5.00
+04:58:24 [hell] bestanden: Zoom-Sperre / Grafik: kein Zoom, Scrollen geht weiter (7s) 
+04:58:30 [hell] bestanden: Zoom-Sperre / Fotoreihe: kein Zoom, Scrollen geht weiter (6s) 
+04:58:35 [hell] bestanden: Zoom-Sperre / VIP-Pass: kein Zoom, Scrollen geht weiter (6s) 
+04:58:41 [hell] bestanden: Zoom-Sperre / Ort 1: kein Zoom, Scrollen geht weiter (6s) 
+04:58:47 [hell] bestanden: Zoom-Sperre / Ort 2: kein Zoom, Scrollen geht weiter (6s) 
+04:58:52 [hell] bestanden: Zoom-Sperre / Kontakte: kein Zoom, Scrollen geht weiter (6s) 
+04:58:55 [hell] nicht geprüft: Zoom-Sperre / Seite schon gezoomt: auf dem Foto kommt man wieder heraus (3s) Geste ohne Wirkung
+04:59:02 [hell] bestanden: Zoom-Sperre / Foto groß geöffnet: kein Zoom, schließt normal (7s) 
