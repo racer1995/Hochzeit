@@ -31,3 +31,9 @@
 14:14:49 Eichung quer: links 135, oben 220, unten 1081, dpr 2.625, innen 328
 14:14:55 Eichung hoch: links 0, oben 282, unten 2275, dpr 2.625, innen 759
 14:14:55 [dunkel] bestanden: Darstellung / quer: Breite, Leiste, Drehen verliert keine Eingaben (10s) 
+14:15:14 [dunkel] bestanden: Dunkelmodus / Wechsel hell/dunkel bei offener Seite (17s) 
+14:15:24 Chrome gestartet (com.android.chrome/com.google.android.apps.chrome.IntentDispatcher), Versuch 1
+14:15:29 Eichung hoch: links 0, oben 282, unten 2275, dpr 2.625, innen 759
+14:15:59 Chrome gestartet (com.android.chrome/com.google.android.apps.chrome.IntentDispatcher), Versuch 1
+14:16:04 Eichung hoch: links 0, oben 282, unten 2275, dpr 2.625, innen 759
+14:16:04 [dunkel] bestanden: Dunkelmodus / Chrome dunkelt Webseiten automatisch ab: Einladung bleibt hell (50s) Kontrollseite 34,32,28
