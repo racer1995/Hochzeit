@@ -10,7 +10,7 @@ jobs:
   simulator:
     # Dieselbe Prüfung in echtem Safari: iPad (aktuelles iOS) und iPhone SE mit iOS 18.6
     # Findet GitHub keinen freien Mac, bricht ein Versuch ab und der nächste wartet weiter. Schon begonnene Teile beenden sich sofort.
-    strategy: { fail-fast: false, max-parallel: 2, matrix: { versuch: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], name: [ipad, iphone-se-18] } }
+    strategy: { fail-fast: false, max-parallel: 2, matrix: { versuch: [1, 2, 3, 4, 5, 6, 7, 8], name: [ipad, iphone-se-18] } }
     runs-on: macos-15
     timeout-minutes: 90
     env: { GERAET: "${{ matrix.name == 'ipad' && 'iPad' || 'iPhone SE (3rd generation)' }}", IOS: "${{ matrix.name == 'ipad' && '26.2' || '18.6' }}" }
@@ -33,6 +33,48 @@ jobs:
           set +e; export PORT=8123 WD=http://127.0.0.1:4444
           export KNIPS="xcrun simctl io $U screenshot DATEI"; for A in light dark; do xcrun simctl ui "$U" appearance $A; sleep 3; node zusatz-test/browser.mjs ios android-test/seite /tmp/aus/$A "{\"appium:udid\":\"$U\",\"appium:newCommandTimeout\":900,\"appium:wdaLaunchTimeout\":240000,\"appium:usePrebuiltWDA\":true,\"appium:derivedDataPath\":\"/tmp/wda\"}" 2>&1 | tee -a /tmp/aus/info.txt; done
           sips -Z 1000 /tmp/aus/*/*.png > /dev/null 2>&1; grep -iE "error|fail" /tmp/safaridriver.log | tail -20 >> /tmp/aus/info.txt
+      - name: Ergebnis ablegen
+        if: always()
+        run: |
+          Z=zusatz-test/ergebnis/${GITHUB_SHA:0:7}-${{ github.job }}${{ matrix.name && format('-{0}', matrix.name) || '' }}; mkdir -p "$Z"; [ -d /tmp/aus ] || exit 0; cp -R /tmp/aus/. "$Z"/ || true
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A "$Z"; git commit -qm "Zusatztest: $Z" || exit 0
+          for i in 1 2 3 4 5 6; do git pull -q --rebase origin "$GITHUB_REF_NAME" && git push -q origin HEAD:"$GITHUB_REF_NAME" && break; sleep 7; done
+  bedienung:
+    # iPhone SE mit iOS 18.6: Tippen, Wischen, Tastatur und Film der Menüleiste wie beim großen iPhone-Test, die wichtigsten Teile
+    strategy: { fail-fast: false, max-parallel: 1, matrix: { versuch: [1, 2, 3, 4, 5, 6, 7, 8], name: [Hell, Dunkel] } }
+    runs-on: macos-15
+    timeout-minutes: 150
+    env: { GERAET: "iPhone SE (3rd generation)", IOS: "18.6" }
+    steps:
+      - uses: actions/checkout@v5
+      - name: Test
+        run: |
+          Z=zusatz-test/ergebnis/${GITHUB_SHA:0:7}-${{ github.job }}-${{ matrix.name }}
+          git fetch -q origin "$GITHUB_REF_NAME"; if git cat-file -e "FETCH_HEAD:$Z/begonnen.txt" 2>/dev/null; then echo "Schon begonnen"; exit 0; fi
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          mkdir -p "$Z"; date > "$Z/begonnen.txt"; git add "$Z"; git commit -qm "Zusatztest begonnen: $Z"; for i in 1 2 3 4 5; do git pull -q --rebase origin "$GITHUB_REF_NAME" && git push -q origin HEAD:"$GITHUB_REF_NAME" && break; sleep 5; done
+          mkdir -p /tmp/aus /tmp/an; X=$(ls -d /Applications/Xcode_26*.app 2>/dev/null | grep -vi beta | sort -V | tail -1); [ -z "$X" ] || sudo xcode-select -s "$X"
+          { sw_vers; xcodebuild -version; xcrun simctl list runtimes; } > /tmp/aus/info.txt 2>&1
+          U=$(python3 zusatz-test/geraet.py 2>>/tmp/aus/info.txt); cd ios-test-bedienung
+          cp -R ../schriften seite/schriften; python3 server.py /tmp/aus/messung.txt > /tmp/aus/server.txt 2>&1 &
+          xcrun simctl boot "$U"; xcrun simctl bootstatus "$U"
+          (which xcodegen || brew install xcodegen) > /dev/null; xcodegen generate; which ffmpeg > /dev/null || brew install ffmpeg > /tmp/brew.log 2>&1
+          python3 -m pip install --break-system-packages -q opencv-python-headless numpy 2>&1 | tail -2 >> /tmp/aus/info.txt
+          for K in DidShowContinuousPathIntroduction DidShowGestureKeyboardIntroduction; do xcrun simctl spawn "$U" defaults write com.apple.keyboard.preferences $K -bool true || true; done
+          set +e; [ ${{ matrix.name }} = Hell ] && A=light || A=dark; xcrun simctl ui "$U" appearance $A; sleep 3
+          NUR=""; for N in test1Form test1Senden test1Kasten test1Personen test1Wegweiser test2Menue test2Mitte test3Geschichte test5Zugang test7Zoom test8Neuladen test8Seitenende test9Leiste; do NUR="$NUR -only-testing:UITests/T/$N"; done
+          TEST_RUNNER_MODUS=${{ matrix.name }} xcodebuild test -project IosTest.xcodeproj -scheme UITests -destination "id=$U" $NUR -resultBundlePath /tmp/r.xcresult > /tmp/x.log 2>&1; echo "xcodebuild: $?" >> /tmp/aus/info.txt
+          grep "Test Case\|error:" /tmp/x.log | cut -c1-400 > /tmp/aus/xcodebuild.txt; xcrun xcresulttool export attachments --path /tmp/r.xcresult --output-path /tmp/an
+          python3 - <<'P'
+          import json,subprocess
+          for t in json.load(open('/tmp/an/manifest.json')):
+              for a in t['attachments']:
+                  n=a['suggestedHumanReadableName'].rsplit('_',2)[0]; f='/tmp/an/'+a['exportedFileName']
+                  if f.endswith('.txt'): subprocess.run(['cp',f,f'/tmp/aus/{n}.txt'])
+                  if f.lower().endswith(('png','jpg','jpeg','heic')): subprocess.run(['sips','-Z','1000','-s','format','jpeg','-s','formatOptions','65',f,'--out',f'/tmp/aus/{n}.jpg'],stdout=subprocess.DEVNULL)
+          P
+          for i in $(seq 30); do [ "$(ls /tmp/aus/film-*.txt 2>/dev/null | wc -l)" -gt "$(ls /tmp/aus/film-*.fertig 2>/dev/null | wc -l)" ] || break; sleep 60; done
       - name: Ergebnis ablegen
         if: always()
         run: |

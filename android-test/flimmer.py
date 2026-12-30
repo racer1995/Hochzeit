@@ -103,6 +103,7 @@ for F,N in abschnitte(): auswerten(F,N)
 name=os.path.basename(q.rstrip('/'))
 if not info: print(name,'zu wenige verschiedene Bilder:',versch); sys.exit(2)
 print(f'{name}: {zahl} Bilder, {versch} verschiedene, größter Rollweg je Bild {max(i[0] for i in info)} % der Höhe, nicht vergleichbar {sum(i[1] for i in info)}')
+alle.sort(key=lambda a:a[5]!='fester Teil') # feste Teile zuerst, nur sie zählen als echter Fund
 for a in alle[:20]: print(f'  FLIMMERN bei {a[0]}, {a[1]} Bild(er) lang, {a[2]} Punkte bei x {a[3]} % y {a[4]} %, {a[5]}')
 if aus and alle:
     os.makedirs(aus,exist_ok=True)
