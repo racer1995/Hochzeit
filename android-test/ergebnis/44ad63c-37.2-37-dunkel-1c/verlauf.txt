@@ -12,3 +12,13 @@
 22:32:00 [dunkel] bestanden: Passwortseite / Feld antippen, Tastatur, falsches und richtiges Passwort (26s) Feld ganz sichtbar | Knopf neben Tastatur sichtbar
 22:32:04 [dunkel] nicht geprüft: Passwortseite / quer: alles ohne Scrollen sichtbar (4s) Querformat hier nicht geprüft (Drehen bringt das simulierte Android zum Absturz)
 22:32:04 [dunkel] nicht geprüft: Passwortseite / quer: mit Tastatur (0s) Querformat hier nicht geprüft (Drehen bringt das simulierte Android zum Absturz)
+22:32:44 [dunkel] Fehler: Menüleiste / alle Sprungziele, Adressleiste sichtbar (30s) #ablauf: Überschrift nicht zu sehen (-56), Verlauf 2063,2063,2063,2063,2063 | Abstand Überschrift zu Leiste: #geschichte 91, #ablauf -57, #orte 17, #rsvp 17, #geschenke 17, #kontakt 17, #fragen 17
+22:33:22 Tipp (document.querySelectorAll('nav li a')[6: etwas liegt darüber
+22:33:25 [dunkel] bestanden: Menüleiste / alle Sprungziele, Adressleiste eingeklappt (41s) Abstand Überschrift zu Leiste: #geschichte 17, #ablauf 17, #orte 17, #rsvp 17, #geschenke 17, #kontakt 17, #fragen 17
+22:34:19 [dunkel] bestanden: Menüleiste / Sprung zur Anmeldung zehnmal direkt nach dem Wischen (54s) Abstand: 17, 17, 17, 17, 4233, 17, 17, 17, 17, 17 | 1-mal hat das Tippen nur das Ausrollen gestoppt (normal bei Android)
+22:35:31 [dunkel] bestanden: Menüleiste / jeder Sprung, wenn die Leiste nachrücken muss, auch nach „Zurück“ (72s) Abstand zuerst: 17,17,17,17,17,17,17 | nach Zurück: 17,17,17,17,17,17,17
+22:36:35 [dunkel] bestanden: Menüleiste / Aktiver Menüpunkt mittig: Tippen, Wischen, Drehen, ganz oben (64s) 
+22:37:15 [dunkel] bestanden: Menüleiste / Abstände zwischen den Abschnitten, Überschrift nach dem Sprung frei (39s) Überschrift zur Leiste: 17, 17, 17, 17, 17, 17, 17
+22:37:19 [dunkel] bestanden: Menüleiste / Leiste seitlich wischen, Seite bleibt stehen (4s) 
+22:37:45 [dunkel] bestanden: Menüleiste / Zurück-Taste nach einem Sprung (27s) vorher 700, Sprung 4421, zurück 700
+22:37:53 [dunkel] bestanden: Menüleiste / schnelles Wischen: Leiste bleibt oben (8s) 68 Einzelbilder gemessen
