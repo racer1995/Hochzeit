@@ -15,3 +15,13 @@
 17:16:10 [dunkel] Testproblem: Darstellung / quer: Breite, Leiste, Drehen verliert keine Eingaben (43s)  Zeitüberschreitung Runtime.evaluate
 17:16:10 wiederhole: quer: Breite, Leiste, Drehen verliert keine Eingaben
 17:16:19 [dunkel] nicht geprüft: Darstellung / quer: Breite, Leiste, Drehen verliert keine Eingaben (0s) Querformat hier nicht geprüft (Drehen bringt das simulierte Android zum Absturz)
+17:16:56 [dunkel] bestanden: Dunkelmodus / Wechsel hell/dunkel bei offener Seite (19s) 
+17:17:06 adb-Fehler shell pidof com.android.chrome Command failed: adb shell pidof com.android.chrome
+17:17:06 Chrome-Start 1 misslungen: com.android.chrome/com.google.android.apps.chrome.IntentDispatcher Starting: Intent { act=android.intent.action.VIEW dat=http://localhost:8123/... flg=0x10000020 cmp=com.android.chrome/com.google.android.apps.chrome.IntentDispatcher } · system_server 15600
+17:17:29 Chrome gestartet (com.android.chrome/com.google.android.apps.chrome.IntentDispatcher), Versuch 2
+17:17:34 Eichung hoch: links 0, oben 210, unten 2273, dpr 2.625, innen 786
+17:18:06 adb-Fehler shell pidof com.android.chrome Command failed: adb shell pidof com.android.chrome
+17:18:06 Chrome-Start 1 misslungen: com.android.chrome/com.google.android.apps.chrome.IntentDispatcher Starting: Intent { act=android.intent.action.VIEW dat=http://localhost:8123/... flg=0x10000020 cmp=com.android.chrome/com.google.android.apps.chrome.IntentDispatcher } · system_server 18743
+17:18:29 Chrome gestartet (com.android.chrome/com.google.android.apps.chrome.IntentDispatcher), Versuch 2
+17:18:37 Eichung hoch: links 0, oben 210, unten 2273, dpr 2.625, innen 786
+17:18:37 [dunkel] bestanden: Dunkelmodus / Chrome dunkelt Webseiten automatisch ab: Einladung bleibt hell (101s) Kontrollseite 34,32,28
