@@ -9,3 +9,4 @@
 18:36:26 [hell] bestanden: Personen und Anrede / Einzelgast: allein, nur Begleitung, zusammen, ändern (43s) 
 18:36:53 [hell] bestanden: Personen und Anrede / Mehrere mit Begleitung: nur die Begleitung geht nicht (28s) 
 18:37:07 [hell] bestanden: Personen und Anrede / Plus, Fotopfeile und Buchstabe sitzen mittig (13s) {"plus":[0,0],"links":[0,0],"rechts":[0,0]}
+18:37:10 FERTIG 4 von 4
