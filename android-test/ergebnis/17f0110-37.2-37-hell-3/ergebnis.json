@@ -86,5 +86,22 @@
    "hell-gross-AnzeigegrteStufe-tastatur.jpg"
   ],
   "s": 61
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Große Schrift",
+  "name": "Schrift 130 % und größte Anzeige",
+  "status": "bestanden",
+  "text": "Seite 316px breit, dpr 3.4125001430511475, Text 17px | abgeschnittener Text: B.sr,B.sr",
+  "bilder": [
+   "hell-gross-Schrift130undgrteAnzeige-passwort.jpg",
+   "hell-gross-Schrift130undgrteAnzeige-start.jpg",
+   "hell-gross-Schrift130undgrteAnzeige-geschichte.jpg",
+   "hell-gross-Schrift130undgrteAnzeige-ablauf.jpg",
+   "hell-gross-Schrift130undgrteAnzeige-rsvp.jpg",
+   "hell-gross-Schrift130undgrteAnzeige-kontakt.jpg",
+   "hell-gross-Schrift130undgrteAnzeige-tastatur.jpg"
+  ],
+  "s": 61
  }
 ]
