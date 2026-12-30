@@ -1,0 +1,55 @@
+18:25:26 AUF seite.html?gast&zu&p1
+18:25:31 TIPP Punkt 4 316,107
+18:25:36 TIPP Ja A 118,577
+18:25:40 OK alle: 4 Personen kommen: 2 Erwachsene, 2 Kinder
+18:25:40 NICHT IM BILD 4 Personen kommen: 2 Erwachsene, 2 Kinder 1047-1066
+18:25:40 BILD hell-p-01-personen-alle oben [251, 248, 242] mitte [255, 255, 255]
+18:25:44 TIPP Gast A 126,699
+18:25:53 ZIEH 0.03,0.75 -> 0.03,0.6164302059496567
+18:25:54 TIPP Gast B 126,424
+18:25:59 TIPP Kind D 126,621
+18:26:02 OK nur ein Kind: 1 Person kommt: 0 Erwachsene, 1 Kind
+18:26:06 TIPP Kind C 126,549
+18:26:09 OK niemand: Summe leer
+18:26:15 ZIEH 0.03,0.75 -> 0.03,0.3698297384510869
+18:26:17 TIPP Senden 201,500
+18:26:20 OK Meldung niemand: Fehler niemand
+18:26:21 BILD hell-p-02-personen-niemand oben [251, 248, 242] mitte [251, 248, 242]
+18:26:28 ZIEH 0.03,0.35 -> 0.03,0.7844393592677346
+18:26:30 TIPP Gast A 126,405
+18:26:32 OK eine Person, Liebe: 1 Person kommt: 1 Erwachsene, 0 Kinder
+18:26:37 TIPP Gast B 126,469
+18:26:44 TIPP Gast A 126,405
+18:26:46 OK eine Person, Lieber: 1 Person kommt: 1 Erwachsener, 0 Kinder
+18:26:46 BILD hell-p-03-personen-eine-b oben [251, 248, 242] mitte [238, 242, 236]
+18:26:50 TIPP Gast B 126,469
+18:26:57 TIPP Gast A 126,405
+18:26:58 BILD hell-p-04-personen-eine oben [251, 248, 242] mitte [251, 248, 242]
+18:27:03 ZIEH 0.03,0.75 -> 0.03,0.318342324263444
+18:27:05 TIPP Senden 201,659
+18:27:11 OK Bestätigung mit Namen: Danke Gast A
+18:27:12 BILD hell-p-05-personen-eine-danke oben [251, 248, 242] mitte [255, 255, 255]
+18:27:15 TIPP Aendern 201,513
+18:27:18 OK Anrede beim Ändern: Frage ihr
+18:27:26 AUF seite.html?gast&zu&solo=1&p2
+18:27:31 TIPP Punkt 4 316,107
+18:27:34 OK Einzelgast: Frage du
+18:27:37 TIPP Ja A 118,546
+18:27:40 OK Einzelgast allein: 1 Person kommt: 1 Erwachsene
+18:27:41 BILD hell-p-06-solo-allein oben [251, 248, 242] mitte [255, 255, 255]
+18:27:45 TIPP Gast A 126,668
+18:27:50 TIPP xxx xxxxxx xxxx xxxxxxxxxx xxx 204,735
+18:27:53 OK nur Begleitung: 1 Person kommt: 1 erwachsene Person
+18:27:58 ZIEH 0.03,0.75 -> 0.03,0.18279176201373004
+18:27:59 TIPP Senden 201,672
+18:28:02 OK Meldung nur Begleitung: Fehler Begleitung
+18:28:03 BILD hell-p-07-solo-nur-begleitung oben [251, 248, 242] mitte [251, 248, 242]
+18:28:07 TIPP Gast A 126,198
+18:28:09 OK zusammen: 2 Personen kommen: 2 Erwachsene
+18:28:14 TIPP xxx xxxxxx xxxx xxxxxxxxxx xxx 204,264
+18:28:18 TIPP Senden 201,624
+18:28:24 OK Bestätigung Einzelgast: Danke du
+18:28:25 BILD hell-p-08-solo-danke oben [251, 248, 242] mitte [255, 255, 255]
+18:28:27 TIPP Aendern 201,466
+18:28:31 OK Einzelgast ändert, weiter du: Frage du
+18:28:31 BILD hell-p-09-solo-aendern oben [251, 248, 242] mitte [61, 58, 53]
