@@ -1,0 +1,27 @@
+dunkel-ende.mp4: 1533 Bilder, Leiste endet bei 120.9 bis 175.4, ohne Leiste (Laden, Wechsel) 36
+  Lücke darüber: 1497 Bilder, größte 28.1 px | darunter hier nicht messbar
+    bei 0.00s: Lücke 28.1, Überdeckung 0.0
+    bei 0.12s: Lücke 28.1, Überdeckung 0.0
+    bei 0.24s: Lücke 28.1, Überdeckung 0.0
+    bei 0.38s: Lücke 28.1, Überdeckung 0.0
+    bei 0.51s: Lücke 28.1, Überdeckung 0.0
+    bei 0.65s: Lücke 28.1, Überdeckung 0.0
+    bei 0.78s: Lücke 28.1, Überdeckung 0.0
+    bei 0.91s: Lücke 28.1, Überdeckung 0.0
+    bei 1.05s: Lücke 28.1, Überdeckung 0.0
+    bei 1.18s: Lücke 28.1, Überdeckung 0.0
+    bei 1.31s: Lücke 28.1, Überdeckung 0.0
+    bei 1.45s: Lücke 28.1, Überdeckung 0.0
+    bei 1.58s: Lücke 28.1, Überdeckung 0.0
+    bei 1.71s: Lücke 28.1, Überdeckung 0.0
+    bei 1.87s: Lücke 28.1, Überdeckung 0.0
+    bei 2.00s: Lücke 28.1, Überdeckung 0.0
+    bei 2.14s: Lücke 28.1, Überdeckung 0.0
+    bei 2.48s: Lücke 28.1, Überdeckung 0.0
+    bei 2.64s: Lücke 28.1, Überdeckung 0.0
+    bei 2.93s: Lücke 28.1, Überdeckung 0.0
+    bei 3.03s: Lücke 28.1, Überdeckung 0.0
+    bei 3.14s: Lücke 28.1, Überdeckung 0.0
+    bei 3.26s: Lücke 28.1, Überdeckung 0.0
+    bei 3.37s: Lücke 28.1, Überdeckung 0.0
+    bei 3.47s: Lücke 28.1, Überdeckung 0.0

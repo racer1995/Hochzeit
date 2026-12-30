@@ -1,0 +1,24 @@
+20:59:15 AUF seite.html?gast&zu&ziel=ort-1&w1
+20:59:15 BILD dunkel-w-01-wegweiser-1 oben [251, 248, 242] mitte [198, 40, 40]
+20:59:17 TIPP Ort 1 201,418
+20:59:19 OK Ort 1 groß
+20:59:20 BILD dunkel-w-02-wegweiser-1-gross oben [251, 248, 242] mitte [198, 40, 40]
+20:59:21 TIPP Foto zu 367,127
+20:59:23 OK Ort 1 wieder zu
+20:59:24 BILD dunkel-w-03-wegweiser-1-zu oben [251, 248, 242] mitte [198, 40, 40]
+20:59:30 AUF seite.html?gast&zu&ziel=ort-2&w2
+20:59:30 BILD dunkel-w-04-wegweiser-2 oben [251, 248, 242] mitte [198, 40, 40]
+20:59:32 TIPP Ort 2 201,418
+20:59:34 OK Ort 2 groß
+20:59:34 BILD dunkel-w-05-wegweiser-2-gross oben [251, 248, 242] mitte [198, 40, 40]
+20:59:37 OK Ort 2 wieder zu
+20:59:37 BILD dunkel-w-06-wegweiser-2-zu oben [251, 248, 242] mitte [198, 40, 40]
+20:59:43 AUF seite.html?gast&zu&ziel=ort-1&w3
+20:59:47 ZIEH 0.5,0.52 -> 0.5,0.32
+20:59:49 OK Wischen öffnet kein Foto
+20:59:55 AUF seite.html?gast&zu&ziel=vip&langsam=1
+20:59:56 BILD dunkel-w-07-vip-laedt-1 oben [251, 248, 242] mitte [48, 46, 42]
+20:59:56 BILD dunkel-w-08-vip-laedt-2 oben [251, 248, 242] mitte [48, 46, 42]
+21:00:02 BILD dunkel-w-09-vip-da oben [251, 248, 242] mitte [198, 40, 40]
+21:00:14 AUF seite.html?gast&zu&anrede
+21:00:14 BILD dunkel-w-10-anrede oben [251, 248, 242] mitte [244, 239, 229]
