@@ -86,7 +86,7 @@ function dialogWeg() {
 }
 const lage = s => js(`const e=${s.startsWith('(') ? s : `document.querySelector(${JSON.stringify(s)})`};if(!e)return null;const r=e.getBoundingClientRect(),v=visualViewport;return{l:r.left,o:r.top,r:r.right,u:r.bottom,ih:innerHeight,iw:innerWidth,vo:v.offsetTop,vl:v.offsetLeft,vh:v.height,z:v.scale,d:devicePixelRatio}`);
 async function tipp(s, {mitte = true, anteilY = .5} = {}) {
-  if (mitte) { await js(`const e=${s.startsWith('(') ? s : `document.querySelector(${JSON.stringify(s)})`};const r=e.getBoundingClientRect(),v=visualViewport;if(r.top<v.offsetTop+100||r.bottom>v.offsetTop+v.height-30)e.scrollIntoView({block:'center',behavior:'instant'});return 1`); await warte(500); }
+  if (mitte) { await js(`const e=${s.startsWith('(') ? s : `document.querySelector(${JSON.stringify(s)})`};const r=e.getBoundingClientRect(),v=visualViewport;if(r.top<v.offsetTop+100||r.bottom>v.offsetTop+v.height-30){dispatchEvent(new Event('touchmove'))/* wie ein Finger: sonst holt die Seite eine gerade gezeigte Meldung zurück ins Bild */;e.scrollIntoView({block:'center',behavior:'instant'})};return 1`); await warte(500); }
   for (let i = 0; i < 3; i++) {
     await js(HORCH + ';window.__t=null;return 1'); const r = await lage(s); if (!r) throw new Error('nicht gefunden: ' + s);
     if (!LOKAL && !tastaturDa()) oben = unten - r.ih * r.d;
