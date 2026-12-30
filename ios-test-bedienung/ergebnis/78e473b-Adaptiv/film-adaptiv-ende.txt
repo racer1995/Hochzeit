@@ -1,0 +1,27 @@
+adaptiv-ende.mp4: 1763 Bilder, Leiste endet bei 120.9 bis 184.1, ohne Leiste (Laden, Wechsel) 32
+  Lücke darüber: 1729 Bilder, größte 28.9 px | darunter hier nicht messbar
+    bei 0.68s: Lücke 26.8, Überdeckung 0.0
+    bei 0.95s: Lücke 26.8, Überdeckung 0.0
+    bei 1.01s: Lücke 26.8, Überdeckung 0.0
+    bei 1.10s: Lücke 26.8, Überdeckung 0.0
+    bei 1.16s: Lücke 26.8, Überdeckung 0.0
+    bei 1.24s: Lücke 26.8, Überdeckung 0.0
+    bei 1.30s: Lücke 26.8, Überdeckung 0.0
+    bei 1.36s: Lücke 26.8, Überdeckung 0.0
+    bei 1.41s: Lücke 26.8, Überdeckung 0.0
+    bei 1.49s: Lücke 26.8, Überdeckung 0.0
+    bei 1.91s: Lücke 26.8, Überdeckung 0.0
+    bei 2.04s: Lücke 26.8, Überdeckung 0.0
+    bei 2.17s: Lücke 26.8, Überdeckung 0.0
+    bei 2.30s: Lücke 26.8, Überdeckung 0.0
+    bei 2.44s: Lücke 26.8, Überdeckung 0.0
+    bei 2.53s: Lücke 26.8, Überdeckung 0.0
+    bei 2.66s: Lücke 26.8, Überdeckung 0.0
+    bei 2.79s: Lücke 26.8, Überdeckung 0.0
+    bei 2.92s: Lücke 26.8, Überdeckung 0.0
+    bei 3.06s: Lücke 26.8, Überdeckung 0.0
+    bei 3.19s: Lücke 26.8, Überdeckung 0.0
+    bei 3.32s: Lücke 26.8, Überdeckung 0.0
+    bei 3.45s: Lücke 26.8, Überdeckung 0.0
+    bei 3.59s: Lücke 26.8, Überdeckung 0.0
+    bei 3.72s: Lücke 26.8, Überdeckung 0.0

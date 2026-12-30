@@ -1,0 +1,52 @@
+14:00:12 AUF light.html
+14:00:12 light.html Mitte [41, 39, 33]
+14:00:12 ADAPTIV BEWIESEN
+14:00:20 AUF seite.html?gast&zu&f
+14:00:23 TIPP Punkt 4 316,107
+14:00:25 BILD adaptiv-f-01-form-sprung oben [139, 138, 135] mitte [255, 255, 255]
+14:00:29 ZIEH 0.03,0.75 -> 0.03,0.7
+14:00:29 Senden bei 547-596
+14:00:31 TIPP Senden unten 201,571
+14:00:32 BILD adaptiv-f-02-form-leer-unten oben [139, 138, 135] mitte [251, 248, 242]
+14:00:35 TIPP Senden 201,571
+14:00:36 BILD adaptiv-f-03-form-leer oben [139, 138, 135] mitte [251, 248, 242]
+14:00:39 TIPP Ja A 118,330
+14:00:41 BILD adaptiv-f-04-form-ja oben [139, 138, 135] mitte [238, 242, 236]
+14:00:46 ZIEH 0.03,0.75 -> 0.03,0.46385041610054345
+14:00:48 TIPP Feld Essen 201,492
+14:00:50 Tastatur da: true
+14:00:50 BILD adaptiv-f-05-tastatur-auf oben [139, 138, 135] mitte [255, 255, 255]
+14:00:52 TEXT Test
+14:00:56 ZIEH 0.03,0.45 -> 0.03,0.2
+14:00:57 BILD adaptiv-f-06-tastatur-gescrollt oben [139, 138, 135] mitte [251, 248, 242]
+14:01:01 ZIEH 0.03,0.45 -> 0.03,0.2
+14:01:01 BILD adaptiv-f-07-tastatur-gescrollt2 oben [139, 138, 135] mitte [243, 236, 224]
+14:01:05 ZIEH 0.03,0.35 -> 0.03,0.8
+14:01:09 ZIEH 0.03,0.35 -> 0.03,0.6013729977116704
+14:01:11 TIPP Feld Text 201,400
+14:01:14 Tastatur da: true
+14:01:14 BILD adaptiv-f-08-feld2 oben [139, 138, 135] mitte [248, 235, 231]
+14:01:18 TEXT Langer Text 
+14:01:19 BILD adaptiv-f-09-langer-text oben [139, 138, 135] mitte [248, 235, 231]
+14:01:23 ZIEH 0.03,0.45 -> 0.03,0.18
+14:01:28 ZIEH 0.03,0.45 -> 0.03,0.18
+14:01:32 ZIEH 0.03,0.45 -> 0.03,0.18
+14:01:32 BILD adaptiv-f-10-tastatur-senden-erreichbar oben [139, 138, 135] mitte [255, 255, 255]
+14:01:35 ZU mit Done, Tastatur da: false
+14:01:36 BILD adaptiv-f-11-tastatur-zu oben [139, 138, 135] mitte [255, 255, 255]
+14:01:40 ZIEH 0.03,0.35 -> 0.03,0.8
+14:01:43 ZIEH 0.03,0.35 -> 0.03,0.8
+14:01:47 ZIEH 0.03,0.35 -> 0.03,0.6327495374177632
+14:01:48 TIPP Senden 201,429
+14:01:50 BILD adaptiv-f-12-fehler-alter oben [139, 138, 135] mitte [255, 255, 255]
+14:01:52 TEXT 3
+14:01:52 BILD adaptiv-f-13-alter oben [139, 138, 135] mitte [255, 255, 255]
+14:01:56 ZU mit Done, Tastatur da: false
+14:01:58 TIPP Alterstext 132,273
+14:02:00 BILD adaptiv-f-14-alterstext-angetippt oben [139, 138, 135] mitte [61, 58, 53]
+14:02:02 TIPP Kind D 201,229
+14:02:03 BILD adaptiv-f-15-kind-wieder oben [139, 138, 135] mitte [255, 255, 255]
+14:02:06 TIPP Feld Essen 201,412
+14:02:08 Tastatur da: true
+14:02:10 TEXT RETURN
+14:02:14 BILD adaptiv-f-16-return-im-textfeld oben [139, 138, 135] mitte [255, 255, 255]
