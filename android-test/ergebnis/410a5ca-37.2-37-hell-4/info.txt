@@ -1,0 +1,25 @@
+crw-rw-rw- 1 root kvm 10, 232 Dec 30 17:09 /dev/kvm
+
+
+17:10:02 Emulator: 
+system-images;android-35;google_apis_playstore_ps16k;x86_64
+system-images;android-35;google_apis_ps16k;x86_64
+system-images;android-36.1;google_apis;x86_64
+system-images;android-36.1;google_apis_playstore;x86_64
+system-images;android-36.1;google_apis_playstore_ps16k;x86_64
+system-images;android-36.1;google_apis_ps16k;x86_64
+system-images;android-36;google_apis;x86_64
+system-images;android-36;google_apis_playstore;x86_64
+system-images;android-36;google_apis_playstore_ps16k;x86_64
+system-images;android-36;google_apis_ps16k;x86_64
+system-images;android-37.0;google_apis;x86_64
+system-images;android-37.0;google_apis_playstore;x86_64
+system-images;android-37.0;google_apis_playstore_ps16k;x86_64
+system-images;android-37.0;google_apis_ps16k;x86_64
+system-images;android-37.1;google_apis_playstore_ps16k;x86_64
+system-images;android-37.1;google_apis_ps16k;x86_64
+system-images;android-37.2;google_apis;x86_64
+system-images;android-37.2;google_apis_playstore;x86_64
+system-images;android-37.2;google_apis_playstore_ps16k;x86_64
+system-images;android-37.2;google_apis_ps16k;x86_64
+17:10:04 Auftrag: system-images;android-37.2;google_apis_playstore;x86_64, Grafik swiftshader_indirect
