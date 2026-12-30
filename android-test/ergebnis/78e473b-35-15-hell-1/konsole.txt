@@ -9,3 +9,16 @@
 13:56:19 [hell] bestanden: Passwortseite / quer: alles ohne Scrollen sichtbar (9s) 815×328
 13:56:25 [hell] bestanden: Passwortseite / quer: mit Tastatur (6s) 
 13:56:29 Eichung hoch: links 0, oben 282, unten 2275, dpr 2.625, innen 759
+13:57:30 [hell] bestanden: Menüleiste / alle Sprungziele, Adressleiste sichtbar (27s) Abstand Überschrift zu Leiste: #geschichte 17, #ablauf 18, #orte 17, #rsvp 18, #geschenke 18, #kontakt 17, #fragen 17
+13:58:08 Tipp (document.querySelectorAll('nav li a')[6: etwas liegt darüber
+13:58:11 [hell] bestanden: Menüleiste / alle Sprungziele, Adressleiste eingeklappt (41s) Abstand Überschrift zu Leiste: #geschichte 17, #ablauf 18, #orte 17, #rsvp 18, #geschenke 18, #kontakt 17, #fragen 17
+13:58:23 Tipp (document.querySelectorAll('nav li a')[3: Lage um -147px berichtigt
+13:59:05 [hell] bestanden: Menüleiste / Sprung zur Anmeldung zehnmal direkt nach dem Wischen (54s) Abstand: 18, 18, 18, 18, 18, 18, 18, 18, 18, 18
+14:00:17 [hell] bestanden: Menüleiste / jeder Sprung, wenn die Leiste nachrücken muss, auch nach „Zurück“ (72s) Abstand zuerst: 17,18,17,18,18,17,17 | nach Zurück: 17,18,17,18,18,17,17
+14:00:56 Eichung quer: links 135, oben 73, unten 1081, dpr 2.625, innen 384
+14:01:03 Eichung hoch: links 0, oben 135, unten 2275, dpr 2.625, innen 815
+14:01:33 [hell] bestanden: Menüleiste / Aktiver Menüpunkt mittig: Tippen, Wischen, Drehen, ganz oben (77s) 
+14:02:06 [hell] bestanden: Menüleiste / Abstände zwischen den Abschnitten, Überschrift nach dem Sprung frei (33s) Überschrift zur Leiste: 17, 18, 17, 18, 18, 17, 17
+14:02:09 [hell] bestanden: Menüleiste / Leiste seitlich wischen, Seite bleibt stehen (3s) 
+14:02:36 [hell] bestanden: Menüleiste / Zurück-Taste nach einem Sprung (27s) vorher 699, Sprung 4395, zurück 699
+14:02:43 [hell] bestanden: Menüleiste / schnelles Wischen: Leiste bleibt oben (7s) 57 Einzelbilder gemessen
