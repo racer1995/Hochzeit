@@ -40,3 +40,4 @@
 17:24:01 [dunkel] bestanden: Zoom-Sperre / VIP-Foto bei langsamem Netz: Ring statt Kasten, dann das Foto (16s) 
 17:24:05 [dunkel] bestanden: Zoom-Sperre / Seitenende: Nachfedern bleibt bei Android unverändert (4s) 
 17:24:30 [dunkel] bestanden: Zoom-Sperre / Anrede wird beim Wiederkommen nicht neu aufgebaut (25s) 
+17:24:34 FERTIG 16 von 18
