@@ -7,3 +7,10 @@
 13:56:19 Weg für Bildschirmfotos: 1
 13:56:19 Android 17 (API 37) sdk_gphone64_x86_64 · Chrome 149.0.7827.5 · Bildschirm 1080x2400, Physical density: 420 · Bedienung 0 (0 = Knöpfe, 2 = Gesten) · Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Mobile Safari/537.36 · 
 13:56:29 Simulator läuft flüssig
+13:56:43 Chrome gestartet (com.android.chrome/com.google.android.apps.chrome.IntentDispatcher), Versuch 1
+13:56:50 Eichung hoch: links 0, oben 210, unten 2273, dpr 2.625, innen 786
+13:57:43 [dunkel] bestanden: Helfer und Links / Helfer: leer senden, Übersicht, ändern, abbrechen, Netzaussetzer (54s) Herz 11.2 unter dem Dach, 0.3 über den Lichtern
+13:58:15 [dunkel] bestanden: Helfer und Links / Helfer: alles bricht ab, Hinweis, noch einmal (31s) 
+13:58:29 [dunkel] bestanden: Helfer und Links / Herz unterm Dach auch bei den Gästen (14s) Herz 11.2 unter dem Dach, 0.4 über den Lichtern
+13:59:50 [dunkel] bestanden: Helfer und Links / Karten- und Unterkunftslinks öffnen das richtige Ziel (81s) 8 Links
+13:59:58 [dunkel] bestanden: Helfer und Links / Grafik und Text zu den Unterkünften: nichts abgeschnitten oder übereinander (8s) 
