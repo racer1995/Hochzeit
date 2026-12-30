@@ -18,3 +18,8 @@
 13:58:37 [dunkel] bestanden: Fotos / Foto mit der Zurück-Taste schließen (8s) 
 13:59:02 [dunkel] bestanden: Fotos / Zurück-Taste: Foto zweimal öffnen, danach normales Zurück (25s) normales Zurück danach: / 700
 13:59:17 [dunkel] bestanden: Fotos / Foto im Ablauf (VIP-Pass) öffnen und schließen, auch quer (15s) Querformat hier nicht geprüft (Drehen bringt das simulierte Android zum Absturz)
+13:59:40 [dunkel] bestanden: Anmeldung ohne Link / Name tippen, Ja antippen bei offener Tastatur (12s) 
+14:00:00 [dunkel] bestanden: Anmeldung ohne Link / Kind hinzufügen, Name, Alter, Allergien, Nachricht (20s) 
+14:00:04 [dunkel] bestanden: Anmeldung ohne Link / Tastatur schließen: kein Leerraum, Seite bleibt (4s) 
+14:00:16 [dunkel] bestanden: Anmeldung ohne Link / Senden: erst Fehler vom Server, dann erneut (12s) 
+14:00:45 [dunkel] bestanden: Anmeldung ohne Link / Ohne Link: Verbindung reißt dreimal ab, Hinweis, dann erneut (29s) 
