@@ -3,3 +3,10 @@
 14:04:31 Weg für Bildschirmfotos: 0
 14:04:32 Android 15 (API 35) sdk_gphone64_x86_64 · Chrome 124.0.6367.219 · Bildschirm 1080x2400, Physical density: 420 · Bedienung 0 (0 = Knöpfe, 2 = Gesten) · Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36 · 
 14:04:42 Simulator läuft flüssig
+14:05:07 Chrome gestartet (com.android.chrome/com.google.android.apps.chrome.IntentDispatcher), Versuch 1
+14:05:12 Eichung hoch: links 0, oben 282, unten 2275, dpr 2.625, innen 759
+14:05:33 [dunkel] bestanden: Anmeldung ohne Link / Name tippen, Ja antippen bei offener Tastatur (12s) 
+14:05:52 [dunkel] bestanden: Anmeldung ohne Link / Kind hinzufügen, Name, Alter, Allergien, Nachricht (19s) 
+14:05:55 [dunkel] bestanden: Anmeldung ohne Link / Tastatur schließen: kein Leerraum, Seite bleibt (4s) 
+14:06:06 [dunkel] bestanden: Anmeldung ohne Link / Senden: erst Fehler vom Server, dann erneut (10s) 
+14:06:33 [dunkel] bestanden: Anmeldung ohne Link / Ohne Link: Verbindung reißt dreimal ab, Hinweis, dann erneut (27s) 
