@@ -959,6 +959,7 @@
       zuletzt = on;
       mitte("smooth");
     };
+    window.rolleZu = el => { clearTimeout(sprung); sprung = setTimeout(angekommen, 1500); el.scrollIntoView({ behavior: "smooth", block: "start" }); };
     const angekommen = () => { if (!sprung) return; clearTimeout(sprung); sprung = 0; zuletzt = ul.querySelector("a.on"); mitte("smooth"); };
     document.addEventListener("click", e => { if (e.target.closest("a[href^='#']")) { clearTimeout(sprung); sprung = setTimeout(angekommen, 1500); } }, true);
     window.addEventListener("resize", () => { if (ul.clientWidth !== breite) { breite = ul.clientWidth; mitte("instant"); } });
@@ -1734,7 +1735,7 @@ document.querySelectorAll(".karte-platz").forEach(p => p.querySelector("button")
           ${gesperrt ? `<p>xxx xxxx xxxxx xxxxxxxx? ${s ? "xxx" : "xxxx"} xxx xxxx xxxxxxx xxxxxxxxxx xxxxxxx xxxxxxxx.</p><a class="btn" href="#kontakt">xx xxx xxxxxxxxxx</a>`
             : `<p class="hint">xxxxx xxxx xxxxx xxxxxx, ${s ? "xxxxxx xx xxxxx" : "xxxxx xxx xxxx"} xxxxxxx xxxx xxxxxxxxx xxxxxxxx.</p><button type="button" class="btn hell" id="gl-aendern">Aendern</button>`}</div>`);
         const b = document.getElementById("gl-aendern");
-        if (b) b.onclick = () => { if (!geladen) return; aendern = true; zeigeAnmeldung(); card.scrollIntoView({ behavior: "smooth", block: "start" }); };
+        if (b) b.onclick = () => { if (!geladen) return; aendern = true; zeigeAnmeldung(); rolleZu(card); };
         ladeStatus();
         return;
       }
@@ -1771,7 +1772,7 @@ document.querySelectorAll(".karte-platz").forEach(p => p.querySelector("button")
           await reise.ok();
           aendern = angefasst = false;
           zeigeAnmeldung();
-          card.scrollIntoView({ behavior: "smooth", block: "start" });
+          rolleZu(card);
           const h3 = card.querySelector(".gl-done h3"); if (h3) { h3.tabIndex = -1; h3.focus({ preventScroll: true }); }
         } catch (err) {
           if (err.abgelehnt) await reise.fehl("Hinweis Absage", s ? "xxxxx xxxxxxxx xx xxxxxx xxxx xxxxxx xxxx xxxxx xxxx xxxxxx xxx xxx." : "xxxxx xxxxxxxx xx xxxxxx xxxx xxxxxx xxxx xxxxxx xxxx xxxxxx xxx xxx.");
@@ -1802,7 +1803,7 @@ document.querySelectorAll(".karte-platz").forEach(p => p.querySelector("button")
           ? `<p>xxx xxxxxxxxxxxx xxx xxxxxx. xxx xxxx xxxxx xxxxxxxx? ${s ? "Sag" : "Sagt"} xxx xxxx xxxxxxx xxxxxxxxxx xxxxxxx xxxxxxxx.</p><a class="btn" href="#kontakt">xx xxx xxxxxxxxxx</a>`
           : `<p class="hint">${g.frist_vorbei ? (s ? "xxxxx xxxx xxxxx xxxxxx, xxxxxx xx xxxxx" : "xxxxx xxxx xxxxx xxxxxx, xxxxx xxx xxxx") + " xxxxxxx xxxx xxxxxxxxx xxxxxxxx." : `xxx xxx ${esc(g.frist)} ${s ? "xxxxxx xx xxxxx" : "xxxxx xxx xxxx"} xxxxxxx xxxxxxxxx xxxxxx.`}</p><button type="button" class="btn hell" id="gl-aendern">Aendern</button>`}</div>`);
       const b = document.getElementById("gl-aendern");
-      if (b) b.onclick = () => { if (!geladen) return; aendern = true; zeigeAnmeldung(); form.scrollIntoView({ behavior: "smooth", block: "start" }); };
+      if (b) b.onclick = () => { if (!geladen) return; aendern = true; zeigeAnmeldung(); rolleZu(form); };
       ladeStatus();
     } else if (!geladen && !g.antwort && !angefasst && frischFehlt()) {
       ladeHinweis();
@@ -1870,7 +1871,7 @@ document.querySelectorAll(".karte-platz").forEach(p => p.querySelector("button")
       await reise.ok();
       aendern = false;
       begruessung(); zeigeAnmeldung(); erinnerung();
-      card.scrollIntoView({ behavior: "smooth", block: "start" });
+      rolleZu(card);
       const h3 = card.querySelector(".gl-done h3"); if (h3) { h3.tabIndex = -1; h3.focus({ preventScroll: true }); }
     } catch (err) {
       const du = einzeln();
