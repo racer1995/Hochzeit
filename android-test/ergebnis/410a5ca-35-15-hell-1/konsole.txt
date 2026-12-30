@@ -1,0 +1,5 @@
+17:19:59 Chrome gestartet (com.android.chrome/com.google.android.apps.chrome.IntentDispatcher), Versuch 1
+17:20:00 adb-Fehler shell uiautomator dump /data/local/tmp/u.xml >/dev/null 2>&1 Command failed: adb shell uiautomator dump /data/local/tmp/u.xml >/dev/null 2>&1
+17:20:03 Eichung hoch: links 0, oben 282, unten 2275, dpr 2.625, innen 759
+17:20:04 Weg für Bildschirmfotos: 0
+17:20:05 Android 15 (API 35) sdk_gphone64_x86_64 · Chrome 124.0.6367.219 · Bildschirm 1080x2400, Physical density: 420 · Bedienung 0 (0 = Knöpfe, 2 = Gesten) · Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36 · 
