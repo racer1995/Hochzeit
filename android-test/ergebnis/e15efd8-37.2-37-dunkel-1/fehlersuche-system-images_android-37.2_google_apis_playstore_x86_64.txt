@@ -1,135 +1,134 @@
 --------- beginning of crash
-12-30 21:33:00.351   517   579 F libc    : Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 579 (RegionSampling), pid 517 (surfaceflinger)
-12-30 21:33:00.531  1599  1599 F DEBUG   : *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
-12-30 21:33:00.531  1599  1599 F DEBUG   : Build fingerprint: 'google/sdk_gphone64_x86_64/emu64xa:17/CE4A.260930.018/17096306:user/release-keys'
-12-30 21:33:00.531  1599  1599 F DEBUG   : Kernel Release: '6.12.81-android16-6-g4f69fc7b210c-ab16167562'
-12-30 21:33:00.531  1599  1599 F DEBUG   : Revision: '0'
-12-30 21:33:00.531  1599  1599 F DEBUG   : ABI: 'x86_64'
-12-30 21:33:00.531  1599  1599 F DEBUG   : Timestamp: 2026-12-30 21:33:00.442943521+0000
-12-30 21:33:00.531  1599  1599 F DEBUG   : Process uptime: 23s
-12-30 21:33:00.531  1599  1599 F DEBUG   : Executable: /system/bin/surfaceflinger
-12-30 21:33:00.531  1599  1599 F DEBUG   : Cmdline: /system/bin/surfaceflinger
-12-30 21:33:00.531  1599  1599 F DEBUG   : pid: 517, ppid: 1, tid: 579, name: RegionSampling  >>> /system/bin/surfaceflinger <<<
-12-30 21:33:00.531  1599  1599 F DEBUG   : uid: 1000
-12-30 21:33:00.531  1599  1599 F DEBUG   : signal 6 (SIGABRT), code -1 (SI_QUEUE), fault addr --------
-12-30 21:33:00.531  1599  1599 F DEBUG   : Abort message: 'Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma'
-12-30 21:33:00.531  1599  1599 F DEBUG   : 
-12-30 21:33:00.531  1599  1599 F DEBUG   :     rax 0000000000000000  rbx 0000000000000205  rcx 00007e4173ad306d  rdx 0000000000000006
-12-30 21:33:00.531  1599  1599 F DEBUG   :     r8  00007e3ed7bfb8a0  r9  00007e3ed7bfb8a0  r10 00007e3ed7bfb840  r11 0000000000000207
-12-30 21:33:00.531  1599  1599 F DEBUG   :     r12 0000000000000000  r13 00007e3ed88a4010  r14 0000000000000243  r15 00007e3ed7bfb840
-12-30 21:33:00.531  1599  1599 F DEBUG   :     rdi 0000000000000205  rsi 0000000000000243
-12-30 21:33:00.531  1599  1599 F DEBUG   :     rbp 00007e3ed7bfb8f0  rsp 00007e3ed7bfb840  rip 00007e4173ad306d  err 0000000000000000
-12-30 21:33:00.531  1599  1599 F DEBUG   : 
-12-30 21:33:00.531  1599  1599 F DEBUG   : 14 total frames
-12-30 21:33:00.531  1599  1599 F DEBUG   : backtrace:
-12-30 21:33:00.531  1599  1599 F DEBUG   :       #00 pc 000000000005b06d  /apex/com.android.runtime/lib64/bionic/libc.so (abort+189) (BuildId: a22f4ef369369f1114fac7c57b71e9af)
-12-30 21:33:00.531  1599  1599 F DEBUG   :       #01 pc 000000000000b8cd  /system/lib64/liblog.so (__android_log_default_aborter+13) (BuildId: d5afe7f5f82612f6cd4468dd13c93729)
-12-30 21:33:00.531  1599  1599 F DEBUG   :       #02 pc 000000000000bbdb  /system/lib64/liblog.so (__android_log_assert+315) (BuildId: d5afe7f5f82612f6cd4468dd13c93729)
-12-30 21:33:00.531  1599  1599 F DEBUG   :       #03 pc 0000000000005aef  /vendor/lib64/hw/mapper.ranchu.so ((anonymous namespace)::GoldfishMapper::readFromHost(cb_handle_t const&) const+543) (BuildId: c8e68b7e8729ffa345751186c065222f)
-12-30 21:33:00.531  1599  1599 F DEBUG   :       #04 pc 00000000000055c0  /vendor/lib64/hw/mapper.ranchu.so ((anonymous namespace)::GoldfishMapper::GoldfishMapper()::'lambda'(native_handle const*, unsigned long, ARect, int, void**)::__invoke(native_handle cons
-12-30 21:33:00.531  1599  1599 F DEBUG   :       #05 pc 000000000004e31e  /system/lib64/libui.so (android::Gralloc5Mapper::lock(native_handle const*, unsigned long, android::Rect const&, int, void**, int*, int*) const+62) (BuildId: abad99c159a287189a3d0e7c7891
-12-30 21:33:00.531  1599  1599 F DEBUG   :       #06 pc 00000000000334e2  /system/lib64/libui.so (android::GraphicBufferMapper::lock(native_handle const*, long, android::Rect const&, android::base::unique_fd_impl<android::base::DefaultCloser>&&)+194) (BuildId:
-12-30 21:33:00.531  1599  1599 F DEBUG   :       #07 pc 0000000000032d84  /system/lib64/libui.so (android::GraphicBuffer::lockAsync(unsigned long, unsigned long, android::Rect const&, void**, int, int*, int*)+484) (BuildId: abad99c159a287189a3d0e7c7891cec1)
-12-30 21:33:00.531  1599  1599 F DEBUG   :       #08 pc 0000000000032b43  /system/lib64/libui.so (android::GraphicBuffer::lock(unsigned int, void**, int*, int*)+67) (BuildId: abad99c159a287189a3d0e7c7891cec1)
-12-30 21:33:00.531  1599  1599 F DEBUG   :       #09 pc 000000000038348e  /system/bin/surfaceflinger (android::RegionSamplingThread::sampleBuffer(android::sp<android::GraphicBuffer> const&, android::Point const&, std::__1::vector<android::RegionSamplingThread:
-12-30 21:33:00.531  1599  1599 F DEBUG   :       #10 pc 0000000000382d2c  /system/bin/surfaceflinger (android::RegionSamplingThread::threadMain()+1660) (BuildId: da157d0c68158e3a12253b5faca40d3a)
-12-30 21:33:00.531  1599  1599 F DEBUG   :       #11 pc 0000000000579bf7  /system/bin/surfaceflinger (void* std::__1::__thread_proxy[abi:nn220000]<std::__1::tuple<std::__1::unique_ptr<std::__1::__thread_struct, std::__1::default_delete<std::__1::__thread_struc
-12-30 21:33:00.531  1599  1599 F DEBUG   :       #12 pc 00000000000937df  /apex/com.android.runtime/lib64/bionic/libc.so (__pthread_start(void*) (.__uniq.67847048707805468364044055584648682506)+63) (BuildId: a22f4ef369369f1114fac7c57b71e9af)
-12-30 21:33:00.531  1599  1599 F DEBUG   :       #13 pc 000000000008574d  /apex/com.android.runtime/lib64/bionic/libc.so (__start_thread+45) (BuildId: a22f4ef369369f1114fac7c57b71e9af)
-12-30 21:33:00.531  1599  1599 F DEBUG   : 
-12-30 21:33:00.531  1599  1599 F DEBUG   : Note: To display stack pointer information, use the pbtombstone tool:
-12-30 21:33:00.531  1599  1599 F DEBUG   :         pbtombstone --display-sp tombstone_XX.pb
-12-30 21:33:14.372  1638  1683 F libc    : Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 1683 (RegionSampling), pid 1638 (surfaceflinger)
-12-30 21:33:15.614  3089  3089 F DEBUG   : *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
-12-30 21:33:15.615  3089  3089 F DEBUG   : Build fingerprint: 'google/sdk_gphone64_x86_64/emu64xa:17/CE4A.260930.018/17096306:user/release-keys'
-12-30 21:33:15.615  3089  3089 F DEBUG   : Kernel Release: '6.12.81-android16-6-g4f69fc7b210c-ab16167562'
-12-30 21:33:15.615  3089  3089 F DEBUG   : Revision: '0'
-12-30 21:33:15.615  3089  3089 F DEBUG   : ABI: 'x86_64'
-12-30 21:33:15.615  3089  3089 F DEBUG   : Timestamp: 2026-12-30 21:33:14.787290382+0000
-12-30 21:33:15.615  3089  3089 F DEBUG   : Process uptime: 15s
-12-30 21:33:15.615  3089  3089 F DEBUG   : Executable: /system/bin/surfaceflinger
-12-30 21:33:15.615  3089  3089 F DEBUG   : Cmdline: /system/bin/surfaceflinger
-12-30 21:33:15.615  3089  3089 F DEBUG   : pid: 1638, ppid: 1, tid: 1683, name: RegionSampling  >>> /system/bin/surfaceflinger <<<
-12-30 21:33:15.615  3089  3089 F DEBUG   : uid: 1000
-12-30 21:33:15.615  3089  3089 F DEBUG   : signal 6 (SIGABRT), code -1 (SI_QUEUE), fault addr --------
-12-30 21:33:15.615  3089  3089 F DEBUG   : Abort message: 'Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma'
-12-30 21:33:15.615  3089  3089 F DEBUG   : 
-12-30 21:33:15.615  3089  3089 F DEBUG   :     rax 0000000000000000  rbx 0000000000000666  rcx 000074d0a14e806d  rdx 0000000000000006
-12-30 21:33:15.615  3089  3089 F DEBUG   :     r8  000074ce0a8738a0  r9  000074ce0a8738a0  r10 000074ce0a873840  r11 0000000000000207
-12-30 21:33:15.615  3089  3089 F DEBUG   :     r12 0000000000000000  r13 000074ce0b4ee010  r14 0000000000000693  r15 000074ce0a873840
-12-30 21:33:15.615  3089  3089 F DEBUG   :     rdi 0000000000000666  rsi 0000000000000693
-12-30 21:33:15.615  3089  3089 F DEBUG   :     rbp 000074ce0a8738f0  rsp 000074ce0a873840  rip 000074d0a14e806d  err 0000000000000000
-12-30 21:33:15.615  3089  3089 F DEBUG   : 
-12-30 21:33:15.615  3089  3089 F DEBUG   : 14 total frames
-12-30 21:33:15.615  3089  3089 F DEBUG   : backtrace:
-12-30 21:33:15.615  3089  3089 F DEBUG   :       #00 pc 000000000005b06d  /apex/com.android.runtime/lib64/bionic/libc.so (abort+189) (BuildId: a22f4ef369369f1114fac7c57b71e9af)
-12-30 21:33:15.615  3089  3089 F DEBUG   :       #01 pc 000000000000b8cd  /system/lib64/liblog.so (__android_log_default_aborter+13) (BuildId: d5afe7f5f82612f6cd4468dd13c93729)
-12-30 21:33:15.615  3089  3089 F DEBUG   :       #02 pc 000000000000bbdb  /system/lib64/liblog.so (__android_log_assert+315) (BuildId: d5afe7f5f82612f6cd4468dd13c93729)
-12-30 21:33:15.615  3089  3089 F DEBUG   :       #03 pc 0000000000005aef  /vendor/lib64/hw/mapper.ranchu.so ((anonymous namespace)::GoldfishMapper::readFromHost(cb_handle_t const&) const+543) (BuildId: c8e68b7e8729ffa345751186c065222f)
-12-30 21:33:15.615  3089  3089 F DEBUG   :       #04 pc 00000000000055c0  /vendor/lib64/hw/mapper.ranchu.so ((anonymous namespace)::GoldfishMapper::GoldfishMapper()::'lambda'(native_handle const*, unsigned long, ARect, int, void**)::__invoke(native_handle cons
-12-30 21:33:15.615  3089  3089 F DEBUG   :       #05 pc 000000000004e31e  /system/lib64/libui.so (android::Gralloc5Mapper::lock(native_handle const*, unsigned long, android::Rect const&, int, void**, int*, int*) const+62) (BuildId: abad99c159a287189a3d0e7c7891
-12-30 21:33:15.615  3089  3089 F DEBUG   :       #06 pc 00000000000334e2  /system/lib64/libui.so (android::GraphicBufferMapper::lock(native_handle const*, long, android::Rect const&, android::base::unique_fd_impl<android::base::DefaultCloser>&&)+194) (BuildId:
-12-30 21:33:15.615  3089  3089 F DEBUG   :       #07 pc 0000000000032d84  /system/lib64/libui.so (android::GraphicBuffer::lockAsync(unsigned long, unsigned long, android::Rect const&, void**, int, int*, int*)+484) (BuildId: abad99c159a287189a3d0e7c7891cec1)
-12-30 21:33:15.615  3089  3089 F DEBUG   :       #08 pc 0000000000032b43  /system/lib64/libui.so (android::GraphicBuffer::lock(unsigned int, void**, int*, int*)+67) (BuildId: abad99c159a287189a3d0e7c7891cec1)
-12-30 21:33:15.615  3089  3089 F DEBUG   :       #09 pc 000000000038348e  /system/bin/surfaceflinger (android::RegionSamplingThread::sampleBuffer(android::sp<android::GraphicBuffer> const&, android::Point const&, std::__1::vector<android::RegionSamplingThread:
-12-30 21:33:15.615  3089  3089 F DEBUG   :       #10 pc 0000000000382d2c  /system/bin/surfaceflinger (android::RegionSamplingThread::threadMain()+1660) (BuildId: da157d0c68158e3a12253b5faca40d3a)
-12-30 21:33:15.615  3089  3089 F DEBUG   :       #11 pc 0000000000579bf7  /system/bin/surfaceflinger (void* std::__1::__thread_proxy[abi:nn220000]<std::__1::tuple<std::__1::unique_ptr<std::__1::__thread_struct, std::__1::default_delete<std::__1::__thread_struc
-12-30 21:33:15.615  3089  3089 F DEBUG   :       #12 pc 00000000000937df  /apex/com.android.runtime/lib64/bionic/libc.so (__pthread_start(void*) (.__uniq.67847048707805468364044055584648682506)+63) (BuildId: a22f4ef369369f1114fac7c57b71e9af)
-12-30 21:33:15.615  3089  3089 F DEBUG   :       #13 pc 000000000008574d  /apex/com.android.runtime/lib64/bionic/libc.so (__start_thread+45) (BuildId: a22f4ef369369f1114fac7c57b71e9af)
-12-30 21:33:15.615  3089  3089 F DEBUG   : 
-12-30 21:33:15.615  3089  3089 F DEBUG   : Note: To display stack pointer information, use the pbtombstone tool:
-12-30 21:33:15.615  3089  3089 F DEBUG   :         pbtombstone --display-sp tombstone_XX.pb
-12-30 21:33:15.762  2095  2163 E AndroidRuntime: FATAL EXCEPTION: UiThreadHelper
-12-30 21:33:15.762  2095  2163 E AndroidRuntime: Process: com.google.android.apps.nexuslauncher, PID: 2095
-12-30 21:33:15.762  2095  2163 E AndroidRuntime: java.lang.RuntimeException: Couldn't removeRegionSamplingListener
-12-30 21:33:15.762  2095  2163 E AndroidRuntime: 	at android.view.CompositionSamplingListener.nativeUnregister(Native Method)
-12-30 21:33:15.762  2095  2163 E AndroidRuntime: 	at android.view.CompositionSamplingListener.unregister(CompositionSamplingListener.java:85)
-12-30 21:33:15.762  2095  2163 E AndroidRuntime: 	at com.android.wm.shell.shared.handles.RegionSamplingHelper$$ExternalSyntheticLambda2.run(go/retraceme 7802aa7567b34e6148eeaeb54f659e99c1bc8a485039f78fd76f7e1eb9ad26a1:18)
-12-30 21:33:15.762  2095  2163 E AndroidRuntime: 	at android.os.Handler.handleCallback(Handler.java:1080)
-12-30 21:33:15.762  2095  2163 E AndroidRuntime: 	at android.os.Handler.dispatchMessageImpl(Handler.java:135)
-12-30 21:33:15.762  2095  2163 E AndroidRuntime: 	at android.os.Handler.dispatchMessage(Handler.java:126)
+12-30 21:36:08.329   522   582 F libc    : Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 582 (RegionSampling), pid 522 (surfaceflinger)
+12-30 21:36:08.456  1623  1623 F DEBUG   : *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+12-30 21:36:08.456  1623  1623 F DEBUG   : Build fingerprint: 'google/sdk_gphone64_x86_64/emu64xa:17/CE4A.260930.018/17096306:user/release-keys'
+12-30 21:36:08.456  1623  1623 F DEBUG   : Kernel Release: '6.12.81-android16-6-g4f69fc7b210c-ab16167562'
+12-30 21:36:08.456  1623  1623 F DEBUG   : Revision: '0'
+12-30 21:36:08.456  1623  1623 F DEBUG   : ABI: 'x86_64'
+12-30 21:36:08.456  1623  1623 F DEBUG   : Timestamp: 2026-12-30 21:36:08.368648044+0000
+12-30 21:36:08.456  1623  1623 F DEBUG   : Process uptime: 22s
+12-30 21:36:08.456  1623  1623 F DEBUG   : Executable: /system/bin/surfaceflinger
+12-30 21:36:08.456  1623  1623 F DEBUG   : Cmdline: /system/bin/surfaceflinger
+12-30 21:36:08.456  1623  1623 F DEBUG   : pid: 522, ppid: 1, tid: 582, name: RegionSampling  >>> /system/bin/surfaceflinger <<<
+12-30 21:36:08.456  1623  1623 F DEBUG   : uid: 1000
+12-30 21:36:08.456  1623  1623 F DEBUG   : signal 6 (SIGABRT), code -1 (SI_QUEUE), fault addr --------
+12-30 21:36:08.456  1623  1623 F DEBUG   : Abort message: 'Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma'
+12-30 21:36:08.456  1623  1623 F DEBUG   : 
+12-30 21:36:08.456  1623  1623 F DEBUG   :     rax 0000000000000000  rbx 000000000000020a  rcx 00007b5e5cae406d  rdx 0000000000000006
+12-30 21:36:08.456  1623  1623 F DEBUG   :     r8  00007b5bbedfc8a0  r9  00007b5bbedfc8a0  r10 00007b5bbedfc840  r11 0000000000000207
+12-30 21:36:08.456  1623  1623 F DEBUG   :     r12 0000000000000000  r13 00007b5bbfad6010  r14 0000000000000246  r15 00007b5bbedfc840
+12-30 21:36:08.456  1623  1623 F DEBUG   :     rdi 000000000000020a  rsi 0000000000000246
+12-30 21:36:08.456  1623  1623 F DEBUG   :     rbp 00007b5bbedfc8f0  rsp 00007b5bbedfc840  rip 00007b5e5cae406d  err 0000000000000000
+12-30 21:36:08.456  1623  1623 F DEBUG   : 
+12-30 21:36:08.456  1623  1623 F DEBUG   : 14 total frames
+12-30 21:36:08.456  1623  1623 F DEBUG   : backtrace:
+12-30 21:36:08.456  1623  1623 F DEBUG   :       #00 pc 000000000005b06d  /apex/com.android.runtime/lib64/bionic/libc.so (abort+189) (BuildId: a22f4ef369369f1114fac7c57b71e9af)
+12-30 21:36:08.456  1623  1623 F DEBUG   :       #01 pc 000000000000b8cd  /system/lib64/liblog.so (__android_log_default_aborter+13) (BuildId: d5afe7f5f82612f6cd4468dd13c93729)
+12-30 21:36:08.456  1623  1623 F DEBUG   :       #02 pc 000000000000bbdb  /system/lib64/liblog.so (__android_log_assert+315) (BuildId: d5afe7f5f82612f6cd4468dd13c93729)
+12-30 21:36:08.456  1623  1623 F DEBUG   :       #03 pc 0000000000005aef  /vendor/lib64/hw/mapper.ranchu.so ((anonymous namespace)::GoldfishMapper::readFromHost(cb_handle_t const&) const+543) (BuildId: c8e68b7e8729ffa345751186c065222f)
+12-30 21:36:08.456  1623  1623 F DEBUG   :       #04 pc 00000000000055c0  /vendor/lib64/hw/mapper.ranchu.so ((anonymous namespace)::GoldfishMapper::GoldfishMapper()::'lambda'(native_handle const*, unsigned long, ARect, int, void**)::__invoke(native_handle cons
+12-30 21:36:08.456  1623  1623 F DEBUG   :       #05 pc 000000000004e31e  /system/lib64/libui.so (android::Gralloc5Mapper::lock(native_handle const*, unsigned long, android::Rect const&, int, void**, int*, int*) const+62) (BuildId: abad99c159a287189a3d0e7c7891
+12-30 21:36:08.456  1623  1623 F DEBUG   :       #06 pc 00000000000334e2  /system/lib64/libui.so (android::GraphicBufferMapper::lock(native_handle const*, long, android::Rect const&, android::base::unique_fd_impl<android::base::DefaultCloser>&&)+194) (BuildId:
+12-30 21:36:08.456  1623  1623 F DEBUG   :       #07 pc 0000000000032d84  /system/lib64/libui.so (android::GraphicBuffer::lockAsync(unsigned long, unsigned long, android::Rect const&, void**, int, int*, int*)+484) (BuildId: abad99c159a287189a3d0e7c7891cec1)
+12-30 21:36:08.456  1623  1623 F DEBUG   :       #08 pc 0000000000032b43  /system/lib64/libui.so (android::GraphicBuffer::lock(unsigned int, void**, int*, int*)+67) (BuildId: abad99c159a287189a3d0e7c7891cec1)
+12-30 21:36:08.456  1623  1623 F DEBUG   :       #09 pc 000000000038348e  /system/bin/surfaceflinger (android::RegionSamplingThread::sampleBuffer(android::sp<android::GraphicBuffer> const&, android::Point const&, std::__1::vector<android::RegionSamplingThread:
+12-30 21:36:08.456  1623  1623 F DEBUG   :       #10 pc 0000000000382d2c  /system/bin/surfaceflinger (android::RegionSamplingThread::threadMain()+1660) (BuildId: da157d0c68158e3a12253b5faca40d3a)
+12-30 21:36:08.456  1623  1623 F DEBUG   :       #11 pc 0000000000579bf7  /system/bin/surfaceflinger (void* std::__1::__thread_proxy[abi:nn220000]<std::__1::tuple<std::__1::unique_ptr<std::__1::__thread_struct, std::__1::default_delete<std::__1::__thread_struc
+12-30 21:36:08.456  1623  1623 F DEBUG   :       #12 pc 00000000000937df  /apex/com.android.runtime/lib64/bionic/libc.so (__pthread_start(void*) (.__uniq.67847048707805468364044055584648682506)+63) (BuildId: a22f4ef369369f1114fac7c57b71e9af)
+12-30 21:36:08.456  1623  1623 F DEBUG   :       #13 pc 000000000008574d  /apex/com.android.runtime/lib64/bionic/libc.so (__start_thread+45) (BuildId: a22f4ef369369f1114fac7c57b71e9af)
+12-30 21:36:08.456  1623  1623 F DEBUG   : 
+12-30 21:36:08.456  1623  1623 F DEBUG   : Note: To display stack pointer information, use the pbtombstone tool:
+12-30 21:36:08.456  1623  1623 F DEBUG   :         pbtombstone --display-sp tombstone_XX.pb
+12-30 21:36:08.506  1417  1482 E AndroidRuntime: FATAL EXCEPTION: UiThreadHelper
+12-30 21:36:08.506  1417  1482 E AndroidRuntime: Process: com.google.android.apps.nexuslauncher, PID: 1417
+12-30 21:36:08.506  1417  1482 E AndroidRuntime: java.lang.RuntimeException: Couldn't removeRegionSamplingListener
+12-30 21:36:08.506  1417  1482 E AndroidRuntime: 	at android.view.CompositionSamplingListener.nativeUnregister(Native Method)
+12-30 21:36:08.506  1417  1482 E AndroidRuntime: 	at android.view.CompositionSamplingListener.unregister(CompositionSamplingListener.java:85)
+12-30 21:36:08.506  1417  1482 E AndroidRuntime: 	at com.android.wm.shell.shared.handles.RegionSamplingHelper$$ExternalSyntheticLambda2.run(go/retraceme 7802aa7567b34e6148eeaeb54f659e99c1bc8a485039f78fd76f7e1eb9ad26a1:18)
+12-30 21:36:08.506  1417  1482 E AndroidRuntime: 	at android.os.Handler.handleCallback(Handler.java:1080)
+12-30 21:36:08.506  1417  1482 E AndroidRuntime: 	at android.os.Handler.dispatchMessageImpl(Handler.java:135)
+12-30 21:36:08.506  1417  1482 E AndroidRuntime: 	at android.os.Handler.dispatchMessage(Handler.java:126)
+12-30 21:36:08.506  1417  1482 E AndroidRuntime: 	at android.os.Looper.loopOnce(Looper.java:285)
+12-30 21:36:08.506  1417  1482 E AndroidRuntime: 	at android.os.Looper.loop(Looper.java:390)
+12-30 21:36:08.506  1417  1482 E AndroidRuntime: 	at android.os.HandlerThread.run(HandlerThread.java:143)
+12-30 21:36:23.913  1642  1703 F libc    : Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 1703 (RegionSampling), pid 1642 (surfaceflinger)
+12-30 21:36:25.086  3222  3222 F DEBUG   : *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+12-30 21:36:25.086  3222  3222 F DEBUG   : Build fingerprint: 'google/sdk_gphone64_x86_64/emu64xa:17/CE4A.260930.018/17096306:user/release-keys'
+12-30 21:36:25.086  3222  3222 F DEBUG   : Kernel Release: '6.12.81-android16-6-g4f69fc7b210c-ab16167562'
+12-30 21:36:25.086  3222  3222 F DEBUG   : Revision: '0'
+12-30 21:36:25.086  3222  3222 F DEBUG   : ABI: 'x86_64'
+12-30 21:36:25.086  3222  3222 F DEBUG   : Timestamp: 2026-12-30 21:36:24.307589797+0000
+12-30 21:36:25.086  3222  3222 F DEBUG   : Process uptime: 16s
+12-30 21:36:25.086  3222  3222 F DEBUG   : Executable: /system/bin/surfaceflinger
+12-30 21:36:25.086  3222  3222 F DEBUG   : Cmdline: /system/bin/surfaceflinger
+12-30 21:36:25.086  3222  3222 F DEBUG   : pid: 1642, ppid: 1, tid: 1703, name: RegionSampling  >>> /system/bin/surfaceflinger <<<
+12-30 21:36:25.086  3222  3222 F DEBUG   : uid: 1000
+12-30 21:36:25.086  3222  3222 F DEBUG   : signal 6 (SIGABRT), code -1 (SI_QUEUE), fault addr --------
+12-30 21:36:25.086  3222  3222 F DEBUG   : Abort message: 'Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma'
+12-30 21:36:25.086  3222  3222 F DEBUG   : 
+12-30 21:36:25.086  3222  3222 F DEBUG   :     rax 0000000000000000  rbx 000000000000066a  rcx 0000799a7e30706d  rdx 0000000000000006
+12-30 21:36:25.086  3222  3222 F DEBUG   :     r8  00007997e8b718a0  r9  00007997e8b718a0  r10 00007997e8b71840  r11 0000000000000207
+12-30 21:36:25.086  3222  3222 F DEBUG   :     r12 0000000000000000  r13 00007997e98a1010  r14 00000000000006a7  r15 00007997e8b71840
+12-30 21:36:25.086  3222  3222 F DEBUG   :     rdi 000000000000066a  rsi 00000000000006a7
+12-30 21:36:25.086  3222  3222 F DEBUG   :     rbp 00007997e8b718f0  rsp 00007997e8b71840  rip 0000799a7e30706d  err 0000000000000000
+12-30 21:36:25.086  3222  3222 F DEBUG   : 
+12-30 21:36:25.086  3222  3222 F DEBUG   : 14 total frames
+12-30 21:36:25.086  3222  3222 F DEBUG   : backtrace:
+12-30 21:36:25.086  3222  3222 F DEBUG   :       #00 pc 000000000005b06d  /apex/com.android.runtime/lib64/bionic/libc.so (abort+189) (BuildId: a22f4ef369369f1114fac7c57b71e9af)
+12-30 21:36:25.086  3222  3222 F DEBUG   :       #01 pc 000000000000b8cd  /system/lib64/liblog.so (__android_log_default_aborter+13) (BuildId: d5afe7f5f82612f6cd4468dd13c93729)
+12-30 21:36:25.086  3222  3222 F DEBUG   :       #02 pc 000000000000bbdb  /system/lib64/liblog.so (__android_log_assert+315) (BuildId: d5afe7f5f82612f6cd4468dd13c93729)
+12-30 21:36:25.086  3222  3222 F DEBUG   :       #03 pc 0000000000005aef  /vendor/lib64/hw/mapper.ranchu.so ((anonymous namespace)::GoldfishMapper::readFromHost(cb_handle_t const&) const+543) (BuildId: c8e68b7e8729ffa345751186c065222f)
+12-30 21:36:25.086  3222  3222 F DEBUG   :       #04 pc 00000000000055c0  /vendor/lib64/hw/mapper.ranchu.so ((anonymous namespace)::GoldfishMapper::GoldfishMapper()::'lambda'(native_handle const*, unsigned long, ARect, int, void**)::__invoke(native_handle cons
+12-30 21:36:25.086  3222  3222 F DEBUG   :       #05 pc 000000000004e31e  /system/lib64/libui.so (android::Gralloc5Mapper::lock(native_handle const*, unsigned long, android::Rect const&, int, void**, int*, int*) const+62) (BuildId: abad99c159a287189a3d0e7c7891
+12-30 21:36:25.086  3222  3222 F DEBUG   :       #06 pc 00000000000334e2  /system/lib64/libui.so (android::GraphicBufferMapper::lock(native_handle const*, long, android::Rect const&, android::base::unique_fd_impl<android::base::DefaultCloser>&&)+194) (BuildId:
+12-30 21:36:25.086  3222  3222 F DEBUG   :       #07 pc 0000000000032d84  /system/lib64/libui.so (android::GraphicBuffer::lockAsync(unsigned long, unsigned long, android::Rect const&, void**, int, int*, int*)+484) (BuildId: abad99c159a287189a3d0e7c7891cec1)
+12-30 21:36:25.086  3222  3222 F DEBUG   :       #08 pc 0000000000032b43  /system/lib64/libui.so (android::GraphicBuffer::lock(unsigned int, void**, int*, int*)+67) (BuildId: abad99c159a287189a3d0e7c7891cec1)
+12-30 21:36:25.086  3222  3222 F DEBUG   :       #09 pc 000000000038348e  /system/bin/surfaceflinger (android::RegionSamplingThread::sampleBuffer(android::sp<android::GraphicBuffer> const&, android::Point const&, std::__1::vector<android::RegionSamplingThread:
+12-30 21:36:25.086  3222  3222 F DEBUG   :       #10 pc 0000000000382d2c  /system/bin/surfaceflinger (android::RegionSamplingThread::threadMain()+1660) (BuildId: da157d0c68158e3a12253b5faca40d3a)
+12-30 21:36:25.086  3222  3222 F DEBUG   :       #11 pc 0000000000579bf7  /system/bin/surfaceflinger (void* std::__1::__thread_proxy[abi:nn220000]<std::__1::tuple<std::__1::unique_ptr<std::__1::__thread_struct, std::__1::default_delete<std::__1::__thread_struc
+12-30 21:36:25.086  3222  3222 F DEBUG   :       #12 pc 00000000000937df  /apex/com.android.runtime/lib64/bionic/libc.so (__pthread_start(void*) (.__uniq.67847048707805468364044055584648682506)+63) (BuildId: a22f4ef369369f1114fac7c57b71e9af)
+12-30 21:36:25.086  3222  3222 F DEBUG   :       #13 pc 000000000008574d  /apex/com.android.runtime/lib64/bionic/libc.so (__start_thread+45) (BuildId: a22f4ef369369f1114fac7c57b71e9af)
 cut: write error: Broken pipe
-      1 12-30 21:33:00.351 F/libc    (  517): Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 579 (RegionSampling), pid 517 (surfaceflinger)
-      1 12-30 21:33:00.531 F/DEBUG   ( 1599): Abort message: 'Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma'
-      1 12-30 21:33:14.372 F/libc    ( 1638): Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 1683 (RegionSampling), pid 1638 (surfaceflinger)
-      1 12-30 21:33:15.615 F/DEBUG   ( 3089): Abort message: 'Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma'
-      1 12-30 21:33:31.800 F/libc    ( 3224): Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 3266 (RegionSampling), pid 3224 (surfaceflinger)
-      1 12-30 21:33:32.119 F/DEBUG   ( 4977): Abort message: 'Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma'
-      1 12-30 21:33:45.801 F/libc    ( 5015): Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 5064 (RegionSampling), pid 5015 (surfaceflinger)
-      1 12-30 21:33:46.490 F/DEBUG   ( 6564): Abort message: 'Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma'
-      1 12-30 21:33:58.851 F/libc    ( 6642): Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 6693 (RegionSampling), pid 6642 (surfaceflinger)
-      1 12-30 21:33:59.222 F/DEBUG   ( 7753): Abort message: 'Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma'
-      1 12-30 21:34:15.092 F/libc    ( 7801): Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 7853 (RegionSampling), pid 7801 (surfaceflinger)
-      1 12-30 21:34:15.551 F/DEBUG   ( 9423): Abort message: 'Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma'
-      1 12-30 21:34:29.210 F/libc    ( 9481): Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 9522 (RegionSampling), pid 9481 (surfaceflinger)
-      1 12-30 21:34:29.478 F/DEBUG   (10948): Abort message: 'Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma'
-      1 12-30 21:34:46.085 F/libc    (11004): Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 11050 (RegionSampling), pid 11004 (surfaceflinger)
-      1 12-30 21:34:46.474 F/DEBUG   (12761): Abort message: 'Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma'
-      1 12-30 21:35:01.205 F/libc    (12803): Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 12861 (RegionSampling), pid 12803 (surfaceflinger)
-      1 12-30 21:35:01.741 F/DEBUG   (14364): Abort message: 'Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma'
-      1 12-30 21:35:14.670 F/libc    (14451): Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 14511 (RegionSampling), pid 14451 (surfaceflinger)
-      1 12-30 21:35:14.852 F/DEBUG   (15579): Abort message: 'Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma'
-package:/data/app/~~pto8ZNLpo3ZhyEPgTfQMJA==/com.android.chrome-FLtxgYFeunoCldRMabIPVw==/Chrome.apk
-package:com.google.android.overlay.googlewebview
-package:com.google.android.webview
-package:com.android.chrome
-    versionName=149.0.7827.5
-    pkgFlags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA UPDATED_SYSTEM_APP ALLOW_BACKUP KILL_AFTER_RESTORE RESTORE_ANY_VERSION ]
-    User 0: ceDataInode=344504 deDataInode=49650 pccCeDataInode=0 pccDeDataInode=0 installed=true hidden=false suspended=false appLockEnabled=false distractionFlags=0 stopped=true notLaunched=false enabled=0 instant=false virtual=false quarantined=false
-    versionName=149.0.7827.5
-    pkgFlags=[ SYSTEM HAS_CODE ALLOW_CLEAR_USER_DATA ALLOW_BACKUP KILL_AFTER_RESTORE ]
-    User 0: ceDataInode=0 deDataInode=0 pccCeDataInode=0 pccDeDataInode=0 installed=true hidden=false suspended=false appLockEnabled=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false quarantined=false
-BOOTING
-  mCurrentFocus=Window{61c9c15 u0 com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}
-12-30 21:35:21.111 16121 16367 D SatelliteAppTracker: packageName: com.android.chrome, value: null
-12-30 21:35:21.571 15692 15899 I WifiScanRequestProxy: Scanning is enabled
-12-30 21:35:21.571 15692 15899 I WifiScanRequestProxy: Scanning for hidden networks is enabled
-12-30 21:35:22.987 16066 16519 D NetworkMonitor/100: PROBE_HTTP http://connectivitycheck.gstatic.com/generate_204 time=21ms ret=204 request={Connection=[close], User-Agent=[Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/60.0.3112.32 Safari/537.36]} headers={null=[HTTP/1.1 204 No Content], Connection=[close], Content-Length=[0], Cross-Origin-Resource-Policy=[cross-origin], Date=[Wed, 30 Dec 2026 21:35:23 GMT], X-Android-Received-Millis=[1798666522987], X-Android-Response-Source=[NETWORK 204], X-Android-Selected-Protocol=[http/1.1], X-Android-Sent-Millis=[1798666522982]}
-12-30 21:35:23.000 16066 16518 D NetworkMonitor/100: PROBE_HTTPS https://www.google.com/generate_204 time=33ms ret=204 request={Connection=[close], User-Agent=[Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/60.0.3112.32 Safari/537.36]} headers={null=[HTTP/1.1 204 No Content], Alt-Svc=[h3=":443"; ma=2592000,h3-29=":443"; ma=2592000], Connection=[close], Content-Length=[0], Cross-Origin-Resource-Policy=[cross-origin], Date=[Wed, 30 Dec 2026 21:35:23 GMT], X-Android-Received-Millis=[1798666523000], X-Android-Response-Source=[NETWORK 204], X-Android-Selected-Protocol=[http/1.1], X-Android-Sent-Millis=[1798666522997]}
-12-30 21:35:25.683 15692 15721 E BLASTSyncEngine: WM sent Transaction (#1, Organizer, tx=67396626809027) to organizer, but never received commit callback. Application ANR likely to follow.
-12-30 21:35:25.690 15692 15721 E BLASTSyncEngine: WM sent Transaction (#2, Organizer, tx=67396626809036) to organizer, but never received commit callback. Application ANR likely to follow.
-12-30 21:35:25.791  2880  2880 I adbd    : adbd service requested 'shell,v2,raw:pm path com.android.chrome'
-12-30 21:35:25.849  2880  2880 I adbd    : adbd service requested 'shell,v2,raw:dumpsys package com.android.chrome'
-12-30 21:35:25.939 16587 16589 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~pto8ZNLpo3ZhyEPgTfQMJA==/com.android.chrome-FLtxgYFeunoCldRMabIPVw==/oat/x86_64/Chrome.odex) is kOatUpToDate with filter 'verify' executable 'false'
-12-30 21:35:25.939 16587 16589 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~pto8ZNLpo3ZhyEPgTfQMJA==/com.android.chrome-FLtxgYFeunoCldRMabIPVw==/oat/x86_64/Chrome.odex) is kOatUpToDate with filter 'verify' executable 'false'
-12-30 21:35:26.100 16010 16010 V WifiManager: registerScanResultsCallback: callback=com.android.systemui.statusbar.pipeline.wifi.data.repository.prod.WifiRepositoryImpl$wifiScanResults$1$callback$1@1e5986c, executor=IntrinsicLockDispatcher@2bafe35
+      1 12-30 21:36:08.329 F/libc    (  522): Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 582 (RegionSampling), pid 522 (surfaceflinger)
+      1 12-30 21:36:08.456 F/DEBUG   ( 1623): Abort message: 'Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma'
+      1 12-30 21:36:23.913 F/libc    ( 1642): Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 1703 (RegionSampling), pid 1642 (surfaceflinger)
+      1 12-30 21:36:25.086 F/DEBUG   ( 3222): Abort message: 'Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma'
+      1 12-30 21:36:38.185 F/libc    ( 3349): Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 3393 (RegionSampling), pid 3349 (surfaceflinger)
+      1 12-30 21:36:38.540 F/DEBUG   ( 4465): Abort message: 'Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma'
+      1 12-30 21:36:54.466 F/libc    ( 4556): Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 4607 (RegionSampling), pid 4556 (surfaceflinger)
+      1 12-30 21:36:54.880 F/DEBUG   ( 6256): Abort message: 'Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma'
+      1 12-30 21:37:07.543 F/libc    ( 6346): Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 6396 (RegionSampling), pid 6346 (surfaceflinger)
+      1 12-30 21:37:07.730 F/DEBUG   ( 7493): Abort message: 'Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma'
+      1 12-30 21:37:21.390 F/libc    ( 7526): Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 7575 (RegionSampling), pid 7526 (surfaceflinger)
+      1 12-30 21:37:21.736 F/DEBUG   ( 9019): Abort message: 'Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma'
+      1 12-30 21:37:35.712 F/libc    ( 9056): Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 9108 (RegionSampling), pid 9056 (surfaceflinger)
+      1 12-30 21:37:36.407 F/DEBUG   (10535): Abort message: 'Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma'
+      1 12-30 21:37:50.555 F/libc    (10594): Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 10650 (RegionSampling), pid 10594 (surfaceflinger)
+      1 12-30 21:37:50.831 F/DEBUG   (12026): Abort message: 'Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma'
+      1 12-30 21:38:04.514 F/libc    (12079): Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 12127 (RegionSampling), pid 12079 (surfaceflinger)
+      1 12-30 21:38:04.610 F/DEBUG   (13278): Abort message: 'Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma'
+cmd: Can't find service: package
+cmd: Can't find service: package
+Can't find service: package
+cmd: Can't find service: activity
+Can't find service: window
+12-30 21:37:58.489 12477 12911 D NetworkMonitor/100: PROBE_HTTP http://connectivitycheck.gstatic.com/generate_204 time=15ms ret=204 request={Connection=[close], User-Agent=[Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/60.0.3112.32 Safari/537.36]} headers={null=[HTTP/1.1 204 No Content], Connection=[close], Content-Length=[0], Cross-Origin-Resource-Policy=[cross-origin], Date=[Wed, 30 Dec 2026 21:37:59 GMT], X-Android-Received-Millis=[1798666678488], X-Android-Response-Source=[NETWORK 204], X-Android-Selected-Protocol=[http/1.1], X-Android-Sent-Millis=[1798666678486]}
+12-30 21:37:58.532 12477 12910 D NetworkMonitor/100: PROBE_HTTPS https://www.google.com/generate_204 time=26ms ret=204 request={Connection=[close], User-Agent=[Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/60.0.3112.32 Safari/537.36]} headers={null=[HTTP/1.1 204 No Content], Alt-Svc=[h3=":443"; ma=2592000,h3-29=":443"; ma=2592000], Connection=[close], Content-Length=[0], Cross-Origin-Resource-Policy=[cross-origin], Date=[Wed, 30 Dec 2026 21:37:59 GMT], X-Android-Received-Millis=[1798666678532], X-Android-Response-Source=[NETWORK 204], X-Android-Selected-Protocol=[http/1.1], X-Android-Sent-Millis=[1798666678527]}
+12-30 21:38:01.556 12397 12397 V WifiManager: registerScanResultsCallback: callback=com.android.systemui.statusbar.pipeline.wifi.data.repository.prod.WifiRepositoryImpl$wifiScanResults$1$callback$1@def3499, executor=IntrinsicLockDispatcher@836335e
+12-30 21:38:01.875 12397 12397 V WifiManager: registerScanResultsCallback: callback=com.android.systemui.statusbar.connectivity.NetworkControllerImpl$5@df95e95, executor=androidx.emoji2.text.ConcurrencyHelpers$$ExternalSyntheticLambda0@a3cdbaa
+12-30 21:38:03.096 12146 12360 W ScanResultUtil: Empty or null ScanResult list
+12-30 21:38:03.096 12146 12360 W WifiService: Attempt to retrieve WifiConfiguration with invalid scanResult List
+12-30 21:38:03.096 12146 12360 W ScanResultUtil: Empty or null ScanResult list
+12-30 21:38:03.096 12146 12360 E WifiService: Attempt to retrieve passpoint with invalid scanResult List
+12-30 21:38:03.096 12146 12360 W ScanResultUtil: Empty or null ScanResult list
+12-30 21:38:03.096 12146 12360 W WifiService: Attempt to retrieve OsuProviders with invalid scanResult List
+12-30 21:38:03.131 12146 12159 W ScanResultUtil: Empty or null ScanResult list
+12-30 21:38:03.131 12146 12159 W WifiService: Attempt to retrieve WifiConfiguration with invalid scanResult List
+12-30 21:38:03.131 12146 12159 W ScanResultUtil: Empty or null ScanResult list
+12-30 21:38:03.132 12146 12159 E WifiService: Attempt to retrieve passpoint with invalid scanResult List
+12-30 21:38:03.132 12146 12159 W ScanResultUtil: Empty or null ScanResult list
+12-30 21:38:03.132 12146 12159 W WifiService: Attempt to retrieve OsuProviders with invalid scanResult List
+12-30 21:38:04.514 12079 12127 F libc    : Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 12127 (RegionSampling), pid 12079 (surfaceflinger)
+12-30 21:38:04.530 12524 13277 V SmsProvider: canReadRestrictedMessages=true
+12-30 21:38:06.500  3027  3027 I adbd    : adbd service requested 'shell,v2,raw:pm path com.android.chrome'
+12-30 21:38:06.570  3027  3027 I adbd    : adbd service requested 'shell,v2,raw:dumpsys package com.android.chrome'
