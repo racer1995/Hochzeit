@@ -22,9 +22,11 @@ jobs:
           U=$(python3 zusatz-test/geraet.py 2>>/tmp/aus/info.txt); xcrun simctl boot "$U"; xcrun simctl bootstatus "$U"
           xcrun simctl spawn "$U" defaults write com.apple.mobilesafari AllowRemoteAutomation -bool true || true
           npm i -g appium@4 > /tmp/npm.log 2>&1; appium driver install xcuitest >> /tmp/npm.log 2>&1; tail -3 /tmp/npm.log >> /tmp/aus/info.txt; appium --port 4444 --log-no-colors > /tmp/safaridriver.log 2>&1 &
+          # Hilfsprogramm vorab bauen, sonst läuft der erste Start in die Zeitgrenze
+          W=$(find ~/.appium -type d -name appium-webdriveragent | head -1); (cd "$W" && xcodebuild build-for-testing -project WebDriverAgent.xcodeproj -scheme WebDriverAgentRunner -destination "id=$U" -derivedDataPath /tmp/wda CODE_SIGNING_ALLOWED=NO > /tmp/wda.log 2>&1; tail -2 /tmp/wda.log >> /tmp/aus/info.txt)
           for i in $(seq 60); do curl -s http://127.0.0.1:4444/status > /dev/null && break; sleep 3; done
           set +e; export PORT=8123 WD=http://127.0.0.1:4444
-          export KNIPS="xcrun simctl io $U screenshot DATEI"; for A in light dark; do xcrun simctl ui "$U" appearance $A; sleep 3; node zusatz-test/browser.mjs ios android-test/seite /tmp/aus/$A "{\"appium:udid\":\"$U\",\"appium:newCommandTimeout\":900,\"appium:wdaLaunchTimeout\":280000}" 2>&1 | tee -a /tmp/aus/info.txt; done
+          export KNIPS="xcrun simctl io $U screenshot DATEI"; for A in light dark; do xcrun simctl ui "$U" appearance $A; sleep 3; node zusatz-test/browser.mjs ios android-test/seite /tmp/aus/$A "{\"appium:udid\":\"$U\",\"appium:newCommandTimeout\":900,\"appium:wdaLaunchTimeout\":240000,\"appium:usePrebuiltWDA\":true,\"appium:derivedDataPath\":\"/tmp/wda\"}" 2>&1 | tee -a /tmp/aus/info.txt; done
           sips -Z 1000 /tmp/aus/*/*.png > /dev/null 2>&1; grep -iE "error|fail" /tmp/safaridriver.log | tail -20 >> /tmp/aus/info.txt
       - name: Ergebnis ablegen
         if: always()
