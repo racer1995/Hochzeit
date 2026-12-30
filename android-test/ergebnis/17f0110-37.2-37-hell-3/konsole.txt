@@ -11,3 +11,7 @@
 20:12:16 [hell] Testproblem: Darstellung / quer: Breite, Leiste, Drehen verliert keine Eingaben (43s)  Zeitüberschreitung Runtime.evaluate
 20:12:16 wiederhole: quer: Breite, Leiste, Drehen verliert keine Eingaben
 20:12:25 [hell] nicht geprüft: Darstellung / quer: Breite, Leiste, Drehen verliert keine Eingaben (0s) Querformat hier nicht geprüft (Drehen bringt das simulierte Android zum Absturz)
+20:12:40 Chrome gestartet (com.android.chrome/com.google.android.apps.chrome.IntentDispatcher), Versuch 1
+20:12:45 Eichung hoch: links 0, oben 210, unten 2273, dpr 2.625, innen 786
+20:13:20 Eichung hoch: links 0, oben 210, unten 2273, dpr 2.625, innen 786
+20:13:30 [hell] bestanden: Große Schrift / Schrift 130 % (63s) Seite 411px breit, dpr 2.625, Text 17px | abgeschnittener Text: B.sr,B.sr
