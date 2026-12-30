@@ -145,5 +145,90 @@
    "hell-schnell-hoch.jpg"
   ],
   "s": 7
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Fotos",
+  "name": "Fotoreihe wischen",
+  "status": "bestanden",
+  "text": "Stationen 1 → 2 → 3 → 2 → 3 → 2",
+  "bilder": [
+   "hell-fotos-reihe.jpg"
+  ],
+  "s": 17
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Fotos",
+  "name": "Fotoreihe: kräftig wischen, je Wischer ein Foto",
+  "status": "bestanden",
+  "text": "Stationen 1 → 2 → 3 → 4 → 5",
+  "bilder": [],
+  "s": 10
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Fotos",
+  "name": "Fotoreihe: schnell nacheinander wischen, dann Pfeil und Punkte",
+  "status": "Fehler",
+  "text": "drei schnelle Wischer: 1 → 5 | Stationen 1 → 5 (drei Wischer) → 7 (Wischer + Pfeil) → 8 (Punkt 8) | Klicks: [object SVGAnimatedString]@1563, BUTTON@1563 | Rollenden: 1251, 1563, 1876, 1563, 2189",
+  "bilder": [
+   "hell-fotos-schnell.jpg"
+  ],
+  "s": 14
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Fotos",
+  "name": "Foto öffnen, Seite dahinter bleibt stehen, mit × schließen",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [
+   "hell-foto-gross.jpg"
+  ],
+  "s": 6
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Fotos",
+  "name": "Grafik „Wie alles begann“ groß öffnen, × und Zurück-Taste",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [
+   "hell-grafik-gross.jpg"
+  ],
+  "s": 10
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Fotos",
+  "name": "Foto mit der Zurück-Taste schließen",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [
+   "hell-foto-zurueck.jpg"
+  ],
+  "s": 7
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Fotos",
+  "name": "Zurück-Taste: Foto zweimal öffnen, danach normales Zurück",
+  "status": "bestanden",
+  "text": "normales Zurück danach: / 699",
+  "bilder": [],
+  "s": 26
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Fotos",
+  "name": "Foto im Ablauf (VIP-Pass) öffnen und schließen, auch quer",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [
+   "hell-vip-gross.jpg",
+   "hell-vip-quer.jpg"
+  ],
+  "s": 22
  }
 ]
