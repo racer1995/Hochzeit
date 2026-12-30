@@ -1,0 +1,45 @@
+[
+ {
+  "modus": "dunkel",
+  "gruppe": "Passwortseite",
+  "name": "hoch: Darstellung, nichts zu breit, bleibt hell",
+  "status": "bestanden",
+  "text": "Breite 411",
+  "bilder": [
+   "dunkel-passwort-hoch.jpg"
+  ],
+  "s": 6
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Passwortseite",
+  "name": "Feld antippen, Tastatur, falsches und richtiges Passwort",
+  "status": "bestanden",
+  "text": "Feld ganz sichtbar | Knopf neben Tastatur sichtbar",
+  "bilder": [
+   "dunkel-passwort-tastatur.jpg",
+   "dunkel-passwort-falsch.jpg",
+   "dunkel-passwort-funkelspur.jpg",
+   "dunkel-start.jpg"
+  ],
+  "s": 24
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Passwortseite",
+  "name": "quer: alles ohne Scrollen sichtbar",
+  "status": "nicht geprüft",
+  "text": "Querformat hier nicht geprüft (Drehen bringt das simulierte Android zum Absturz)",
+  "bilder": [],
+  "s": 4
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Passwortseite",
+  "name": "quer: mit Tastatur",
+  "status": "nicht geprüft",
+  "text": "Querformat hier nicht geprüft (Drehen bringt das simulierte Android zum Absturz)",
+  "bilder": [],
+  "s": 0
+ }
+]
