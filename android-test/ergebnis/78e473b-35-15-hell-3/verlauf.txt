@@ -3,3 +3,17 @@
 14:00:13 Weg für Bildschirmfotos: 0
 14:00:13 Android 15 (API 35) sdk_gphone64_x86_64 · Chrome 124.0.6367.219 · Bildschirm 1080x2400, Physical density: 420 · Bedienung 0 (0 = Knöpfe, 2 = Gesten) · Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36 · 
 14:00:24 Simulator läuft flüssig
+14:01:28 [hell] Fehler: Personen und Anrede / Paar: Zeile, Meldungen und Bestätigung mit Namen (63s) eine Person: Bestätigung nicht im Bild | 1 + 1: Bestätigung nicht im Bild | Absage: Bestätigung nicht im Bild
+14:01:45 Tipp (document.querySelectorAll('.gl-pp .gl-c: etwas liegt darüber
+14:02:55 nach Problem: Chrome neu starten
+14:03:05 Chrome gestartet (com.android.chrome/com.google.android.apps.chrome.IntentDispatcher), Versuch 1
+14:03:10 Eichung hoch: links 0, oben 282, unten 2275, dpr 2.625, innen 759
+14:03:19 [hell] Testproblem: Personen und Anrede / Einzelgast: allein, nur Begleitung, zusammen, ändern (111s)  Tippen kommt nicht an
+14:03:19 wiederhole: Einzelgast: allein, nur Begleitung, zusammen, ändern
+14:03:44 Tipp (document.querySelectorAll('.gl-pp .gl-c: etwas liegt darüber
+14:06:33 nach Problem: Chrome neu starten
+14:06:43 Chrome gestartet (com.android.chrome/com.google.android.apps.chrome.IntentDispatcher), Versuch 1
+14:06:48 Eichung hoch: links 0, oben 282, unten 2275, dpr 2.625, innen 759
+14:06:56 [hell] Testproblem: Personen und Anrede / Einzelgast: allein, nur Begleitung, zusammen, ändern (209s)  Tippen kommt nicht an
+14:07:24 [hell] Fehler: Personen und Anrede / Mehrere mit Begleitung: nur die Begleitung geht nicht (27s) eine Person: Bestätigung nicht im Bild
+14:07:36 [hell] bestanden: Personen und Anrede / Plus, Fotopfeile und Buchstabe sitzen mittig (13s) {"plus":[0,0],"links":[0,0],"rechts":[0,0]}
