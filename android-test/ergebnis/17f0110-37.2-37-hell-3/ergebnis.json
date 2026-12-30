@@ -69,5 +69,22 @@
    "hell-gross-Schrift200-tastatur.jpg"
   ],
   "s": 88
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Große Schrift",
+  "name": "Anzeige größte Stufe",
+  "status": "bestanden",
+  "text": "Seite 316px breit, dpr 3.4125001430511475, Text 17px | abgeschnittener Text: B.sr,B.sr",
+  "bilder": [
+   "hell-gross-AnzeigegrteStufe-passwort.jpg",
+   "hell-gross-AnzeigegrteStufe-start.jpg",
+   "hell-gross-AnzeigegrteStufe-geschichte.jpg",
+   "hell-gross-AnzeigegrteStufe-ablauf.jpg",
+   "hell-gross-AnzeigegrteStufe-rsvp.jpg",
+   "hell-gross-AnzeigegrteStufe-kontakt.jpg",
+   "hell-gross-AnzeigegrteStufe-tastatur.jpg"
+  ],
+  "s": 61
  }
 ]
