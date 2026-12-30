@@ -29,3 +29,7 @@
 17:22:27 Eichung quer: links 135, oben 220, unten 1081, dpr 2.625, innen 328
 17:22:33 Eichung hoch: links 0, oben 282, unten 2275, dpr 2.625, innen 759
 17:22:33 [hell] bestanden: Darstellung / quer: Breite, Leiste, Drehen verliert keine Eingaben (10s) 
+17:22:48 Chrome gestartet (com.android.chrome/com.google.android.apps.chrome.IntentDispatcher), Versuch 1
+17:22:53 Eichung hoch: links 0, oben 282, unten 2275, dpr 2.625, innen 759
+17:23:22 Eichung hoch: links 0, oben 282, unten 2275, dpr 2.625, innen 759
+17:23:32 [hell] bestanden: Große Schrift / Schrift 130 % (56s) Seite 412px breit, dpr 2.625, Text 21.3px | abgeschnittener Text: B.sr,B.sr
