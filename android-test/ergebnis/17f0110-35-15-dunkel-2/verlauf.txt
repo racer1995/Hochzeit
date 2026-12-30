@@ -10,3 +10,19 @@
 20:10:21 [dunkel] bestanden: Anmeldung ohne Link / Tastatur schließen: kein Leerraum, Seite bleibt (3s) 
 20:10:31 [dunkel] bestanden: Anmeldung ohne Link / Senden: erst Fehler vom Server, dann erneut (10s) 
 20:10:57 [dunkel] bestanden: Anmeldung ohne Link / Ohne Link: Verbindung reißt dreimal ab, Hinweis, dann erneut (26s) 
+20:11:17 [dunkel] bestanden: Persönlicher Link / Link öffnen, Willkommenskarte, schließen, wieder öffnen (18s) 
+20:11:43 [dunkel] bestanden: Persönlicher Link / Fehler vom Server: Meldung ganz im Bild, dann erneut senden (26s) 
+20:13:43 [dunkel] bestanden: Persönlicher Link / Neu laden: jeder Abschnitt dreimal, Einladung bleibt offen und an derselben Stelle (120s) #geschichte 0→0,0,0, #ablauf 24→24,24,24, #orte 24→24,24,24, #rsvp 24→24,24,24, #geschenke 24→24,24,24, #kontakt 24→24,24,25, #fragen 24→24,24,25
+20:14:01 [dunkel] bestanden: Persönlicher Link / Neu laden: gleich danach selbst scrollen springt nicht zurück (18s) 4412 → 3792 → 3792
+20:14:23 [dunkel] bestanden: Persönlicher Link / Karte beim ersten Besuch: Zurück ohne vorheriges Antippen (22s) verlässt die Einladung (bekannte Grenze älterer Browser)
+20:14:28 [dunkel] bestanden: Persönlicher Link / Willkommenskarte mit der Zurück-Taste schließen (5s) 
+20:14:53 [dunkel] bestanden: Persönlicher Link / Familie: Alter des Kindes, Absenden, Antwort ändern (24s) 
+20:15:18 [dunkel] bestanden: Persönlicher Link / Link: ein Aussetzer, Seite wiederholt von selbst (25s) 
+20:15:42 [dunkel] bestanden: Persönlicher Link / Link: dreimal Abriss beim Ändern, Hinweis, dann erneut (24s) 
+20:16:09 [dunkel] bestanden: Persönlicher Link / Link: Google braucht 14 Sekunden, Animation läuft durch (28s) Lichter 3→5, 21 Bilder/s
+20:16:29 [dunkel] bestanden: Persönlicher Link / Sende-Animation ganz im Bild: Knopf halb unter der Leiste (20s) Knopf halb unter der Leiste: ganz zu sehen ab 287 ms
+20:16:51 [dunkel] bestanden: Persönlicher Link / Sende-Animation ganz im Bild: Tastatur offen (23s) Tastatur offen: ganz zu sehen ab 634 ms
+20:17:11 Eichung quer: links 135, oben 220, unten 1081, dpr 2.625, innen 328
+20:17:20 Eichung hoch: links 0, oben 282, unten 2275, dpr 2.625, innen 759
+20:17:24 [dunkel] bestanden: Persönlicher Link / Sende-Animation ganz im Bild: Drehen während des Sendens (33s) Drehen während des Sendens: ganz zu sehen ab 425 ms
+20:17:52 [dunkel] bestanden: Persönlicher Link / Einzelgast mit Begleitung: Name fehlt, dann eintragen (28s) 
