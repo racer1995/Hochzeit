@@ -1,0 +1,39 @@
+20:57:14 AUF light.html
+20:57:14 light.html Mitte [41, 39, 33]
+20:57:14 ADAPTIV BEWIESEN
+20:57:22 AUF seite.html?gast&zu&l0
+20:57:28 TIPP Punkt 1 45,107
+20:57:32 BILD adaptiv-l-01-grafik-beschriftung oben [139, 138, 135] mitte [253, 253, 253]
+20:57:39 AUF seite.html?gast&zu&l1&zeig=1
+20:57:40 BILD adaptiv-l-02-link-1 oben [139, 138, 135] mitte [105, 121, 101]
+20:57:44 TIPP Link 1 106,418
+20:57:48 OK Link 1 öffnet Ziel 1
+20:57:49 BILD adaptiv-l-03-ziel oben [60, 77, 52] mitte [60, 77, 53]
+20:57:56 AUF seite.html?gast&zu&l2&zeig=2
+20:57:57 BILD adaptiv-l-04-link-2 oben [139, 138, 135] mitte [105, 121, 101]
+20:58:01 TIPP Link 2 248,419
+20:58:05 OK Link 2 öffnet Ziel 2
+20:58:13 AUF seite.html?gast&zu&l3&zeig=3
+20:58:14 BILD adaptiv-l-05-link-3 oben [139, 138, 135] mitte [105, 121, 101]
+20:58:17 TIPP Link 3 106,418
+20:58:22 OK Link 3 öffnet Ziel 3
+20:58:29 AUF seite.html?gast&zu&l4&zeig=4
+20:58:30 BILD adaptiv-l-06-link-4 oben [139, 138, 135] mitte [105, 121, 101]
+20:58:34 TIPP Link 4 248,419
+20:58:38 OK Link 4 öffnet Ziel 4
+20:58:46 AUF seite.html?gast&zu&l5&zeig=5
+20:58:47 BILD adaptiv-l-07-link-5 oben [139, 138, 135] mitte [255, 255, 255]
+20:58:51 TIPP Link 5 211,419
+20:58:55 OK Link 5 öffnet Ziel 5
+20:59:02 AUF seite.html?gast&zu&l6&zeig=6
+20:59:04 BILD adaptiv-l-08-link-6 oben [0, 0, 0] mitte [0, 0, 0]
+20:59:10 TIPP Link 6 284,419
+20:59:14 OK Link 6 öffnet Ziel 6
+20:59:21 AUF seite.html?gast&zu&l7&zeig=7
+20:59:22 BILD adaptiv-l-09-link-7 oben [139, 138, 135] mitte [255, 255, 255]
+20:59:26 TIPP Link 7 59,419
+20:59:30 OK Link 7 öffnet Ziel 7
+20:59:37 AUF seite.html?gast&zu&l8&zeig=8
+20:59:39 BILD adaptiv-l-10-link-8 oben [139, 138, 135] mitte [255, 255, 255]
+20:59:43 TIPP Link 8 239,418
+20:59:47 OK Link 8 öffnet Ziel 8

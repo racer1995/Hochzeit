@@ -1,0 +1,27 @@
+21:08:52 AUF light.html
+21:08:53 light.html Mitte [41, 39, 33]
+21:08:53 ADAPTIV BEWIESEN
+21:09:01 AUF seite.html?gast&zu&ziel=ort-1&w1
+21:09:01 BILD adaptiv-w-01-wegweiser-1 oben [139, 138, 135] mitte [198, 40, 40]
+21:09:05 TIPP Ort 1 201,418
+21:09:07 OK Ort 1 groß
+21:09:07 BILD adaptiv-w-02-wegweiser-1-gross oben [139, 138, 135] mitte [198, 40, 40]
+21:09:09 TIPP Foto zu 367,127
+21:09:11 OK Ort 1 wieder zu
+21:09:12 BILD adaptiv-w-03-wegweiser-1-zu oben [139, 138, 135] mitte [198, 40, 40]
+21:09:18 AUF seite.html?gast&zu&ziel=ort-2&w2
+21:09:19 BILD adaptiv-w-04-wegweiser-2 oben [139, 138, 135] mitte [198, 40, 40]
+21:09:21 TIPP Ort 2 201,418
+21:09:24 OK Ort 2 groß
+21:09:24 BILD adaptiv-w-05-wegweiser-2-gross oben [139, 138, 135] mitte [198, 40, 40]
+21:09:27 OK Ort 2 wieder zu
+21:09:27 BILD adaptiv-w-06-wegweiser-2-zu oben [139, 138, 135] mitte [198, 40, 40]
+21:09:33 AUF seite.html?gast&zu&ziel=ort-1&w3
+21:09:38 ZIEH 0.5,0.52 -> 0.5,0.32
+21:09:39 OK Wischen öffnet kein Foto
+21:09:47 AUF seite.html?gast&zu&ziel=vip&langsam=1
+21:09:48 BILD adaptiv-w-07-vip-laedt-1 oben [139, 138, 135] mitte [48, 46, 42]
+21:09:48 BILD adaptiv-w-08-vip-laedt-2 oben [139, 138, 135] mitte [48, 46, 42]
+21:09:55 BILD adaptiv-w-09-vip-da oben [139, 138, 135] mitte [198, 40, 40]
+21:10:06 AUF seite.html?gast&zu&anrede
+21:10:07 BILD adaptiv-w-10-anrede oben [139, 138, 135] mitte [244, 239, 229]

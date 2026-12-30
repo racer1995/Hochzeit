@@ -1,0 +1,61 @@
+21:24:59 AUF light.html
+21:24:59 light.html Mitte [41, 39, 33]
+21:24:59 ADAPTIV BEWIESEN
+21:25:04 AUF seite.html?gast&zu&s
+21:25:04 BILD adaptiv-s-01-gruss-wiederkommen oben [139, 138, 135] mitte [244, 239, 229]
+21:25:12 BILD adaptiv-s-02-wisch-ab1-1 oben [139, 138, 135] mitte [243, 236, 224]
+21:25:12 BILD adaptiv-s-03-wisch-ab1-2 oben [139, 138, 135] mitte [243, 236, 224]
+21:25:12 BILD adaptiv-s-04-wisch-ab1-3 oben [139, 138, 135] mitte [243, 236, 224]
+21:25:16 BILD adaptiv-s-05-wisch-ab2-1 oben [139, 138, 135] mitte [255, 255, 255]
+21:25:16 BILD adaptiv-s-06-wisch-ab2-2 oben [139, 138, 135] mitte [255, 255, 255]
+21:25:16 BILD adaptiv-s-07-wisch-ab2-3 oben [139, 138, 135] mitte [255, 255, 255]
+21:25:18 BILD adaptiv-s-08-wisch-ab3-1 oben [139, 138, 135] mitte [255, 255, 255]
+21:25:18 BILD adaptiv-s-09-wisch-ab3-2 oben [139, 138, 135] mitte [255, 255, 255]
+21:25:19 BILD adaptiv-s-10-wisch-ab3-3 oben [139, 138, 135] mitte [255, 255, 255]
+21:25:20 BILD adaptiv-s-11-wisch-ab4-1 oben [139, 138, 135] mitte [255, 255, 255]
+21:25:20 BILD adaptiv-s-12-wisch-ab4-2 oben [139, 138, 135] mitte [255, 255, 255]
+21:25:20 BILD adaptiv-s-13-wisch-ab4-3 oben [139, 138, 135] mitte [255, 255, 255]
+21:25:23 BILD adaptiv-s-14-eingeklappt oben [139, 138, 135] mitte [255, 255, 255]
+21:25:25 ZIEH 0.03,0.75 -> 0.03,0.35
+21:25:30 TIPP Menue links 23,93
+21:25:36 TIPP Punkt 2 131,107
+21:25:39 BILD adaptiv-s-15-sprung-eingeklappt-2 oben [139, 138, 135] mitte [83, 79, 72]
+21:25:43 ZIEH 0.03,0.75 -> 0.03,0.35
+21:25:48 TIPP Punkt 4 316,107
+21:25:50 BILD adaptiv-s-16-sprung-eingeklappt-4 oben [139, 138, 135] mitte [255, 255, 255]
+21:25:55 ZIEH 0.03,0.75 -> 0.03,0.35
+21:25:59 TIPP Menue rechts 379,98
+21:26:05 TIPP Punkt 6 266,113
+21:26:08 BILD adaptiv-s-17-sprung-eingeklappt-6 oben [139, 138, 135] mitte [255, 255, 255]
+21:26:12 ZIEH 0.03,0.75 -> 0.03,0.35
+21:26:17 TIPP Menue links 23,93
+21:26:23 TIPP Menue links 23,93
+21:26:30 TIPP Punkt 1 45,107
+21:26:32 BILD adaptiv-s-18-sprung-eingeklappt-1 oben [139, 138, 135] mitte [253, 253, 253]
+21:26:44 BILD adaptiv-s-19-wisch-auf1-1 oben [139, 138, 135] mitte [243, 236, 224]
+21:26:44 BILD adaptiv-s-20-wisch-auf1-2 oben [139, 138, 135] mitte [243, 236, 224]
+21:26:44 BILD adaptiv-s-21-wisch-auf1-3 oben [139, 138, 135] mitte [243, 236, 224]
+21:26:48 BILD adaptiv-s-22-wisch-auf2-1 oben [139, 138, 135] mitte [236, 229, 217]
+21:26:48 BILD adaptiv-s-23-wisch-auf2-2 oben [139, 138, 135] mitte [236, 229, 217]
+21:26:49 BILD adaptiv-s-24-wisch-auf2-3 oben [139, 138, 135] mitte [236, 229, 217]
+21:26:51 BILD adaptiv-s-25-wisch-auf3-1 oben [139, 138, 135] mitte [244, 239, 229]
+21:26:51 BILD adaptiv-s-26-wisch-auf3-2 oben [139, 138, 135] mitte [244, 239, 229]
+21:26:52 BILD adaptiv-s-27-wisch-auf3-3 oben [139, 138, 135] mitte [244, 239, 229]
+21:26:59 AUF seite.html?gast&zu&s&rot
+21:27:00 BILD adaptiv-s-28-rot-oben oben [139, 138, 135] mitte [244, 239, 229]
+21:27:04 BILD adaptiv-s-29-rot-ab1-1 oben [141, 0, 0] mitte [243, 236, 224]
+21:27:06 BILD adaptiv-s-30-rot-ab1-2 oben [141, 0, 0] mitte [243, 236, 224]
+21:27:10 BILD adaptiv-s-31-rot-ab2-1 oben [141, 0, 0] mitte [255, 255, 255]
+21:27:12 BILD adaptiv-s-32-rot-ab2-2 oben [141, 0, 0] mitte [255, 255, 255]
+21:27:13 BILD adaptiv-s-33-rot-ab3-1 oben [141, 0, 0] mitte [255, 255, 255]
+21:27:16 BILD adaptiv-s-34-rot-ab3-2 oben [141, 0, 0] mitte [255, 255, 255]
+21:27:17 BILD adaptiv-s-35-rot-ab4-1 oben [141, 0, 0] mitte [255, 255, 255]
+21:27:19 BILD adaptiv-s-36-rot-ab4-2 oben [141, 0, 0] mitte [255, 255, 255]
+21:27:20 BILD adaptiv-s-37-rot-ab5-1 oben [141, 0, 0] mitte [248, 245, 239]
+21:27:22 BILD adaptiv-s-38-rot-ab5-2 oben [141, 0, 0] mitte [248, 245, 239]
+21:27:26 BILD adaptiv-s-39-rot-auf1-1 oben [141, 0, 0] mitte [244, 241, 235]
+21:27:28 BILD adaptiv-s-40-rot-auf1-2 oben [141, 0, 0] mitte [244, 241, 235]
+21:27:32 BILD adaptiv-s-41-rot-auf2-1 oben [141, 0, 0] mitte [255, 255, 255]
+21:27:34 BILD adaptiv-s-42-rot-auf2-2 oben [141, 0, 0] mitte [255, 255, 255]
+21:27:36 BILD adaptiv-s-43-rot-auf3-1 oben [139, 138, 135] mitte [244, 239, 229]
+21:27:39 BILD adaptiv-s-44-rot-auf3-2 oben [139, 138, 135] mitte [244, 239, 229]

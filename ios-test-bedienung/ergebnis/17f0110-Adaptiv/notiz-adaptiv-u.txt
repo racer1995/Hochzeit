@@ -1,0 +1,15 @@
+21:21:43 AUF light.html
+21:21:44 light.html Mitte [41, 39, 33]
+21:21:44 ADAPTIV BEWIESEN
+21:21:51 AUF seite.html?gast&u
+21:21:51 BILD adaptiv-u-01-willkommen oben [139, 138, 135] mitte [251, 248, 242]
+21:21:55 ZIEH 0.03,0.8 -> 0.03,0.4
+21:21:57 TIPP Weiter 201,569
+21:21:59 BILD adaptiv-u-02-willkommen-zu oben [139, 138, 135] mitte [251, 248, 242]
+21:22:02 ZIEH 0.5,0.7 -> 0.5,0.4
+21:22:03 BILD adaptiv-u-03-danach-scrollen oben [139, 138, 135] mitte [255, 255, 255]
+21:22:05 TIPP Umschlag 373,155
+21:22:07 BILD adaptiv-u-04-umschlag-auf oben [139, 138, 135] mitte [251, 248, 242]
+21:22:09 TIPP Zu 341,287
+21:22:14 ZIEH 0.5,0.7 -> 0.5,0.4
+21:22:14 BILD adaptiv-u-05-umschlag-zu oben [139, 138, 135] mitte [255, 255, 255]
