@@ -23,3 +23,20 @@ system-images;android-37.2;google_apis_playstore;x86_64
 system-images;android-37.2;google_apis_playstore_ps16k;x86_64
 system-images;android-37.2;google_apis_ps16k;x86_64
 13:52:45 Auftrag: system-images;android-37.2;google_apis_playstore;x86_64, Grafik swiftshader_indirect
+GLDMA = on
+GLDMA2 = on
+GLDirectMem = off
+Vulkan = off
+13:52:53 lade system-images;android-37.2;google_apis_playstore;x86_64
+13:59:49 system-images;android-37.2;google_apis_playstore;x86_64 startet nicht
+Otherwise check for a confirmation dialog on your device.'
+WARNING      | adb command '/usr/local/lib/android/sdk/platform-tools/adb -s emulator-5554 shell am broadcast -a com.android.emulator.multidisplay.START -n com.android.emulator.multidisplay/.MultiDisplayServiceReceiver --user 0 ' failed: 'adb: device unauthorized.
+This adb server's $ADB_VENDOR_KEYS is not set
+Try 'adb kill-server' if that seems wrong.
+Otherwise check for a confirmation dialog on your device.'
+GLDMA = on
+GLDMA2 = on
+GLDirectMem = off
+Vulkan = off
+13:59:56 lade system-images;android-37.2;google_apis_playstore;x86_64
+14:00:44 Android läuft, warte auf Chrome (Version: ImageMagick 6.9.12-98 Q16 x86_6)
