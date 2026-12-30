@@ -25,3 +25,28 @@ dunkel-ende.mp4: 1533 Bilder, Leiste endet bei 120.9 bis 175.4, ohne Leiste (Lad
     bei 3.26s: Lücke 28.1, Überdeckung 0.0
     bei 3.37s: Lücke 28.1, Überdeckung 0.0
     bei 3.47s: Lücke 28.1, Überdeckung 0.0
+dunkel-ende.mp4: 1533 Bilder, 1121 verschiedene, größter Rollweg je Bild 44 % der Höhe, nicht vergleichbar 1
+  FLIMMERN bei 2.47s, 2 Bild(er) lang, 41 Punkte bei x 89 % y 47 %, rollender Inhalt
+  FLIMMERN bei 2.48s, 3 Bild(er) lang, 50 Punkte bei x 20 % y 94 %, rollender Inhalt
+  FLIMMERN bei 2.64s, 2 Bild(er) lang, 73 Punkte bei x 37 % y 85 %, rollender Inhalt
+  FLIMMERN bei 2.70s, 2 Bild(er) lang, 559 Punkte bei x 49 % y 57 %, rollender Inhalt
+  FLIMMERN bei 2.82s, 3 Bild(er) lang, 76 Punkte bei x 90 % y 61 %, rollender Inhalt
+  FLIMMERN bei 13.48s, 1 Bild(er) lang, 118 Punkte bei x 17 % y 93 %, rollender Inhalt
+  FLIMMERN bei 14.58s, 1 Bild(er) lang, 285 Punkte bei x 46 % y 17 %, rollender Inhalt
+  FLIMMERN bei 14.71s, 2 Bild(er) lang, 1154 Punkte bei x 49 % y 91 %, rollender Inhalt
+  FLIMMERN bei 15.08s, 1 Bild(er) lang, 272 Punkte bei x 50 % y 91 %, rollender Inhalt
+  FLIMMERN bei 15.09s, 1 Bild(er) lang, 286 Punkte bei x 50 % y 91 %, rollender Inhalt
+  FLIMMERN bei 15.10s, 1 Bild(er) lang, 284 Punkte bei x 50 % y 91 %, rollender Inhalt
+  FLIMMERN bei 15.12s, 1 Bild(er) lang, 329 Punkte bei x 50 % y 91 %, rollender Inhalt
+  FLIMMERN bei 15.14s, 1 Bild(er) lang, 307 Punkte bei x 49 % y 91 %, rollender Inhalt
+  FLIMMERN bei 15.15s, 1 Bild(er) lang, 299 Punkte bei x 50 % y 91 %, rollender Inhalt
+  FLIMMERN bei 15.17s, 1 Bild(er) lang, 378 Punkte bei x 50 % y 91 %, rollender Inhalt
+  FLIMMERN bei 15.18s, 1 Bild(er) lang, 285 Punkte bei x 50 % y 91 %, rollender Inhalt
+  FLIMMERN bei 15.21s, 1 Bild(er) lang, 443 Punkte bei x 50 % y 91 %, rollender Inhalt
+  FLIMMERN bei 15.22s, 1 Bild(er) lang, 418 Punkte bei x 50 % y 91 %, rollender Inhalt
+  FLIMMERN bei 15.24s, 1 Bild(er) lang, 394 Punkte bei x 50 % y 91 %, rollender Inhalt
+  FLIMMERN bei 15.26s, 1 Bild(er) lang, 95 Punkte bei x 50 % y 95 %, rollender Inhalt
+  Ergebnis: 44 Fundstellen
+IOServiceMatchingfailed for: AppleM2ScalerParavirtDriver
+avconvert completed with error:0.
+
