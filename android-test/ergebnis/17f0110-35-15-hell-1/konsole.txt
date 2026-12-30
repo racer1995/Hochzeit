@@ -22,3 +22,13 @@
 20:15:41 [hell] bestanden: Menüleiste / Leiste seitlich wischen, Seite bleibt stehen (3s) 
 20:16:08 [hell] bestanden: Menüleiste / Zurück-Taste nach einem Sprung (27s) vorher 699, Sprung 4395, zurück 699
 20:16:15 [hell] bestanden: Menüleiste / schnelles Wischen: Leiste bleibt oben (7s) 58 Einzelbilder gemessen
+20:16:56 [hell] bestanden: Fotos / Fotoreihe wischen (17s) Stationen 1 → 2 → 3 → 2 → 3 → 2
+20:17:06 [hell] bestanden: Fotos / Fotoreihe: kräftig wischen, je Wischer ein Foto (10s) Stationen 1 → 2 → 3 → 4 → 5
+20:17:20 [hell] Fehler: Fotos / Fotoreihe: schnell nacheinander wischen, dann Pfeil und Punkte (14s) drei schnelle Wischer: 1 → 6 | Stationen 1 → 6 (drei Wischer) → 8 (Wischer + Pfeil) → 8 (Punkt 8) | Klicks: [object SVGAnimatedString]@1876, BUTTON@1876 | Rollenden: 1563, 1876, 2189, 1876, 2189
+20:17:26 [hell] bestanden: Fotos / Foto öffnen, Seite dahinter bleibt stehen, mit × schließen (6s) 
+20:17:37 [hell] bestanden: Fotos / Grafik „Wie alles begann“ groß öffnen, × und Zurück-Taste (10s) 
+20:17:43 [hell] bestanden: Fotos / Foto mit der Zurück-Taste schließen (7s) 
+20:18:09 [hell] bestanden: Fotos / Zurück-Taste: Foto zweimal öffnen, danach normales Zurück (25s) normales Zurück danach: / 699
+20:18:27 Eichung quer: links 135, oben 220, unten 1081, dpr 2.625, innen 328
+20:18:31 [hell] bestanden: Fotos / Foto im Ablauf (VIP-Pass) öffnen und schließen, auch quer (22s) 
+20:18:35 Eichung hoch: links 0, oben 282, unten 2275, dpr 2.625, innen 759
