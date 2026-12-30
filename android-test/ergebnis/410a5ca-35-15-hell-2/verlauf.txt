@@ -24,3 +24,8 @@
 17:20:37 Eichung hoch: links 0, oben 282, unten 2275, dpr 2.625, innen 759
 17:20:41 [hell] bestanden: Persönlicher Link / Sende-Animation ganz im Bild: Drehen während des Sendens (34s) Drehen während des Sendens: ganz zu sehen ab 428 ms
 17:21:10 [hell] bestanden: Persönlicher Link / Einzelgast mit Begleitung: Name fehlt, dann eintragen (28s) 
+17:21:50 [hell] bestanden: Darstellung / ganze Seite: nichts zu breit, überall hell (16s) abgeschnittener Text: B.sr,B.sr | Breite 412
+17:22:23 [hell] bestanden: Darstellung / Themen-Knöpfe bei Fragen, Aufklappen, Anrufen (33s) nach „Anrufen“ offen: com.google.android.dialer
+17:22:27 Eichung quer: links 135, oben 220, unten 1081, dpr 2.625, innen 328
+17:22:33 Eichung hoch: links 0, oben 282, unten 2275, dpr 2.625, innen 759
+17:22:33 [hell] bestanden: Darstellung / quer: Breite, Leiste, Drehen verliert keine Eingaben (10s) 
