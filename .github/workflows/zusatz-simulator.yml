@@ -25,8 +25,33 @@ jobs:
           S="$(xcode-select -p)/Applications/Simulator.app"; /System/Library/Frameworks/CoreServices.framework/Frameworks/LaunchServices.framework/Support/lsregister -f "$S"; open "$S" --args -CurrentDeviceUDID "$U"; sleep 15
           sudo safaridriver --enable; safaridriver -p 4444 > /tmp/safaridriver.log 2>&1 &
           sleep 4; set +e; export PORT=8123 WD=http://127.0.0.1:4444
-          for A in light dark; do xcrun simctl ui "$U" appearance $A; sleep 3; node zusatz-test/browser.mjs ios android-test/seite /tmp/aus/$A "{\"safari:deviceUDID\":\"$U\"}" 2>&1 | tee -a /tmp/aus/info.txt; done
+          export KNIPS="xcrun simctl io $U screenshot DATEI"; for A in light dark; do xcrun simctl ui "$U" appearance $A; sleep 3; node zusatz-test/browser.mjs ios android-test/seite /tmp/aus/$A "{\"safari:deviceUDID\":\"$U\"}" 2>&1 | tee -a /tmp/aus/info.txt; done
           sips -Z 1000 /tmp/aus/*/*.png > /dev/null 2>&1; tail -20 /tmp/safaridriver.log >> /tmp/aus/info.txt
+      - name: Ergebnis ablegen
+        if: always()
+        run: |
+          Z=zusatz-test/ergebnis/${GITHUB_SHA:0:7}-${{ github.job }}${{ matrix.name && format('-{0}', matrix.name) || '' }}; mkdir -p "$Z"; cp -R /tmp/aus/. "$Z"/ || true
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A "$Z"; git commit -qm "Zusatztest: $Z" || exit 0
+          for i in 1 2 3 4 5 6; do git pull -q --rebase origin "$GITHUB_REF_NAME" && git push -q origin HEAD:"$GITHUB_REF_NAME" && break; sleep 7; done
+  mac:
+    # Bilder aus Safari am Mac waren im ersten Lauf leer: hier zusätzlich echte Bildschirmfotos und eine einfache Vergleichsseite
+    strategy: { fail-fast: false, matrix: { include: [ { name: neu, runner: macos-26 }, { name: alt, runner: macos-15 } ] } }
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v5
+      - name: Test
+        run: |
+          mkdir -p /tmp/aus; { sw_vers; safaridriver --version; } > /tmp/aus/info.txt 2>&1
+          sudo safaridriver --enable; safaridriver -p 4444 > /tmp/safaridriver.log 2>&1 &
+          sleep 4; set +e; export PORT=8123 WD=http://127.0.0.1:4444
+          (cd android-test/seite && python3 -m http.server 8199 > /dev/null 2>&1) & sleep 1
+          S=$(curl -s $WD/session -H 'content-type: application/json' -d '{"capabilities":{"alwaysMatch":{"browserName":"safari"}}}' | python3 -c "import json,sys;print(json.load(sys.stdin)['value']['sessionId'])")
+          for P in kontrolle index; do curl -s $WD/session/$S/url -H 'content-type: application/json' -d "{\"url\":\"http://localhost:8199/$P.html\"}" > /dev/null; sleep 5; screencapture -x /tmp/aus/schirm-$P.png; curl -s $WD/session/$S/screenshot | python3 -c "import json,sys,base64;open('/tmp/aus/treiber-$P.png','wb').write(base64.b64decode(json.load(sys.stdin)['value']))"; done
+          curl -s -X DELETE $WD/session/$S > /dev/null
+          KNIPS="screencapture -x DATEI" BREITEN='[[1180,820]]' node zusatz-test/browser.mjs safari android-test/seite /tmp/aus/hell 2>&1 | tail -5
+          sips -Z 1300 /tmp/aus/*/echt*.png > /dev/null 2>&1
       - name: Ergebnis ablegen
         if: always()
         run: |
