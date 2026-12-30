@@ -38,3 +38,4 @@
 14:05:00 Chrome-Start 1 misslungen: com.android.chrome/com.google.android.apps.chrome.IntentDispatcher Starting: Intent { act=android.intent.action.VIEW dat=http://localhost:8123/... flg=0x10000020 cmp=com.android.chrome/com.google.android.apps.chrome.IntentDispatcher } · system_server 27990
 14:05:22 Chrome gestartet (com.android.chrome/com.google.android.apps.chrome.IntentDispatcher), Versuch 2
 14:05:27 Eichung hoch: links 0, oben 210, unten 2273, dpr 2.625, innen 786
+14:05:29 FERTIG 6 von 7
