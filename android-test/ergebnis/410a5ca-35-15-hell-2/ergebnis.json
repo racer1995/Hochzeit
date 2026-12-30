@@ -275,5 +275,22 @@
    "hell-gross-Schrift130-tastatur.jpg"
   ],
   "s": 56
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Große Schrift",
+  "name": "Schrift 200 %",
+  "status": "bestanden",
+  "text": "Seite 412px breit, dpr 2.625, Text 32.5px | abgeschnittener Text: B.sr,B.sr",
+  "bilder": [
+   "hell-gross-Schrift200-passwort.jpg",
+   "hell-gross-Schrift200-start.jpg",
+   "hell-gross-Schrift200-geschichte.jpg",
+   "hell-gross-Schrift200-ablauf.jpg",
+   "hell-gross-Schrift200-rsvp.jpg",
+   "hell-gross-Schrift200-kontakt.jpg",
+   "hell-gross-Schrift200-tastatur.jpg"
+  ],
+  "s": 54
  }
 ]
