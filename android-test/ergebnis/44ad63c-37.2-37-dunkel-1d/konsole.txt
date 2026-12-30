@@ -13,3 +13,13 @@
 22:35:41 [dunkel] bestanden: Passwortseite / Feld antippen, Tastatur, falsches und richtiges Passwort (25s) Feld ganz sichtbar | Knopf neben Tastatur sichtbar
 22:35:44 [dunkel] nicht geprüft: Passwortseite / quer: alles ohne Scrollen sichtbar (4s) Querformat hier nicht geprüft (Drehen bringt das simulierte Android zum Absturz)
 22:35:44 [dunkel] nicht geprüft: Passwortseite / quer: mit Tastatur (0s) Querformat hier nicht geprüft (Drehen bringt das simulierte Android zum Absturz)
+22:36:21 [dunkel] bestanden: Menüleiste / alle Sprungziele, Adressleiste sichtbar (27s) Abstand Überschrift zu Leiste: #geschichte 61, #ablauf 17, #orte 17, #rsvp 17, #geschenke 17, #kontakt 17, #fragen 17
+22:36:58 Tipp (document.querySelectorAll('nav li a')[6: etwas liegt darüber
+22:37:01 [dunkel] bestanden: Menüleiste / alle Sprungziele, Adressleiste eingeklappt (40s) Abstand Überschrift zu Leiste: #geschichte 17, #ablauf 17, #orte 17, #rsvp 17, #geschenke 17, #kontakt 17, #fragen 17
+22:38:01 [dunkel] bestanden: Menüleiste / Sprung zur Anmeldung zehnmal direkt nach dem Wischen (60s) Abstand: 17, 17, 4223, 17, 4221, 17, 4234, 17, 4218, 17 | 4-mal hat das Tippen nur das Ausrollen gestoppt (normal bei Android)
+22:39:13 [dunkel] bestanden: Menüleiste / jeder Sprung, wenn die Leiste nachrücken muss, auch nach „Zurück“ (72s) Abstand zuerst: 17,17,17,17,17,17,17 | nach Zurück: 17,17,17,17,17,17,17
+22:40:17 [dunkel] bestanden: Menüleiste / Aktiver Menüpunkt mittig: Tippen, Wischen, Drehen, ganz oben (64s) 
+22:40:56 [dunkel] bestanden: Menüleiste / Abstände zwischen den Abschnitten, Überschrift nach dem Sprung frei (39s) Überschrift zur Leiste: 17, 17, 17, 17, 17, 17, 17
+22:41:00 [dunkel] bestanden: Menüleiste / Leiste seitlich wischen, Seite bleibt stehen (4s) 
+22:41:26 [dunkel] bestanden: Menüleiste / Zurück-Taste nach einem Sprung (27s) vorher 700, Sprung 4421, zurück 700
+22:41:34 [dunkel] bestanden: Menüleiste / schnelles Wischen: Leiste bleibt oben (7s) 91 Einzelbilder gemessen
