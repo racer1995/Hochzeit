@@ -46,5 +46,144 @@
    "hell-kontakte-mittig.jpg"
   ],
   "s": 14
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Zoom-Sperre",
+  "name": "Kontrolle: auf Text wirkt die Zwei-Finger-Geste",
+  "status": "bestanden",
+  "text": "Vergrößerung 5.00",
+  "bilder": [],
+  "s": 11
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Zoom-Sperre",
+  "name": "Grafik: kein Zoom, Scrollen geht weiter",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [],
+  "s": 8
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Zoom-Sperre",
+  "name": "Fotoreihe: kein Zoom, Scrollen geht weiter",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [],
+  "s": 6
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Zoom-Sperre",
+  "name": "VIP-Pass: kein Zoom, Scrollen geht weiter",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [],
+  "s": 6
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Zoom-Sperre",
+  "name": "Ort 1: kein Zoom, Scrollen geht weiter",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [],
+  "s": 6
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Zoom-Sperre",
+  "name": "Ort 2: kein Zoom, Scrollen geht weiter",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [],
+  "s": 6
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Zoom-Sperre",
+  "name": "Kontakte: kein Zoom, Scrollen geht weiter",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [],
+  "s": 6
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Zoom-Sperre",
+  "name": "Seite schon gezoomt: auf dem Foto kommt man wieder heraus",
+  "status": "nicht geprüft",
+  "text": "Geste ohne Wirkung",
+  "bilder": [],
+  "s": 3
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Zoom-Sperre",
+  "name": "Foto groß geöffnet: kein Zoom, schließt normal",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [],
+  "s": 7
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Zoom-Sperre",
+  "name": "Ort 1: Abstand, Foto öffnet groß, Doppeltipp zoomt nicht",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [
+   "hell-ort-1.jpg",
+   "hell-ort-1-gross.jpg"
+  ],
+  "s": 11
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Zoom-Sperre",
+  "name": "Ort 2: Abstand, Foto öffnet groß, Doppeltipp zoomt nicht",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [
+   "hell-ort-2.jpg",
+   "hell-ort-2-gross.jpg"
+  ],
+  "s": 11
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Zoom-Sperre",
+  "name": "VIP-Foto bei langsamem Netz: Ring statt Kasten, dann das Foto",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [
+   "hell-vip-laedt.jpg",
+   "hell-vip-da.jpg"
+  ],
+  "s": 16
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Zoom-Sperre",
+  "name": "Seitenende: Nachfedern bleibt bei Android unverändert",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [
+   "hell-seitenende.jpg"
+  ],
+  "s": 4
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Zoom-Sperre",
+  "name": "Anrede wird beim Wiederkommen nicht neu aufgebaut",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [
+   "hell-anrede.jpg"
+  ],
+  "s": 25
  }
 ]
