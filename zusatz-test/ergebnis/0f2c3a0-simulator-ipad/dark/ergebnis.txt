@@ -1,3 +1,0 @@
-     Start 1 session not created: A new session could not be created. Details: Timed out after 15000ms waiting for device '00B65BCE-DCBC-44B2-BD5C-0333849D92B4' to be released
-     Start 2 session not created: A new session could not be created. Details: Timed out after 15000ms waiting for device '00B65BCE-DCBC-44B2-BD5C-0333849D92B4' to be released
-     Start 3 session not created: A new session could not be created. Details: Timed out after 15000ms waiting for device '00B65BCE-DCBC-44B2-BD5C-0333849D92B4' to be released
