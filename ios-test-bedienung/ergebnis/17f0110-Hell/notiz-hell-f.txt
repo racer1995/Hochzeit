@@ -1,0 +1,48 @@
+20:56:48 AUF seite.html?gast&zu&f
+20:56:53 TIPP Punkt 4 316,107
+20:56:55 BILD hell-f-01-form-sprung oben [251, 248, 242] mitte [255, 255, 255]
+20:56:59 ZIEH 0.03,0.75 -> 0.03,0.7
+20:57:00 Senden bei 550-599
+20:57:02 TIPP Senden unten 201,574
+20:57:04 BILD hell-f-02-form-leer-unten oben [251, 248, 242] mitte [251, 248, 242]
+20:57:07 TIPP Senden 201,574
+20:57:08 BILD hell-f-03-form-leer oben [251, 248, 242] mitte [251, 248, 242]
+20:57:12 TIPP Ja A 118,333
+20:57:14 BILD hell-f-04-form-ja oben [251, 248, 242] mitte [238, 242, 236]
+20:57:20 ZIEH 0.03,0.75 -> 0.03,0.4608237986270023
+20:57:25 TIPP Feld Essen 201,522
+20:57:27 Tastatur da: true
+20:57:28 BILD hell-f-05-tastatur-auf oben [251, 248, 242] mitte [255, 255, 255]
+20:57:29 TEXT Test
+20:57:34 ZIEH 0.03,0.45 -> 0.03,0.2
+20:57:34 BILD hell-f-06-tastatur-gescrollt oben [251, 248, 242] mitte [251, 248, 242]
+20:57:39 ZIEH 0.03,0.45 -> 0.03,0.2
+20:57:39 BILD hell-f-07-tastatur-gescrollt2 oben [251, 248, 242] mitte [243, 236, 224]
+20:57:45 ZIEH 0.03,0.35 -> 0.03,0.8
+20:57:48 TIPP Feld Text 201,229
+20:57:51 Tastatur da: true
+20:57:51 BILD hell-f-08-feld2 oben [251, 248, 242] mitte [248, 235, 231]
+20:57:56 TEXT Langer Text 
+20:57:57 BILD hell-f-09-langer-text oben [251, 248, 242] mitte [248, 235, 231]
+20:58:02 ZIEH 0.03,0.45 -> 0.03,0.18
+20:58:07 ZIEH 0.03,0.45 -> 0.03,0.18
+20:58:10 ZIEH 0.03,0.45 -> 0.03,0.18
+20:58:10 BILD hell-f-10-tastatur-senden-erreichbar oben [251, 248, 242] mitte [105, 121, 101]
+20:58:14 ZU mit Done, Tastatur da: false
+20:58:14 BILD hell-f-11-tastatur-zu oben [251, 248, 242] mitte [105, 121, 101]
+20:58:19 ZIEH 0.03,0.35 -> 0.03,0.8
+20:58:22 ZIEH 0.03,0.35 -> 0.03,0.8
+20:58:26 ZIEH 0.03,0.35 -> 0.03,0.4737106358159324
+20:58:28 TIPP Senden 201,459
+20:58:31 BILD hell-f-12-fehler-alter oben [251, 248, 242] mitte [255, 255, 255]
+20:58:33 TEXT 3
+20:58:33 BILD hell-f-13-alter oben [251, 248, 242] mitte [255, 255, 255]
+20:58:37 ZU mit Done, Tastatur da: false
+20:58:41 TIPP Alterstext 132,273
+20:58:42 BILD hell-f-14-alterstext-angetippt oben [251, 248, 242] mitte [61, 58, 53]
+20:58:45 TIPP Kind D 201,229
+20:58:47 BILD hell-f-15-kind-wieder oben [251, 248, 242] mitte [255, 255, 255]
+20:58:50 TIPP Feld Essen 201,412
+20:58:52 Tastatur da: true
+20:58:55 TEXT RETURN
+20:58:59 BILD hell-f-16-return-im-textfeld oben [251, 248, 242] mitte [255, 255, 255]
