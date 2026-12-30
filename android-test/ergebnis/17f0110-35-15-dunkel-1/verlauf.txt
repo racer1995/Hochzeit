@@ -34,3 +34,4 @@
 20:18:51 Eichung quer: links 135, oben 220, unten 1081, dpr 2.625, innen 328
 20:18:56 [dunkel] bestanden: Fotos / Foto im Ablauf (VIP-Pass) öffnen und schließen, auch quer (23s) 
 20:19:00 Eichung hoch: links 0, oben 282, unten 2275, dpr 2.625, innen 759
+20:19:11 FERTIG 20 von 21
