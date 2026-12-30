@@ -5,3 +5,23 @@
 13:56:15 Weg für Bildschirmfotos: 1
 13:56:15 Android 17 (API 37) sdk_gphone64_x86_64 · Chrome 149.0.7827.5 · Bildschirm 1080x2400, Physical density: 420 · Bedienung 0 (0 = Knöpfe, 2 = Gesten) · Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Mobile Safari/537.36 · 
 13:56:25 Simulator läuft flüssig
+13:56:40 adb-Fehler shell pidof com.android.chrome Command failed: adb shell pidof com.android.chrome
+13:56:40 Chrome-Start 1 misslungen: com.android.chrome/com.google.android.apps.chrome.IntentDispatcher Starting: Intent { act=android.intent.action.VIEW dat=http://localhost:8123/... flg=0x10000020 cmp=com.android.chrome/com.google.android.apps.chrome.IntentDispatcher } · system_server 8473
+13:57:02 Chrome gestartet (com.android.chrome/com.google.android.apps.chrome.IntentDispatcher), Versuch 2
+13:57:09 Eichung hoch: links 0, oben 210, unten 2273, dpr 2.625, innen 786
+13:58:16 [dunkel] bestanden: Personen und Anrede / Paar: Zeile, Meldungen und Bestätigung mit Namen (67s) 
+13:58:32 Tipp (document.querySelectorAll('.gl-pp .gl-c: etwas liegt darüber
+13:59:42 nach Problem: Chrome neu starten
+13:59:52 adb-Fehler shell pidof com.android.chrome Command failed: adb shell pidof com.android.chrome
+13:59:52 Chrome-Start 1 misslungen: com.android.chrome/com.google.android.apps.chrome.IntentDispatcher Starting: Intent { act=android.intent.action.VIEW dat=http://localhost:8123/... flg=0x10000020 cmp=com.android.chrome/com.google.android.apps.chrome.IntentDispatcher } · system_server 13587
+14:00:14 Chrome gestartet (com.android.chrome/com.google.android.apps.chrome.IntentDispatcher), Versuch 2
+14:00:19 Eichung hoch: links 0, oben 210, unten 2273, dpr 2.625, innen 786
+14:00:28 [dunkel] Testproblem: Personen und Anrede / Einzelgast: allein, nur Begleitung, zusammen, ändern (132s)  Tippen kommt nicht an
+14:00:28 wiederhole: Einzelgast: allein, nur Begleitung, zusammen, ändern
+14:00:54 Tipp (document.querySelectorAll('.gl-pp .gl-c: etwas liegt darüber
+14:03:45 nach Problem: Chrome neu starten
+14:03:55 Chrome gestartet (com.android.chrome/com.google.android.apps.chrome.IntentDispatcher), Versuch 1
+14:04:00 Eichung hoch: links 0, oben 210, unten 2273, dpr 2.625, innen 786
+14:04:09 [dunkel] Testproblem: Personen und Anrede / Einzelgast: allein, nur Begleitung, zusammen, ändern (212s)  Tippen kommt nicht an
+14:04:38 [dunkel] bestanden: Personen und Anrede / Mehrere mit Begleitung: nur die Begleitung geht nicht (29s) 
+14:04:51 [dunkel] bestanden: Personen und Anrede / Plus, Fotopfeile und Buchstabe sitzen mittig (14s) {"plus":[0,0],"links":[0,0],"rechts":[0,0]}
