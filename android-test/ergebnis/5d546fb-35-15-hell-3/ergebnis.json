@@ -1,0 +1,50 @@
+[
+ {
+  "modus": "hell",
+  "gruppe": "Personen und Anrede",
+  "name": "Paar: Zeile, Meldungen und Bestätigung mit Namen",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [
+   "hell-personen-alle.jpg",
+   "hell-personen-niemand.jpg",
+   "hell-personen-nur-kinder.jpg",
+   "hell-personen-eine.jpg",
+   "hell-personen-absage.jpg"
+  ],
+  "s": 62
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Personen und Anrede",
+  "name": "Einzelgast: allein, nur Begleitung, zusammen, ändern",
+  "status": "Testproblem",
+  "text": " Tippen kommt nicht an | zweiter Anlauf, erster:  Tippen kommt nicht an",
+  "bilder": [
+   "hell-problem-1.jpg"
+  ],
+  "s": 28
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Personen und Anrede",
+  "name": "Mehrere mit Begleitung: nur die Begleitung geht nicht",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [
+   "hell-personen-mehrere-begleitung.jpg"
+  ],
+  "s": 27
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Personen und Anrede",
+  "name": "Plus, Fotopfeile und Buchstabe sitzen mittig",
+  "status": "bestanden",
+  "text": "{\"plus\":[0,0],\"links\":[0,0],\"rechts\":[0,0]}",
+  "bilder": [
+   "hell-kontakte-mittig.jpg"
+  ],
+  "s": 12
+ }
+]
