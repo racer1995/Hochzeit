@@ -1,0 +1,36 @@
+# Zusatztest im Simulator: dieselbe Prüfung in echtem Safari auf iPad und iPhone SE (iOS 18.6). Nur Platzhalterseite, keine Secrets.
+name: Zusatztest Simulator
+on:
+  push:
+    branches: ["claude/project-thread-vl5hba"]
+    paths: ["zusatz-test/start-simulator.txt"]
+permissions:
+  contents: write
+jobs:
+  simulator:
+    # Dieselbe Prüfung in echtem Safari: iPad (aktuelles iOS) und iPhone SE mit iOS 18.6
+    strategy: { fail-fast: false, matrix: { include: [ { name: ipad, runner: macos-26, geraet: "iPad", ios: "" }, { name: iphone-se-18, runner: macos-15, geraet: "iPhone SE (3rd generation)", ios: "18.6" } ] } }
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 90
+    env: { GERAET: "${{ matrix.geraet }}", IOS: "${{ matrix.ios }}" }
+    steps:
+      - uses: actions/checkout@v5
+      - name: Test
+        run: |
+          mkdir -p /tmp/aus; X=$(ls -d /Applications/Xcode_26*.app 2>/dev/null | grep -vi beta | sort -V | tail -1); [ -z "$X" ] || sudo xcode-select -s "$X"
+          { sw_vers; xcodebuild -version; xcrun simctl list runtimes; } > /tmp/aus/info.txt 2>&1
+          U=$(python3 zusatz-test/geraet.py 2>>/tmp/aus/info.txt); xcrun simctl boot "$U"; xcrun simctl bootstatus "$U"
+          xcrun simctl spawn "$U" defaults write com.apple.mobilesafari AllowRemoteAutomation -bool true || true
+          # safaridriver steuert den Simulator nur, wenn die Simulator-App dem System bekannt ist und läuft
+          S="$(xcode-select -p)/Applications/Simulator.app"; /System/Library/Frameworks/CoreServices.framework/Frameworks/LaunchServices.framework/Support/lsregister -f "$S"; open "$S" --args -CurrentDeviceUDID "$U"; sleep 15
+          sudo safaridriver --enable; safaridriver -p 4444 > /tmp/safaridriver.log 2>&1 &
+          sleep 4; set +e; export PORT=8123 WD=http://127.0.0.1:4444
+          for A in light dark; do xcrun simctl ui "$U" appearance $A; sleep 3; node zusatz-test/browser.mjs ios android-test/seite /tmp/aus/$A "{\"safari:deviceUDID\":\"$U\"}" 2>&1 | tee -a /tmp/aus/info.txt; done
+          sips -Z 1000 /tmp/aus/*/*.png > /dev/null 2>&1; tail -20 /tmp/safaridriver.log >> /tmp/aus/info.txt
+      - name: Ergebnis ablegen
+        if: always()
+        run: |
+          Z=zusatz-test/ergebnis/${GITHUB_SHA:0:7}-${{ github.job }}${{ matrix.name && format('-{0}', matrix.name) || '' }}; mkdir -p "$Z"; cp -R /tmp/aus/. "$Z"/ || true
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A "$Z"; git commit -qm "Zusatztest: $Z" || exit 0
+          for i in 1 2 3 4 5 6; do git pull -q --rebase origin "$GITHUB_REF_NAME" && git push -q origin HEAD:"$GITHUB_REF_NAME" && break; sleep 7; done
