@@ -18,3 +18,17 @@
 17:54:52 [hell] bestanden: Anmeldung ohne Link / Tastatur schließen: kein Leerraum, Seite bleibt (4s) 
 17:55:04 [hell] bestanden: Anmeldung ohne Link / Senden: erst Fehler vom Server, dann erneut (12s) 
 17:55:33 [hell] bestanden: Anmeldung ohne Link / Ohne Link: Verbindung reißt dreimal ab, Hinweis, dann erneut (29s) 
+17:55:53 [hell] bestanden: Persönlicher Link / Link öffnen, Willkommenskarte, schließen, wieder öffnen (18s) 
+17:56:21 [hell] bestanden: Persönlicher Link / Fehler vom Server: Meldung ganz im Bild, dann erneut senden (28s) 
+17:58:23 [hell] bestanden: Persönlicher Link / Neu laden: jeder Abschnitt dreimal, Einladung bleibt offen und an derselben Stelle (122s) #geschichte 0→0,0,0, #ablauf 23→23,23,23, #orte 24→24,24,24, #rsvp 24→24,24,24, #geschenke 24→23,22,22, #kontakt 23→23,23,23, #fragen 24→24,24,24
+17:58:41 [hell] bestanden: Persönlicher Link / Neu laden: gleich danach selbst scrollen springt nicht zurück (18s) 4421 → 3793 → 3793
+17:59:01 [hell] bestanden: Persönlicher Link / Karte beim ersten Besuch: Zurück ohne vorheriges Antippen (20s) Karte schließt
+17:59:06 [hell] bestanden: Persönlicher Link / Willkommenskarte mit der Zurück-Taste schließen (5s) 
+17:59:33 [hell] bestanden: Persönlicher Link / Familie: Alter des Kindes, Absenden, Antwort ändern (27s) 
+18:00:01 [hell] bestanden: Persönlicher Link / Link: ein Aussetzer, Seite wiederholt von selbst (27s) 
+18:00:26 [hell] bestanden: Persönlicher Link / Link: dreimal Abriss beim Ändern, Hinweis, dann erneut (25s) 
+18:00:53 [hell] bestanden: Persönlicher Link / Link: Google braucht 14 Sekunden, Animation läuft durch (27s) Lichter 3→5, 10 Bilder/s
+18:01:13 [hell] bestanden: Persönlicher Link / Sende-Animation ganz im Bild: Knopf halb unter der Leiste (20s) Knopf halb unter der Leiste: ganz zu sehen ab 312 ms
+18:01:37 [hell] bestanden: Persönlicher Link / Sende-Animation ganz im Bild: Tastatur offen (23s) Tastatur offen: ganz zu sehen ab 1318 ms
+18:01:37 [hell] bestanden: Persönlicher Link / Sende-Animation ganz im Bild: Drehen während des Sendens (0s) Querformat hier nicht geprüft (Drehen bringt das simulierte Android zum Absturz)
+18:02:08 [hell] bestanden: Persönlicher Link / Einzelgast mit Begleitung: Name fehlt, dann eintragen (32s) 
