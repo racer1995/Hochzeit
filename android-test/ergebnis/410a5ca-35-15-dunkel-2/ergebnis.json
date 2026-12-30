@@ -58,5 +58,166 @@
    "dunkel-reise-ohne-danke.jpg"
   ],
   "s": 27
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Persönlicher Link",
+  "name": "Link öffnen, Willkommenskarte, schließen, wieder öffnen",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [
+   "dunkel-link-oeffnet.jpg",
+   "dunkel-link-karte.jpg",
+   "dunkel-link-start.jpg"
+  ],
+  "s": 17
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Persönlicher Link",
+  "name": "Fehler vom Server: Meldung ganz im Bild, dann erneut senden",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [
+   "dunkel-link-serverfehler.jpg"
+  ],
+  "s": 26
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Persönlicher Link",
+  "name": "Neu laden: jeder Abschnitt dreimal, Einladung bleibt offen und an derselben Stelle",
+  "status": "bestanden",
+  "text": "#geschichte 0→0,0,0, #ablauf 24→24,24,24, #orte 24→24,24,24, #rsvp 24→24,24,24, #geschenke 24→24,24,23, #kontakt 24→24,24,25, #fragen 24→24,24,25",
+  "bilder": [
+   "dunkel-neuladen.jpg"
+  ],
+  "s": 121
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Persönlicher Link",
+  "name": "Neu laden: gleich danach selbst scrollen springt nicht zurück",
+  "status": "bestanden",
+  "text": "4412 → 3784 → 3784",
+  "bilder": [],
+  "s": 18
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Persönlicher Link",
+  "name": "Karte beim ersten Besuch: Zurück ohne vorheriges Antippen",
+  "status": "bestanden",
+  "text": "verlässt die Einladung (bekannte Grenze älterer Browser)",
+  "bilder": [],
+  "s": 22
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Persönlicher Link",
+  "name": "Willkommenskarte mit der Zurück-Taste schließen",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [
+   "dunkel-link-karte-zurueck.jpg"
+  ],
+  "s": 6
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Persönlicher Link",
+  "name": "Familie: Alter des Kindes, Absenden, Antwort ändern",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [
+   "dunkel-link-alter.jpg",
+   "dunkel-link-danke.jpg",
+   "dunkel-link-aendern.jpg"
+  ],
+  "s": 24
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Persönlicher Link",
+  "name": "Link: ein Aussetzer, Seite wiederholt von selbst",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [
+   "dunkel-reise-link-hakt.jpg",
+   "dunkel-reise-link-danke.jpg"
+  ],
+  "s": 25
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Persönlicher Link",
+  "name": "Link: dreimal Abriss beim Ändern, Hinweis, dann erneut",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [
+   "dunkel-reise-link-fliegt.jpg",
+   "dunkel-reise-link-hinweis.jpg",
+   "dunkel-reise-link-danke.jpg"
+  ],
+  "s": 24
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Persönlicher Link",
+  "name": "Link: Google braucht 14 Sekunden, Animation läuft durch",
+  "status": "bestanden",
+  "text": "Lichter 3→5, 22 Bilder/s",
+  "bilder": [
+   "dunkel-reise-link-lang.jpg"
+  ],
+  "s": 28
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Persönlicher Link",
+  "name": "Sende-Animation ganz im Bild: Knopf halb unter der Leiste",
+  "status": "bestanden",
+  "text": "Knopf halb unter der Leiste: ganz zu sehen ab 316 ms",
+  "bilder": [
+   "dunkel-kasten-halb.jpg"
+  ],
+  "s": 20
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Persönlicher Link",
+  "name": "Sende-Animation ganz im Bild: Tastatur offen",
+  "status": "bestanden",
+  "text": "Tastatur offen: ganz zu sehen ab 803 ms",
+  "bilder": [
+   "dunkel-kasten-tastatur.jpg"
+  ],
+  "s": 23
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Persönlicher Link",
+  "name": "Sende-Animation ganz im Bild: Drehen während des Sendens",
+  "status": "bestanden",
+  "text": "Drehen während des Sendens: ganz zu sehen ab 252 ms",
+  "bilder": [
+   "dunkel-kasten-drehen.jpg",
+   "dunkel-kasten-quer.jpg",
+   "dunkel-kasten-wieder-hoch.jpg"
+  ],
+  "s": 33
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Persönlicher Link",
+  "name": "Einzelgast mit Begleitung: Name fehlt, dann eintragen",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [
+   "dunkel-link-begleitung-fehlt.jpg",
+   "dunkel-link-begleitung.jpg",
+   "dunkel-link-begleitung-danke.jpg"
+  ],
+  "s": 28
  }
 ]
