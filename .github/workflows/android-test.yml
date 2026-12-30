@@ -16,8 +16,10 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {teil: 37-dunkel-1, modi: "dunkel", nur: "passwort,menue", version: "37.2", gpu: swiftshader_indirect, ohne: "1", punkt: "", mehr: "-feature -ReadColorBufferDma,-GLDMA,-GLDMA2"}
-          - {teil: 37-dunkel-1b, modi: "dunkel", nur: "passwort,menue", version: "37.2", gpu: swiftshader_indirect, ohne: "1", punkt: "", mehr: "-feature -ReadColorBufferDma,-GLDMA,-GLDMA2"}
+          - {teil: 37-dunkel-1c, modi: "dunkel", nur: "passwort,menue", version: "37.2", gpu: swiftshader_indirect, ohne: "1", punkt: "", mehr: "-feature -ReadColorBufferDma,-GLDMA,-GLDMA2"}
+          - {teil: 37-dunkel-1d, modi: "dunkel", nur: "passwort,menue", version: "37.2", gpu: swiftshader_indirect, ohne: "1", punkt: "", mehr: "-feature -ReadColorBufferDma,-GLDMA,-GLDMA2"}
+          - {teil: 37-dunkel-1e, modi: "dunkel", nur: "passwort,menue", version: "37.2", gpu: swiftshader_indirect, ohne: "1", punkt: "", mehr: "-feature -ReadColorBufferDma,-GLDMA,-GLDMA2"}
+          - {teil: 37-dunkel-1f, modi: "dunkel", nur: "passwort,menue", version: "37.2", gpu: swiftshader_indirect, ohne: "1", punkt: "", mehr: "-feature -ReadColorBufferDma,-GLDMA,-GLDMA2"}
     env:
       VERSION: ${{ matrix.version }}
       GPU: ${{ matrix.gpu }}
