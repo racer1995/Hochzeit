@@ -9,3 +9,14 @@
 13:59:53 [hell] bestanden: Passwortseite / Feld antippen, Tastatur, falsches und richtiges Passwort (24s) Feld ganz sichtbar | Knopf neben Tastatur sichtbar
 13:59:57 [hell] nicht geprüft: Passwortseite / quer: alles ohne Scrollen sichtbar (4s) Querformat hier nicht geprüft (Drehen bringt das simulierte Android zum Absturz)
 13:59:57 [hell] nicht geprüft: Passwortseite / quer: mit Tastatur (0s) Querformat hier nicht geprüft (Drehen bringt das simulierte Android zum Absturz)
+14:00:35 [hell] bestanden: Menüleiste / alle Sprungziele, Adressleiste sichtbar (27s) Abstand Überschrift zu Leiste: #geschichte 17, #ablauf 17, #orte 17, #rsvp 17, #geschenke 17, #kontakt 17, #fragen 17
+14:01:13 Tipp (document.querySelectorAll('nav li a')[6: etwas liegt darüber
+14:01:16 [hell] bestanden: Menüleiste / alle Sprungziele, Adressleiste eingeklappt (41s) Abstand Überschrift zu Leiste: #geschichte 17, #ablauf 17, #orte 17, #rsvp 17, #geschenke 17, #kontakt 17, #fragen 17
+14:01:28 Tipp (document.querySelectorAll('nav li a')[3: Lage um -147px berichtigt
+14:02:13 [hell] bestanden: Menüleiste / Sprung zur Anmeldung zehnmal direkt nach dem Wischen (57s) Abstand: 17, 17, 17, 17, 4218, 17, 17, 17, 4217, 17 | 2-mal hat das Tippen nur das Ausrollen gestoppt (normal bei Android)
+14:03:25 [hell] bestanden: Menüleiste / jeder Sprung, wenn die Leiste nachrücken muss, auch nach „Zurück“ (72s) Abstand zuerst: 17,17,17,17,17,17,17 | nach Zurück: 17,17,17,17,17,17,17
+14:04:28 [hell] bestanden: Menüleiste / Aktiver Menüpunkt mittig: Tippen, Wischen, Drehen, ganz oben (63s) 
+14:05:07 [hell] bestanden: Menüleiste / Abstände zwischen den Abschnitten, Überschrift nach dem Sprung frei (39s) Überschrift zur Leiste: 17, 17, 17, 17, 17, 17, 17
+14:05:11 [hell] bestanden: Menüleiste / Leiste seitlich wischen, Seite bleibt stehen (4s) 
+14:05:38 [hell] bestanden: Menüleiste / Zurück-Taste nach einem Sprung (27s) vorher 700, Sprung 4421, zurück 700
+14:05:45 [hell] bestanden: Menüleiste / schnelles Wischen: Leiste bleibt oben (8s) 119 Einzelbilder gemessen
