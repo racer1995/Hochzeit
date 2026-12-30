@@ -1,0 +1,20 @@
+15:10:30 AUF seite.html?gast&zu&e1&film=dunkel-ende
+15:10:30 UNTEN schnell 1
+15:10:45 UNTEN schnell 2
+15:10:54 UNTEN schnell 3
+15:10:59 UNTEN ziehen
+15:11:05 BILD dunkel-e-01-unten-gezogen oben [251, 248, 242] mitte [86, 102, 79]
+15:11:05 UNTEN langsam hoch
+15:11:14 AUF seite.html?leer&filmende
+15:11:22 AUF seite.html?gast&zu&e2
+15:11:22 ZIEHEN frisch
+15:11:32 ZIEHEN ENDE frisch
+15:11:42 ZIEHEN am Seitenende
+15:11:53 ZIEHEN ENDE am Seitenende
+15:11:58 TIPP Menue links 23,51
+15:12:04 TIPP Punkt 3 203,65
+15:12:07 ZIEHEN Mitte
+15:12:17 ZIEHEN ENDE Mitte
+15:12:25 ZIEHEN nach Ausflug
+15:12:36 ZIEHEN ENDE nach Ausflug
+15:12:36 BILD dunkel-e-02-oben-neu-geladen oben [251, 248, 242] mitte [243, 236, 224]

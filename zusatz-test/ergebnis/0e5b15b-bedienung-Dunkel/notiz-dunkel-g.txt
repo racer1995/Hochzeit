@@ -1,0 +1,40 @@
+14:54:21 AUF seite.html?gast&zu&g
+14:54:23 TIPP Punkt 1 42,65
+14:54:28 TIPP Zahl 10 187,276
+14:54:31 BILD dunkel-g-01-zahl10 oben [251, 248, 242] mitte [198, 40, 40]
+14:54:33 TIPP Punkt 1 42,65
+14:54:38 TIPP Zahl 3 70,412
+14:54:41 BILD dunkel-g-02-zahl3 oben [251, 248, 242] mitte [198, 40, 40]
+14:54:44 ZIEH 0.75,0.45 -> 0.25,0.46
+14:54:45 BILD dunkel-g-03-karte-gewischt oben [251, 248, 242] mitte [198, 40, 40]
+14:54:48 BILD dunkel-g-04-karte-kraeftig-1 oben [251, 248, 242] mitte [198, 40, 40]
+14:54:52 BILD dunkel-g-05-karte-kraeftig-2 oben [251, 248, 242] mitte [198, 40, 40]
+14:54:55 BILD dunkel-g-06-karte-kraeftig-3 oben [251, 248, 242] mitte [198, 40, 40]
+14:54:58 BILD dunkel-g-07-karte-kraeftig-zurueck oben [251, 248, 242] mitte [198, 40, 40]
+14:55:01 TIPP Karte rechts 345,280
+14:55:05 TIPP Karte links 30,280
+14:55:09 TIPP Karte rechts 345,280
+14:55:11 BILD dunkel-g-08-karte-pfeil oben [251, 248, 242] mitte [198, 40, 40]
+14:55:14 TIPP Station 9 247,541
+14:55:16 BILD dunkel-g-09-karte-punkt oben [251, 248, 242] mitte [198, 40, 40]
+14:55:19 BILD dunkel-g-10-foto-gross oben [251, 248, 242] mitte [198, 40, 40]
+14:55:21 ZIEH 0.5,0.6 -> 0.5,0.3
+14:55:23 ZIEH 0.5,0.3 -> 0.5,0.6
+14:55:23 nach Ziehen im Foto
+14:55:23 BILD dunkel-g-11-foto-gezogen oben [251, 248, 242] mitte [198, 40, 40]
+14:55:26 BILD dunkel-g-12-foto-quer oben [43, 29, 26] mitte [198, 40, 40]
+14:55:29 BILD dunkel-g-13-foto-wieder-hoch oben [251, 248, 242] mitte [198, 40, 40]
+14:55:31 TIPP Foto zu 340,85
+14:55:32 BILD dunkel-g-14-foto-zu oben [251, 248, 242] mitte [198, 40, 40]
+14:55:37 ZIEH 0.03,0.6 -> 0.03,0.4
+14:55:37 BILD dunkel-g-15-nach-foto-gescrollt oben [251, 248, 242] mitte [243, 236, 224]
+14:55:40 TIPP Punkt 1 42,65
+14:55:45 TIPP Zahl 3 70,412
+14:55:53 BILD dunkel-g-16-foto-gezoomt oben [251, 248, 242] mitte [198, 40, 40]
+14:55:54 TIPP aufs gezoomte Foto
+14:55:56 BILD dunkel-g-17-foto-zu-nach-zoom oben [251, 248, 242] mitte [198, 40, 40]
+14:56:04 AUF seite.html?gast&zu&g2
+14:56:06 TIPP Punkt 1 42,65
+14:56:11 TIPP Zahl 3 70,412
+14:56:18 ZIEH 0.5,0.45 -> 0.51,0.25
+14:56:18 BILD dunkel-g-18-senkrecht-ab-karte oben [251, 248, 242] mitte [243, 236, 224]

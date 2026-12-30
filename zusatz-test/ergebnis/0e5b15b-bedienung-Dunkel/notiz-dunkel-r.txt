@@ -1,0 +1,64 @@
+14:40:05 AUF seite.html?gast&zu&r1&abriss=1
+14:40:11 TIPP Punkt 4 295,65
+14:40:16 TIPP Ja A 111,533
+14:40:24 ZIEH 0.03,0.45 -> 0.03,0.17
+14:40:29 ZIEH 0.03,0.45 -> 0.03,0.17
+14:40:31 TIPP Alter 212,267
+14:40:34 Tastatur da: true
+14:40:36 TEXT 3
+14:40:39 ZU mit Done, Tastatur da: false
+14:40:45 ZIEH 0.03,0.75 -> 0.03,0.6159370314842578
+14:40:47 TIPP Senden 188,288
+14:40:49 LAGE Sendet 387-422 von 667 im Bild
+14:40:49 BILD dunkel-r-01-reise-1 oben [251, 248, 242] mitte [251, 248, 242]
+14:40:50 Tastatur da: false
+14:40:51 BILD dunkel-r-02-reise-2 oben [251, 248, 242] mitte [251, 248, 242]
+14:40:54 BILD dunkel-r-03-reise-3 oben [251, 248, 242] mitte [255, 255, 255]
+14:41:00 BILD dunkel-r-04-reise-danke oben [251, 248, 242] mitte [255, 255, 255]
+14:41:07 AUF seite.html?gast&zu&r2&abriss=3
+14:41:13 TIPP Punkt 4 295,65
+14:41:18 TIPP Nein A 263,533
+14:41:26 ZIEH 0.03,0.75 -> 0.03,0.32808095952023986
+14:41:27 TIPP Senden 188,337
+14:41:31 BILD dunkel-r-05-reise-ab-1 oben [251, 248, 242] mitte [251, 248, 242]
+14:41:36 DA Nochmal nach 5 s
+14:41:39 LAGE Hinweis Kasten 318-351 von 667 im Bild
+14:41:41 LAGE Nochmal 467-515 von 667 im Bild
+14:41:41 BILD dunkel-r-06-reise-hinweis oben [251, 248, 242] mitte [228, 206, 199]
+14:41:44 TIPP Nochmal 187,491
+14:41:45 BILD dunkel-r-07-reise-nochmal oben [251, 248, 242] mitte [251, 248, 242]
+14:41:50 BILD dunkel-r-08-reise-ab-danke oben [251, 248, 242] mitte [255, 255, 255]
+14:41:57 AUF seite.html?gast&zu&r3&lang=14
+14:42:03 TIPP Punkt 4 295,65
+14:42:08 TIPP Nein A 263,533
+14:42:16 ZIEH 0.03,0.75 -> 0.03,0.32808095952023986
+14:42:18 TIPP Senden 188,341
+14:42:21 BILD dunkel-r-09-reise-lang-3s oben [251, 248, 242] mitte [251, 248, 242]
+14:42:28 BILD dunkel-r-10-reise-nach-wechsel oben [251, 248, 242] mitte [251, 248, 242]
+14:42:38 BILD dunkel-r-11-reise-lang-danke oben [251, 248, 242] mitte [255, 255, 255]
+14:42:45 AUF seite.html?leer&r4&abriss=3
+14:42:51 TIPP Punkt 4 295,65
+14:42:56 TIPP Nein A 263,521
+14:43:03 ZIEH 0.03,0.45 -> 0.03,0.2302998500749625
+14:43:08 ZIEH 0.03,0.35 -> 0.03,0.5720389805097451
+14:43:12 ZIEH 0.03,0.45 -> 0.03,0.2542878560719641
+14:43:15 ZIEH 0.03,0.35 -> 0.03,0.526311844077961
+14:43:17 TIPP Feld Name 187,185
+14:43:19 Tastatur da: true
+14:43:21 TEXT Test PersonRETURN
+14:43:25 LAGE Sendet 222-256 von 667 im Bild
+14:43:25 Tastatur da: false
+14:43:25 BILD dunkel-r-12-reise-ohne-1 oben [251, 248, 242] mitte [255, 255, 255]
+14:43:29 DA Nochmal nach 4 s
+14:43:33 LAGE Hinweis Kasten 222-256 von 667 im Bild
+14:43:35 LAGE Nochmal 371-420 von 667 im Bild
+14:43:35 BILD dunkel-r-13-reise-ohne-hinweis oben [251, 248, 242] mitte [248, 235, 231]
+14:43:37 TIPP Nochmal 187,395
+14:43:44 BILD dunkel-r-14-reise-ohne-danke oben [251, 248, 242] mitte [251, 248, 242]
+14:43:51 AUF seite.html?gast&zu&r5&lang=8
+14:43:56 TIPP Punkt 4 295,65
+14:44:01 TIPP Nein A 263,533
+14:44:09 ZIEH 0.03,0.75 -> 0.03,0.32808095952023986
+14:44:11 TIPP Senden 188,341
+14:44:17 BILD dunkel-r-15-reise-quer oben [242, 235, 223] mitte [251, 248, 242]
+14:44:23 BILD dunkel-r-16-reise-quer-danke oben [251, 248, 242] mitte [255, 255, 255]
