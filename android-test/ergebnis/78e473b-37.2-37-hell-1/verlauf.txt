@@ -5,3 +5,7 @@
 13:59:08 Weg für Bildschirmfotos: 1
 13:59:08 Android 17 (API 37) sdk_gphone64_x86_64 · Chrome 149.0.7827.5 · Bildschirm 1080x2400, Physical density: 420 · Bedienung 0 (0 = Knöpfe, 2 = Gesten) · Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Mobile Safari/537.36 · 
 13:59:22 Simulator läuft flüssig
+13:59:29 [hell] bestanden: Passwortseite / hoch: Darstellung, nichts zu breit, bleibt hell (6s) Breite 411
+13:59:53 [hell] bestanden: Passwortseite / Feld antippen, Tastatur, falsches und richtiges Passwort (24s) Feld ganz sichtbar | Knopf neben Tastatur sichtbar
+13:59:57 [hell] nicht geprüft: Passwortseite / quer: alles ohne Scrollen sichtbar (4s) Querformat hier nicht geprüft (Drehen bringt das simulierte Android zum Absturz)
+13:59:57 [hell] nicht geprüft: Passwortseite / quer: mit Tastatur (0s) Querformat hier nicht geprüft (Drehen bringt das simulierte Android zum Absturz)
