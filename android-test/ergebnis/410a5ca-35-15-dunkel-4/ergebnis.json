@@ -1,0 +1,60 @@
+[
+ {
+  "modus": "dunkel",
+  "gruppe": "Helfer und Links",
+  "name": "Helfer: leer senden, Übersicht, ändern, abbrechen, Netzaussetzer",
+  "status": "bestanden",
+  "text": "Herz 11.2 unter dem Dach, 0.3 über den Lichtern",
+  "bilder": [
+   "dunkel-helfer-leer.jpg",
+   "dunkel-helfer-sendet.jpg",
+   "dunkel-helfer-uebersicht.jpg",
+   "dunkel-helfer-aendern.jpg",
+   "dunkel-helfer-geaendert.jpg"
+  ],
+  "s": 49
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Helfer und Links",
+  "name": "Helfer: alles bricht ab, Hinweis, noch einmal",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [
+   "dunkel-helfer-hinweis.jpg"
+  ],
+  "s": 29
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Helfer und Links",
+  "name": "Herz unterm Dach auch bei den Gästen",
+  "status": "bestanden",
+  "text": "Herz 11.2 unter dem Dach, 0.4 über den Lichtern",
+  "bilder": [],
+  "s": 14
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Helfer und Links",
+  "name": "Karten- und Unterkunftslinks öffnen das richtige Ziel",
+  "status": "bestanden",
+  "text": "8 Links",
+  "bilder": [
+   "dunkel-link-ziel.jpg"
+  ],
+  "s": 79
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Helfer und Links",
+  "name": "Grafik und Text zu den Unterkünften: nichts abgeschnitten oder übereinander",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [
+   "dunkel-grafik-beschriftung.jpg",
+   "dunkel-unterkunft.jpg"
+  ],
+  "s": 5
+ }
+]
