@@ -37,3 +37,7 @@
 14:06:53 Eichung hoch: links 0, oben 282, unten 2275, dpr 2.625, innen 759
 14:07:20 Eichung hoch: links 0, oben 282, unten 2275, dpr 2.625, innen 759
 14:07:29 [hell] bestanden: Große Schrift / Schrift 200 % (53s) Seite 412px breit, dpr 2.625, Text 32.5px | abgeschnittener Text: B.sr,B.sr
+14:07:54 Chrome gestartet (com.android.chrome/com.google.android.apps.chrome.IntentDispatcher), Versuch 1
+14:07:59 Eichung hoch: links 0, oben 327, unten 2238, dpr 3.4125001430511475, innen 560
+14:08:25 Eichung hoch: links 0, oben 327, unten 2238, dpr 3.4125001430511475, innen 560
+14:08:33 [hell] bestanden: Große Schrift / Anzeige größte Stufe (52s) Seite 317px breit, dpr 3.4125001430511475, Text 17px | abgeschnittener Text: B.sr,B.sr
