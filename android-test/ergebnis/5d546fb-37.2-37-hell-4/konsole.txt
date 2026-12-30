@@ -5,3 +5,19 @@
 17:47:53 Weg für Bildschirmfotos: 1
 17:47:53 Android 17 (API 37) sdk_gphone64_x86_64 · Chrome 149.0.7827.5 · Bildschirm 1080x2400, Physical density: 420 · Bedienung 0 (0 = Knöpfe, 2 = Gesten) · Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Mobile Safari/537.36 · 
 17:48:03 Simulator läuft flüssig
+17:49:11 [hell] bestanden: Personen und Anrede / Paar: Zeile, Meldungen und Bestätigung mit Namen (66s) 
+17:49:28 Tipp (document.querySelectorAll('.gl-pp .gl-c: etwas liegt darüber
+17:50:38 nach Problem: Chrome neu starten
+17:50:48 adb-Fehler shell pidof com.android.chrome Command failed: adb shell pidof com.android.chrome
+17:50:48 Chrome-Start 1 misslungen: com.android.chrome/com.google.android.apps.chrome.IntentDispatcher Starting: Intent { act=android.intent.action.VIEW dat=http://localhost:8123/... flg=0x10000020 cmp=com.android.chrome/com.google.android.apps.chrome.IntentDispatcher } · system_server 10262
+17:51:11 Chrome gestartet (com.android.chrome/com.google.android.apps.chrome.IntentDispatcher), Versuch 2
+17:51:18 Eichung hoch: links 0, oben 210, unten 2273, dpr 2.625, innen 786
+17:51:29 [hell] Testproblem: Personen und Anrede / Einzelgast: allein, nur Begleitung, zusammen, ändern (137s)  Tippen kommt nicht an
+17:51:29 wiederhole: Einzelgast: allein, nur Begleitung, zusammen, ändern
+17:51:56 Tipp (document.querySelectorAll('.gl-pp .gl-c: etwas liegt darüber
+17:54:48 nach Problem: Chrome neu starten
+17:54:58 Chrome gestartet (com.android.chrome/com.google.android.apps.chrome.IntentDispatcher), Versuch 1
+17:55:04 Eichung hoch: links 0, oben 210, unten 2273, dpr 2.625, innen 786
+17:55:13 [hell] Testproblem: Personen und Anrede / Einzelgast: allein, nur Begleitung, zusammen, ändern (215s)  Tippen kommt nicht an
+17:55:43 [hell] bestanden: Personen und Anrede / Mehrere mit Begleitung: nur die Begleitung geht nicht (30s) 
+17:55:57 [hell] bestanden: Personen und Anrede / Plus, Fotopfeile und Buchstabe sitzen mittig (14s) {"plus":[0,0],"links":[0,0],"rechts":[0,0]}
