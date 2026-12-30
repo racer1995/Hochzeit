@@ -1,0 +1,65 @@
+17:20:43 AUF seite.html?gast&zu&v1&streifen&film=hell-streifen
+17:20:43 ROLLEN langsam runter
+17:21:00 ROLLEN langsam hoch
+17:21:15 ROLLEN normal runter
+17:21:36 ROLLEN normal hoch
+17:21:48 ROLLEN schnell runter
+17:22:11 ROLLEN schnell hoch
+17:22:39 ROLLEN wisch
+17:23:00 ABSCHNITT 1
+17:23:05 TIPP Punkt 1 42,65
+17:23:14 ABSCHNITT 2
+17:23:19 TIPP Punkt 2 126,65
+17:23:28 ABSCHNITT 3
+17:23:33 TIPP Punkt 3 211,65
+17:23:42 ABSCHNITT 4
+17:23:46 TIPP Punkt 4 272,65
+17:23:55 ABSCHNITT 5
+17:24:00 TIPP Punkt 5 273,65
+17:24:08 ABSCHNITT 6
+17:24:13 TIPP Punkt 6 272,65
+17:24:22 ABSCHNITT 7
+17:24:29 FEHLT Menue rechts
+17:24:37 FEHLT Menue rechts
+17:24:44 FEHLT Menue rechts
+17:24:48 TIPP Punkt 7 332,65
+17:24:57 BILD hell-v-01-leiste-streifen oben [251, 248, 242] mitte [51, 102, 204]
+17:25:02 AUF seite.html?leer&filmende
+17:25:10 AUF seite.html?gast&zu&v1&film=hell-echt
+17:25:10 ROLLEN langsam runter
+17:25:26 ROLLEN langsam hoch
+17:25:42 ROLLEN normal runter
+17:26:03 ROLLEN normal hoch
+17:26:15 ROLLEN schnell runter
+17:26:39 ROLLEN schnell hoch
+17:27:06 ROLLEN wisch
+17:27:28 ABSCHNITT 1
+17:27:32 TIPP Punkt 1 42,65
+17:27:42 ABSCHNITT 2
+17:27:46 TIPP Punkt 2 126,65
+17:27:55 ABSCHNITT 3
+17:28:00 TIPP Punkt 3 211,65
+17:28:09 ABSCHNITT 4
+17:28:14 TIPP Punkt 4 272,65
+17:28:23 ABSCHNITT 5
+17:28:28 TIPP Punkt 5 273,65
+17:28:37 ABSCHNITT 6
+17:28:41 TIPP Punkt 6 272,65
+17:28:50 ABSCHNITT 7
+17:28:57 FEHLT Menue rechts
+17:29:05 FEHLT Menue rechts
+17:29:13 FEHLT Menue rechts
+17:29:17 TIPP Punkt 7 332,65
+17:29:30 TIPP Punkt 4 79,65
+17:29:35 TIPP Nein A 263,533
+17:29:41 ZIEH 0.03,0.45 -> 0.03,0.17
+17:29:43 TIPP Feld Text 187,330
+17:29:46 Tastatur da: true
+17:29:47 TEXT Test
+17:29:51 ZIEH 0.03,0.45 -> 0.03,0.2
+17:29:52 BILD hell-v-02-leiste-tastatur oben [251, 248, 242] mitte [251, 248, 242]
+17:29:56 ZIEH 0.03,0.2 -> 0.03,0.45
+17:29:59 ZU mit Done, Tastatur da: false
+17:29:59 NACH TASTATUR
+17:30:20 BILD hell-v-03-leiste-echt oben [251, 248, 242] mitte [255, 255, 255]
+17:30:25 AUF seite.html?leer&filmende
