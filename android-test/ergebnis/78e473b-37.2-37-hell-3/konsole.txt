@@ -10,3 +10,9 @@
 13:58:42 [hell] Testproblem: Darstellung / quer: Breite, Leiste, Drehen verliert keine Eingaben (43s)  Zeitüberschreitung Runtime.evaluate
 13:58:42 wiederhole: quer: Breite, Leiste, Drehen verliert keine Eingaben
 13:58:51 [hell] nicht geprüft: Darstellung / quer: Breite, Leiste, Drehen verliert keine Eingaben (0s) Querformat hier nicht geprüft (Drehen bringt das simulierte Android zum Absturz)
+13:59:06 adb-Fehler shell pidof com.android.chrome Command failed: adb shell pidof com.android.chrome
+13:59:06 Chrome-Start 1 misslungen: com.android.chrome/com.google.android.apps.chrome.IntentDispatcher Starting: Intent { act=android.intent.action.VIEW dat=http://localhost:8123/... flg=0x10000020 cmp=com.android.chrome/com.google.android.apps.chrome.IntentDispatcher } · system_server 14072
+13:59:28 Chrome gestartet (com.android.chrome/com.google.android.apps.chrome.IntentDispatcher), Versuch 2
+13:59:33 Eichung hoch: links 0, oben 210, unten 2273, dpr 2.625, innen 786
+14:00:05 Eichung hoch: links 0, oben 210, unten 2273, dpr 2.625, innen 786
+14:00:15 [hell] bestanden: Große Schrift / Schrift 130 % (81s) Seite 411px breit, dpr 2.625, Text 17px | abgeschnittener Text: B.sr,B.sr
