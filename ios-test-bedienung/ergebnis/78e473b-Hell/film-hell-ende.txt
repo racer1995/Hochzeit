@@ -1,0 +1,27 @@
+hell-ende.mp4: 1346 Bilder, Leiste endet bei 120.9 bis 175.4, ohne Leiste (Laden, Wechsel) 0
+  Lücke darüber: 1346 Bilder, größte 28.1 px | darunter hier nicht messbar
+    bei 0.00s: Lücke 28.1, Überdeckung 0.0
+    bei 0.11s: Lücke 28.1, Überdeckung 0.0
+    bei 0.25s: Lücke 28.1, Überdeckung 0.0
+    bei 0.39s: Lücke 28.1, Überdeckung 0.0
+    bei 0.51s: Lücke 28.1, Überdeckung 0.0
+    bei 0.64s: Lücke 28.1, Überdeckung 0.0
+    bei 0.78s: Lücke 28.1, Überdeckung 0.0
+    bei 0.91s: Lücke 28.1, Überdeckung 0.0
+    bei 1.05s: Lücke 28.1, Überdeckung 0.0
+    bei 1.18s: Lücke 28.1, Überdeckung 0.0
+    bei 1.31s: Lücke 28.1, Überdeckung 0.0
+    bei 1.46s: Lücke 28.1, Überdeckung 0.0
+    bei 1.60s: Lücke 28.1, Überdeckung 0.0
+    bei 1.73s: Lücke 28.1, Überdeckung 0.0
+    bei 1.88s: Lücke 28.1, Überdeckung 0.0
+    bei 2.01s: Lücke 28.1, Überdeckung 0.0
+    bei 2.31s: Lücke 28.1, Überdeckung 0.0
+    bei 2.59s: Lücke 28.1, Überdeckung 0.0
+    bei 2.77s: Lücke 28.1, Überdeckung 0.0
+    bei 2.90s: Lücke 28.1, Überdeckung 0.0
+    bei 3.02s: Lücke 28.1, Überdeckung 0.0
+    bei 3.15s: Lücke 28.1, Überdeckung 0.0
+    bei 3.28s: Lücke 28.1, Überdeckung 0.0
+    bei 3.42s: Lücke 28.1, Überdeckung 0.0
+    bei 3.59s: Lücke 28.1, Überdeckung 0.0

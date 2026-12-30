@@ -1,0 +1,62 @@
+16:32:10 AUF seite.html?gast&zu&r1&abriss=1
+16:32:16 TIPP Punkt 4 316,107
+16:32:21 TIPP Ja A 118,577
+16:32:29 ZIEH 0.03,0.45 -> 0.03,0.17
+16:32:33 ZIEH 0.03,0.45 -> 0.03,0.17
+16:32:35 TIPP Alter 212,248
+16:32:38 Tastatur da: true
+16:32:40 TEXT 3
+16:32:43 ZU mit Done, Tastatur da: false
+16:32:46 TIPP Senden 201,635
+16:32:49 LAGE Sendet 505-539 von 874 im Bild
+16:32:49 BILD hell-r-01-reise-1 oben [251, 248, 242] mitte [251, 248, 242]
+16:32:50 Tastatur da: false
+16:32:51 BILD hell-r-02-reise-2 oben [251, 248, 242] mitte [255, 255, 255]
+16:32:54 BILD hell-r-03-reise-3 oben [251, 248, 242] mitte [255, 255, 255]
+16:33:00 BILD hell-r-04-reise-danke oben [251, 248, 242] mitte [255, 255, 255]
+16:33:08 AUF seite.html?gast&zu&r2&abriss=3
+16:33:13 TIPP Punkt 4 316,107
+16:33:18 TIPP Nein A 284,577
+16:33:25 ZIEH 0.03,0.75 -> 0.03,0.5535011441647597
+16:33:27 TIPP Senden 201,490
+16:33:30 BILD hell-r-05-reise-ab-1 oben [251, 248, 242] mitte [255, 255, 255]
+16:33:36 DA Nochmal nach 5 s
+16:33:39 LAGE Hinweis Kasten 602-636 von 874 im Bild
+16:33:41 LAGE Nochmal 727-775 von 874 im Bild
+16:33:41 BILD hell-r-06-reise-hinweis oben [251, 248, 242] mitte [255, 255, 255]
+16:33:44 TIPP Nochmal 201,751
+16:33:45 BILD hell-r-07-reise-nochmal oben [251, 248, 242] mitte [255, 255, 255]
+16:33:50 BILD hell-r-08-reise-ab-danke oben [251, 248, 242] mitte [255, 255, 255]
+16:33:57 AUF seite.html?gast&zu&r3&lang=14
+16:34:03 TIPP Punkt 4 316,107
+16:34:08 TIPP Nein A 284,577
+16:34:15 ZIEH 0.03,0.75 -> 0.03,0.5535011441647597
+16:34:17 TIPP Senden 201,490
+16:34:20 BILD hell-r-09-reise-lang-3s oben [251, 248, 242] mitte [255, 255, 255]
+16:34:27 BILD hell-r-10-reise-nach-wechsel oben [251, 248, 242] mitte [255, 255, 255]
+16:34:37 BILD hell-r-11-reise-lang-danke oben [251, 248, 242] mitte [255, 255, 255]
+16:34:44 AUF seite.html?leer&r4&abriss=3
+16:34:49 TIPP Punkt 4 316,107
+16:34:54 TIPP Nein A 284,563
+16:35:02 ZIEH 0.03,0.45 -> 0.03,0.32370709382151036
+16:35:06 ZIEH 0.03,0.35 -> 0.03,0.46114996379791184
+16:35:11 ZIEH 0.03,0.45 -> 0.03,0.27730557020523455
+16:35:13 TIPP Feld Name 201,189
+16:35:15 Tastatur da: true
+16:35:17 TEXT Test PersonRETURN
+16:35:21 LAGE Sendet 320-354 von 874 im Bild
+16:35:21 Tastatur da: false
+16:35:22 BILD hell-r-12-reise-ohne-1 oben [251, 248, 242] mitte [255, 255, 255]
+16:35:27 DA Nochmal nach 5 s
+16:35:31 LAGE Hinweis Kasten 320-354 von 874 im Bild
+16:35:32 LAGE Nochmal 445-494 von 874 im Bild
+16:35:32 BILD hell-r-13-reise-ohne-hinweis oben [251, 248, 242] mitte [248, 235, 231]
+16:35:35 TIPP Nochmal 201,469
+16:35:41 BILD hell-r-14-reise-ohne-danke oben [251, 248, 242] mitte [251, 248, 242]
+16:35:49 AUF seite.html?gast&zu&r5&lang=8
+16:35:54 TIPP Punkt 4 316,107
+16:35:59 TIPP Nein A 284,577
+16:36:07 ZIEH 0.03,0.75 -> 0.03,0.5535011441647597
+16:36:09 TIPP Senden 201,490
+16:36:16 BILD hell-r-15-reise-quer oben [251, 248, 242] mitte [251, 248, 242]
+16:36:22 BILD hell-r-16-reise-quer-danke oben [251, 249, 242] mitte [255, 255, 255]

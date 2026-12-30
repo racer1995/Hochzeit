@@ -1,0 +1,36 @@
+16:25:46 AUF seite.html?gast&zu&l0
+16:25:56 TIPP Punkt 1 45,107
+16:26:00 BILD hell-l-01-grafik-beschriftung oben [251, 248, 242] mitte [253, 253, 253]
+16:26:08 AUF seite.html?gast&zu&l1&zeig=1
+16:26:09 BILD hell-l-02-link-1 oben [251, 248, 242] mitte [105, 121, 101]
+16:26:13 TIPP Link 1 106,418
+16:26:17 OK Link 1 öffnet Ziel 1
+16:26:18 BILD hell-l-03-ziel oben [207, 227, 200] mitte [207, 227, 200]
+16:26:25 AUF seite.html?gast&zu&l2&zeig=2
+16:26:26 BILD hell-l-04-link-2 oben [251, 248, 242] mitte [255, 255, 255]
+16:26:30 TIPP Link 2 248,468
+16:26:34 OK Link 2 öffnet Ziel 2
+16:26:41 AUF seite.html?gast&zu&l3&zeig=3
+16:26:43 BILD hell-l-05-link-3 oben [251, 248, 242] mitte [105, 121, 101]
+16:26:46 TIPP Link 3 106,418
+16:26:50 OK Link 3 öffnet Ziel 3
+16:26:58 AUF seite.html?gast&zu&l4&zeig=4
+16:26:59 BILD hell-l-06-link-4 oben [251, 248, 242] mitte [105, 121, 101]
+16:27:02 TIPP Link 4 248,419
+16:27:06 OK Link 4 öffnet Ziel 4
+16:27:14 AUF seite.html?gast&zu&l5&zeig=5
+16:27:15 BILD hell-l-07-link-5 oben [251, 248, 242] mitte [255, 255, 255]
+16:27:18 TIPP Link 5 211,419
+16:27:22 OK Link 5 öffnet Ziel 5
+16:27:30 AUF seite.html?gast&zu&l6&zeig=6
+16:27:31 BILD hell-l-08-link-6 oben [251, 248, 242] mitte [255, 255, 255]
+16:27:35 TIPP Link 6 284,419
+16:27:39 OK Link 6 öffnet Ziel 6
+16:27:46 AUF seite.html?gast&zu&l7&zeig=7
+16:27:48 BILD hell-l-09-link-7 oben [251, 248, 242] mitte [255, 255, 255]
+16:27:51 TIPP Link 7 59,419
+16:27:55 OK Link 7 öffnet Ziel 7
+16:28:02 AUF seite.html?gast&zu&l8&zeig=8
+16:28:03 BILD hell-l-10-link-8 oben [251, 248, 242] mitte [255, 255, 255]
+16:28:07 TIPP Link 8 239,418
+16:28:11 OK Link 8 öffnet Ziel 8

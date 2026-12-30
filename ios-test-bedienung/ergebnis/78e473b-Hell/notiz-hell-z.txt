@@ -1,0 +1,38 @@
+16:49:18 AUF seite.html?leer
+16:49:26 AUF login/?a
+16:49:26 BILD hell-z-01-pw-start oben [251, 249, 242] mitte [251, 248, 242]
+16:49:26 Tastatur gleich offen: true
+16:49:27 TEXT ab
+16:49:28 BILD hell-z-02-pw-getippt oben [252, 252, 249] mitte [251, 248, 242]
+16:49:30 TIPP Zeigen 356,303
+16:49:31 Tastatur nach Zeigen: false
+16:49:33 TIPP Testfeld 201,608
+16:49:34 Tastatur da: true
+16:49:35 BILD hell-z-03-pw-sichtbar oben [251, 248, 242] mitte [251, 248, 242]
+16:49:36 TEXT cRETURN
+16:49:39 BILD hell-z-04-pw-falsch oben [250, 247, 240] mitte [251, 248, 242]
+16:49:47 AUF seite.html?leer
+16:49:54 AUF login/?einmal
+16:49:56 TEXT test
+16:49:56 BILD hell-z-05-pw-vor oben [252, 252, 249] mitte [251, 248, 242]
+16:49:58 TIPP Merken 201,351
+16:50:01 TIPP Testfeld 201,608
+16:50:03 Tastatur da: true
+16:50:04 TEXT RETURN
+16:50:14 WEG Not Now
+16:50:15 BILD hell-z-06-pw-offen oben [251, 248, 242] mitte [239, 238, 231]
+16:50:20 TIPP Punkt 4 316,107
+16:50:25 TIPP Ja A 118,563
+16:50:27 BILD hell-z-07-pw-ja oben [251, 248, 242] mitte [251, 248, 242]
+16:50:34 AUF login/?wieder
+16:50:34 BILD hell-z-08-pw-gemerkt oben [251, 248, 242] mitte [243, 240, 229]
+16:50:42 AUF seite.html?leer
+16:50:53 AUF login/?quer
+16:50:54 BILD hell-z-09-quer-start oben [251, 248, 242] mitte [251, 248, 242]
+16:50:54 BILD hell-z-10-quer-tastatur oben [251, 248, 242] mitte [251, 248, 242]
+16:50:55 TEXT test
+16:50:56 BILD hell-z-11-quer-getippt oben [251, 248, 242] mitte [251, 248, 242]
+16:50:57 TEXT RETURN
+16:51:07 WEG Not Now
+16:51:09 BILD hell-z-12-quer-offen oben [251, 248, 242] mitte [184, 151, 90]
+16:51:12 BILD hell-z-13-quer-zurueck-hochkant oben [251, 249, 242] mitte [243, 240, 229]
