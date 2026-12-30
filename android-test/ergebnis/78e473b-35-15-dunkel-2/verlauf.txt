@@ -1,0 +1,40 @@
+14:04:24 Chrome gestartet (com.android.chrome/com.google.android.apps.chrome.IntentDispatcher), Versuch 1
+14:04:30 Eichung hoch: links 0, oben 282, unten 2275, dpr 2.625, innen 759
+14:04:31 Weg für Bildschirmfotos: 0
+14:04:32 Android 15 (API 35) sdk_gphone64_x86_64 · Chrome 124.0.6367.219 · Bildschirm 1080x2400, Physical density: 420 · Bedienung 0 (0 = Knöpfe, 2 = Gesten) · Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36 · 
+14:04:42 Simulator läuft flüssig
+14:05:07 Chrome gestartet (com.android.chrome/com.google.android.apps.chrome.IntentDispatcher), Versuch 1
+14:05:12 Eichung hoch: links 0, oben 282, unten 2275, dpr 2.625, innen 759
+14:05:33 [dunkel] bestanden: Anmeldung ohne Link / Name tippen, Ja antippen bei offener Tastatur (12s) 
+14:05:52 [dunkel] bestanden: Anmeldung ohne Link / Kind hinzufügen, Name, Alter, Allergien, Nachricht (19s) 
+14:05:55 [dunkel] bestanden: Anmeldung ohne Link / Tastatur schließen: kein Leerraum, Seite bleibt (4s) 
+14:06:06 [dunkel] bestanden: Anmeldung ohne Link / Senden: erst Fehler vom Server, dann erneut (10s) 
+14:06:33 [dunkel] bestanden: Anmeldung ohne Link / Ohne Link: Verbindung reißt dreimal ab, Hinweis, dann erneut (27s) 
+14:07:01 [dunkel] bestanden: Persönlicher Link / Link öffnen, Willkommenskarte, schließen, wieder öffnen (19s) 
+14:07:27 [dunkel] bestanden: Persönlicher Link / Fehler vom Server: Meldung ganz im Bild, dann erneut senden (26s) 
+14:09:29 [dunkel] bestanden: Persönlicher Link / Neu laden: jeder Abschnitt dreimal, Einladung bleibt offen und an derselben Stelle (121s) #geschichte 0→0,0,0, #ablauf 24→24,24,24, #orte 24→24,24,24, #rsvp 24→24,24,24, #geschenke 24→24,24,24, #kontakt 24→24,24,25, #fragen 24→24,24,25
+14:09:47 [dunkel] bestanden: Persönlicher Link / Neu laden: gleich danach selbst scrollen springt nicht zurück (18s) 4412 → 3782 → 3782
+14:10:09 [dunkel] bestanden: Persönlicher Link / Karte beim ersten Besuch: Zurück ohne vorheriges Antippen (22s) verlässt die Einladung (bekannte Grenze älterer Browser)
+14:10:15 [dunkel] bestanden: Persönlicher Link / Willkommenskarte mit der Zurück-Taste schließen (6s) 
+14:10:40 [dunkel] bestanden: Persönlicher Link / Familie: Alter des Kindes, Absenden, Antwort ändern (25s) 
+14:11:06 [dunkel] Fehler: Persönlicher Link / Link: ein Aussetzer, Seite wiederholt von selbst (26s) Bestätigung nicht im Bild
+14:11:30 [dunkel] bestanden: Persönlicher Link / Link: dreimal Abriss beim Ändern, Hinweis, dann erneut (24s) 
+14:11:58 [dunkel] bestanden: Persönlicher Link / Link: Google braucht 14 Sekunden, Animation läuft durch (28s) Lichter 3→5, 18 Bilder/s
+14:12:18 [dunkel] bestanden: Persönlicher Link / Sende-Animation ganz im Bild: Knopf halb unter der Leiste (20s) Knopf halb unter der Leiste: ganz zu sehen ab 269 ms
+14:12:41 [dunkel] bestanden: Persönlicher Link / Sende-Animation ganz im Bild: Tastatur offen (23s) Tastatur offen: ganz zu sehen ab 421 ms
+14:13:01 Eichung quer: links 135, oben 220, unten 1081, dpr 2.625, innen 328
+14:13:10 Eichung hoch: links 0, oben 282, unten 2275, dpr 2.625, innen 759
+14:13:14 [dunkel] bestanden: Persönlicher Link / Sende-Animation ganz im Bild: Drehen während des Sendens (34s) Drehen während des Sendens: ganz zu sehen ab 398 ms
+14:13:42 [dunkel] bestanden: Persönlicher Link / Einzelgast mit Begleitung: Name fehlt, dann eintragen (28s) 
+14:14:11 [dunkel] bestanden: Darstellung / ganze Seite: nichts zu breit, überall hell (16s) abgeschnittener Text: B.sr,B.sr | Breite 412
+14:14:44 [dunkel] bestanden: Darstellung / Themen-Knöpfe bei Fragen, Aufklappen, Anrufen (33s) nach „Anrufen“ offen: com.google.android.dialer
+14:14:49 Eichung quer: links 135, oben 220, unten 1081, dpr 2.625, innen 328
+14:14:55 Eichung hoch: links 0, oben 282, unten 2275, dpr 2.625, innen 759
+14:14:55 [dunkel] bestanden: Darstellung / quer: Breite, Leiste, Drehen verliert keine Eingaben (10s) 
+14:15:14 [dunkel] bestanden: Dunkelmodus / Wechsel hell/dunkel bei offener Seite (17s) 
+14:15:24 Chrome gestartet (com.android.chrome/com.google.android.apps.chrome.IntentDispatcher), Versuch 1
+14:15:29 Eichung hoch: links 0, oben 282, unten 2275, dpr 2.625, innen 759
+14:15:59 Chrome gestartet (com.android.chrome/com.google.android.apps.chrome.IntentDispatcher), Versuch 1
+14:16:04 Eichung hoch: links 0, oben 282, unten 2275, dpr 2.625, innen 759
+14:16:04 [dunkel] bestanden: Dunkelmodus / Chrome dunkelt Webseiten automatisch ab: Einladung bleibt hell (50s) Kontrollseite 34,32,28
+14:16:06 FERTIG 23 von 24

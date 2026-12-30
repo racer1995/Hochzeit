@@ -1,0 +1,58 @@
+     Start 1 session not created: A new session could not be created. Details: Timed out after 15000ms waiting for device '58EAF412-64BB-49BB-BF25-A710E3FE13D9' to be released
+Browser: Safari  | iOS  
+     Mozilla/5.0 (iPhone; CPU iPhone OS 18_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.6 Mobile/15E148 Safari/604.1
+     Kann der Browser: {"has":true,"scrollAnimation":false,"viewAnimation":false,"scrollend":false,"svh":true,"inert":true,"clip":true,"gross":"375x547"}
+ok   Passwort: falsches Passwort wird abgelehnt 
+ok   Passwort: richtiges Passwort öffnet 
+ok   Passwort: Schriften geladen 
+ok   Gerät Darstellung: nichts zu breit {"sw":375,"b":375,"l":[],"n":7}
+ok   Gerät Darstellung: alle sieben Abschnitte 
+ok   Gerät Darstellung: Abstände zwischen den Abschnitten [["geschichte",80,56],["ablauf",56,56],["orte",56,56],["rsvp",56,56],["geschenke",56,56],["kontakt",56,56],["fragen",56,56]]
+ok   Gerät Darstellung: überall hell, Leiste klebt oben und verdeckt nichts []
+ok   Gerät Darstellung: Fotos geladen []
+ok   Gerät Menü: jeder Sprung: Überschrift frei, Punkt markiert, in der Mitte 17, 17, 17, 17, 17, 17, 17
+ok   Gerät Fotos: jedes Foto der Reihe lädt []
+ok   Gerät Fotos: Pfeil blättert weiter 0 → 286
+ok   Gerät Fotos: VIP-Pass öffnet groß 
+ok   Gerät Fotos: VIP-Pass ganz im Bild [true,true,true,true]
+ok   Gerät Fotos: VIP-Pass schließt 
+ok   Gerät Fotos: Ort öffnet groß 
+ok   Gerät Fotos: Ort ganz im Bild [true,true,true,true]
+ok   Gerät Fotos: Ort schließt 
+ok   Gerät Fragen: Themen-Knopf wirkt 
+ok   Gerät Fragen: Aufklappen wirkt 
+ok   Gerät Familie: Willkommenskarte offen 
+ok   Gerät Familie: Karte schließt in den Knopf 
+ok   Gerät Familie: Anrede steht oben 
+ok   Gerät Familie: fehlendes Alter wird gemeldet 
+     3 Loaeinna lnrure: 2 Lrseddllde, 1 Eset
+ok   Gerät Familie: Zusage: Sende-Animation erscheint 
+ok   Gerät Familie: Zusage: Animation ganz im Bild [186,94]
+ok   Gerät Familie: Zusage: genau einmal gesendet 1
+ok   Gerät Familie: Alter kommt an Rita (5 J.)
+ok   Gerät Familie: Bestätigung 
+ok   Gerät Familie: Änderung auf Absage: Sende-Animation erscheint 
+ok   Gerät Familie: Änderung auf Absage: Animation ganz im Bild [186,94]
+ok   Gerät Familie: Änderung auf Absage: genau einmal gesendet 1
+ok   Gerät Familie: Absage kommt an Nein
+ok   Gerät Familie: Bestätigung der Absage 
+ok   Gerät Familie: erneutes Öffnen zeigt die Antwort 
+ok   Gerät Einzelgast: Zeile nennt eine Person 1 Bsesru rsord: 1 Erwachsener
+ok   Gerät Einzelgast: Feld für den Namen der Begleitung 
+ok   Gerät Einzelgast: mit Begleitung: Sende-Animation erscheint 
+ok   Gerät Einzelgast: mit Begleitung: Animation ganz im Bild [186,94]
+ok   Gerät Einzelgast: mit Begleitung: genau einmal gesendet 1
+ok   Gerät Einzelgast: Begleitung kommt an Emil, Begleitung: Alex Test
+ok   Gerät Einzelgast: Bestätigung 
+ok   Gerät Helfer: Helfer: Sende-Animation erscheint 
+ok   Gerät Helfer: Helfer: Animation ganz im Bild [186,94]
+ok   Gerät Helfer: Helfer: genau einmal gesendet 1
+ok   Gerät Helfer: Angaben kommen an Helfer Laktose
+ok   Gerät Helfer: Übersicht mit Ändern-Knopf 
+ok   Gerät ohne Link: Zusage: Sende-Animation erscheint 
+ok   Gerät ohne Link: Zusage: Animation ganz im Bild [186,94]
+ok   Gerät ohne Link: Zusage: genau einmal gesendet 1
+ok   Gerät ohne Link: Angaben kommen an ["1","1","Kim (7 J.)"]
+ok   Gerät ohne Link: Erfolgsmeldung 
+ok   Gerät Neuladen: Stelle bleibt 1899 → 1899
+52 ok, 0 Fehler

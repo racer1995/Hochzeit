@@ -1,0 +1,107 @@
+14:41:08 AUF light.html
+14:41:08 light.html Mitte [41, 39, 33]
+14:41:08 ADAPTIV BEWIESEN
+14:41:15 AUF seite.html?gast&zu&n1
+14:41:20 TIPP Punkt 1 45,107
+14:41:24 NEULADEN geschichte 0
+14:41:24 BILD adaptiv-n-01-neuladen-geschichte-vorher oben [139, 138, 135] mitte [253, 253, 253]
+14:41:30 NEULADEN geschichte 1
+14:41:36 NEULADEN geschichte 2
+14:41:42 NEULADEN geschichte 3
+14:41:43 BILD adaptiv-n-02-neuladen-geschichte-nachher oben [139, 138, 135] mitte [253, 253, 253]
+14:41:43 OK nach Neuladen offen: geschichte
+14:41:50 AUF seite.html?gast&zu&n2
+14:41:55 TIPP Punkt 2 136,107
+14:41:59 NEULADEN ablauf 0
+14:41:59 BILD adaptiv-n-03-neuladen-ablauf-vorher oben [139, 138, 135] mitte [83, 79, 72]
+14:42:06 NEULADEN ablauf 1
+14:42:12 NEULADEN ablauf 2
+14:42:18 NEULADEN ablauf 3
+14:42:18 BILD adaptiv-n-04-neuladen-ablauf-nachher oben [139, 138, 135] mitte [83, 79, 72]
+14:42:18 OK nach Neuladen offen: ablauf
+14:42:26 AUF seite.html?gast&zu&n3
+14:42:30 TIPP Punkt 3 226,107
+14:42:34 NEULADEN orte 0
+14:42:34 BILD adaptiv-n-05-neuladen-orte-vorher oben [139, 138, 135] mitte [255, 255, 255]
+14:42:40 NEULADEN orte 1
+14:42:46 NEULADEN orte 2
+14:42:53 NEULADEN orte 3
+14:42:53 BILD adaptiv-n-06-neuladen-orte-nachher oben [139, 138, 135] mitte [255, 255, 255]
+14:42:53 OK nach Neuladen offen: orte
+14:43:00 AUF seite.html?gast&zu&n4
+14:43:04 TIPP Punkt 4 316,107
+14:43:08 NEULADEN anmeldung 0
+14:43:09 BILD adaptiv-n-07-neuladen-anmeldung-vorher oben [139, 138, 135] mitte [255, 255, 255]
+14:43:15 NEULADEN anmeldung 1
+14:43:21 NEULADEN anmeldung 2
+14:43:27 NEULADEN anmeldung 3
+14:43:27 BILD adaptiv-n-08-neuladen-anmeldung-nachher oben [139, 138, 135] mitte [255, 255, 255]
+14:43:27 OK nach Neuladen offen: anmeldung
+14:43:35 AUF seite.html?gast&zu&n5
+14:43:38 TIPP Menue rechts 379,93
+14:43:44 TIPP Punkt 5 182,107
+14:43:48 NEULADEN geschenke 0
+14:43:48 BILD adaptiv-n-09-neuladen-geschenke-vorher oben [139, 138, 135] mitte [251, 248, 242]
+14:43:54 NEULADEN geschenke 1
+14:44:00 NEULADEN geschenke 2
+14:44:06 NEULADEN geschenke 3
+14:44:07 BILD adaptiv-n-10-neuladen-geschenke-nachher oben [139, 138, 135] mitte [251, 248, 242]
+14:44:07 OK nach Neuladen offen: geschenke
+14:44:14 AUF seite.html?gast&zu&n6
+14:44:18 TIPP Menue rechts 379,93
+14:44:23 TIPP Punkt 6 272,107
+14:44:27 NEULADEN kontakt 0
+14:44:27 BILD adaptiv-n-11-neuladen-kontakt-vorher oben [139, 138, 135] mitte [255, 255, 255]
+14:44:33 NEULADEN kontakt 1
+14:44:39 NEULADEN kontakt 2
+14:44:46 NEULADEN kontakt 3
+14:44:46 BILD adaptiv-n-12-neuladen-kontakt-nachher oben [139, 138, 135] mitte [255, 255, 255]
+14:44:46 OK nach Neuladen offen: kontakt
+14:44:53 AUF seite.html?gast&zu&n7
+14:44:57 TIPP Menue rechts 379,93
+14:45:02 TIPP Menue rechts 379,93
+14:45:09 FEHLT Menue rechts
+14:45:12 TIPP Punkt 7 357,107
+14:45:16 NEULADEN fragen 0
+14:45:17 BILD adaptiv-n-13-neuladen-fragen-vorher oben [139, 138, 135] mitte [255, 255, 255]
+14:45:23 NEULADEN fragen 1
+14:45:29 NEULADEN fragen 2
+14:45:35 NEULADEN fragen 3
+14:45:35 BILD adaptiv-n-14-neuladen-fragen-nachher oben [139, 138, 135] mitte [255, 255, 255]
+14:45:35 OK nach Neuladen offen: fragen
+14:45:43 AUF seite.html?gast&zu&n9
+14:45:47 TIPP Punkt 3 226,107
+14:45:57 ZIEH 0.03,0.35 -> 0.03,0.75
+14:46:01 ZIEH 0.03,0.35 -> 0.03,0.75
+14:46:01 SCROLLEN 0
+14:46:01 BILD adaptiv-n-15-neuladen-scrollen-1 oben [139, 138, 135] mitte [243, 236, 224]
+14:46:05 SCROLLEN 1
+14:46:05 BILD adaptiv-n-16-neuladen-scrollen-2 oben [139, 138, 135] mitte [243, 236, 224]
+14:46:12 AUF seite.html?leer
+14:46:20 AUF login/?nohne
+14:46:21 TEXT test
+14:46:22 TEXT RETURN
+14:46:32 WEG Not Now
+14:46:33 BILD adaptiv-n-17-deckel-ohne-offen oben [139, 138, 135] mitte [239, 238, 231]
+14:46:37 ZIEH 0.03,0.75 -> 0.03,0.35
+14:46:39 BILD adaptiv-n-18-deckel-ohne-gescrollt oben [139, 138, 135] mitte [251, 250, 247]
+14:46:42 BILD adaptiv-n-19-deckel-ohne-wisch oben [139, 138, 135] mitte [243, 236, 224]
+14:46:44 BILD adaptiv-n-20-deckel-ohne-ruhe oben [139, 138, 135] mitte [243, 236, 224]
+14:46:52 AUF seite.html?leer
+14:46:59 AUF login/?ngemerkt
+14:47:00 TEXT test
+14:47:02 TIPP Merken 201,351
+14:47:05 TIPP Testfeld 201,608
+14:47:06 TEXT RETURN
+14:47:16 WEG Not Now
+14:47:17 BILD adaptiv-n-21-deckel-gemerkt-offen oben [139, 138, 135] mitte [239, 238, 231]
+14:47:21 ZIEH 0.03,0.75 -> 0.03,0.35
+14:47:23 BILD adaptiv-n-22-deckel-gemerkt-gescrollt oben [139, 138, 135] mitte [255, 255, 255]
+14:47:26 BILD adaptiv-n-23-deckel-gemerkt-wisch oben [139, 138, 135] mitte [243, 236, 224]
+14:47:28 BILD adaptiv-n-24-deckel-gemerkt-ruhe oben [139, 138, 135] mitte [243, 236, 224]
+14:47:33 TIPP Punkt 1 45,107
+14:47:35 BILD adaptiv-n-25-neuladen-login-vorher oben [139, 138, 135] mitte [253, 253, 253]
+14:47:43 OK Passwortseite nach Neuladen 1
+14:47:43 BILD adaptiv-n-26-neuladen-login-1 oben [139, 138, 135] mitte [253, 253, 253]
+14:47:50 OK Passwortseite nach Neuladen 2
+14:47:50 BILD adaptiv-n-27-neuladen-login-2 oben [139, 138, 135] mitte [253, 253, 253]

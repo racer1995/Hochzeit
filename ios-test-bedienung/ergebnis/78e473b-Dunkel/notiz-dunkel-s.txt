@@ -1,0 +1,58 @@
+14:30:24 AUF seite.html?gast&zu&s
+14:30:24 BILD dunkel-s-01-gruss-wiederkommen oben [251, 248, 242] mitte [244, 239, 229]
+14:30:31 BILD dunkel-s-02-wisch-ab1-1 oben [251, 248, 242] mitte [243, 236, 224]
+14:30:32 BILD dunkel-s-03-wisch-ab1-2 oben [251, 248, 242] mitte [243, 236, 224]
+14:30:32 BILD dunkel-s-04-wisch-ab1-3 oben [251, 248, 242] mitte [243, 236, 224]
+14:30:35 BILD dunkel-s-05-wisch-ab2-1 oben [251, 248, 242] mitte [255, 255, 255]
+14:30:35 BILD dunkel-s-06-wisch-ab2-2 oben [251, 248, 242] mitte [255, 255, 255]
+14:30:35 BILD dunkel-s-07-wisch-ab2-3 oben [251, 248, 242] mitte [255, 255, 255]
+14:30:37 BILD dunkel-s-08-wisch-ab3-1 oben [251, 248, 242] mitte [255, 255, 255]
+14:30:37 BILD dunkel-s-09-wisch-ab3-2 oben [251, 248, 242] mitte [255, 255, 255]
+14:30:37 BILD dunkel-s-10-wisch-ab3-3 oben [251, 248, 242] mitte [255, 255, 255]
+14:30:38 BILD dunkel-s-11-wisch-ab4-1 oben [251, 248, 242] mitte [255, 255, 255]
+14:30:38 BILD dunkel-s-12-wisch-ab4-2 oben [251, 248, 242] mitte [255, 255, 255]
+14:30:39 BILD dunkel-s-13-wisch-ab4-3 oben [251, 248, 242] mitte [255, 255, 255]
+14:30:41 BILD dunkel-s-14-eingeklappt oben [251, 248, 242] mitte [255, 255, 255]
+14:30:43 ZIEH 0.03,0.75 -> 0.03,0.35
+14:30:47 TIPP Menue links 23,93
+14:30:52 TIPP Punkt 2 131,107
+14:30:55 BILD dunkel-s-15-sprung-eingeklappt-2 oben [251, 248, 242] mitte [83, 79, 72]
+14:30:59 ZIEH 0.03,0.75 -> 0.03,0.35
+14:31:03 TIPP Punkt 4 316,107
+14:31:05 BILD dunkel-s-16-sprung-eingeklappt-4 oben [251, 248, 242] mitte [255, 255, 255]
+14:31:09 ZIEH 0.03,0.75 -> 0.03,0.35
+14:31:13 TIPP Menue rechts 379,98
+14:31:18 TIPP Punkt 6 266,113
+14:31:20 BILD dunkel-s-17-sprung-eingeklappt-6 oben [251, 248, 242] mitte [255, 255, 255]
+14:31:25 ZIEH 0.03,0.75 -> 0.03,0.35
+14:31:28 TIPP Menue links 23,93
+14:31:33 TIPP Menue links 23,93
+14:31:39 TIPP Punkt 1 45,107
+14:31:41 BILD dunkel-s-18-sprung-eingeklappt-1 oben [251, 248, 242] mitte [253, 253, 253]
+14:31:52 BILD dunkel-s-19-wisch-auf1-1 oben [251, 248, 242] mitte [243, 236, 224]
+14:31:53 BILD dunkel-s-20-wisch-auf1-2 oben [251, 248, 242] mitte [243, 236, 224]
+14:31:53 BILD dunkel-s-21-wisch-auf1-3 oben [251, 248, 242] mitte [243, 236, 224]
+14:31:56 BILD dunkel-s-22-wisch-auf2-1 oben [251, 248, 242] mitte [236, 229, 217]
+14:31:56 BILD dunkel-s-23-wisch-auf2-2 oben [251, 248, 242] mitte [236, 229, 217]
+14:31:57 BILD dunkel-s-24-wisch-auf2-3 oben [251, 248, 242] mitte [236, 229, 217]
+14:31:59 BILD dunkel-s-25-wisch-auf3-1 oben [251, 248, 242] mitte [244, 239, 229]
+14:31:59 BILD dunkel-s-26-wisch-auf3-2 oben [251, 248, 242] mitte [244, 239, 229]
+14:31:59 BILD dunkel-s-27-wisch-auf3-3 oben [251, 248, 242] mitte [244, 239, 229]
+14:32:06 AUF seite.html?gast&zu&s&rot
+14:32:06 BILD dunkel-s-28-rot-oben oben [251, 248, 242] mitte [244, 239, 229]
+14:32:10 BILD dunkel-s-29-rot-ab1-1 oben [251, 248, 242] mitte [243, 236, 224]
+14:32:12 BILD dunkel-s-30-rot-ab1-2 oben [251, 248, 242] mitte [243, 236, 224]
+14:32:16 BILD dunkel-s-31-rot-ab2-1 oben [251, 248, 242] mitte [255, 255, 255]
+14:32:18 BILD dunkel-s-32-rot-ab2-2 oben [251, 248, 242] mitte [255, 255, 255]
+14:32:20 BILD dunkel-s-33-rot-ab3-1 oben [251, 248, 242] mitte [255, 255, 255]
+14:32:22 BILD dunkel-s-34-rot-ab3-2 oben [251, 248, 242] mitte [255, 255, 255]
+14:32:23 BILD dunkel-s-35-rot-ab4-1 oben [251, 248, 242] mitte [255, 255, 255]
+14:32:25 BILD dunkel-s-36-rot-ab4-2 oben [251, 248, 242] mitte [255, 255, 255]
+14:32:25 BILD dunkel-s-37-rot-ab5-1 oben [251, 248, 242] mitte [248, 245, 239]
+14:32:28 BILD dunkel-s-38-rot-ab5-2 oben [251, 248, 242] mitte [248, 245, 239]
+14:32:31 BILD dunkel-s-39-rot-auf1-1 oben [251, 248, 242] mitte [244, 241, 235]
+14:32:33 BILD dunkel-s-40-rot-auf1-2 oben [251, 248, 242] mitte [244, 241, 235]
+14:32:37 BILD dunkel-s-41-rot-auf2-1 oben [251, 248, 242] mitte [243, 236, 224]
+14:32:39 BILD dunkel-s-42-rot-auf2-2 oben [251, 248, 242] mitte [243, 236, 224]
+14:32:41 BILD dunkel-s-43-rot-auf3-1 oben [251, 248, 242] mitte [244, 239, 229]
+14:32:43 BILD dunkel-s-44-rot-auf3-2 oben [251, 248, 242] mitte [244, 239, 229]

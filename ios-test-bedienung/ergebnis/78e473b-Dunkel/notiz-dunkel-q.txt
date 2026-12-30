@@ -1,0 +1,87 @@
+14:33:01 AUF seite.html?gast&zu&z0
+14:33:05 TIPP Punkt 4 316,107
+14:33:08 ZOOM kontrolle-text
+14:33:12 BILD dunkel-q-01-zoom-kontrolle-text oben [251, 248, 242] mitte [255, 255, 255]
+14:33:12 ZOOMENDE kontrolle-text
+14:33:15 ZURUECK kontrolle-text
+14:33:23 AUF seite.html?gast&zu&z1
+14:33:28 TIPP Punkt 1 45,107
+14:33:32 TIPP Zahl 3 74,443
+14:33:36 ZOOM fotoreihe
+14:33:40 BILD dunkel-q-02-zoom-fotoreihe oben [251, 248, 242] mitte [198, 40, 40]
+14:33:40 ZOOMENDE fotoreihe
+14:33:42 ZURUECK fotoreihe
+14:33:44 ZIEH 0.5,0.45 -> 0.51,0.25
+14:33:44 BILD dunkel-q-03-zoom-fotoreihe-scrollen oben [146, 146, 148] mitte [182, 178, 167]
+14:33:52 AUF seite.html?gast&zu&ziel=ort-1&z2
+14:33:52 ZOOM ort-1
+14:33:55 TIPP Foto zu 367,127
+14:34:00 BILD dunkel-q-04-zoom-ort-1 oben [251, 248, 242] mitte [198, 40, 40]
+14:34:00 ZOOMENDE ort-1
+14:34:06 AUF seite.html?gast&zu&ziel=ort-1&y2
+14:34:06 ZOOM doppelt ort-1
+14:34:09 BILD dunkel-q-05-doppelt-ort-1 oben [251, 248, 242] mitte [198, 40, 40]
+14:34:09 ZOOMENDE doppelt ort-1
+14:34:15 AUF seite.html?gast&zu&ziel=ort-1&x2
+14:34:19 ZIEH 0.5,0.52 -> 0.5,0.32
+14:34:19 BILD dunkel-q-06-zoom-ort-1-scrollen oben [251, 248, 242] mitte [243, 236, 224]
+14:34:26 AUF seite.html?gast&zu&ziel=ort-2&z3
+14:34:26 ZOOM ort-2
+14:34:29 TIPP Foto zu 367,127
+14:34:34 BILD dunkel-q-07-zoom-ort-2 oben [251, 248, 242] mitte [198, 40, 40]
+14:34:34 ZOOMENDE ort-2
+14:34:40 AUF seite.html?gast&zu&ziel=ort-2&y3
+14:34:40 ZOOM doppelt ort-2
+14:34:43 BILD dunkel-q-08-doppelt-ort-2 oben [251, 248, 242] mitte [198, 40, 40]
+14:34:43 ZOOMENDE doppelt ort-2
+14:34:49 AUF seite.html?gast&zu&ziel=ort-2&x3
+14:34:53 ZIEH 0.5,0.52 -> 0.5,0.32
+14:34:53 BILD dunkel-q-09-zoom-ort-2-scrollen oben [251, 248, 242] mitte [255, 255, 255]
+14:35:00 AUF seite.html?gast&zu&ziel=vip&z4
+14:35:00 ZOOM vip
+14:35:03 TIPP Foto zu 367,127
+14:35:08 BILD dunkel-q-10-zoom-vip oben [251, 248, 242] mitte [251, 249, 245]
+14:35:08 ZOOMENDE vip
+14:35:14 AUF seite.html?gast&zu&ziel=vip&y4
+14:35:21 AUF seite.html?gast&zu&ziel=vip&x4
+14:35:24 ZIEH 0.5,0.52 -> 0.5,0.32
+14:35:25 BILD dunkel-q-11-zoom-vip-scrollen oben [251, 248, 242] mitte [255, 255, 255]
+14:35:31 AUF seite.html?gast&zu&ziel=kontakt&z5
+14:35:31 ZOOM kontakt
+14:35:37 BILD dunkel-q-12-zoom-kontakt oben [251, 248, 242] mitte [255, 255, 255]
+14:35:37 ZOOMENDE kontakt
+14:35:43 AUF seite.html?gast&zu&ziel=kontakt&y5
+14:35:43 ZOOM doppelt kontakt
+14:35:46 BILD dunkel-q-13-doppelt-kontakt oben [251, 248, 242] mitte [255, 255, 255]
+14:35:46 ZOOMENDE doppelt kontakt
+14:35:52 AUF seite.html?gast&zu&ziel=kontakt&x5
+14:35:56 ZIEH 0.5,0.52 -> 0.5,0.32
+14:35:56 BILD dunkel-q-14-zoom-kontakt-scrollen oben [251, 248, 242] mitte [255, 255, 255]
+14:36:04 AUF seite.html?gast&zu&z8
+14:36:08 TIPP Punkt 4 316,107
+14:36:19 AUF seite.html?gast&zu&ziel=ort-1&z8b
+14:36:21 BILD dunkel-q-15-zoom-heraus-vorher oben [251, 248, 242] mitte [198, 40, 40]
+14:36:24 BILD dunkel-q-16-zoom-heraus-nachher oben [142, 139, 137] mitte [255, 255, 255]
+14:36:32 AUF seite.html?gast&zu&z9
+14:36:36 TIPP Punkt 1 45,107
+14:36:40 TIPP Zahl 3 74,443
+14:36:46 ZOOM gross
+14:36:49 BILD dunkel-q-17-zoom-gross oben [251, 248, 242] mitte [198, 40, 40]
+14:36:49 ZOOMENDE gross
+14:36:51 TIPP Foto zu 367,127
+14:36:52 BILD dunkel-q-18-zoom-gross-zu oben [251, 248, 242] mitte [198, 40, 40]
+14:36:59 AUF seite.html?gast&zu&gr
+14:37:04 TIPP Punkt 1 45,107
+14:37:12 ZIEH 0.03,0.6499999999999999 -> 0.03,0.2208466819221967
+14:37:13 TIPP Grafik 197,375
+14:37:15 BILD dunkel-q-19-grafik-gross oben [251, 248, 242] mitte [248, 238, 220]
+14:37:15 OK Grafik offen
+14:37:15 ZOOM grafik
+14:37:19 ZOOMENDE grafik
+14:37:19 BILD dunkel-q-20-grafik-nach-zoom oben [251, 248, 242] mitte [248, 238, 220]
+14:37:23 BILD dunkel-q-21-grafik-quer oben [30, 28, 25] mitte [246, 237, 219]
+14:37:28 TIPP Foto zu 367,127
+14:37:29 BILD dunkel-q-22-grafik-zu oben [251, 248, 242] mitte [245, 235, 215]
+14:37:31 TIPP Karte rechts 372,431
+14:37:36 BILD dunkel-q-23-grafik-danach-foto oben [251, 248, 242] mitte [198, 40, 40]
+14:37:37 TIPP Foto zu 367,127

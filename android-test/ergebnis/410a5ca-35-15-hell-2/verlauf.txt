@@ -1,0 +1,10 @@
+17:12:01 Chrome gestartet (com.android.chrome/com.google.android.apps.chrome.IntentDispatcher), Versuch 1
+17:12:07 Eichung hoch: links 0, oben 282, unten 2275, dpr 2.625, innen 759
+17:12:08 Weg für Bildschirmfotos: 0
+17:12:09 Android 15 (API 35) sdk_gphone64_x86_64 · Chrome 124.0.6367.219 · Bildschirm 1080x2400, Physical density: 420 · Bedienung 0 (0 = Knöpfe, 2 = Gesten) · Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36 · 
+17:12:19 Simulator läuft flüssig
+17:12:49 [hell] bestanden: Anmeldung ohne Link / Name tippen, Ja antippen bei offener Tastatur (12s) 
+17:13:09 [hell] bestanden: Anmeldung ohne Link / Kind hinzufügen, Name, Alter, Allergien, Nachricht (19s) 
+17:13:12 [hell] bestanden: Anmeldung ohne Link / Tastatur schließen: kein Leerraum, Seite bleibt (4s) 
+17:13:23 [hell] bestanden: Anmeldung ohne Link / Senden: erst Fehler vom Server, dann erneut (10s) 
+17:13:49 [hell] bestanden: Anmeldung ohne Link / Ohne Link: Verbindung reißt dreimal ab, Hinweis, dann erneut (27s) 

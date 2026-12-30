@@ -1,0 +1,3 @@
+     Start 1 The operation was aborted due to timeout
+     Start 2 session not created: A new session could not be created. Details: Timed out after 15000ms waiting for device '58EAF412-64BB-49BB-BF25-A710E3FE13D9' to be released
+     Start 3 session not created: A new session could not be created. Details: Timed out after 15000ms waiting for device '58EAF412-64BB-49BB-BF25-A710E3FE13D9' to be released

@@ -1,0 +1,23 @@
+14:48:10 AUF light.html
+14:48:10 light.html Mitte [41, 39, 33]
+14:48:10 ADAPTIV BEWIESEN
+14:48:19 AUF seite.html?gast&zu&e1&film=adaptiv-ende
+14:48:19 UNTEN schnell 1
+14:48:34 UNTEN schnell 2
+14:48:43 UNTEN schnell 3
+14:48:48 UNTEN ziehen
+14:48:54 BILD adaptiv-e-01-unten-gezogen oben [139, 138, 135] mitte [248, 245, 239]
+14:48:54 UNTEN langsam hoch
+14:49:03 AUF seite.html?leer&filmende
+14:49:12 AUF seite.html?gast&zu&e2
+14:49:12 ZIEHEN frisch
+14:49:23 ZIEHEN ENDE frisch
+14:49:34 ZIEHEN am Seitenende
+14:49:44 ZIEHEN ENDE am Seitenende
+14:49:48 TIPP Menue links 23,100
+14:49:53 TIPP Punkt 3 221,114
+14:49:56 ZIEHEN Mitte
+14:50:07 ZIEHEN ENDE Mitte
+14:50:15 ZIEHEN nach Ausflug
+14:51:24 ZIEHEN ENDE nach Ausflug
+14:51:24 BILD adaptiv-e-02-oben-neu-geladen oben [139, 138, 135] mitte [243, 236, 224]

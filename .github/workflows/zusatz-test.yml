@@ -1,0 +1,96 @@
+# Zusatztests: Firefox, Safari am Mac, Safari auf dem iPad und älteres iPhone (iOS 18). Nur Platzhalterseite aus android-test/seite
+# und ios-test-bedienung/seite. Keine Secrets, keine echten Inhalte: Logs und Bilder sind öffentlich. Nicht nach main mergen.
+name: Zusatztests
+on:
+  push:
+    branches: ["claude/project-thread-vl5hba"]
+    paths: ["zusatz-test/start.txt"]
+permissions:
+  contents: write
+jobs:
+  firefox:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v5
+      - name: Test
+        run: |
+          mkdir -p /tmp/aus; { firefox --version; geckodriver --version | head -1; node --version; } > /tmp/aus/info.txt 2>&1
+          geckodriver --port 4444 > /tmp/gecko.log 2>&1 &
+          sleep 3; set +e
+          for D in 1 0; do PORT=8123 WD=http://127.0.0.1:4444 node zusatz-test/browser.mjs firefox android-test/seite /tmp/aus/$([ $D = 1 ] && echo hell || echo dunkel) "{\"moz:firefoxOptions\":{\"args\":[\"-headless\"],\"prefs\":{\"layout.css.prefers-color-scheme.content-override\":$D}}}"; done
+      - &ablegen
+        name: Ergebnis ablegen
+        if: always()
+        run: |
+          Z=zusatz-test/ergebnis/${GITHUB_SHA:0:7}-${{ github.job }}${{ matrix.name && format('-{0}', matrix.name) || '' }}; mkdir -p "$Z"; cp -R /tmp/aus/. "$Z"/ || true
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A "$Z"; git commit -qm "Zusatztest: $Z" || exit 0
+          for i in 1 2 3 4 5 6; do git pull -q --rebase origin "$GITHUB_REF_NAME" && git push -q origin HEAD:"$GITHUB_REF_NAME" && break; sleep 7; done
+  mac:
+    strategy: { fail-fast: false, matrix: { include: [ { name: neu, runner: macos-26 }, { name: alt, runner: macos-15 } ] } }
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v5
+      - name: Test
+        run: |
+          mkdir -p /tmp/aus; { sw_vers; /usr/bin/safaridriver --version; node --version; } > /tmp/aus/info.txt 2>&1
+          sudo safaridriver --enable; safaridriver -p 4444 > /tmp/safaridriver.log 2>&1 &
+          sleep 4; set +e; export PORT=8123 WD=http://127.0.0.1:4444
+          node zusatz-test/browser.mjs safari android-test/seite /tmp/aus/hell
+          # Fenster am Mac lassen sich nicht schmaler als etwa 570 px ziehen, das 390er-Fenster fällt dann breiter aus
+          defaults write -g AppleInterfaceStyle Dark; osascript -e 'tell application "System Events" to tell appearance preferences to set dark mode to true' || true; sleep 3
+          BREITEN='[[1180,820]]' node zusatz-test/browser.mjs safari android-test/seite /tmp/aus/dunkel
+      - *ablegen
+  simulator:
+    # Dieselbe Prüfung in echtem Safari: iPad (aktuelles iOS) und iPhone SE mit iOS 18.6
+    strategy: { fail-fast: false, matrix: { include: [ { name: ipad, runner: macos-26, geraet: "iPad", ios: "" }, { name: iphone-se-18, runner: macos-15, geraet: "iPhone SE (3rd generation)", ios: "18.6" } ] } }
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 90
+    env: { GERAET: "${{ matrix.geraet }}", IOS: "${{ matrix.ios }}" }
+    steps:
+      - uses: actions/checkout@v5
+      - name: Test
+        run: |
+          mkdir -p /tmp/aus; X=$(ls -d /Applications/Xcode_26*.app 2>/dev/null | grep -vi beta | sort -V | tail -1); [ -z "$X" ] || sudo xcode-select -s "$X"
+          { sw_vers; xcodebuild -version; xcrun simctl list runtimes; } > /tmp/aus/info.txt 2>&1
+          U=$(python3 zusatz-test/geraet.py 2>>/tmp/aus/info.txt); xcrun simctl boot "$U"; xcrun simctl bootstatus "$U"
+          xcrun simctl spawn "$U" defaults write com.apple.mobilesafari AllowRemoteAutomation -bool true || true
+          sudo safaridriver --enable; safaridriver -p 4444 > /tmp/safaridriver.log 2>&1 &
+          sleep 4; set +e; export PORT=8123 WD=http://127.0.0.1:4444
+          for A in light dark; do xcrun simctl ui "$U" appearance $A; sleep 3; node zusatz-test/browser.mjs ios android-test/seite /tmp/aus/$A "{\"safari:deviceUDID\":\"$U\"}"; done
+          sips -Z 1000 /tmp/aus/*/*.png > /dev/null 2>&1; tail -20 /tmp/safaridriver.log >> /tmp/aus/info.txt
+      - *ablegen
+  bedienung:
+    # iPhone SE mit iOS 18.6: Tippen, Wischen, Tastatur und Film der Menüleiste wie beim großen iPhone-Test, die wichtigsten Teile
+    strategy: { fail-fast: false, matrix: { name: [Hell, Dunkel] } }
+    runs-on: macos-15
+    timeout-minutes: 150
+    env: { GERAET: "iPhone SE (3rd generation)", IOS: "18.6" }
+    steps:
+      - uses: actions/checkout@v5
+      - name: Test
+        run: |
+          mkdir -p /tmp/aus /tmp/an; X=$(ls -d /Applications/Xcode_26*.app 2>/dev/null | grep -vi beta | sort -V | tail -1); [ -z "$X" ] || sudo xcode-select -s "$X"
+          { sw_vers; xcodebuild -version; xcrun simctl list runtimes; } > /tmp/aus/info.txt 2>&1
+          U=$(python3 zusatz-test/geraet.py 2>>/tmp/aus/info.txt); cd ios-test-bedienung
+          cp -R ../schriften seite/schriften; python3 server.py /tmp/aus/messung.txt > /tmp/aus/server.txt 2>&1 &
+          xcrun simctl boot "$U"; xcrun simctl bootstatus "$U"
+          (which xcodegen || brew install xcodegen) > /dev/null; xcodegen generate; which ffmpeg > /dev/null || brew install ffmpeg > /tmp/brew.log 2>&1
+          python3 -m pip install --break-system-packages -q opencv-python-headless numpy 2>&1 | tail -2 >> /tmp/aus/info.txt
+          for K in DidShowContinuousPathIntroduction DidShowGestureKeyboardIntroduction; do xcrun simctl spawn "$U" defaults write com.apple.keyboard.preferences $K -bool true || true; done
+          set +e; [ ${{ matrix.name }} = Hell ] && A=light || A=dark; xcrun simctl ui "$U" appearance $A; sleep 3
+          NUR=""; for N in test1Form test1Senden test1Kasten test1Personen test1Wegweiser test2Menue test2Mitte test3Geschichte test5Zugang test7Zoom test8Neuladen test8Seitenende test9Leiste; do NUR="$NUR -only-testing:UITests/T/$N"; done
+          TEST_RUNNER_MODUS=${{ matrix.name }} xcodebuild test -project IosTest.xcodeproj -scheme UITests -destination "id=$U" $NUR -resultBundlePath /tmp/r.xcresult > /tmp/x.log 2>&1; echo "xcodebuild: $?" >> /tmp/aus/info.txt
+          grep "Test Case\|error:" /tmp/x.log | cut -c1-400 > /tmp/aus/xcodebuild.txt; xcrun xcresulttool export attachments --path /tmp/r.xcresult --output-path /tmp/an
+          python3 - <<'P'
+          import json,subprocess
+          for t in json.load(open('/tmp/an/manifest.json')):
+              for a in t['attachments']:
+                  n=a['suggestedHumanReadableName'].rsplit('_',2)[0]; f='/tmp/an/'+a['exportedFileName']
+                  if f.endswith('.txt'): subprocess.run(['cp',f,f'/tmp/aus/{n}.txt'])
+                  if f.lower().endswith(('png','jpg','jpeg','heic')): subprocess.run(['sips','-Z','1000','-s','format','jpeg','-s','formatOptions','65',f,'--out',f'/tmp/aus/{n}.jpg'],stdout=subprocess.DEVNULL)
+          P
+          for i in $(seq 30); do [ "$(ls /tmp/aus/film-*.txt 2>/dev/null | wc -l)" -gt "$(ls /tmp/aus/film-*.fertig 2>/dev/null | wc -l)" ] || break; sleep 60; done
+      - *ablegen

@@ -1,0 +1,35 @@
+14:20:16 AUF light.html
+14:20:16 light.html Mitte [41, 39, 33]
+14:20:16 ADAPTIV BEWIESEN
+14:20:23 AUF seite.html?gast&zu&m
+14:20:27 TIPP Punkt 1 45,107
+14:20:33 TIPP Punkt 2 136,107
+14:20:35 BILD adaptiv-m-01-menue-2 oben [139, 138, 135] mitte [83, 79, 72]
+14:20:39 TIPP Punkt 3 226,107
+14:20:44 TIPP Punkt 4 291,107
+14:20:47 BILD adaptiv-m-02-menue-4 oben [139, 138, 135] mitte [255, 255, 255]
+14:20:50 TIPP Punkt 5 292,107
+14:20:56 TIPP Punkt 6 291,107
+14:20:58 BILD adaptiv-m-03-menue-6 oben [139, 138, 135] mitte [255, 255, 255]
+14:21:04 FEHLT Menue rechts
+14:21:07 TIPP Punkt 7 357,107
+14:21:10 BILD adaptiv-m-04-menue-7 oben [139, 138, 135] mitte [255, 255, 255]
+14:21:13 BILD adaptiv-m-05-zurueck-1 oben [139, 138, 135] mitte [255, 255, 255]
+14:21:20 BILD adaptiv-m-06-zurueck-3 oben [139, 138, 135] mitte [255, 255, 255]
+14:21:23 ZIEH 0.03,0.6 -> 0.03,0.5
+14:21:24 BILD adaptiv-m-07-nach-zurueck-gescrollt oben [139, 138, 135] mitte [251, 248, 242]
+14:21:26 ZIEH 0.8,0.105 -> 0.2,0.105
+14:21:27 BILD adaptiv-m-08-leiste-gewischt oben [139, 138, 135] mitte [251, 248, 242]
+14:21:29 TIPP Menue links 23,93
+14:21:30 BILD adaptiv-m-09-leiste-links oben [139, 138, 135] mitte [251, 248, 242]
+14:21:33 TIPP Punkt 2 131,107
+14:21:38 ZIEH 0.03,0.7 -> 0.03,0.4
+14:21:38 BILD adaptiv-m-10-drehen-ablauf-vorher oben [139, 138, 135] mitte [250, 247, 242]
+14:21:41 BILD adaptiv-m-11-drehen-ablauf-quer oben [251, 248, 242] mitte [255, 255, 255]
+14:21:45 BILD adaptiv-m-12-drehen-ablauf-nachher oben [139, 138, 135] mitte [250, 247, 242]
+14:21:48 TIPP Punkt 4 316,107
+14:21:52 ZIEH 0.03,0.7 -> 0.03,0.4
+14:21:52 BILD adaptiv-m-13-drehen-form-vorher oben [139, 138, 135] mitte [251, 248, 242]
+14:21:56 BILD adaptiv-m-14-drehen-form-quer oben [251, 248, 242] mitte [255, 255, 255]
+14:21:59 BILD adaptiv-m-15-drehen-form-nachher oben [139, 138, 135] mitte [251, 248, 242]
+14:22:13 BILD adaptiv-m-16-ende oben [139, 138, 135] mitte [248, 245, 239]

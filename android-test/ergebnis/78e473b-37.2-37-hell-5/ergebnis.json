@@ -1,0 +1,105 @@
+[
+ {
+  "modus": "hell",
+  "gruppe": "Helfer und Links",
+  "name": "Helfer: leer senden, Übersicht, ändern, abbrechen, Netzaussetzer",
+  "status": "bestanden",
+  "text": "Herz 11.2 unter dem Dach, 0.3 über den Lichtern",
+  "bilder": [
+   "hell-helfer-leer.jpg",
+   "hell-helfer-sendet.jpg",
+   "hell-helfer-uebersicht.jpg",
+   "hell-helfer-aendern.jpg",
+   "hell-helfer-geaendert.jpg"
+  ],
+  "s": 54
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Helfer und Links",
+  "name": "Helfer: alles bricht ab, Hinweis, noch einmal",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [
+   "hell-helfer-hinweis.jpg"
+  ],
+  "s": 32
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Helfer und Links",
+  "name": "Herz unterm Dach auch bei den Gästen",
+  "status": "bestanden",
+  "text": "Herz 11.2 unter dem Dach, 0.3 über den Lichtern",
+  "bilder": [],
+  "s": 15
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Helfer und Links",
+  "name": "Karten- und Unterkunftslinks öffnen das richtige Ziel",
+  "status": "bestanden",
+  "text": "8 Links",
+  "bilder": [
+   "hell-link-ziel.jpg"
+  ],
+  "s": 81
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Helfer und Links",
+  "name": "Grafik und Text zu den Unterkünften: nichts abgeschnitten oder übereinander",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [
+   "hell-grafik-beschriftung.jpg",
+   "hell-unterkunft.jpg"
+  ],
+  "s": 7
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Menüleiste und Flimmern",
+  "name": "Rollen langsam: nichts flimmert, Leiste bleibt oben",
+  "status": "Fehler",
+  "text": "film-hell-langsam: 24 Bilder, 24 verschiedene, größter Rollweg je Bild 44 % der Höhe, nicht vergleichbar 0   FLIMMERN bei 00022.jpg, 1 Bild(er) lang, 387 Punkte bei x 50 % y 92 %, rollender Inhalt   Ergebnis: 1 Fundstellen | Flimmern, Bilder unter flimmern/ ansehen | nur 24 Bilder, Aussage schwach",
+  "bilder": [],
+  "s": 38
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Menüleiste und Flimmern",
+  "name": "Rollen normal: nichts flimmert, Leiste bleibt oben",
+  "status": "Fehler",
+  "text": "film-hell-normal: 38 Bilder, 38 verschiedene, größter Rollweg je Bild 44 % der Höhe, nicht vergleichbar 0   FLIMMERN bei 00026.jpg, 1 Bild(er) lang, 698 Punkte bei x 54 % y 87 %, rollender Inhalt   FLIMMERN bei 00032.jpg, 2 Bild(er) lang, 366 Punkte bei x 49 % y 85 %, rollender Inhalt   Ergebnis: 2 Fundstellen | Flimmern, Bilder unter flimmern/ ansehen | nur 38 Bilder, Aussage schwach",
+  "bilder": [],
+  "s": 37
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Menüleiste und Flimmern",
+  "name": "Rollen schnell: nichts flimmert, Leiste bleibt oben",
+  "status": "Fehler",
+  "text": "film-hell-schnell: 74 Bilder, 74 verschiedene, größter Rollweg je Bild 44 % der Höhe, nicht vergleichbar 0   FLIMMERN bei 00006.jpg, 1 Bild(er) lang, 199 Punkte bei x 95 % y 95 %, rollender Inhalt   FLIMMERN bei 00011.jpg, 1 Bild(er) lang, 947 Punkte bei x 53 % y 35 %, rollender Inhalt   FLIMMERN bei 00013.jpg, 1 Bild(er) lang, 38 Punkte bei x 42 % y 48 %, rollender Inhalt   Ergebnis: 16 Fundstellen | Flimmern, Bilder unter flimmern/ ansehen",
+  "bilder": [],
+  "s": 58
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Menüleiste und Flimmern",
+  "name": "Rollen wisch: nichts flimmert, Leiste bleibt oben",
+  "status": "Fehler",
+  "text": "film-hell-wisch: 69 Bilder, 69 verschiedene, größter Rollweg je Bild 44 % der Höhe, nicht vergleichbar 0   FLIMMERN bei 00004.jpg, 1 Bild(er) lang, 878 Punkte bei x 59 % y 13 %, rollender Inhalt   FLIMMERN bei 00005.jpg, 1 Bild(er) lang, 52 Punkte bei x 57 % y 53 %, rollender Inhalt   FLIMMERN bei 00012.jpg, 1 Bild(er) lang, 584 Punkte bei x 50 % y 43 %, rollender Inhalt   Ergebnis: 21 Fundstellen | Flimmern, Bilder unter flimmern/ ansehen",
+  "bilder": [],
+  "s": 48
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Menüleiste und Flimmern",
+  "name": "Farbstreifen hinter der Leiste: keine Lücke, keine Überdeckung",
+  "status": "Fehler",
+  "text": "film-hell-streifen: 114 Bilder, Leiste endet bei 59.0 bis 59.0, ohne Leiste (Laden, Wechsel) 0   Lücke darüber: 0 Bilder, größte 0.0 px | Überdeckung darunter: 23 Bilder, größte 116.8 px     bei 00052.jpg: Lücke 0.0, Überdeckung 116.8 | Lücke oder Überdeckung",
+  "bilder": [],
+  "s": 29
+ }
+]

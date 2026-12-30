@@ -1,0 +1,68 @@
+14:52:50 AUF light.html
+14:52:50 light.html Mitte [41, 39, 33]
+14:52:50 ADAPTIV BEWIESEN
+14:52:59 AUF seite.html?gast&zu&v1&streifen&film=adaptiv-streifen
+14:52:59 ROLLEN langsam runter
+14:53:18 ROLLEN langsam hoch
+14:53:36 ROLLEN normal runter
+14:53:56 ROLLEN normal hoch
+14:54:16 ROLLEN schnell runter
+14:54:41 ROLLEN schnell hoch
+14:55:07 ROLLEN wisch
+14:55:29 ABSCHNITT 1
+14:55:34 TIPP Punkt 1 45,107
+14:55:44 ABSCHNITT 2
+14:55:48 TIPP Punkt 2 136,107
+14:55:58 ABSCHNITT 3
+14:56:02 TIPP Punkt 3 226,107
+14:56:12 ABSCHNITT 4
+14:56:16 TIPP Punkt 4 291,107
+14:56:26 ABSCHNITT 5
+14:56:31 TIPP Punkt 5 292,107
+14:56:41 ABSCHNITT 6
+14:56:45 TIPP Punkt 6 291,107
+14:56:55 ABSCHNITT 7
+14:57:01 FEHLT Menue rechts
+14:57:08 FEHLT Menue rechts
+14:57:15 FEHLT Menue rechts
+14:57:18 TIPP Punkt 7 357,107
+14:57:29 BILD adaptiv-v-01-leiste-streifen oben [139, 138, 135] mitte [204, 51, 51]
+14:57:35 AUF seite.html?leer&filmende
+14:57:43 AUF seite.html?gast&zu&v1&film=adaptiv-echt
+14:57:43 ROLLEN langsam runter
+14:58:01 ROLLEN langsam hoch
+14:58:19 ROLLEN normal runter
+14:58:39 ROLLEN normal hoch
+14:58:59 ROLLEN schnell runter
+14:59:24 ROLLEN schnell hoch
+14:59:53 ROLLEN wisch
+15:00:14 ABSCHNITT 1
+15:00:21 TIPP Punkt 1 45,107
+15:00:32 ABSCHNITT 2
+15:00:38 TIPP Punkt 2 136,107
+15:00:50 ABSCHNITT 3
+15:00:55 TIPP Punkt 3 226,107
+15:01:07 ABSCHNITT 4
+15:01:12 TIPP Punkt 4 291,107
+15:01:24 ABSCHNITT 5
+15:01:29 TIPP Punkt 5 292,107
+15:01:40 ABSCHNITT 6
+15:01:45 TIPP Punkt 6 291,107
+15:01:56 ABSCHNITT 7
+15:02:03 FEHLT Menue rechts
+15:02:11 FEHLT Menue rechts
+15:02:19 FEHLT Menue rechts
+15:02:22 TIPP Punkt 7 357,107
+15:02:39 TIPP Punkt 4 85,116
+15:02:44 TIPP Nein A 284,577
+15:02:50 ZIEH 0.03,0.45 -> 0.03,0.17
+15:02:51 TIPP Feld Text 201,344
+15:02:56 Tastatur da: true
+15:02:58 TEXT Test
+15:03:03 ZIEH 0.03,0.45 -> 0.03,0.2
+15:03:04 BILD adaptiv-v-02-leiste-tastatur oben [139, 138, 135] mitte [251, 248, 242]
+15:03:06 ZIEH 0.03,0.2 -> 0.03,0.45
+15:03:10 ZU mit Done, Tastatur da: false
+15:03:11 NACH TASTATUR
+15:03:35 BILD adaptiv-v-03-leiste-echt oben [139, 138, 135] mitte [105, 121, 101]
+15:03:41 AUF seite.html?leer&filmende

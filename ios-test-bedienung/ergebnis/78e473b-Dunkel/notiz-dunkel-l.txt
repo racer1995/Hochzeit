@@ -1,0 +1,36 @@
+14:07:27 AUF seite.html?gast&zu&l0
+14:07:32 TIPP Punkt 1 45,107
+14:07:36 BILD dunkel-l-01-grafik-beschriftung oben [251, 248, 242] mitte [253, 253, 253]
+14:07:43 AUF seite.html?gast&zu&l1&zeig=1
+14:07:45 BILD dunkel-l-02-link-1 oben [251, 248, 242] mitte [105, 121, 101]
+14:07:48 TIPP Link 1 106,418
+14:07:52 OK Link 1 öffnet Ziel 1
+14:07:52 BILD dunkel-l-03-ziel oben [115, 126, 111] mitte [207, 227, 200]
+14:07:59 AUF seite.html?gast&zu&l2&zeig=2
+14:08:00 BILD dunkel-l-04-link-2 oben [251, 248, 242] mitte [105, 121, 101]
+14:08:04 TIPP Link 2 248,419
+14:08:08 OK Link 2 öffnet Ziel 2
+14:08:15 AUF seite.html?gast&zu&l3&zeig=3
+14:08:16 BILD dunkel-l-05-link-3 oben [251, 248, 242] mitte [105, 121, 101]
+14:08:19 TIPP Link 3 106,418
+14:08:23 OK Link 3 öffnet Ziel 3
+14:08:31 AUF seite.html?gast&zu&l4&zeig=4
+14:08:32 BILD dunkel-l-06-link-4 oben [251, 248, 242] mitte [105, 121, 101]
+14:08:35 TIPP Link 4 248,419
+14:08:39 OK Link 4 öffnet Ziel 4
+14:08:46 AUF seite.html?gast&zu&l5&zeig=5
+14:08:47 BILD dunkel-l-07-link-5 oben [251, 248, 242] mitte [255, 255, 255]
+14:08:51 TIPP Link 5 211,419
+14:08:55 OK Link 5 öffnet Ziel 5
+14:09:02 AUF seite.html?gast&zu&l6&zeig=6
+14:09:03 BILD dunkel-l-08-link-6 oben [251, 248, 242] mitte [255, 255, 255]
+14:09:06 TIPP Link 6 284,419
+14:09:10 OK Link 6 öffnet Ziel 6
+14:09:18 AUF seite.html?gast&zu&l7&zeig=7
+14:09:19 BILD dunkel-l-09-link-7 oben [251, 248, 242] mitte [255, 255, 255]
+14:09:22 TIPP Link 7 59,419
+14:09:26 OK Link 7 öffnet Ziel 7
+14:09:33 AUF seite.html?gast&zu&l8&zeig=8
+14:09:34 BILD dunkel-l-10-link-8 oben [251, 248, 242] mitte [255, 255, 255]
+14:09:38 TIPP Link 8 239,418
+14:09:42 OK Link 8 öffnet Ziel 8

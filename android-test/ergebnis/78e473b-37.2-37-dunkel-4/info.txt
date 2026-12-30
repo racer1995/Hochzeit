@@ -1,0 +1,34 @@
+crw-rw-rw- 1 root kvm 10, 232 Dec 30 13:52 /dev/kvm
+
+
+13:52:46 Emulator: 
+system-images;android-35;google_apis_playstore_ps16k;x86_64
+system-images;android-35;google_apis_ps16k;x86_64
+system-images;android-36.1;google_apis;x86_64
+system-images;android-36.1;google_apis_playstore;x86_64
+system-images;android-36.1;google_apis_playstore_ps16k;x86_64
+system-images;android-36.1;google_apis_ps16k;x86_64
+system-images;android-36;google_apis;x86_64
+system-images;android-36;google_apis_playstore;x86_64
+system-images;android-36;google_apis_playstore_ps16k;x86_64
+system-images;android-36;google_apis_ps16k;x86_64
+system-images;android-37.0;google_apis;x86_64
+system-images;android-37.0;google_apis_playstore;x86_64
+system-images;android-37.0;google_apis_playstore_ps16k;x86_64
+system-images;android-37.0;google_apis_ps16k;x86_64
+system-images;android-37.1;google_apis_playstore_ps16k;x86_64
+system-images;android-37.1;google_apis_ps16k;x86_64
+system-images;android-37.2;google_apis;x86_64
+system-images;android-37.2;google_apis_playstore;x86_64
+system-images;android-37.2;google_apis_playstore_ps16k;x86_64
+system-images;android-37.2;google_apis_ps16k;x86_64
+13:52:48 Auftrag: system-images;android-37.2;google_apis_playstore;x86_64, Grafik swiftshader_indirect
+GLDMA = on
+GLDMA2 = on
+GLDirectMem = off
+Vulkan = off
+13:53:02 lade system-images;android-37.2;google_apis_playstore;x86_64
+13:54:38 Android läuft, warte auf Chrome (Version: ImageMagick 6.9.12-98 Q16 x86_6)
+13:55:51 ruhig: 8, Neustarts: 0
+13:55:54 Chrome bereit: system-images;android-37.2;google_apis_playstore;x86_64
+14:07:21 Prüfung beendet mit 0

@@ -1,0 +1,41 @@
+13:56:01 Chrome gestartet (com.android.chrome/com.google.android.apps.chrome.IntentDispatcher), Versuch 1
+13:56:05 Eichung hoch: links 0, oben 210, unten 2273, dpr 2.625, innen 786
+13:56:06 Bildschirmfoto unbrauchbar: 72 Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma.Aborted .
+13:56:09 Bildschirmfoto unbrauchbar: 72 Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma.Aborted .
+13:56:12 Weg für Bildschirmfotos: 1
+13:56:12 Android 17 (API 37) sdk_gphone64_x86_64 · Chrome 149.0.7827.5 · Bildschirm 1080x2400, Physical density: 420 · Bedienung 0 (0 = Knöpfe, 2 = Gesten) · Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Mobile Safari/537.36 · 
+13:56:37 Simulator läuft flüssig
+13:57:25 [hell] bestanden: Darstellung / ganze Seite: nichts zu breit, überall hell (24s) abgeschnittener Text: B.sr,B.sr | Breite 411
+13:57:59 [hell] bestanden: Darstellung / Themen-Knöpfe bei Fragen, Aufklappen, Anrufen (34s) nach „Anrufen“ offen: com.google.android.apps.nexuslauncher
+13:58:42 [hell] Testproblem: Darstellung / quer: Breite, Leiste, Drehen verliert keine Eingaben (43s)  Zeitüberschreitung Runtime.evaluate
+13:58:42 wiederhole: quer: Breite, Leiste, Drehen verliert keine Eingaben
+13:58:51 [hell] nicht geprüft: Darstellung / quer: Breite, Leiste, Drehen verliert keine Eingaben (0s) Querformat hier nicht geprüft (Drehen bringt das simulierte Android zum Absturz)
+13:59:06 adb-Fehler shell pidof com.android.chrome Command failed: adb shell pidof com.android.chrome
+13:59:06 Chrome-Start 1 misslungen: com.android.chrome/com.google.android.apps.chrome.IntentDispatcher Starting: Intent { act=android.intent.action.VIEW dat=http://localhost:8123/... flg=0x10000020 cmp=com.android.chrome/com.google.android.apps.chrome.IntentDispatcher } · system_server 14072
+13:59:28 Chrome gestartet (com.android.chrome/com.google.android.apps.chrome.IntentDispatcher), Versuch 2
+13:59:33 Eichung hoch: links 0, oben 210, unten 2273, dpr 2.625, innen 786
+14:00:05 Eichung hoch: links 0, oben 210, unten 2273, dpr 2.625, innen 786
+14:00:15 [hell] bestanden: Große Schrift / Schrift 130 % (81s) Seite 411px breit, dpr 2.625, Text 17px | abgeschnittener Text: B.sr,B.sr
+14:00:33 adb-Fehler shell pidof com.android.chrome Command failed: adb shell pidof com.android.chrome
+14:00:33 Chrome-Start 1 misslungen: com.android.chrome/com.google.android.apps.chrome.IntentDispatcher Starting: Intent { act=android.intent.action.VIEW dat=http://localhost:8123/... flg=0x10000020 cmp=com.android.chrome/com.google.android.apps.chrome.IntentDispatcher } · system_server 17606
+14:00:55 Chrome gestartet (com.android.chrome/com.google.android.apps.chrome.IntentDispatcher), Versuch 2
+14:01:00 Eichung hoch: links 0, oben 210, unten 2273, dpr 2.625, innen 786
+14:01:32 Eichung hoch: links 0, oben 210, unten 2273, dpr 2.625, innen 786
+14:01:41 [hell] bestanden: Große Schrift / Schrift 200 % (81s) Seite 411px breit, dpr 2.625, Text 17px | abgeschnittener Text: B.sr,B.sr
+14:01:59 adb-Fehler shell pidof com.android.chrome Command failed: adb shell pidof com.android.chrome
+14:01:59 Chrome-Start 1 misslungen: com.android.chrome/com.google.android.apps.chrome.IntentDispatcher Starting: Intent { act=android.intent.action.VIEW dat=http://localhost:8123/... flg=0x10000020 cmp=com.android.chrome/com.google.android.apps.chrome.IntentDispatcher } · system_server 21096
+14:02:21 Chrome gestartet (com.android.chrome/com.google.android.apps.chrome.IntentDispatcher), Versuch 2
+14:02:26 Eichung hoch: links 0, oben 272, unten 2235, dpr 3.4125001430511475, innen 575
+14:02:57 Eichung hoch: links 0, oben 272, unten 2235, dpr 3.4125001430511475, innen 575
+14:03:06 [hell] bestanden: Große Schrift / Anzeige größte Stufe (80s) Seite 316px breit, dpr 3.4125001430511475, Text 17px | abgeschnittener Text: B.sr,B.sr
+14:03:37 adb-Fehler shell pidof com.android.chrome Command failed: adb shell pidof com.android.chrome
+14:03:37 Chrome-Start 1 misslungen: com.android.chrome/com.google.android.apps.chrome.IntentDispatcher Starting: Intent { act=android.intent.action.VIEW dat=http://localhost:8123/... flg=0x10000020 cmp=com.android.chrome/com.google.android.apps.chrome.IntentDispatcher } · system_server 24600
+14:03:59 Chrome gestartet (com.android.chrome/com.google.android.apps.chrome.IntentDispatcher), Versuch 2
+14:04:04 Eichung hoch: links 0, oben 272, unten 2235, dpr 3.4125001430511475, innen 575
+14:04:35 Eichung hoch: links 0, oben 272, unten 2235, dpr 3.4125001430511475, innen 575
+14:04:44 [hell] bestanden: Große Schrift / Schrift 130 % und größte Anzeige (79s) Seite 316px breit, dpr 3.4125001430511475, Text 17px | abgeschnittener Text: B.sr,B.sr
+14:05:00 adb-Fehler shell pidof com.android.chrome Command failed: adb shell pidof com.android.chrome
+14:05:00 Chrome-Start 1 misslungen: com.android.chrome/com.google.android.apps.chrome.IntentDispatcher Starting: Intent { act=android.intent.action.VIEW dat=http://localhost:8123/... flg=0x10000020 cmp=com.android.chrome/com.google.android.apps.chrome.IntentDispatcher } · system_server 27990
+14:05:22 Chrome gestartet (com.android.chrome/com.google.android.apps.chrome.IntentDispatcher), Versuch 2
+14:05:27 Eichung hoch: links 0, oben 210, unten 2273, dpr 2.625, innen 786
+14:05:29 FERTIG 6 von 7
