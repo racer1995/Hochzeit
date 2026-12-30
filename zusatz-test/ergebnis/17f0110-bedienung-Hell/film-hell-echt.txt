@@ -1,0 +1,1 @@
+/bin/sh: line 1: 76788 Killed: 9               python3 werkzeug/leiste_mass.py /tmp/hell-echt.mp4 /tmp/aus/film-hell-echt

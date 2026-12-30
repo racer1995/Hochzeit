@@ -1,0 +1,102 @@
+20:56:31 AUF seite.html?gast&zu&n1
+20:56:36 TIPP Punkt 1 42,65
+20:56:40 NEULADEN geschichte 0
+20:56:40 BILD hell-n-01-neuladen-geschichte-vorher oben [251, 248, 242] mitte [255, 255, 255]
+20:56:46 NEULADEN geschichte 1
+20:56:52 NEULADEN geschichte 2
+20:56:57 NEULADEN geschichte 3
+20:56:57 BILD hell-n-02-neuladen-geschichte-nachher oben [251, 248, 242] mitte [255, 255, 255]
+20:56:58 OK nach Neuladen offen: geschichte
+20:57:05 AUF seite.html?gast&zu&n2
+20:57:10 TIPP Punkt 2 126,65
+20:57:14 NEULADEN ablauf 0
+20:57:14 BILD hell-n-03-neuladen-ablauf-vorher oben [251, 248, 242] mitte [243, 236, 224]
+20:57:20 NEULADEN ablauf 1
+20:57:25 NEULADEN ablauf 2
+20:57:31 NEULADEN ablauf 3
+20:57:31 BILD hell-n-04-neuladen-ablauf-nachher oben [251, 248, 242] mitte [243, 236, 224]
+20:57:31 OK nach Neuladen offen: ablauf
+20:57:38 AUF seite.html?gast&zu&n3
+20:57:43 TIPP Punkt 3 211,65
+20:57:47 NEULADEN orte 0
+20:57:47 BILD hell-n-05-neuladen-orte-vorher oben [251, 248, 242] mitte [255, 255, 255]
+20:57:52 NEULADEN orte 1
+20:57:58 NEULADEN orte 2
+20:58:03 NEULADEN orte 3
+20:58:03 BILD hell-n-06-neuladen-orte-nachher oben [251, 248, 242] mitte [255, 255, 255]
+20:58:04 OK nach Neuladen offen: orte
+20:58:11 AUF seite.html?gast&zu&n4
+20:58:16 TIPP Punkt 4 295,65
+20:58:20 NEULADEN anmeldung 0
+20:58:20 BILD hell-n-07-neuladen-anmeldung-vorher oben [251, 248, 242] mitte [255, 255, 255]
+20:58:25 NEULADEN anmeldung 1
+20:58:31 NEULADEN anmeldung 2
+20:58:37 NEULADEN anmeldung 3
+20:58:37 BILD hell-n-08-neuladen-anmeldung-nachher oben [251, 248, 242] mitte [255, 255, 255]
+20:58:37 OK nach Neuladen offen: anmeldung
+20:58:45 AUF seite.html?gast&zu&n5
+20:58:49 TIPP Menue rechts 352,51
+20:58:54 TIPP Punkt 5 173,65
+20:58:58 NEULADEN geschenke 0
+20:58:58 BILD hell-n-09-neuladen-geschenke-vorher oben [251, 248, 242] mitte [251, 248, 242]
+20:59:04 NEULADEN geschenke 1
+20:59:09 NEULADEN geschenke 2
+20:59:15 NEULADEN geschenke 3
+20:59:15 BILD hell-n-10-neuladen-geschenke-nachher oben [251, 248, 242] mitte [251, 248, 242]
+20:59:15 OK nach Neuladen offen: geschenke
+20:59:22 AUF seite.html?gast&zu&n6
+20:59:26 TIPP Menue rechts 352,51
+20:59:31 TIPP Punkt 6 257,65
+20:59:35 NEULADEN kontakt 0
+20:59:36 BILD hell-n-11-neuladen-kontakt-vorher oben [251, 248, 242] mitte [255, 255, 255]
+20:59:41 NEULADEN kontakt 1
+20:59:47 NEULADEN kontakt 2
+20:59:52 NEULADEN kontakt 3
+20:59:52 BILD hell-n-12-neuladen-kontakt-nachher oben [251, 248, 242] mitte [255, 255, 255]
+20:59:53 OK nach Neuladen offen: kontakt
+21:00:00 AUF seite.html?gast&zu&n7
+21:00:04 TIPP Menue rechts 352,51
+21:00:09 TIPP Menue rechts 352,51
+21:00:16 FEHLT Menue rechts
+21:00:19 TIPP Punkt 7 332,65
+21:00:23 NEULADEN fragen 0
+21:00:23 BILD hell-n-13-neuladen-fragen-vorher oben [251, 248, 242] mitte [251, 248, 242]
+21:00:29 NEULADEN fragen 1
+21:00:35 NEULADEN fragen 2
+21:00:40 NEULADEN fragen 3
+21:00:40 BILD hell-n-14-neuladen-fragen-nachher oben [251, 248, 242] mitte [251, 248, 242]
+21:00:41 OK nach Neuladen offen: fragen
+21:00:48 AUF seite.html?gast&zu&n9
+21:00:52 TIPP Punkt 3 211,65
+21:00:59 ZIEH 0.03,0.35 -> 0.03,0.75
+21:01:01 ZIEH 0.03,0.35 -> 0.03,0.75
+21:01:01 SCROLLEN 0
+21:01:01 BILD hell-n-15-neuladen-scrollen-1 oben [251, 248, 242] mitte [243, 236, 224]
+21:01:05 SCROLLEN 1
+21:01:06 BILD hell-n-16-neuladen-scrollen-2 oben [251, 248, 242] mitte [243, 236, 224]
+21:01:13 AUF seite.html?leer
+21:01:20 AUF login/?nohne
+21:01:22 TEXT test
+21:01:23 TEXT RETURN
+21:01:32 BILD hell-n-17-deckel-ohne-offen oben [251, 248, 242] mitte [238, 238, 230]
+21:01:37 ZIEH 0.03,0.75 -> 0.03,0.35
+21:01:38 BILD hell-n-18-deckel-ohne-gescrollt oben [251, 248, 242] mitte [253, 253, 253]
+21:01:41 BILD hell-n-19-deckel-ohne-wisch oben [251, 248, 242] mitte [240, 233, 222]
+21:01:43 BILD hell-n-20-deckel-ohne-ruhe oben [251, 248, 242] mitte [240, 233, 222]
+21:01:51 AUF seite.html?leer
+21:01:58 AUF login/?ngemerkt
+21:01:59 TEXT test
+21:02:02 TIPP Merken 187,242
+21:02:05 TIPP Testfeld 187,421
+21:02:06 TEXT RETURN
+21:02:15 BILD hell-n-21-deckel-gemerkt-offen oben [251, 248, 242] mitte [239, 239, 231]
+21:02:19 ZIEH 0.03,0.75 -> 0.03,0.35
+21:02:20 BILD hell-n-22-deckel-gemerkt-gescrollt oben [251, 248, 242] mitte [253, 253, 253]
+21:02:23 BILD hell-n-23-deckel-gemerkt-wisch oben [251, 248, 242] mitte [243, 236, 224]
+21:02:25 BILD hell-n-24-deckel-gemerkt-ruhe oben [251, 248, 242] mitte [243, 236, 224]
+21:02:30 TIPP Punkt 1 42,65
+21:02:32 BILD hell-n-25-neuladen-login-vorher oben [251, 248, 242] mitte [255, 255, 255]
+21:02:39 OK Passwortseite nach Neuladen 1
+21:02:39 BILD hell-n-26-neuladen-login-1 oben [251, 248, 242] mitte [255, 255, 255]
+21:02:46 OK Passwortseite nach Neuladen 2
+21:02:46 BILD hell-n-27-neuladen-login-2 oben [251, 248, 242] mitte [255, 255, 255]

@@ -1,0 +1,40 @@
+20:46:31 AUF seite.html?gast&zu&g
+20:46:33 TIPP Punkt 1 42,65
+20:46:38 TIPP Zahl 10 187,276
+20:46:41 BILD hell-g-01-zahl10 oben [251, 248, 242] mitte [198, 40, 40]
+20:46:43 TIPP Punkt 1 42,65
+20:46:47 TIPP Zahl 3 70,412
+20:46:50 BILD hell-g-02-zahl3 oben [251, 248, 242] mitte [198, 40, 40]
+20:46:53 ZIEH 0.75,0.45 -> 0.25,0.46
+20:46:54 BILD hell-g-03-karte-gewischt oben [251, 248, 242] mitte [198, 40, 40]
+20:46:57 BILD hell-g-04-karte-kraeftig-1 oben [251, 248, 242] mitte [198, 40, 40]
+20:47:00 BILD hell-g-05-karte-kraeftig-2 oben [251, 248, 242] mitte [198, 40, 40]
+20:47:04 BILD hell-g-06-karte-kraeftig-3 oben [251, 248, 242] mitte [198, 40, 40]
+20:47:07 BILD hell-g-07-karte-kraeftig-zurueck oben [251, 248, 242] mitte [198, 40, 40]
+20:47:09 TIPP Karte rechts 345,280
+20:47:13 TIPP Karte links 30,280
+20:47:17 TIPP Karte rechts 345,280
+20:47:20 BILD hell-g-08-karte-pfeil oben [251, 248, 242] mitte [198, 40, 40]
+20:47:22 TIPP Station 9 247,541
+20:47:24 BILD hell-g-09-karte-punkt oben [251, 248, 242] mitte [198, 40, 40]
+20:47:26 BILD hell-g-10-foto-gross oben [251, 248, 242] mitte [198, 40, 40]
+20:47:28 ZIEH 0.5,0.6 -> 0.5,0.3
+20:47:30 ZIEH 0.5,0.3 -> 0.5,0.6
+20:47:30 nach Ziehen im Foto
+20:47:30 BILD hell-g-11-foto-gezogen oben [251, 248, 242] mitte [198, 40, 40]
+20:47:34 BILD hell-g-12-foto-quer oben [43, 29, 26] mitte [198, 40, 40]
+20:47:37 BILD hell-g-13-foto-wieder-hoch oben [251, 248, 242] mitte [198, 40, 40]
+20:47:38 TIPP Foto zu 340,85
+20:47:40 BILD hell-g-14-foto-zu oben [251, 248, 242] mitte [198, 40, 40]
+20:47:43 ZIEH 0.03,0.6 -> 0.03,0.4
+20:47:43 BILD hell-g-15-nach-foto-gescrollt oben [251, 248, 242] mitte [243, 236, 224]
+20:47:46 TIPP Punkt 1 42,65
+20:47:50 TIPP Zahl 3 70,412
+20:47:58 BILD hell-g-16-foto-gezoomt oben [251, 248, 242] mitte [198, 40, 40]
+20:47:59 TIPP aufs gezoomte Foto
+20:48:01 BILD hell-g-17-foto-zu-nach-zoom oben [251, 248, 242] mitte [198, 40, 40]
+20:48:08 AUF seite.html?gast&zu&g2
+20:48:10 TIPP Punkt 1 42,65
+20:48:15 TIPP Zahl 3 70,412
+20:48:21 ZIEH 0.5,0.45 -> 0.51,0.25
+20:48:21 BILD hell-g-18-senkrecht-ab-karte oben [251, 248, 242] mitte [243, 236, 224]

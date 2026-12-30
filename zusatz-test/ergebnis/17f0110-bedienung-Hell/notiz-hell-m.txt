@@ -1,0 +1,32 @@
+20:38:11 AUF seite.html?gast&zu&m
+20:38:16 TIPP Punkt 1 42,65
+20:38:23 TIPP Punkt 2 126,65
+20:38:25 BILD hell-m-01-menue-2 oben [251, 248, 242] mitte [243, 236, 224]
+20:38:29 TIPP Punkt 3 211,65
+20:38:36 TIPP Punkt 4 272,65
+20:38:38 BILD hell-m-02-menue-4 oben [251, 248, 242] mitte [255, 255, 255]
+20:38:42 TIPP Punkt 5 273,65
+20:38:48 TIPP Punkt 6 272,65
+20:38:50 BILD hell-m-03-menue-6 oben [251, 248, 242] mitte [255, 255, 255]
+20:38:56 FEHLT Menue rechts
+20:39:00 TIPP Punkt 7 332,65
+20:39:02 BILD hell-m-04-menue-7 oben [251, 248, 242] mitte [251, 248, 242]
+20:39:04 BILD hell-m-05-zurueck-1 oben [251, 248, 242] mitte [255, 255, 255]
+20:39:09 BILD hell-m-06-zurueck-3 oben [251, 248, 242] mitte [255, 255, 255]
+20:39:13 ZIEH 0.03,0.6 -> 0.03,0.5
+20:39:13 BILD hell-m-07-nach-zurueck-gescrollt oben [251, 248, 242] mitte [251, 248, 242]
+20:39:16 ZIEH 0.8,0.105 -> 0.2,0.105
+20:39:16 BILD hell-m-08-leiste-gewischt oben [251, 248, 242] mitte [251, 248, 242]
+20:39:18 TIPP Menue links 23,51
+20:39:20 BILD hell-m-09-leiste-links oben [251, 248, 242] mitte [251, 248, 242]
+20:39:23 TIPP Punkt 2 118,65
+20:39:29 ZIEH 0.03,0.7 -> 0.03,0.4
+20:39:29 BILD hell-m-10-drehen-ablauf-vorher oben [251, 248, 242] mitte [253, 252, 249]
+20:39:33 BILD hell-m-11-drehen-ablauf-quer oben [243, 236, 224] mitte [255, 255, 255]
+20:39:36 BILD hell-m-12-drehen-ablauf-nachher oben [251, 248, 242] mitte [253, 252, 249]
+20:39:40 TIPP Punkt 4 295,65
+20:39:46 ZIEH 0.03,0.7 -> 0.03,0.4
+20:39:46 BILD hell-m-13-drehen-form-vorher oben [251, 248, 242] mitte [251, 248, 242]
+20:39:49 BILD hell-m-14-drehen-form-quer oben [242, 235, 223] mitte [227, 230, 227]
+20:39:52 BILD hell-m-15-drehen-form-nachher oben [251, 248, 242] mitte [251, 248, 242]
+20:40:06 BILD hell-m-16-ende oben [251, 248, 242] mitte [86, 102, 79]
