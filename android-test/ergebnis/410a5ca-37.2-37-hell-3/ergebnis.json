@@ -1,0 +1,39 @@
+[
+ {
+  "modus": "hell",
+  "gruppe": "Darstellung",
+  "name": "ganze Seite: nichts zu breit, überall hell",
+  "status": "bestanden",
+  "text": "abgeschnittener Text: B.sr,B.sr | Breite 411",
+  "bilder": [
+   "hell-abschnitt-1.jpg",
+   "hell-abschnitt-2.jpg",
+   "hell-abschnitt-3.jpg",
+   "hell-abschnitt-4.jpg",
+   "hell-abschnitt-5.jpg",
+   "hell-abschnitt-6.jpg",
+   "hell-abschnitt-7.jpg"
+  ],
+  "s": 24
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Darstellung",
+  "name": "Themen-Knöpfe bei Fragen, Aufklappen, Anrufen",
+  "status": "bestanden",
+  "text": "nach „Anrufen“ offen: com.google.android.apps.nexuslauncher",
+  "bilder": [
+   "hell-anrufen.jpg"
+  ],
+  "s": 38
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Darstellung",
+  "name": "quer: Breite, Leiste, Drehen verliert keine Eingaben",
+  "status": "nicht geprüft",
+  "text": "Querformat hier nicht geprüft (Drehen bringt das simulierte Android zum Absturz) | zweiter Anlauf, erster:  Zeitüberschreitung Runtime.evaluate",
+  "bilder": [],
+  "s": 0
+ }
+]
