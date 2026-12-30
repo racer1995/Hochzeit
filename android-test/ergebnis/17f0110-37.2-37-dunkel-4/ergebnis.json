@@ -1,0 +1,51 @@
+[
+ {
+  "modus": "dunkel",
+  "gruppe": "Personen und Anrede",
+  "name": "Paar: Zeile, Meldungen und Bestätigung mit Namen",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [
+   "dunkel-personen-alle.jpg",
+   "dunkel-personen-niemand.jpg",
+   "dunkel-personen-nur-kinder.jpg",
+   "dunkel-personen-eine.jpg",
+   "dunkel-personen-absage.jpg"
+  ],
+  "s": 66
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Personen und Anrede",
+  "name": "Einzelgast: allein, nur Begleitung, zusammen, ändern",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [
+   "dunkel-personen-nur-begleitung.jpg",
+   "dunkel-personen-aendern.jpg"
+  ],
+  "s": 43
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Personen und Anrede",
+  "name": "Mehrere mit Begleitung: nur die Begleitung geht nicht",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [
+   "dunkel-personen-mehrere-begleitung.jpg"
+  ],
+  "s": 28
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Personen und Anrede",
+  "name": "Plus, Fotopfeile und Buchstabe sitzen mittig",
+  "status": "bestanden",
+  "text": "{\"plus\":[0,0],\"links\":[0,0],\"rechts\":[0,0]}",
+  "bilder": [
+   "dunkel-kontakte-mittig.jpg"
+  ],
+  "s": 13
+ }
+]
