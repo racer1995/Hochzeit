@@ -19,3 +19,17 @@
 17:23:30 [dunkel] Testproblem: Personen und Anrede / Einzelgast: allein, nur Begleitung, zusammen, ändern (309s)  Tippen kommt nicht an
 17:23:58 [dunkel] bestanden: Personen und Anrede / Mehrere mit Begleitung: nur die Begleitung geht nicht (28s) 
 17:24:10 [dunkel] bestanden: Personen und Anrede / Plus, Fotopfeile und Buchstabe sitzen mittig (12s) {"plus":[0,0],"links":[0,0],"rechts":[0,0]}
+17:24:42 [dunkel] bestanden: Zoom-Sperre / Kontrolle: auf Text wirkt die Zwei-Finger-Geste (9s) Vergrößerung 5.00
+17:24:49 [dunkel] bestanden: Zoom-Sperre / Grafik: kein Zoom, Scrollen geht weiter (6s) 
+17:24:54 [dunkel] bestanden: Zoom-Sperre / Fotoreihe: kein Zoom, Scrollen geht weiter (6s) 
+17:25:00 [dunkel] bestanden: Zoom-Sperre / VIP-Pass: kein Zoom, Scrollen geht weiter (6s) 
+17:25:06 [dunkel] bestanden: Zoom-Sperre / Ort 1: kein Zoom, Scrollen geht weiter (6s) 
+17:25:11 [dunkel] bestanden: Zoom-Sperre / Ort 2: kein Zoom, Scrollen geht weiter (6s) 
+17:25:17 [dunkel] bestanden: Zoom-Sperre / Kontakte: kein Zoom, Scrollen geht weiter (6s) 
+17:25:24 [dunkel] bestanden: Zoom-Sperre / Seite schon gezoomt: auf dem Foto kommt man wieder heraus (7s) 5.00 → 1.00
+17:25:31 [dunkel] bestanden: Zoom-Sperre / Foto groß geöffnet: kein Zoom, schließt normal (7s) 
+17:25:40 [dunkel] bestanden: Zoom-Sperre / Ort 1: Abstand, Foto öffnet groß, Doppeltipp zoomt nicht (9s) 
+17:25:49 [dunkel] bestanden: Zoom-Sperre / Ort 2: Abstand, Foto öffnet groß, Doppeltipp zoomt nicht (9s) 
+17:26:03 [dunkel] bestanden: Zoom-Sperre / VIP-Foto bei langsamem Netz: Ring statt Kasten, dann das Foto (14s) 
+17:26:06 [dunkel] bestanden: Zoom-Sperre / Seitenende: Nachfedern bleibt bei Android unverändert (3s) 
+17:26:31 [dunkel] bestanden: Zoom-Sperre / Anrede wird beim Wiederkommen nicht neu aufgebaut (25s) 
