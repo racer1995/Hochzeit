@@ -1,0 +1,4 @@
+/bin/sh: line 1: 65601 Killed: 9               python3 werkzeug/leiste_mass.py /tmp/dunkel-streifen.mp4 /tmp/aus/film-dunkel-streifen streifen
+IOServiceMatchingfailed for: AppleM2ScalerParavirtDriver
+avconvert completed with error:0.
+

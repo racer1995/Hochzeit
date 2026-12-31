@@ -1,0 +1,87 @@
+00:06:32 AUF seite.html?gast&zu&z0
+00:06:36 TIPP Punkt 4 295,65
+00:06:39 ZOOM kontrolle-text
+00:06:43 BILD dunkel-q-01-zoom-kontrolle-text oben [251, 248, 242] mitte [255, 255, 255]
+00:06:43 ZOOMENDE kontrolle-text
+00:06:45 ZURUECK kontrolle-text
+00:06:52 AUF seite.html?gast&zu&z1
+00:06:57 TIPP Punkt 1 42,65
+00:07:02 TIPP Zahl 3 70,412
+00:07:06 ZOOM fotoreihe
+00:07:10 BILD dunkel-q-02-zoom-fotoreihe oben [251, 248, 242] mitte [198, 40, 40]
+00:07:10 ZOOMENDE fotoreihe
+00:07:12 ZURUECK fotoreihe
+00:07:14 ZIEH 0.5,0.45 -> 0.51,0.25
+00:07:14 BILD dunkel-q-03-zoom-fotoreihe-scrollen oben [75, 40, 39] mitte [255, 255, 255]
+00:07:21 AUF seite.html?gast&zu&ziel=ort-1&z2
+00:07:21 ZOOM ort-1
+00:07:24 TIPP Foto zu 340,85
+00:07:29 BILD dunkel-q-04-zoom-ort-1 oben [251, 248, 242] mitte [198, 40, 40]
+00:07:29 ZOOMENDE ort-1
+00:07:35 AUF seite.html?gast&zu&ziel=ort-1&y2
+00:07:35 ZOOM doppelt ort-1
+00:07:38 BILD dunkel-q-05-doppelt-ort-1 oben [251, 248, 242] mitte [198, 40, 40]
+00:07:38 ZOOMENDE doppelt ort-1
+00:07:44 AUF seite.html?gast&zu&ziel=ort-1&x2
+00:07:48 ZIEH 0.5,0.52 -> 0.5,0.32
+00:07:48 BILD dunkel-q-06-zoom-ort-1-scrollen oben [251, 248, 242] mitte [243, 236, 224]
+00:07:54 AUF seite.html?gast&zu&ziel=ort-2&z3
+00:07:54 ZOOM ort-2
+00:07:58 TIPP Foto zu 340,85
+00:08:02 BILD dunkel-q-07-zoom-ort-2 oben [251, 248, 242] mitte [198, 40, 40]
+00:08:02 ZOOMENDE ort-2
+00:08:08 AUF seite.html?gast&zu&ziel=ort-2&y3
+00:08:08 ZOOM doppelt ort-2
+00:08:11 BILD dunkel-q-08-doppelt-ort-2 oben [251, 248, 242] mitte [198, 40, 40]
+00:08:11 ZOOMENDE doppelt ort-2
+00:08:17 AUF seite.html?gast&zu&ziel=ort-2&x3
+00:08:21 ZIEH 0.5,0.52 -> 0.5,0.32
+00:08:21 BILD dunkel-q-09-zoom-ort-2-scrollen oben [251, 248, 242] mitte [243, 236, 224]
+00:08:27 AUF seite.html?gast&zu&ziel=vip&z4
+00:08:27 ZOOM vip
+00:08:31 TIPP Foto zu 340,85
+00:08:35 BILD dunkel-q-10-zoom-vip oben [251, 248, 242] mitte [252, 251, 248]
+00:08:35 ZOOMENDE vip
+00:08:41 AUF seite.html?gast&zu&ziel=vip&y4
+00:08:48 AUF seite.html?gast&zu&ziel=vip&x4
+00:08:52 ZIEH 0.5,0.52 -> 0.5,0.32
+00:08:52 BILD dunkel-q-11-zoom-vip-scrollen oben [251, 248, 242] mitte [61, 58, 53]
+00:08:58 AUF seite.html?gast&zu&ziel=kontakt&z5
+00:08:58 ZOOM kontakt
+00:09:04 BILD dunkel-q-12-zoom-kontakt oben [251, 248, 242] mitte [255, 255, 255]
+00:09:04 ZOOMENDE kontakt
+00:09:10 AUF seite.html?gast&zu&ziel=kontakt&y5
+00:09:10 ZOOM doppelt kontakt
+00:09:13 BILD dunkel-q-13-doppelt-kontakt oben [251, 248, 242] mitte [255, 255, 255]
+00:09:13 ZOOMENDE doppelt kontakt
+00:09:19 AUF seite.html?gast&zu&ziel=kontakt&x5
+00:09:23 ZIEH 0.5,0.52 -> 0.5,0.32
+00:09:23 BILD dunkel-q-14-zoom-kontakt-scrollen oben [251, 248, 242] mitte [255, 255, 255]
+00:09:31 AUF seite.html?gast&zu&z8
+00:09:35 TIPP Punkt 4 295,65
+00:09:46 AUF seite.html?gast&zu&ziel=ort-1&z8b
+00:09:48 BILD dunkel-q-15-zoom-heraus-vorher oben [251, 248, 242] mitte [198, 40, 40]
+00:09:51 BILD dunkel-q-16-zoom-heraus-nachher oben [75, 40, 39] mitte [255, 255, 255]
+00:09:58 AUF seite.html?gast&zu&z9
+00:10:03 TIPP Punkt 1 42,65
+00:10:08 TIPP Zahl 3 70,412
+00:10:14 ZOOM gross
+00:10:17 BILD dunkel-q-17-zoom-gross oben [251, 248, 242] mitte [198, 40, 40]
+00:10:17 ZOOMENDE gross
+00:10:19 TIPP Foto zu 340,85
+00:10:20 BILD dunkel-q-18-zoom-gross-zu oben [251, 248, 242] mitte [198, 40, 40]
+00:10:27 AUF seite.html?gast&zu&gr
+00:10:32 TIPP Punkt 1 42,65
+00:10:40 ZIEH 0.03,0.6499999999999999 -> 0.03,0.17
+00:10:41 TIPP Grafik 184,377
+00:10:43 BILD dunkel-q-19-grafik-gross oben [251, 248, 242] mitte [248, 238, 221]
+00:10:44 OK Grafik offen
+00:10:44 ZOOM grafik
+00:10:47 ZOOMENDE grafik
+00:10:47 BILD dunkel-q-20-grafik-nach-zoom oben [251, 248, 242] mitte [248, 238, 221]
+00:10:51 BILD dunkel-q-21-grafik-quer oben [48, 45, 42] mitte [247, 236, 218]
+00:10:55 TIPP Foto zu 340,85
+00:10:56 BILD dunkel-q-22-grafik-zu oben [251, 248, 242] mitte [246, 237, 217]
+00:10:59 TIPP Karte rechts 345,435
+00:11:03 BILD dunkel-q-23-grafik-danach-foto oben [251, 248, 242] mitte [198, 40, 40]
+00:11:05 TIPP Foto zu 340,85

@@ -1,0 +1,64 @@
+23:43:57 AUF seite.html?gast&zu&p1
+23:44:02 TIPP Punkt 4 295,65
+23:44:07 TIPP Ja A 111,533
+23:44:11 OK alle: 4 Personen kommen: 2 Erwachsene, 2 Kinder
+23:44:11 NICHT IM BILD 4 Personen kommen: 2 Erwachsene, 2 Kinder 1001-1021
+23:44:11 BILD dunkel-p-01-personen-alle oben [251, 248, 242] mitte [255, 255, 255]
+23:44:18 ZIEH 0.03,0.75 -> 0.03,0.5087406296851574
+23:44:20 TIPP Gast A 126,340
+23:44:25 TIPP Gast B 126,404
+23:44:33 ZIEH 0.03,0.75 -> 0.03,0.5904497751124438
+23:44:34 TIPP Kind D 126,306
+23:44:37 OK nur ein Kind: 1 Person kommt: 0 Erwachsene, 1 Kind
+23:44:41 TIPP Kind C 126,234
+23:44:43 OK niemand: Summe leer
+23:44:49 ZIEH 0.03,0.75 -> 0.03,0.46451274362818595
+23:44:51 TIPP Senden 188,316
+23:44:54 OK Meldung niemand: Fehler niemand
+23:44:55 BILD dunkel-p-02-personen-niemand oben [251, 248, 242] mitte [255, 255, 255]
+23:45:02 ZIEH 0.03,0.35 -> 0.03,0.8
+23:45:07 ZIEH 0.03,0.35 -> 0.03,0.4558470764617691
+23:45:08 TIPP Gast A 126,408
+23:45:11 OK eine Person, Liebe: 1 Person kommt: 1 Erwachsene, 0 Kinder
+23:45:11 NICHT IM BILD 1 Person kommt: 1 Erwachsene, 0 Kinder 707-726
+23:45:16 TIPP Gast B 126,472
+23:45:22 TIPP Gast A 126,408
+23:45:24 OK eine Person, Lieber: 1 Person kommt: 1 Erwachsener, 0 Kinder
+23:45:25 NICHT IM BILD 1 Person kommt: 1 Erwachsener, 0 Kinder 707-726
+23:45:25 BILD dunkel-p-03-personen-eine-b oben [251, 248, 242] mitte [105, 121, 101]
+23:45:30 TIPP Gast B 126,472
+23:45:35 TIPP Gast A 126,408
+23:45:36 BILD dunkel-p-04-personen-eine oben [251, 248, 242] mitte [105, 121, 101]
+23:45:41 ZIEH 0.03,0.75 -> 0.03,0.17
+23:45:45 ZIEH 0.03,0.75 -> 0.03,0.4817541229385307
+23:45:46 TIPP Senden 188,331
+23:45:52 OK Bestätigung mit Namen: Danke Gast A
+23:45:53 BILD dunkel-p-05-personen-eine-danke oben [251, 248, 242] mitte [255, 255, 255]
+23:45:56 TIPP Aendern 187,492
+23:45:59 OK Anrede beim Ändern: Frage ihr
+23:46:07 AUF seite.html?gast&zu&solo=1&p2
+23:46:14 TIPP Punkt 4 295,65
+23:46:18 OK Einzelgast: Frage du
+23:46:21 TIPP Ja A 111,502
+23:46:25 OK Einzelgast allein: 1 Person kommt: 1 Erwachsene
+23:46:25 NICHT IM BILD 1 Person kommt: 1 Erwachsene 730-749
+23:46:26 BILD dunkel-p-06-solo-allein oben [251, 248, 242] mitte [255, 255, 255]
+23:46:33 ZIEH 0.03,0.75 -> 0.03,0.5552173913043478
+23:46:35 TIPP Gast A 126,307
+23:46:40 TIPP xxx xxxxxx xxxx xxxxxxxxxx xxx 160,373
+23:46:42 OK nur Begleitung: 1 Person kommt: 1 erwachsene Person
+23:46:49 ZIEH 0.03,0.75 -> 0.03,0.2891004497751124
+23:46:50 TIPP Senden 188,341
+23:46:53 OK Meldung nur Begleitung: Fehler Begleitung
+23:46:54 BILD dunkel-p-07-solo-nur-begleitung oben [251, 248, 242] mitte [255, 255, 255]
+23:47:01 ZIEH 0.03,0.35 -> 0.03,0.8
+23:47:02 TIPP Gast A 126,305
+23:47:05 OK zusammen: 2 Personen kommen: 2 Erwachsene
+23:47:09 TIPP xxx xxxxxx xxxx xxxxxxxxxx xxx 160,371
+23:47:17 ZIEH 0.03,0.75 -> 0.03,0.36406296851574216
+23:47:18 TIPP Senden 188,328
+23:47:25 OK Bestätigung Einzelgast: Danke du
+23:47:25 BILD dunkel-p-08-solo-danke oben [251, 248, 242] mitte [255, 255, 255]
+23:47:28 TIPP Aendern 187,423
+23:47:31 OK Einzelgast ändert, weiter du: Frage du
+23:47:31 BILD dunkel-p-09-solo-aendern oben [251, 248, 242] mitte [105, 121, 101]

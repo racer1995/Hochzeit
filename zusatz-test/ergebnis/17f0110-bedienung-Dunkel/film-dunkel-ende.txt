@@ -1,0 +1,52 @@
+dunkel-ende.mp4: 1368 Bilder, Leiste endet bei 84.6 bis 130.8, ohne Leiste (Laden, Wechsel) 28
+  Lücke darüber: 1340 Bilder, größte 10.7 px | darunter hier nicht messbar
+    bei 0.00s: Lücke 10.3, Überdeckung 0.0
+    bei 2.19s: Lücke 10.3, Überdeckung 0.0
+    bei 2.23s: Lücke 10.3, Überdeckung 0.0
+    bei 2.28s: Lücke 10.3, Überdeckung 0.0
+    bei 2.30s: Lücke 10.3, Überdeckung 0.0
+    bei 2.31s: Lücke 10.3, Überdeckung 0.0
+    bei 2.35s: Lücke 10.3, Überdeckung 0.0
+    bei 2.37s: Lücke 10.3, Überdeckung 0.0
+    bei 2.41s: Lücke 10.3, Überdeckung 0.0
+    bei 2.42s: Lücke 10.3, Überdeckung 0.0
+    bei 2.44s: Lücke 10.3, Überdeckung 0.0
+    bei 2.46s: Lücke 10.3, Überdeckung 0.0
+    bei 2.52s: Lücke 10.3, Überdeckung 0.0
+    bei 2.54s: Lücke 10.3, Überdeckung 0.0
+    bei 2.57s: Lücke 10.3, Überdeckung 0.0
+    bei 2.58s: Lücke 10.3, Überdeckung 0.0
+    bei 2.62s: Lücke 10.3, Überdeckung 0.0
+    bei 2.65s: Lücke 10.3, Überdeckung 0.0
+    bei 2.66s: Lücke 10.3, Überdeckung 0.0
+    bei 2.69s: Lücke 10.7, Überdeckung 0.0
+    bei 2.70s: Lücke 10.7, Überdeckung 0.0
+    bei 2.72s: Lücke 10.7, Überdeckung 0.0
+    bei 2.76s: Lücke 10.7, Überdeckung 0.0
+    bei 2.78s: Lücke 10.7, Überdeckung 0.0
+    bei 2.80s: Lücke 10.7, Überdeckung 0.0
+dunkel-ende.mp4: 1368 Bilder, 806 verschiedene, größter Rollweg je Bild 43 % der Höhe, nicht vergleichbar 1
+  FLIMMERN bei 3.66s, 2 Bild(er) lang, 640 Punkte bei x 38 % y 97 %, fester Teil
+  FLIMMERN bei 4.04s, 2 Bild(er) lang, 548 Punkte bei x 65 % y 97 %, fester Teil
+  FLIMMERN bei 7.62s, 3 Bild(er) lang, 214 Punkte bei x 83 % y 97 %, fester Teil
+  FLIMMERN bei 8.16s, 4 Bild(er) lang, 92 Punkte bei x 2 % y 91 %, rollender Inhalt
+  FLIMMERN bei 8.17s, 4 Bild(er) lang, 92 Punkte bei x 7 % y 90 %, rollender Inhalt
+  FLIMMERN bei 11.77s, 1 Bild(er) lang, 237 Punkte bei x 72 % y 89 %, rollender Inhalt
+  FLIMMERN bei 11.79s, 1 Bild(er) lang, 630 Punkte bei x 72 % y 89 %, rollender Inhalt
+  FLIMMERN bei 11.87s, 1 Bild(er) lang, 618 Punkte bei x 72 % y 89 %, rollender Inhalt
+  FLIMMERN bei 11.89s, 2 Bild(er) lang, 38 Punkte bei x 52 % y 87 %, rollender Inhalt
+  FLIMMERN bei 11.91s, 4 Bild(er) lang, 1726 Punkte bei x 50 % y 87 %, rollender Inhalt
+  FLIMMERN bei 11.98s, 2 Bild(er) lang, 610 Punkte bei x 72 % y 88 %, rollender Inhalt
+  FLIMMERN bei 12.36s, 2 Bild(er) lang, 627 Punkte bei x 72 % y 88 %, rollender Inhalt
+  FLIMMERN bei 12.37s, 2 Bild(er) lang, 770 Punkte bei x 68 % y 88 %, rollender Inhalt
+  FLIMMERN bei 12.39s, 1 Bild(er) lang, 213 Punkte bei x 50 % y 87 %, rollender Inhalt
+  FLIMMERN bei 12.41s, 1 Bild(er) lang, 232 Punkte bei x 50 % y 87 %, rollender Inhalt
+  FLIMMERN bei 12.43s, 1 Bild(er) lang, 237 Punkte bei x 50 % y 87 %, rollender Inhalt
+  FLIMMERN bei 12.44s, 2 Bild(er) lang, 1490 Punkte bei x 51 % y 88 %, rollender Inhalt
+  FLIMMERN bei 12.45s, 2 Bild(er) lang, 570 Punkte bei x 68 % y 88 %, rollender Inhalt
+  FLIMMERN bei 12.47s, 2 Bild(er) lang, 49 Punkte bei x 91 % y 88 %, rollender Inhalt
+  FLIMMERN bei 12.49s, 2 Bild(er) lang, 1866 Punkte bei x 50 % y 88 %, rollender Inhalt
+  Ergebnis: 72 Fundstellen
+IOServiceMatchingfailed for: AppleM2ScalerParavirtDriver
+avconvert completed with error:0.
+

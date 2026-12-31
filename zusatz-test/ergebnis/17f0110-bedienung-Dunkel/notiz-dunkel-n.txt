@@ -1,0 +1,102 @@
+00:11:21 AUF seite.html?gast&zu&n1
+00:11:25 TIPP Punkt 1 42,65
+00:11:29 NEULADEN geschichte 0
+00:11:29 BILD dunkel-n-01-neuladen-geschichte-vorher oben [251, 248, 242] mitte [255, 255, 255]
+00:11:35 NEULADEN geschichte 1
+00:11:41 NEULADEN geschichte 2
+00:11:46 NEULADEN geschichte 3
+00:11:46 BILD dunkel-n-02-neuladen-geschichte-nachher oben [251, 248, 242] mitte [255, 255, 255]
+00:11:46 OK nach Neuladen offen: geschichte
+00:11:53 AUF seite.html?gast&zu&n2
+00:11:57 TIPP Punkt 2 126,65
+00:12:01 NEULADEN ablauf 0
+00:12:02 BILD dunkel-n-03-neuladen-ablauf-vorher oben [251, 248, 242] mitte [243, 236, 224]
+00:12:07 NEULADEN ablauf 1
+00:12:13 NEULADEN ablauf 2
+00:12:18 NEULADEN ablauf 3
+00:12:18 BILD dunkel-n-04-neuladen-ablauf-nachher oben [251, 248, 242] mitte [243, 236, 224]
+00:12:19 OK nach Neuladen offen: ablauf
+00:12:26 AUF seite.html?gast&zu&n3
+00:12:30 TIPP Punkt 3 211,65
+00:12:34 NEULADEN orte 0
+00:12:34 BILD dunkel-n-05-neuladen-orte-vorher oben [251, 248, 242] mitte [255, 255, 255]
+00:12:40 NEULADEN orte 1
+00:12:45 NEULADEN orte 2
+00:12:51 NEULADEN orte 3
+00:12:51 BILD dunkel-n-06-neuladen-orte-nachher oben [251, 248, 242] mitte [255, 255, 255]
+00:12:51 OK nach Neuladen offen: orte
+00:12:58 AUF seite.html?gast&zu&n4
+00:13:03 TIPP Punkt 4 295,65
+00:13:07 NEULADEN anmeldung 0
+00:13:07 BILD dunkel-n-07-neuladen-anmeldung-vorher oben [251, 248, 242] mitte [255, 255, 255]
+00:13:12 NEULADEN anmeldung 1
+00:13:18 NEULADEN anmeldung 2
+00:13:23 NEULADEN anmeldung 3
+00:13:24 BILD dunkel-n-08-neuladen-anmeldung-nachher oben [251, 248, 242] mitte [255, 255, 255]
+00:13:24 OK nach Neuladen offen: anmeldung
+00:13:31 AUF seite.html?gast&zu&n5
+00:13:35 TIPP Menue rechts 352,51
+00:13:39 TIPP Punkt 5 173,65
+00:13:43 NEULADEN geschenke 0
+00:13:43 BILD dunkel-n-09-neuladen-geschenke-vorher oben [251, 248, 242] mitte [251, 248, 242]
+00:13:49 NEULADEN geschenke 1
+00:13:54 NEULADEN geschenke 2
+00:14:00 NEULADEN geschenke 3
+00:14:00 BILD dunkel-n-10-neuladen-geschenke-nachher oben [251, 248, 242] mitte [251, 248, 242]
+00:14:00 OK nach Neuladen offen: geschenke
+00:14:07 AUF seite.html?gast&zu&n6
+00:14:11 TIPP Menue rechts 352,51
+00:14:16 TIPP Punkt 6 257,65
+00:14:20 NEULADEN kontakt 0
+00:14:20 BILD dunkel-n-11-neuladen-kontakt-vorher oben [251, 248, 242] mitte [255, 255, 255]
+00:14:26 NEULADEN kontakt 1
+00:14:31 NEULADEN kontakt 2
+00:14:37 NEULADEN kontakt 3
+00:14:37 BILD dunkel-n-12-neuladen-kontakt-nachher oben [251, 248, 242] mitte [255, 255, 255]
+00:14:37 OK nach Neuladen offen: kontakt
+00:14:44 AUF seite.html?gast&zu&n7
+00:14:48 TIPP Menue rechts 352,51
+00:14:53 TIPP Menue rechts 352,51
+00:15:01 FEHLT Menue rechts
+00:15:04 TIPP Punkt 7 332,65
+00:15:08 NEULADEN fragen 0
+00:15:08 BILD dunkel-n-13-neuladen-fragen-vorher oben [251, 248, 242] mitte [251, 248, 242]
+00:15:14 NEULADEN fragen 1
+00:15:19 NEULADEN fragen 2
+00:15:25 NEULADEN fragen 3
+00:15:25 BILD dunkel-n-14-neuladen-fragen-nachher oben [251, 248, 242] mitte [251, 248, 242]
+00:15:25 OK nach Neuladen offen: fragen
+00:15:32 AUF seite.html?gast&zu&n9
+00:15:37 TIPP Punkt 3 211,65
+00:15:44 ZIEH 0.03,0.35 -> 0.03,0.75
+00:15:46 ZIEH 0.03,0.35 -> 0.03,0.75
+00:15:46 SCROLLEN 0
+00:15:46 BILD dunkel-n-15-neuladen-scrollen-1 oben [251, 248, 242] mitte [243, 236, 224]
+00:15:50 SCROLLEN 1
+00:15:50 BILD dunkel-n-16-neuladen-scrollen-2 oben [251, 248, 242] mitte [243, 236, 224]
+00:15:58 AUF seite.html?leer
+00:16:05 AUF login/?nohne
+00:16:06 TEXT test
+00:16:08 TEXT RETURN
+00:16:17 BILD dunkel-n-17-deckel-ohne-offen oben [251, 248, 242] mitte [238, 238, 230]
+00:16:21 ZIEH 0.03,0.75 -> 0.03,0.35
+00:16:22 BILD dunkel-n-18-deckel-ohne-gescrollt oben [251, 248, 242] mitte [253, 253, 253]
+00:16:25 BILD dunkel-n-19-deckel-ohne-wisch oben [251, 248, 242] mitte [243, 236, 224]
+00:16:27 BILD dunkel-n-20-deckel-ohne-ruhe oben [251, 248, 242] mitte [243, 236, 224]
+00:16:35 AUF seite.html?leer
+00:16:42 AUF login/?ngemerkt
+00:16:43 TEXT test
+00:16:46 TIPP Merken 187,242
+00:16:49 TIPP Testfeld 187,421
+00:16:50 TEXT RETURN
+00:16:59 BILD dunkel-n-21-deckel-gemerkt-offen oben [251, 248, 242] mitte [251, 248, 242]
+00:17:03 ZIEH 0.03,0.75 -> 0.03,0.35
+00:17:04 BILD dunkel-n-22-deckel-gemerkt-gescrollt oben [251, 248, 242] mitte [253, 253, 253]
+00:17:08 BILD dunkel-n-23-deckel-gemerkt-wisch oben [251, 248, 242] mitte [243, 236, 224]
+00:17:10 BILD dunkel-n-24-deckel-gemerkt-ruhe oben [251, 248, 242] mitte [243, 236, 224]
+00:17:15 TIPP Punkt 1 42,65
+00:17:17 BILD dunkel-n-25-neuladen-login-vorher oben [251, 248, 242] mitte [255, 255, 255]
+00:17:24 OK Passwortseite nach Neuladen 1
+00:17:24 BILD dunkel-n-26-neuladen-login-1 oben [251, 248, 242] mitte [255, 255, 255]
+00:17:31 OK Passwortseite nach Neuladen 2
+00:17:31 BILD dunkel-n-27-neuladen-login-2 oben [251, 248, 242] mitte [255, 255, 255]
