@@ -1,0 +1,20 @@
+17:38:06 AUF seite.html?gast&zu&e1&film=hell-ende
+17:38:06 UNTEN schnell 1
+17:38:21 UNTEN schnell 2
+17:38:30 UNTEN schnell 3
+17:38:36 UNTEN ziehen
+17:38:42 BILD hell-e-01-unten-gezogen oben [251, 248, 242] mitte [248, 245, 239]
+17:38:42 UNTEN langsam hoch
+17:38:51 AUF seite.html?leer&filmende
+17:39:00 AUF seite.html?gast&zu&e2
+17:39:00 ZIEHEN frisch
+17:39:11 ZIEHEN ENDE frisch
+17:39:22 ZIEHEN am Seitenende
+17:39:33 ZIEHEN ENDE am Seitenende
+17:39:37 TIPP Menue links 23,100
+17:39:43 TIPP Punkt 3 221,114
+17:39:46 ZIEHEN Mitte
+17:39:57 ZIEHEN ENDE Mitte
+17:40:05 ZIEHEN nach Ausflug
+17:41:14 ZIEHEN ENDE nach Ausflug
+17:41:15 BILD hell-e-02-oben-neu-geladen oben [251, 248, 242] mitte [243, 236, 224]

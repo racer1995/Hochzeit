@@ -1,0 +1,37 @@
+17:06:00 AUF seite.html?gast&zu&ziel=ort-1&w1
+17:06:00 BILD hell-w-01-wegweiser-1 oben [251, 248, 242] mitte [198, 40, 40]
+17:06:03 TIPP Ort 1 201,418
+17:06:05 OK Ort 1 groß
+17:06:05 BILD hell-w-02-wegweiser-1-gross oben [251, 248, 242] mitte [198, 40, 40]
+17:06:07 TIPP Foto zu 367,127
+17:06:09 OK Ort 1 wieder zu
+17:06:09 BILD hell-w-03-wegweiser-1-zu oben [251, 248, 242] mitte [198, 40, 40]
+17:06:16 AUF seite.html?gast&zu&ziel=ort-2&w2
+17:06:16 BILD hell-w-04-wegweiser-2 oben [251, 248, 242] mitte [198, 40, 40]
+17:06:18 TIPP Ort 2 201,418
+17:06:20 OK Ort 2 groß
+17:06:20 BILD hell-w-05-wegweiser-2-gross oben [251, 248, 242] mitte [198, 40, 40]
+17:06:23 OK Ort 2 wieder zu
+17:06:24 BILD hell-w-06-wegweiser-2-zu oben [251, 248, 242] mitte [198, 40, 40]
+17:06:30 AUF seite.html?gast&zu&ziel=ort-1&w3
+17:06:34 ZIEH 0.5,0.52 -> 0.5,0.32
+17:06:36 OK Wischen öffnet kein Foto
+17:06:42 AUF seite.html?gast&zu&ziel=vip&langsam=1
+17:06:43 BILD hell-w-07-vip-laedt-1 oben [251, 248, 242] mitte [48, 46, 42]
+17:06:43 BILD hell-w-08-vip-laedt-2 oben [251, 248, 242] mitte [48, 46, 42]
+17:06:50 BILD hell-w-09-vip-da oben [251, 248, 242] mitte [198, 40, 40]
+17:07:01 AUF seite.html?gast&zu&anrede
+17:07:01 BILD hell-w-10-anrede oben [251, 248, 242] mitte [244, 239, 229]
+17:07:13 AUF seite.html?gast&zu&ziel=satz&x1
+17:07:13 BILD hell-w-11-orte-satz oben [251, 248, 242] mitte [249, 246, 240]
+17:07:17 TIPP Menue rechts 379,93
+17:07:25 FEHLT Menue rechts
+17:07:32 FEHLT Menue rechts
+17:07:36 TIPP Punkt 7 357,107
+17:07:39 BILD hell-w-12-fragen-familie oben [251, 248, 242] mitte [255, 255, 255]
+17:07:51 AUF seite.html?gast&zu&solo=1&x2
+17:07:56 TIPP Menue rechts 379,93
+17:08:02 TIPP Menue rechts 379,93
+17:08:11 FEHLT Menue rechts
+17:08:15 TIPP Punkt 7 357,107
+17:08:18 BILD hell-w-13-fragen-einzelgast oben [251, 248, 242] mitte [255, 255, 255]

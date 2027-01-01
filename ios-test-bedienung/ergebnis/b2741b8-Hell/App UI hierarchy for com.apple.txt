@@ -1,0 +1,430 @@
+Application, 0x114b05680, pid: 68730, label: 'Safari' <App element pid: 68730>
+  Window (Main), 0x114b057c0, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 68730, elementOrHash.elementID: 4376680448.5>
+    Other, 0x114b05900, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 68730, elementOrHash.elementID: 5274404736.7>
+      Other, 0x114b05a40, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 68730, elementOrHash.elementID: 5274405376.9>
+        Other, 0x114b05b80, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'SafariWindow?View=Narrow&BarsKeptMinimized=false&UUID=D79DE5F4-541D-4EFE-9132-DF1D67232EFA&UsingLoweredBar=true&IsSecure=false&IsTabBarAvailable=false' <AX element pid: 68730, elementOrHash.elementID: 4377690112.11>
+          Other, 0x114b05cc0, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 68730, elementOrHash.elementID: 4377693696.12>
+            Other, 0x114b05e00, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 68730, elementOrHash.elementID: 4377695232.14>
+              Other, 0x114b05f40, {{0.0, 0.0}, {402.0, 49.0}} <AX element pid: 68730, elementOrHash.elementID: 4418311680.16>
+                Other, 0x114b06080, {{0.0, 0.0}, {402.0, 49.0}} <AX element pid: 68730, elementOrHash.elementID: 4422537152.23>
+                Other, 0x114b061c0, {{0.0, 0.0}, {402.0, 49.0}} <AX element pid: 68730, elementOrHash.elementID: 5274402816.24>
+              Other, 0x114b06300, {{0.0, 0.0}, {402.0, 62.0}} <AX element pid: 68730, elementOrHash.elementID: 4377697280.17>
+              ScrollView, 0x114b06440, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 68730, elementOrHash.elementID: 4374582272.18>
+                Other, 0x114b06580, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 68730, elementOrHash.elementID: 4422542976.25>
+                  Other, 0x114b066c0, {{0.0, 0.0}, {402.0, 102.0}} <AX element pid: 68730, elementOrHash.elementID: 4422564288.33>
+                Other, 0x114b06800, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 68730, elementOrHash.elementID: 4422542528.26>
+                Other, 0x114b06940, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'TabDocument?IsLoadedUsingDesktopUserAgent=false&InReaderMode=false&UUID=EF36ADF5-04FE-486D-83DB-61C135F0E413&IsPrivate=false&IsPageLoaded=true&WebViewProcessID=68991' <AX element pid: 68730, elementOrHash.elementID: 5274406016.27>
+                  WebView, 0x114b06a80, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'WebView' <AX element pid: 68730, elementOrHash.elementID: 4373698560.34>
+                    WebView, 0x114b06bc0, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 68730, elementOrHash.elementID: 4374601216.40>
+                      Other, 0x114b06d00, {{0.0, 0.0}, {402.0, 62.0}} <AX element pid: 68730, elementOrHash.elementID: 4417866240.44>
+                      Other, 0x114b06e40, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 68730, elementOrHash.elementID: 4422522112.45>
+                        Other, 0x114b06f80, {{0.0, 736.0}, {402.0, 138.0}} <AX element pid: 68730, elementOrHash.elementID: 4422578880.55>
+                      WebView, 0x114b070c0, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 68730, elementOrHash.elementID: 4378196992.46>
+                        Other, 0x114b07200, {{0.0, 62.0}, {402.0, 874.0}} <AX element pid: 68730, elementOrHash.elementID: 8577476081162498763.9999>
+                          Other, 0x114b07340, {{0.0, 62.0}, {402.0, 874.0}} <AX element pid: 68991, elementOrHash.elementID: 5210477008.3>
+                            Other, 0x114b07480, {{0.0, -4379.0}, {402.0, 874.0}} <AX element pid: 68991, elementOrHash.elementID: 4396848192.4>
+                              Other, 0x114b075c0, {{0.0, -4379.0}, {402.0, 9629.0}}, label: 'Test', Focused <AX element pid: 68991, elementOrHash.elementID: 4396844096.5>
+                                Other, 0x114b07700, {{0.0, 62.0}, {402.0, 63.0}}, label: 'navigation', Focused <AX element pid: 68991, elementOrHash.elementID: 4396850400.6>
+                                  Other, 0x114b07840, {{0.0, 62.0}, {402.0, 62.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 4396850080.10>
+                                    Other, 0x114b07980, {{0.0, 69.0}, {91.0, 49.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 4396849824.120>
+                                      Link, 0x114b07ac0, {{0.0, 100.0}, {42.0, 15.0}}, label: 'Punkt 1', Focused <AX element pid: 68991, elementOrHash.elementID: 4396849184.290>
+                                        StaticText, 0x114b07c00, {{0.0, 100.0}, {42.0, 15.0}}, label: 'Punkt 1', value: Punkt 1, Focused <AX element pid: 68991, elementOrHash.elementID: 4396848928.348>
+                                    Other, 0x114b07d40, {{65.0, 69.0}, {91.0, 49.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 4396849728.121>
+                                      Link, 0x114b07e80, {{90.0, 100.0}, {42.0, 15.0}}, label: 'Punkt 2', Focused <AX element pid: 68991, elementOrHash.elementID: 4396848896.291>
+                                        StaticText, 0x114af5f40, {{90.0, 100.0}, {42.0, 15.0}}, label: 'Punkt 2', value: Punkt 2, Focused <AX element pid: 68991, elementOrHash.elementID: 4396848704.349>
+                                    Other, 0x114af5400, {{155.0, 69.0}, {92.0, 49.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 4396849696.122>
+                                      Link, 0x114af5cc0, {{179.0, 100.0}, {44.0, 15.0}}, label: 'Punkt 3', Focused <AX element pid: 68991, elementOrHash.elementID: 4396848384.292>
+                                        StaticText, 0x114af5e00, {{179.0, 100.0}, {44.0, 15.0}}, label: 'Punkt 3', value: Punkt 3, Focused <AX element pid: 68991, elementOrHash.elementID: 4396848032.350>
+                                    Other, 0x114af5a40, {{246.0, 69.0}, {91.0, 49.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 4396849440.123>
+                                      Link, 0x114af5b80, {{270.0, 100.0}, {43.0, 15.0}}, label: 'Punkt 4', Focused <AX element pid: 68991, elementOrHash.elementID: 4396847936.293>
+                                        StaticText, 0x114af57c0, {{270.0, 100.0}, {43.0, 15.0}}, label: 'Punkt 4', value: Punkt 4, Focused <AX element pid: 68991, elementOrHash.elementID: 4396847744.351>
+                                    Other, 0x114af5900, {{336.0, 69.0}, {92.0, 49.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 4396849408.124>
+                                      Link, 0x114af5540, {{361.0, 100.0}, {42.0, 15.0}}, label: 'Punkt 5', Focused <AX element pid: 68991, elementOrHash.elementID: 4396847712.294>
+                                        StaticText, 0x114af5680, {{361.0, 100.0}, {42.0, 15.0}}, label: 'Punkt 5', value: Punkt 5, Focused <AX element pid: 68991, elementOrHash.elementID: 4396850848.352>
+                                    Other, 0x114af4a00, {{427.0, 69.0}, {91.0, 49.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 4396849280.125>
+                                      Link, 0x114af4dc0, {{451.0, 100.0}, {43.0, 15.0}}, label: 'Punkt 6', Focused <AX element pid: 68991, elementOrHash.elementID: 4396847136.295>
+                                        StaticText, 0x114af52c0, {{451.0, 100.0}, {43.0, 15.0}}, label: 'Punkt 6', value: Punkt 6, Focused <AX element pid: 68991, elementOrHash.elementID: 4396871680.353>
+                                    Other, 0x114af5040, {{517.0, 69.0}, {91.0, 49.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 4396849216.126>
+                                      Link, 0x114af5180, {{542.0, 100.0}, {42.0, 15.0}}, label: 'Punkt 7', Focused <AX element pid: 68991, elementOrHash.elementID: 4396872960.296>
+                                        StaticText, 0x114af4f00, {{542.0, 100.0}, {42.0, 15.0}}, label: 'Punkt 7', value: Punkt 7, Focused <AX element pid: 68991, elementOrHash.elementID: 4396875360.354>
+                                  Button, 0x114af4b40, {{0.0, 62.0}, {46.0, 62.0}}, label: 'Menue links', Focused <AX element pid: 68991, elementOrHash.elementID: 4396850048.11>
+                                  Button, 0x114af4c80, {{356.0, 62.0}, {46.0, 62.0}}, label: 'Menue rechts', Focused <AX element pid: 68991, elementOrHash.elementID: 4396849984.12>
+                                Other, 0x114af4000, {{0.0, -4316.0}, {402.0, 9261.0}}, label: 'main', Focused <AX element pid: 68991, elementOrHash.elementID: 4396848480.7>
+                                  Other, 0x114af48c0, {{0.0, -4316.0}, {402.0, 751.0}}, label: 'section header', Focused <AX element pid: 68991, elementOrHash.elementID: 4396874560.13>
+                                    StaticText, 0x114af4780, {{117.0, -4279.0}, {160.0, 46.0}}, label: 'Liebe Gast A', value: Liebe Gast A, Focused <AX element pid: 68991, elementOrHash.elementID: 4396928512.127>
+                                    StaticText, 0x114af4640, {{276.0, -4279.0}, {9.0, 46.0}}, label: ',', value: ,, Focused <AX element pid: 68991, elementOrHash.elementID: 4396928544.128>
+                                    StaticText, 0x114af4500, {{117.0, -4239.0}, {168.0, 46.0}}, label: 'lieber Gast B,', value: lieber Gast B,, Focused <AX element pid: 68991, elementOrHash.elementID: 4396928608.129>
+                                    StaticText, 0x114af43c0, {{143.0, -4195.0}, {116.0, 29.0}}, label: 'xxxxx Kind C,', value: xxxxx Kind C,, Focused <AX element pid: 68991, elementOrHash.elementID: 4396928672.130>
+                                    Other, 0x114af4280, {{129.0, -4158.0}, {144.0, 22.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 4396928704.131>
+                                      StaticText, 0x114af4140, {{129.0, -4155.0}, {144.0, 16.0}}, label: 'XXX XXXXXXXX', value: XXX XXXXXXXX, Focused <AX element pid: 68991, elementOrHash.elementID: 4396929824.297>
+                                    Other, 0x114a99cc0, {{55.0, -4123.0}, {292.0, 71.0}}, label: 'xxxxxx & xxxxxx', value: 1, Focused <AX element pid: 68991, elementOrHash.elementID: 4396928736.132>
+                                      StaticText, 0x114a992c0, {{55.0, -4123.0}, {292.0, 71.0}}, label: 'xxxxxx & xxxxxx', value: xxxxxx & xxxxxx, Focused <AX element pid: 68991, elementOrHash.elementID: 4396929856.298>
+                                    Other, 0x114a99e00, {{131.0, -4055.0}, {140.0, 49.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 4396928768.133>
+                                      StaticText, 0x114a9a440, {{131.0, -4049.0}, {140.0, 37.0}}, label: 'xxxx. xxxxxxxxx', value: xxxx. xxxxxxxxx, Focused <AX element pid: 68991, elementOrHash.elementID: 4396929984.299>
+                                    Other, 0x114a9a1c0, {{105.0, -3931.0}, {191.0, 37.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 4396928992.134>
+                                      StaticText, 0x114a99b80, {{105.0, -3926.0}, {192.0, 27.0}}, label: '00 · 00 · 0000', value: 00 · 00 · 0000, Focused <AX element pid: 68991, elementOrHash.elementID: 4396930080.300>
+                                    Other, 0x114a9a080, {{107.0, -3889.0}, {188.0, 29.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 4396929024.135>
+                                      StaticText, 0x114a99f40, {{107.0, -3885.0}, {188.0, 21.0}}, label: 'xxxxxxxxx & xxxxxxxxx', value: xxxxxxxxx & xxxxxx..., Focused <AX element pid: 68991, elementOrHash.elementID: 4396930112.301>
+                                    Other, 0x114a9a580, {{63.0, -3843.0}, {277.0, 58.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 4396929056.136>
+                                      StaticText, 0x114a9abc0, {{64.0, -3841.0}, {274.0, 54.0}}, label: 'Gast A, Gast B, Kind C und Kind D, xxx xxxxxx xxx xxxxxx xxx euch!', value: Gast A, Gast B, Ki..., Focused <AX element pid: 68991, elementOrHash.elementID: 4396930144.302>
+                                    StaticText, 0x114a9a940, {{33.0, -3738.0}, {51.0, 47.0}}, label: '364', value: 364, Focused <AX element pid: 68991, elementOrHash.elementID: 4396955552.392>
+                                    StaticText, 0x114a9a300, {{43.0, -3687.0}, {31.0, 15.0}}, label: 'XXXX', value: XXXX, Focused <AX element pid: 68991, elementOrHash.elementID: 4396929248.138>
+                                    StaticText, 0x114a9a800, {{138.0, -3738.0}, {31.0, 47.0}}, label: '16', value: 16, Focused <AX element pid: 68991, elementOrHash.elementID: 4396951968.393>
+                                    StaticText, 0x114a9a6c0, {{126.0, -3687.0}, {55.0, 15.0}}, label: 'XXXXXXX', value: XXXXXXX, Focused <AX element pid: 68991, elementOrHash.elementID: 4396929408.140>
+                                    StaticText, 0x114a9ad00, {{234.0, -3738.0}, {29.0, 47.0}}, label: '17', value: 17, Focused <AX element pid: 68991, elementOrHash.elementID: 4396949472.394>
+                                    StaticText, 0x114a9b0c0, {{221.0, -3687.0}, {55.0, 15.0}}, label: 'XXXXXXX', value: XXXXXXX, Focused <AX element pid: 68991, elementOrHash.elementID: 4396929568.142>
+                                    StaticText, 0x114a9aa80, {{330.0, -3738.0}, {27.0, 47.0}}, label: '11', value: 11, Focused <AX element pid: 68991, elementOrHash.elementID: 4396949600.395>
+                                    StaticText, 0x114a9af80, {{312.0, -3687.0}, {63.0, 15.0}}, label: 'XXXXXXXX', value: XXXXXXXX, Focused <AX element pid: 68991, elementOrHash.elementID: 4396929728.144>
+                                    Link, 0x114a9ae40, {{179.0, -3629.0}, {44.0, 45.0}}, label: 'xxxxxx xxxx xxxxx', Focused <AX element pid: 68991, elementOrHash.elementID: 4396929760.145>
+                                  Other, 0x114a9b480, {{16.0, -3487.0}, {370.0, 42.0}}, label: 'Titel 1', value: 2, Focused <AX element pid: 68991, elementOrHash.elementID: 4396871872.14>
+                                    StaticText, 0x114a9b340, {{158.0, -3487.0}, {86.0, 42.0}}, label: 'Titel 1', value: Titel 1, Focused <AX element pid: 68991, elementOrHash.elementID: 4396930272.147>
+                                  Other, 0x114a9b200, {{16.0, -3441.0}, {370.0, 29.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 4396871904.15>
+                                    StaticText, 0x114a99a40, {{108.0, -3437.0}, {186.0, 21.0}}, label: 'xxx xxx xxxx xxx xxx xxxxx.', value: xxx xxx xxxx xxx x..., Focused <AX element pid: 68991, elementOrHash.elementID: 4396930304.148>
+                                  Button, 0x114a9b5c0, {{16.0, -3373.0}, {117.0, 114.0}}, label: 'Zahl 2', Focused <AX element pid: 68991, elementOrHash.elementID: 4396871936.16>
+                                  Button, 0x114a9b700, {{142.0, -3373.0}, {118.0, 114.0}}, label: 'Zahl 10', Focused <AX element pid: 68991, elementOrHash.elementID: 4396871968.17>
+                                  Button, 0x114a99900, {{269.0, -3373.0}, {117.0, 114.0}}, label: 'Zahl 1', Focused <AX element pid: 68991, elementOrHash.elementID: 4396872000.18>
+                                  Button, 0x114a9bc00, {{16.0, -3250.0}, {117.0, 131.0}}, label: 'Zahl 3', Focused <AX element pid: 68991, elementOrHash.elementID: 4396872032.19>
+                                  Button, 0x114a9bac0, {{142.0, -3250.0}, {118.0, 131.0}}, label: 'Zahl 11', Focused <AX element pid: 68991, elementOrHash.elementID: 4396872064.20>
+                                  Button, 0x114a9be80, {{269.0, -3250.0}, {117.0, 131.0}}, label: 'Zahl 6', Focused <AX element pid: 68991, elementOrHash.elementID: 4396872096.21>
+                                  Button, 0x114a9bd40, {{16.0, -3110.0}, {117.0, 148.0}}, label: 'Zahl 5', Focused <AX element pid: 68991, elementOrHash.elementID: 4396872128.22>
+                                  Button, 0x114a9b980, {{142.0, -3110.0}, {118.0, 148.0}}, label: 'Zahl 7', Focused <AX element pid: 68991, elementOrHash.elementID: 4396872160.23>
+                                  Button, 0x114a9b840, {{269.0, -3110.0}, {117.0, 148.0}}, label: 'Zahl 4', Focused <AX element pid: 68991, elementOrHash.elementID: 4396872192.24>
+                                  Other, 0x114a997c0, {{16.0, -2949.0}, {370.0, 22.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 4396872224.25>
+                                    StaticText, 0x114a99680, {{42.0, -2946.0}, {318.0, 16.0}}, label: 'xxxxx xxx xxxx xxxx, xxxx xxxxxx xxx xxxx xxx xxxxxxxx xxxx.', value: xxxxx xxx xxxx xxx..., Focused <AX element pid: 68991, elementOrHash.elementID: 4396932608.149>
+                                  Other, 0x114a99540, {{45.0, -2899.0}, {312.0, 442.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 4396872256.26>
+                                    Button, 0x114a99400, {{57.0, -2886.0}, {280.0, 280.0}}, label: 'Grafik', Focused <AX element pid: 68991, elementOrHash.elementID: 4396932640.150>
+                                    StaticText, 0x114a99180, {{146.0, -2607.0}, {119.0, 25.0}}, label: '00. xxx 0000', value: 00. xxx 0000, Focused <AX element pid: 68991, elementOrHash.elementID: 4396932736.151>
+                                    StaticText, 0x114a99040, {{162.0, -2589.0}, {90.0, 43.0}}, label: 'Karte 0', value: Karte 0, Focused <AX element pid: 68991, elementOrHash.elementID: 4396932768.152>
+                                    Other, 0x114a98f00, {{75.0, -2553.0}, {269.0, 80.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 4396932800.153>
+                                      StaticText, 0x114a98c80, {{88.0, -2550.0}, {243.0, 72.0}}, label: 'xxxx xxxxxxx, xxxx xxxxxxxxx: xxxxx xxxxxxx xxxxxxx xxxxxx xx, xxxx xxx xxx xxxx xx xxx xxxx xxxxxxx.', value: xxxx xxxxxxx, xxxx..., Focused <AX element pid: 68991, elementOrHash.elementID: 4396933728.304>
+                                  Other, 0x114a98dc0, {{354.0, -2897.0}, {305.0, 438.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 4396872288.27>
+                                    Button, 0x114a98a00, {{371.0, -2884.0}, {276.0, 275.0}}, label: 'Bild 1', Focused <AX element pid: 68991, elementOrHash.elementID: 4396933760.154>
+                                    StaticText, 0x114a98b40, {{446.0, -2606.0}, {115.0, 23.0}}, label: 'xxxxxx 0000', value: xxxxxx 0000, Focused <AX element pid: 68991, elementOrHash.elementID: 4396933856.155>
+                                    StaticText, 0x114a98780, {{460.0, -2588.0}, {85.0, 41.0}}, label: 'Karte 1', value: Karte 1, Focused <AX element pid: 68991, elementOrHash.elementID: 4396933888.156>
+                                    Other, 0x114a988c0, {{367.0, -2551.0}, {268.0, 54.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 4396933920.157>
+                                      StaticText, 0x114a98500, {{368.0, -2549.0}, {267.0, 49.0}}, label: 'xx xxxxxx xxx xx xxx xxxxxxx xxxxx xxx xxxx xxxxxxx, xxxx xxxxx xxx xxx xxxx xxxxx.', value: xx xxxxxx xxx xx x..., Focused <AX element pid: 68991, elementOrHash.elementID: 4396934208.305>
+                                  Other, 0x114a98640, {{659.0, -2897.0}, {305.0, 438.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 4396872320.28>
+                                    Button, 0x114a983c0, {{672.0, -2884.0}, {275.0, 275.0}}, label: 'Bild 2', Focused <AX element pid: 68991, elementOrHash.elementID: 4396934240.158>
+                                    StaticText, 0x114afa300, {{740.0, -2607.0}, {150.0, 24.0}}, label: '00. xxxxxx 0000', value: 00. xxxxxx 0000, Focused <AX element pid: 68991, elementOrHash.elementID: 4396934336.159>
+                                    StaticText, 0x114afa440, {{772.0, -2588.0}, {87.0, 41.0}}, label: 'Karte 2', value: Karte 2, Focused <AX element pid: 68991, elementOrHash.elementID: 4396934368.160>
+                                    Other, 0x114afa580, {{683.0, -2551.0}, {269.0, 76.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 4396934400.161>
+                                      StaticText, 0x114afa6c0, {{696.0, -2548.0}, {243.0, 67.0}}, label: 'xxx xxxxxxxxxx xxxxxxxxxxx xxxxx xxx xxxx, xxx xxxx xxxxxx xxxxx xx xxxxxxxx xxxxxxxx.', value: xxx xxxxxxxxxx xxx..., Focused <AX element pid: 68991, elementOrHash.elementID: 4396934688.306>
+                                  Other, 0x114afa800, {{961.0, -2899.0}, {312.0, 442.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 4396872416.29>
+                                    Button, 0x114afa940, {{981.0, -2886.0}, {280.0, 280.0}}, label: 'Bild 3', Focused <AX element pid: 68991, elementOrHash.elementID: 4396934720.162>
+                                    StaticText, 0x114afaa80, {{1066.0, -2607.0}, {94.0, 24.0}}, label: 'xxxx 0000', value: xxxx 0000, Focused <AX element pid: 68991, elementOrHash.elementID: 4396934816.163>
+                                    StaticText, 0x114afabc0, {{1068.0, -2589.0}, {87.0, 43.0}}, label: 'Karte 3', value: Karte 3, Focused <AX element pid: 68991, elementOrHash.elementID: 4396934848.164>
+                                    Other, 0x114afad00, {{975.0, -2553.0}, {268.0, 58.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 4396934880.165>
+                                      StaticText, 0x114afae40, {{975.0, -2550.0}, {267.0, 53.0}}, label: 'xxxx xxxxxx xxxxx xxx xxxxx xxxxxxxx xxxxxxx xxx xxx xxxxx xxxx xxx xxxx xxxxxx.', value: xxxx xxxxxx xxxxx ..., Focused <AX element pid: 68991, elementOrHash.elementID: 4396935136.307>
+                                  Other, 0x114afaf80, {{1274.0, -2894.0}, {298.0, 433.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 4396872448.30>
+                                    Button, 0x114afb0c0, {{1286.0, -2882.0}, {271.0, 271.0}}, label: 'Bild 4', Focused <AX element pid: 68991, elementOrHash.elementID: 4396935168.166>
+                                    StaticText, 0x114afa1c0, {{1340.0, -2606.0}, {168.0, 22.0}}, label: 'xxxx 00. xxx 0000', value: xxxx 00. xxx 0000, Focused <AX element pid: 68991, elementOrHash.elementID: 4396935264.167>
+                                    StaticText, 0x114af9680, {{1381.0, -2588.0}, {87.0, 40.0}}, label: 'Karte 4', value: Karte 4, Focused <AX element pid: 68991, elementOrHash.elementID: 4396935296.168>
+                                    Other, 0x114af9f40, {{1292.0, -2549.0}, {267.0, 71.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 4396935328.169>
+                                      StaticText, 0x114afa080, {{1299.0, -2547.0}, {253.0, 67.0}}, label: 'xxxxx xxxxxxxx-xxxx xxxxxxx xxxxxxx xxx 00.000 🙈, 000 xxxxxxxxxxxxxxxxx xxx xxxxx xxxxxxxx xxxxxxxxxxxxx.', value: xxxxx xxxxxxxx-xxx..., Focused <AX element pid: 68991, elementOrHash.elementID: 4396935584.308>
+                                  Other, 0x114afb480, {{1576.0, -2897.0}, {305.0, 438.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 4396872544.31>
+                                    Button, 0x114afb5c0, {{1593.0, -2884.0}, {275.0, 275.0}}, label: 'Bild 5', Focused <AX element pid: 68991, elementOrHash.elementID: 4396935616.170>
+                                    StaticText, 0x114afbe80, {{1658.0, -2607.0}, {135.0, 24.0}}, label: 'xxxxxxxx 0000', value: xxxxxxxx 0000, Focused <AX element pid: 68991, elementOrHash.elementID: 4396935712.171>
+                                    StaticText, 0x114afbc00, {{1681.0, -2588.0}, {87.0, 41.0}}, label: 'Karte 5', value: Karte 5, Focused <AX element pid: 68991, elementOrHash.elementID: 4396935744.172>
+                                    Other, 0x114afbd40, {{1588.0, -2551.0}, {269.0, 76.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 4396935776.173>
+                                      StaticText, 0x114afbac0, {{1607.0, -2548.0}, {233.0, 68.0}}, label: 'xxxx xxxx xxxxxxx xxxx xxx xx xxxxxxx xxxxxxxxx xxxxxxxxxxx xxxxxxx xx xxxxxxxx xxxxxxxxxx.', value: xxxx xxxx xxxxxxx ..., Focused <AX element pid: 68991, elementOrHash.elementID: 4396936032.309>
+                                  Other, 0x114afb980, {{1881.0, -2897.0}, {305.0, 438.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 4396872576.32>
+                                    Button, 0x114afb840, {{1894.0, -2884.0}, {275.0, 275.0}}, label: 'Bild 6', Focused <AX element pid: 68991, elementOrHash.elementID: 4396936064.174>
+                                    StaticText, 0x114afb700, {{1990.0, -2606.0}, {94.0, 22.0}}, label: 'xxxx 0000', value: xxxx 0000, Focused <AX element pid: 68991, elementOrHash.elementID: 4396936160.175>
+                                    StaticText, 0x114af9cc0, {{1994.0, -2588.0}, {87.0, 41.0}}, label: 'Karte 6', value: Karte 6, Focused <AX element pid: 68991, elementOrHash.elementID: 4396936192.176>
+                                    Other, 0x114afb340, {{1905.0, -2551.0}, {269.0, 76.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 4396936224.177>
+                                      StaticText, 0x114af8140, {{1914.0, -2548.0}, {251.0, 67.0}}, label: 'xxxxxx xxxxxxxxxxx xxxxxxxxxxxxxx xxxxxxx xxxxx xxxx xxx xxxxxxxxxxxxx xx xxx xxxx.', value: xxxxxx xxxxxxxxxxx..., Focused <AX element pid: 68991, elementOrHash.elementID: 4396936512.310>
+                                  Other, 0x114af9e00, {{2190.0, -2894.0}, {298.0, 433.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 4396872608.33>
+                                    Button, 0x114af8500, {{2205.0, -2882.0}, {271.0, 271.0}}, label: 'Bild 7', Focused <AX element pid: 68991, elementOrHash.elementID: 4396936544.178>
+                                    StaticText, 0x114af83c0, {{2279.0, -2605.0}, {118.0, 21.0}}, label: '0. xxxx 0000', value: 0. xxxx 0000, Focused <AX element pid: 68991, elementOrHash.elementID: 4396936640.179>
+                                    StaticText, 0x114af8000, {{2295.0, -2588.0}, {85.0, 40.0}}, label: 'Karte 7', value: Karte 7, Focused <AX element pid: 68991, elementOrHash.elementID: 4396936672.180>
+                                    Other, 0x114af88c0, {{2203.0, -2549.0}, {267.0, 71.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 4396936704.181>
+                                      StaticText, 0x114af8780, {{2215.0, -2546.0}, {243.0, 65.0}}, label: 'xxxxxx xxx xxxxx xxxx xxx xxxxxxxxx xxxxxx xxxxxxx xxx xxxxxx xxxxxxxx xxx xxxxx: xx!', value: xxxxxx xxx xxxxx x..., Focused <AX element pid: 68991, elementOrHash.elementID: 4396936960.311>
+                                  Other, 0x114af8640, {{2492.0, -2897.0}, {305.0, 438.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 4396872640.34>
+                                    Button, 0x114af8280, {{2509.0, -2884.0}, {276.0, 275.0}}, label: 'Bild 8', Focused <AX element pid: 68991, elementOrHash.elementID: 4396936992.182>
+                                    StaticText, 0x114af8b40, {{2577.0, -2607.0}, {130.0, 24.0}}, label: '00. xxxx 0000', value: 00. xxxx 0000, Focused <AX element pid: 68991, elementOrHash.elementID: 4396937088.183>
+                                    StaticText, 0x114af8a00, {{2597.0, -2588.0}, {87.0, 41.0}}, label: 'Karte 8', value: Karte 8, Focused <AX element pid: 68991, elementOrHash.elementID: 4396937120.184>
+                                    Other, 0x114af9180, {{2505.0, -2551.0}, {268.0, 54.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 4396937152.185>
+                                      StaticText, 0x114af8dc0, {{2510.0, -2549.0}, {258.0, 50.0}}, label: 'xxx xxxx xxxxxxxxxxxxxx xxx xxxx xxxxxx xxxxxx xxx xxxxxxxxx xxxxxxx xxxxxxxxxx.', value: xxx xxxx xxxxxxxxx..., Focused <AX element pid: 68991, elementOrHash.elementID: 4396937216.312>
+                                  Other, 0x114af8f00, {{2801.0, -2894.0}, {298.0, 433.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 4396872672.35>
+                                    Button, 0x114af9540, {{2813.0, -2882.0}, {271.0, 271.0}}, label: 'Bild 9', Focused <AX element pid: 68991, elementOrHash.elementID: 4396937248.186>
+                                    StaticText, 0x114af92c0, {{2905.0, -2605.0}, {93.0, 21.0}}, label: 'xxxx 0000', value: xxxx 0000, Focused <AX element pid: 68991, elementOrHash.elementID: 4396937344.187>
+                                    StaticText, 0x114af9400, {{2909.0, -2588.0}, {87.0, 40.0}}, label: 'Karte 9', value: Karte 9, Focused <AX element pid: 68991, elementOrHash.elementID: 4396937376.188>
+                                    Other, 0x114af9900, {{2819.0, -2549.0}, {268.0, 71.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 4396937408.189>
+                                      StaticText, 0x114af8c80, {{2829.0, -2546.0}, {247.0, 65.0}}, label: 'xxx xxxxx xxxxx xxxxx xxxxxx xxx xxxxxx xxxxxxxxx xxx xxxxx xxx xxx xxxxxxxx xxxxxx.', value: xxx xxxxx xxxxx xx..., Focused <AX element pid: 68991, elementOrHash.elementID: 4396937472.313>
+                                  Other, 0x114af9040, {{3103.0, -2897.0}, {305.0, 438.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 4396872704.36>
+                                    Button, 0x114af9a40, {{3120.0, -2884.0}, {276.0, 275.0}}, label: 'Bild 10', Focused <AX element pid: 68991, elementOrHash.elementID: 4396937504.190>
+                                    StaticText, 0x114af9b80, {{3162.0, -2607.0}, {181.0, 25.0}}, label: '00. xxxxxxxxx 0000', value: 00. xxxxxxxxx 0000, Focused <AX element pid: 68991, elementOrHash.elementID: 4396937600.191>
+                                    StaticText, 0x114af97c0, {{3203.0, -2589.0}, {98.0, 42.0}}, label: 'Karte 10', value: Karte 10, Focused <AX element pid: 68991, elementOrHash.elementID: 4396937632.192>
+                                    Other, 0x114ae0000, {{3116.0, -2551.0}, {268.0, 54.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 4396937664.193>
+                                      StaticText, 0x114ae0140, {{3122.0, -2549.0}, {257.0, 50.0}}, label: 'xxxx xxxxxx xxx xxxx xxx xxx xxx xxxxxxxx xxx xxx xx, xxx xxxx xxx xxx xxx xxx xxxxx.', value: xxxx xxxxxx xxx xx..., Focused <AX element pid: 68991, elementOrHash.elementID: 4396938016.314>
+                                  Other, 0x114ae0280, {{3409.0, -2897.0}, {305.0, 438.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 4396872736.37>
+                                    Button, 0x114ae03c0, {{3421.0, -2884.0}, {275.0, 275.0}}, label: 'Bild 11', Focused <AX element pid: 68991, elementOrHash.elementID: 4396938048.194>
+                                    StaticText, 0x114ae0500, {{3489.0, -2607.0}, {150.0, 24.0}}, label: '00. xxxxxx 0000', value: 00. xxxxxx 0000, Focused <AX element pid: 68991, elementOrHash.elementID: 4396938144.195>
+                                    StaticText, 0x114ae0640, {{3518.0, -2589.0}, {94.0, 42.0}}, label: 'Karte 11', value: Karte 11, Focused <AX element pid: 68991, elementOrHash.elementID: 4396938176.196>
+                                    Other, 0x114ae0780, {{3433.0, -2551.0}, {267.0, 54.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 4396938208.197>
+                                      StaticText, 0x114ae08c0, {{3439.0, -2549.0}, {255.0, 50.0}}, label: 'xxx xxxxxxxx xxxxxxx xxxxxxx xxxxxxxxxx xxxxxxxxx xxx xxxxx xxxxxxxxx xxx xxxx.', value: xxx xxxxxxxx xxxxx..., Focused <AX element pid: 68991, elementOrHash.elementID: 4396938496.315>
+                                  Button, 0x114ae0a00, {{8.0, -2711.0}, {44.0, 45.0}}, label: 'Karte links', Focused <AX element pid: 68991, elementOrHash.elementID: 4396872768.38>
+                                  Button, 0x114ae0b40, {{350.0, -2711.0}, {44.0, 45.0}}, label: 'Karte rechts', Focused <AX element pid: 68991, elementOrHash.elementID: 4396872800.39>
+                                  Button, 0x114ae0c80, {{57.0, -2428.0}, {24.0, 25.0}}, label: 'Station 1', Focused <AX element pid: 68991, elementOrHash.elementID: 4396872864.40>
+                                  Button, 0x114ae0dc0, {{81.0, -2428.0}, {24.0, 25.0}}, label: 'Station 2', Focused <AX element pid: 68991, elementOrHash.elementID: 4396872896.41>
+                                  Button, 0x114ae0f00, {{105.0, -2428.0}, {24.0, 25.0}}, label: 'Station 3', Focused <AX element pid: 68991, elementOrHash.elementID: 4396872928.42>
+                                  Button, 0x114ae1040, {{129.0, -2428.0}, {24.0, 25.0}}, label: 'Station 4', Focused <AX element pid: 68991, elementOrHash.elementID: 4396872992.43>
+                                  Button, 0x114ae1180, {{153.0, -2428.0}, {24.0, 25.0}}, label: 'Station 5', Focused <AX element pid: 68991, elementOrHash.elementID: 4396873056.44>
+                                  Button, 0x114ae12c0, {{177.0, -2428.0}, {24.0, 25.0}}, label: 'Station 6', Focused <AX element pid: 68991, elementOrHash.elementID: 4396873088.45>
+                                  Button, 0x114ae1400, {{201.0, -2428.0}, {24.0, 25.0}}, label: 'Station 7', Focused <AX element pid: 68991, elementOrHash.elementID: 4396873120.46>
+                                  Button, 0x114ae1540, {{225.0, -2428.0}, {24.0, 25.0}}, label: 'Station 8', Focused <AX element pid: 68991, elementOrHash.elementID: 4396873152.47>
+                                  Button, 0x114ae1680, {{249.0, -2428.0}, {24.0, 25.0}}, label: 'Station 9', Focused <AX element pid: 68991, elementOrHash.elementID: 4396873184.48>
+                                  Button, 0x114ae17c0, {{273.0, -2428.0}, {24.0, 25.0}}, label: 'Station 10', Focused <AX element pid: 68991, elementOrHash.elementID: 4396873216.49>
+                                  Button, 0x114ae1900, {{297.0, -2428.0}, {24.0, 25.0}}, label: 'Station 11', Focused <AX element pid: 68991, elementOrHash.elementID: 4396873248.50>
+                                  Button, 0x114ae1a40, {{321.0, -2428.0}, {24.0, 25.0}}, label: 'Station 12', Focused <AX element pid: 68991, elementOrHash.elementID: 4396873280.51>
+                                  Other, 0x114ae1b80, {{16.0, -2293.0}, {370.0, 42.0}}, label: 'Titel 2', value: 2, Focused <AX element pid: 68991, elementOrHash.elementID: 4396873408.52>
+                                    StaticText, 0x114ae1cc0, {{157.0, -2293.0}, {88.0, 42.0}}, label: 'Titel 2', value: Titel 2, Focused <AX element pid: 68991, elementOrHash.elementID: 4396939040.198>
+                                  Other, 0x114ae1e00, {{16.0, -2247.0}, {370.0, 29.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 4396873440.53>
+                                    StaticText, 0x114ae1f40, {{85.0, -2243.0}, {232.0, 21.0}}, label: 'xx xxxxxx xxx xxxxxxxxx xxx xxxx:', value: xx xxxxxx xxx xxxx..., Focused <AX element pid: 68991, elementOrHash.elementID: 4396939072.199>
+                                  Other, 0x114ae2080, {{50.0, -2179.0}, {336.0, 41.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 4396873600.54>
+                                    StaticText, 0x114ae21c0, {{50.0, -2174.0}, {88.0, 31.0}}, label: '00:00 xxx', value: 00:00 xxx, Focused <AX element pid: 68991, elementOrHash.elementID: 4396939104.200>
+                                  Other, 0x114ae2300, {{50.0, -2139.0}, {336.0, 44.0}}, label: 'xxxxxxxxxx xxxxxxx & xxxxx', value: 3, Focused <AX element pid: 68991, elementOrHash.elementID: 4396873632.55>
+                                    StaticText, 0x114ae2440, {{50.0, -2133.0}, {288.0, 32.0}}, label: 'xxxxxxxxxx xxxxxxx & xxxxx', value: xxxxxxxxxx xxxxxxx..., Focused <AX element pid: 68991, elementOrHash.elementID: 4396939136.201>
+                                  Other, 0x114ae2580, {{50.0, -2094.0}, {336.0, 57.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 4396873664.56>
+                                    StaticText, 0x114ae26c0, {{50.0, -2090.0}, {320.0, 49.0}}, label: 'xx xxx xxxxxxxxxxx xxxxxxx „xxxxx – xxxxx xxx xxxxxxxxxxxx“ xxxxx xxx „xx“.', value: xx xxx xxxxxxxxxxx..., Focused <AX element pid: 68991, elementOrHash.elementID: 4396939168.202>
+                                  StaticText, 0x114ae2800, {{85.0, -2019.0}, {14.0, 16.0}}, label: '★', value: ★, Focused <AX element pid: 68991, elementOrHash.elementID: 4396873760.57>
+                                  StaticText, 0x114ae2940, {{98.0, -2017.0}, {109.0, 14.0}}, label: 'XXXXXXX XXXXX', value:  XXXXXXX XXXXX , Focused <AX element pid: 68991, elementOrHash.elementID: 4396873792.58>
+                                  StaticText, 0x114ae2a80, {{206.0, -2019.0}, {14.0, 16.0}}, label: '★', value: ★, Focused <AX element pid: 68991, elementOrHash.elementID: 4396873856.59>
+                                  StaticText, 0x114ae2bc0, {{67.0, -2000.0}, {171.0, 14.0}}, label: 'XXXXXXXXX XXXXXXXXXX', value: XXXXXXXXX XXXXXXXXXX, Focused <AX element pid: 68991, elementOrHash.elementID: 4396873984.60>
+                                  Other, 0x114ae2d00, {{50.0, -1970.0}, {336.0, 32.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 4396874048.61>
+                                    StaticText, 0x114ae2e40, {{50.0, -1966.0}, {306.0, 24.0}}, label: '„xxxx xxxxxx xxxxxxxx: xxx xxxxx xxxxxxx!“', value: „xxxx xxxxxx xxxxx..., Focused <AX element pid: 68991, elementOrHash.elementID: 4396939200.203>
+                                  Other, 0x114ae2f80, {{50.0, -1927.0}, {336.0, 661.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 4396874080.62>
+                                    Button, 0x114ae30c0, {{50.0, -1927.0}, {195.0, 45.0}}, label: 'XXXXXXXXXX XXX-XXXX', Focused <AX element pid: 68991, elementOrHash.elementID: 4396939264.204>
+                                      Button, 0x114ae3200, {{52.0, -1912.0}, {174.0, 15.0}}, label: 'XXXXXXXXXX XXX-XXXX', value: XXXXXXXXXX XXX-XXXX, Focused <AX element pid: 68991, elementOrHash.elementID: 4396939744.316>
+                                    Other, 0x114ae3340, {{131.0, -1851.0}, {173.0, 27.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 4396939456.205>
+                                      StaticText, 0x114ae3480, {{147.0, -1844.0}, {146.0, 14.0}}, label: 'XXX · XXXXXXXXX', value: XXX · XXXXXXXXX, Focused <AX element pid: 68991, elementOrHash.elementID: 4396939808.317>
+                                    Button, 0x114ae35c0, {{152.0, -1808.0}, {132.0, 133.0}}, label: 'xxxx xxx xxxxxxxxx xxxxxxxxxx', Focused <AX element pid: 68991, elementOrHash.elementID: 4396939520.206>
+                                    Other, 0x114ae3700, {{71.0, -1672.0}, {294.0, 56.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 4396939552.207>
+                                      StaticText, 0x114ae3840, {{126.0, -1672.0}, {184.0, 56.0}}, label: 'xxxxxxx xxxxx', value: xxxxxxx xxxxx, Focused <AX element pid: 68991, elementOrHash.elementID: 4396939904.318>
+                                    Other, 0x114ae3980, {{71.0, -1621.0}, {294.0, 35.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 4396939584.208>
+                                      StaticText, 0x114ae3ac0, {{97.0, -1621.0}, {242.0, 35.0}}, label: 'xxxxxxxxx xxxxxxxxxx', value: xxxxxxxxx xxxxxxxxxx, Focused <AX element pid: 68991, elementOrHash.elementID: 4396939936.319>
+                                    Other, 0x114ae3c00, {{51.0, -1568.0}, {334.0, 301.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 4396939712.209>
+                                      Other, 0x114ae3d40, {{75.0, -1550.0}, {286.0, 40.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 4396939968.320>
+                                        StaticText, 0x114ae3e80, {{75.0, -1549.0}, {46.0, 14.0}}, label: 'XXXXX', value: XXXXX, Focused <AX element pid: 68991, elementOrHash.elementID: 4396940160.355>
+                                        StaticText, 0x114a8c000, {{75.0, -1532.0}, {244.0, 20.0}}, label: 'xxxxxxxx xxx xxxxxxxxx xxxxxxxxx', value: xxxxxxxx xxx xxxxx..., Focused <AX element pid: 68991, elementOrHash.elementID: 4396940192.356>
+                                      Other, 0x114a8c140, {{75.0, -1501.0}, {286.0, 40.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 4396940000.321>
+                                        StaticText, 0x114a8c280, {{75.0, -1500.0}, {46.0, 14.0}}, label: 'XXXXX', value: XXXXX, Focused <AX element pid: 68991, elementOrHash.elementID: 4396940256.357>
+                                        StaticText, 0x114a8c3c0, {{75.0, -1483.0}, {108.0, 20.0}}, label: 'xxx xxxxxxxxxx', value: xxx xxxxxxxxxx, Focused <AX element pid: 68991, elementOrHash.elementID: 4396940288.358>
+                                      Other, 0x114a8c500, {{75.0, -1452.0}, {286.0, 40.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 4396940032.322>
+                                        StaticText, 0x114a8c640, {{75.0, -1451.0}, {82.0, 15.0}}, label: 'XXXXXXXXX', value: XXXXXXXXX, Focused <AX element pid: 68991, elementOrHash.elementID: 4396940352.359>
+                                        StaticText, 0x114a8c780, {{75.0, -1434.0}, {245.0, 20.0}}, label: 'xxxx xxxxx, xxxx xxxx xxxxx xxxxxx', value: xxxx xxxxx, xxxx x..., Focused <AX element pid: 68991, elementOrHash.elementID: 4396940384.360>
+                                      Other, 0x114a8c8c0, {{75.0, -1403.0}, {286.0, 63.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 4396940064.323>
+                                        StaticText, 0x114a8ca00, {{75.0, -1402.0}, {109.0, 15.0}}, label: 'XXXXXXXXXXXX', value: XXXXXXXXXXXX, Focused <AX element pid: 68991, elementOrHash.elementID: 4396940448.361>
+                                        StaticText, 0x114a8cb40, {{75.0, -1385.0}, {261.0, 43.0}}, label: 'xxx xxxx xxx xxxx xxxx xxx xxxxxxxxx xxxxx xxxxxxxxxxxxxxxx', value: xxx xxxx xxx xxxx ..., Focused <AX element pid: 68991, elementOrHash.elementID: 4396940480.362>
+                                      Other, 0x114a8cc80, {{75.0, -1331.0}, {286.0, 40.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 4396940096.324>
+                                        StaticText, 0x114a8cdc0, {{75.0, -1329.0}, {82.0, 14.0}}, label: 'XXXXXXXXX', value: XXXXXXXXX, Focused <AX element pid: 68991, elementOrHash.elementID: 4396940544.363>
+                                        StaticText, 0x114a8cf00, {{75.0, -1313.0}, {73.0, 21.0}}, label: 'xxxxxxxxx', value: xxxxxxxxx, Focused <AX element pid: 68991, elementOrHash.elementID: 4396940576.364>
+                                  Other, 0x114a8d040, {{50.0, -1232.0}, {336.0, 40.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 4396874176.63>
+                                    StaticText, 0x114a8d180, {{50.0, -1227.0}, {120.0, 30.0}}, label: 'xx. 00:00 xxx', value: xx. 00:00 xxx, Focused <AX element pid: 68991, elementOrHash.elementID: 4396940608.210>
+                                  Other, 0x114a8d2c0, {{50.0, -1193.0}, {336.0, 44.0}}, label: 'xxxxxxxxxxx', value: 3, Focused <AX element pid: 68991, elementOrHash.elementID: 4396874240.64>
+                                    StaticText, 0x114a8d400, {{50.0, -1187.0}, {126.0, 32.0}}, label: 'xxxxxxxxxxx', value: xxxxxxxxxxx, Focused <AX element pid: 68991, elementOrHash.elementID: 4396940640.211>
+                                  Other, 0x114a8d540, {{50.0, -1148.0}, {336.0, 85.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 4396874304.65>
+                                    StaticText, 0x114a8d680, {{50.0, -1144.0}, {324.0, 77.0}}, label: 'xxxx xxx xxxxxx xxxxxx xxx xx xxx xxxxxxx xxx xxxxxx xxxxxxx. xxxx xxxx xx xxxxxxxxxx, xxxxx xxx xxxx xxxx xxx xxxxxxxxxx xxx xxxxx xxxxx.', value: xxxx xxx xxxxxx xx..., Focused <AX element pid: 68991, elementOrHash.elementID: 4396940672.212>
+                                  Other, 0x114a8d7c0, {{50.0, -1030.0}, {336.0, 41.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 4396874432.66>
+                                    StaticText, 0x114a8d900, {{50.0, -1025.0}, {120.0, 30.0}}, label: 'xx. 00:00 xxx', value: xx. 00:00 xxx, Focused <AX element pid: 68991, elementOrHash.elementID: 4396940704.213>
+                                  Other, 0x114a8da40, {{50.0, -990.0}, {336.0, 44.0}}, label: 'xxxxx xxxx xxxxxxxxx', value: 3, Focused <AX element pid: 68991, elementOrHash.elementID: 4396874464.67>
+                                    StaticText, 0x114a8db80, {{50.0, -985.0}, {218.0, 33.0}}, label: 'xxxxx xxxx xxxxxxxxx', value: xxxxx xxxx xxxxxxxxx, Focused <AX element pid: 68991, elementOrHash.elementID: 4396940736.214>
+                                  Other, 0x114a8dcc0, {{50.0, -945.0}, {336.0, 113.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 4396874496.68>
+                                    StaticText, 0x114a8de00, {{50.0, -942.0}, {302.0, 106.0}}, label: 'xxx xxx xxxxxxxxxxxxx! xxxx xx xxx xxxx xxxxxxx, xxxxxx xxx xxx xxxxxxxx xxxxxxxxx xxxxx xxxxxxxxxxxxx xxx xxxx xxxxxx xxx xxxxxxxxxxxxxx xxxxxxxxx.', value: xxx xxx xxxxxxxxxx..., Focused <AX element pid: 68991, elementOrHash.elementID: 4396940768.215>
+                                  Other, 0x114a8df40, {{50.0, -799.0}, {336.0, 40.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 4396874624.69>
+                                    StaticText, 0x114a8e080, {{50.0, -794.0}, {120.0, 30.0}}, label: 'xx. 00:00 xxx', value: xx. 00:00 xxx, Focused <AX element pid: 68991, elementOrHash.elementID: 4396940800.216>
+                                  Other, 0x114a8e1c0, {{50.0, -760.0}, {336.0, 44.0}}, label: 'xxxxxx xxx xxxxxx', value: 3, Focused <AX element pid: 68991, elementOrHash.elementID: 4396874656.70>
+                                    StaticText, 0x114a8e300, {{50.0, -754.0}, {184.0, 33.0}}, label: 'xxxxxx xxx xxxxxx', value: xxxxxx xxx xxxxxx, Focused <AX element pid: 68991, elementOrHash.elementID: 4396940832.217>
+                                  Other, 0x114a8e440, {{50.0, -715.0}, {336.0, 57.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 4396874688.71>
+                                    StaticText, 0x114a8e580, {{50.0, -711.0}, {335.0, 50.0}}, label: 'xxxx xxx xxxxxxxxxx: xx xxx xxxxxxxxxxxxxx xxxx xx xxxxxx xxx xxxxxx xxx xxxx xxx xxxxxxxx.', value: xxxx xxx xxxxxxxxx..., Focused <AX element pid: 68991, elementOrHash.elementID: 4396940864.218>
+                                  Other, 0x114a8e6c0, {{50.0, -625.0}, {336.0, 41.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 4396874784.72>
+                                    StaticText, 0x114a8e800, {{50.0, -619.0}, {120.0, 30.0}}, label: 'xx. 00:00 xxx', value: xx. 00:00 xxx, Focused <AX element pid: 68991, elementOrHash.elementID: 4396940896.219>
+                                  Other, 0x114a8e940, {{50.0, -585.0}, {336.0, 44.0}}, label: 'xxxxxxxxxx', value: 3, Focused <AX element pid: 68991, elementOrHash.elementID: 4396874816.73>
+                                    StaticText, 0x114a8ea80, {{50.0, -579.0}, {115.0, 32.0}}, label: 'xxxxxxxxxx', value: xxxxxxxxxx, Focused <AX element pid: 68991, elementOrHash.elementID: 4396940928.220>
+                                  Other, 0x114a8ebc0, {{50.0, -540.0}, {336.0, 113.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 4396874848.74>
+                                    StaticText, 0x114a8ed00, {{50.0, -536.0}, {335.0, 105.0}}, label: 'xxxx xxxx xxxxxxxxxx! xxx xxxxx xxx xxx xxxxx xxxxx, xxxxxx xxxx xxxxxx xxxxxx xxxxxxxxxxxx. xx xxx xxx xxxxx xxxxxxxx xxx xxxx xxx xxxx xxxx xxxx.', value: xxxx xxxx xxxxxxxx..., Focused <AX element pid: 68991, elementOrHash.elementID: 4396940960.221>
+                                  Other, 0x114a8ee40, {{50.0, -394.0}, {336.0, 41.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 4396875008.75>
+                                    StaticText, 0x114a8ef80, {{50.0, -389.0}, {147.0, 30.0}}, label: 'xx xx. 00:00 xxx', value: xx xx. 00:00 xxx, Focused <AX element pid: 68991, elementOrHash.elementID: 4396940992.222>
+                                  Other, 0x114a8f0c0, {{50.0, -354.0}, {336.0, 44.0}}, label: 'xxxxx', value: 3, Focused <AX element pid: 68991, elementOrHash.elementID: 4396875040.76>
+                                    StaticText, 0x114a8f200, {{50.0, -349.0}, {58.0, 33.0}}, label: 'xxxxx', value: xxxxx, Focused <AX element pid: 68991, elementOrHash.elementID: 4396941024.223>
+                                  Other, 0x114a8f340, {{50.0, -309.0}, {336.0, 84.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 4396875104.77>
+                                    StaticText, 0x114a8f480, {{50.0, -306.0}, {322.0, 78.0}}, label: 'xxxxx xxxx xxxxxxxx! xxx xxxxx, xxxx xxx xxxxx xxxxx xxxxxx xxx xxxxxxxxx xxx xx xxx xxxxxx xxxxxxxxxxxxx.', value: xxxxx xxxx xxxxxxx..., Focused <AX element pid: 68991, elementOrHash.elementID: 4396941056.224>
+                                  Other, 0x114a8f5c0, {{50.0, -191.0}, {336.0, 40.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 4396875232.78>
+                                    StaticText, 0x114a8f700, {{50.0, -186.0}, {120.0, 30.0}}, label: 'xx. 00:00 xxx', value: xx. 00:00 xxx, Focused <AX element pid: 68991, elementOrHash.elementID: 4396941088.225>
+                                  Other, 0x114a8f840, {{50.0, -152.0}, {336.0, 44.0}}, label: 'xxxxxxxxxxxxxxxxxx', value: 3, Focused <AX element pid: 68991, elementOrHash.elementID: 4396875264.79>
+                                    StaticText, 0x114a8f980, {{50.0, -146.0}, {206.0, 32.0}}, label: 'xxxxxxxxxxxxxxxxxx', value: xxxxxxxxxxxxxxxxxx, Focused <AX element pid: 68991, elementOrHash.elementID: 4396941120.226>
+                                  Other, 0x114a8fac0, {{50.0, -107.0}, {336.0, 57.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 4396875296.80>
+                                    StaticText, 0x114a8fc00, {{50.0, -103.0}, {333.0, 49.0}}, label: 'xxxx xxxxx xxxxxxxxxxx xxx xxxxxx xxxxxxxxxxx, xxxxxxx xxx xxx xxx xxxxx xxxxxxx xxxxxx.', value: xxxx xxxxx xxxxxxx..., Focused <AX element pid: 68991, elementOrHash.elementID: 4396941152.227>
+                                  Other, 0x114a8fd40, {{16.0, -17.0}, {370.0, 47.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 4396875456.81>
+                                    Button, 0x114a8fe80, {{82.0, -17.0}, {238.0, 47.0}}, label: 'xx xxx xxxxxxxx xxxxxxxxx', Focused <AX element pid: 68991, elementOrHash.elementID: 4396941184.228>
+                                  Other, 0x114ae8000, {{16.0, 140.0}, {370.0, 42.0}}, label: 'Titel 3', value: 2, Focused <AX element pid: 68991, elementOrHash.elementID: 4396875712.82>
+                                    StaticText, 0x114ae8140, {{157.0, 140.0}, {88.0, 42.0}}, label: 'Titel 3', value: Titel 3, Focused <AX element pid: 68991, elementOrHash.elementID: 4396941280.229>
+                                  Other, 0x114ae8280, {{16.0, 186.0}, {370.0, 29.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 4396875744.83>
+                                    StaticText, 0x114ae83c0, {{139.0, 190.0}, {124.0, 22.0}}, label: 'xxxx xxxxx xxx xx:', value: xxxx xxxxx xxx xx:, Focused <AX element pid: 68991, elementOrHash.elementID: 4396941312.230>
+                                  Other, 0x114ae8500, {{16.0, 226.0}, {370.0, 801.0}}, label: 'xxxxxxxxxxx xxxxxxx, article', Focused <AX element pid: 68991, elementOrHash.elementID: 4396875488.84>
+                                    Other, 0x114ae8640, {{40.0, 252.0}, {322.0, 41.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 4396941376.231>
+                                      StaticText, 0x114ae8780, {{40.0, 255.0}, {232.0, 35.0}}, label: '00:00 XXX · XXXXXXX, XXXXX & XXXXXXXXXXX', value: 00:00 XXX · XXXXXX..., Focused <AX element pid: 68991, elementOrHash.elementID: 4396941760.325>
+                                    Other, 0x114ae88c0, {{40.0, 302.0}, {322.0, 38.0}}, label: 'xxxxxxxxxxx xxxxxxx', value: 3, Focused <AX element pid: 68991, elementOrHash.elementID: 4396941408.232>
+                                      StaticText, 0x114ae8a00, {{40.0, 303.0}, {245.0, 37.0}}, label: 'xxxxxxxxxxx xxxxxxx', value: xxxxxxxxxxx xxxxxxx, Focused <AX element pid: 68991, elementOrHash.elementID: 4396941792.326>
+                                    Other, 0x114ae8b40, {{40.0, 353.0}, {322.0, 57.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 4396941440.233>
+                                      StaticText, 0x114ae8c80, {{40.0, 357.0}, {230.0, 22.0}}, label: '„xxxxx – xxxxx xxx xxxxxxxxxxxx“', value: „xxxxx – xxxxx xxx..., Focused <AX element pid: 68991, elementOrHash.elementID: 4396941824.327>
+                                      StaticText, 0x114ae8dc0, {{40.0, 385.0}, {231.0, 22.0}}, label: '00000 xxxxxxxxxxxxx-xxxxxxxxx', value: 00000 xxxxxxxxxxxx..., Focused <AX element pid: 68991, elementOrHash.elementID: 4396941888.328>
+                                    Link, 0x114ae8f00, {{62.0, 435.0}, {88.0, 18.0}}, label: 'xxxxx xxxxxx', Focused <AX element pid: 68991, elementOrHash.elementID: 4396941504.234>
+                                      StaticText, 0x114ae9040, {{62.0, 435.0}, {88.0, 18.0}}, label: 'xxxxx xxxxxx', value: xxxxx xxxxxx, Focused <AX element pid: 68991, elementOrHash.elementID: 4396941920.329>
+                                    Link, 0x114ae9180, {{204.0, 436.0}, {88.0, 18.0}}, label: 'xxxxx xxxxxx', Focused <AX element pid: 68991, elementOrHash.elementID: 4396941536.235>
+                                      StaticText, 0x114ae92c0, {{204.0, 436.0}, {88.0, 18.0}}, label: 'xxxxx xxxxxx', value: xxxxx xxxxxx, Focused <AX element pid: 68991, elementOrHash.elementID: 4396941952.330>
+                                    Button, 0x114ae9400, {{30.0, 494.0}, {342.0, 245.0}}, label: 'Ort 1', Focused <AX element pid: 68991, elementOrHash.elementID: 4396941600.236>
+                                    Button, 0x114ae9540, {{122.0, 844.0}, {157.0, 47.0}}, label: 'xxxxx xxxxxxxx', Focused <AX element pid: 68991, elementOrHash.elementID: 4396941664.237>
+                                    StaticText, 0x114ae9680, {{119.0, 901.0}, {164.0, 17.0}}, label: 'xxxx xxx xxxxx xxx xxxxxx xxxx', value: xxxx xxx xxxxx xxx..., Focused <AX element pid: 68991, elementOrHash.elementID: 4396941728.238>
+                                  Other, 0x114ae97c0, {{16.0, 1054.0}, {370.0, 29.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 4396865472.85>
+                                    StaticText, 0x114ae9900, {{119.0, 1058.0}, {164.0, 21.0}}, label: 'xxx xxxx xxxx xxxxxxxx:', value: xxx xxxx xxxx xxxx..., Focused <AX element pid: 68991, elementOrHash.elementID: 4396942016.239>
+                                  Other, 0x114ae9a40, {{16.0, 1094.0}, {370.0, 781.0}}, label: 'xxxxxxxxxxxxxx xxxxxxxxx, article', Focused <AX element pid: 68991, elementOrHash.elementID: 4396923168.86>
+                                    Other, 0x114ae9b80, {{40.0, 1120.0}, {322.0, 21.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 4396942080.240>
+                                      StaticText, 0x114ae9cc0, {{40.0, 1123.0}, {269.0, 15.0}}, label: 'XX XX. 00:00 XXX · XXXXXXXXXXXXX', value: XX XX. 00:00 XXX ·..., Focused <AX element pid: 68991, elementOrHash.elementID: 4396942464.331>
+                                    Other, 0x114ae9e00, {{40.0, 1150.0}, {322.0, 37.0}}, label: 'xxxxxxxxxxxxxx xxxxxxxxx', value: 3, Focused <AX element pid: 68991, elementOrHash.elementID: 4396942112.241>
+                                      StaticText, 0x114ae9f40, {{40.0, 1150.0}, {311.0, 38.0}}, label: 'xxxxxxxxxxxxxx xxxxxxxxx', value: xxxxxxxxxxxxxx xxx..., Focused <AX element pid: 68991, elementOrHash.elementID: 4396942496.332>
+                                    Other, 0x114aea080, {{40.0, 1201.0}, {322.0, 57.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 4396942144.242>
+                                      StaticText, 0x114aea1c0, {{40.0, 1205.0}, {80.0, 21.0}}, label: 'xx xxxxxx 0', value: xx xxxxxx 0, Focused <AX element pid: 68991, elementOrHash.elementID: 4396942528.333>
+                                      StaticText, 0x114aea300, {{40.0, 1233.0}, {215.0, 21.0}}, label: '00000 xxxxxxxxxxx-xxxxxxxxx', value: 00000 xxxxxxxxxxx-..., Focused <AX element pid: 68991, elementOrHash.elementID: 4396942592.334>
+                                    Link, 0x114aea440, {{62.0, 1283.0}, {88.0, 18.0}}, label: 'xxxxx xxxxxx', Focused <AX element pid: 68991, elementOrHash.elementID: 4396942208.243>
+                                      StaticText, 0x114aea580, {{62.0, 1283.0}, {88.0, 18.0}}, label: 'xxxxx xxxxxx', value: xxxxx xxxxxx, Focused <AX element pid: 68991, elementOrHash.elementID: 4396942624.335>
+                                    Link, 0x114aea6c0, {{204.0, 1284.0}, {88.0, 18.0}}, label: 'xxxxx xxxxxx', Focused <AX element pid: 68991, elementOrHash.elementID: 4396942240.244>
+                                      StaticText, 0x114aea800, {{204.0, 1284.0}, {88.0, 18.0}}, label: 'xxxxx xxxxxx', value: xxxxx xxxxxx, Focused <AX element pid: 68991, elementOrHash.elementID: 4396942656.336>
+                                    Button, 0x114aea940, {{30.0, 1341.0}, {342.0, 246.0}}, label: 'Ort 2', Focused <AX element pid: 68991, elementOrHash.elementID: 4396942304.245>
+                                    Button, 0x114aeaa80, {{122.0, 1692.0}, {157.0, 47.0}}, label: 'xxxxx xxxxxxxx', Focused <AX element pid: 68991, elementOrHash.elementID: 4396942368.246>
+                                    StaticText, 0x114aeabc0, {{119.0, 1749.0}, {164.0, 16.0}}, label: 'xxxx xxx xxxxx xxx xxxxxx xxxx', value: xxxx xxx xxxxx xxx..., Focused <AX element pid: 68991, elementOrHash.elementID: 4396942432.247>
+                                  Other, 0x114aead00, {{16.0, 1985.0}, {370.0, 42.0}}, label: 'Titel 4', value: 2, Focused <AX element pid: 68991, elementOrHash.elementID: 4396988416.370>
+                                    StaticText, 0x114aeae40, {{156.0, 1984.0}, {90.0, 43.0}}, label: 'Titel 4', value: Titel 4, Focused <AX element pid: 68991, elementOrHash.elementID: 5251181664.376>
+                                  Other, 0x114aeaf80, {{16.0, 2031.0}, {370.0, 29.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 4396988384.371>
+                                    StaticText, 0x114aeb0c0, {{44.0, 2034.0}, {314.0, 22.0}}, label: 'xxx xxxxxx xxx xxxxxx xxxx xxxx xxxxxxxxxxx.', value: xxx xxxxxx xxx xxx..., Focused <AX element pid: 68991, elementOrHash.elementID: 5251181312.377>
+                                  Other, 0x114aeb200, {{40.0, 2133.0}, {322.0, 57.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 4396923456.89>
+                                    StaticText, 0x114aeb340, {{55.0, 2136.0}, {292.0, 50.0}}, label: 'Bitte gebt xxx xxx xxx 00. Xxxxxxx 0000 xxxxxxxx.', value: Bitte gebt xxx xxx..., Focused <AX element pid: 68991, elementOrHash.elementID: 5251180960.378>
+                                  Other, 0x114aeb480, {{40.0, 2215.0}, {322.0, 455.0}}, label: 'form', Focused <AX element pid: 68991, elementOrHash.elementID: 4396848320.90>
+                                    StaticText, 0x114aeb5c0, {{40.0, 2218.0}, {117.0, 16.0}}, label: 'XXXXXXXXX XXX', value: XXXXXXXXX XXX, Focused <AX element pid: 68991, elementOrHash.elementID: 5251180448.379>
+                                    Other, 0x114aeb700, {{40.0, 2242.0}, {322.0, 69.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 5251180224.380>
+                                      StaticText, 0x114aeb840, {{40.0, 2243.0}, {274.0, 62.0}}, label: 'Gast A, Gast B, Kind C und Kind D', value: Gast A, Gast B, Ki..., Focused <AX element pid: 68991, elementOrHash.elementID: 5251189152.382>
+                                    StaticText, 0x114aeb980, {{40.0, 2333.0}, {80.0, 16.0}}, label: 'FRAGE IHR', value: FRAGE IHR, Focused <AX element pid: 68991, elementOrHash.elementID: 5251180384.381>
+                                    Other, 0x114aebac0, {{40.0, 2357.0}, {322.0, 94.0}}, label: 'FRAGE IHR', Focused <AX element pid: 68991, elementOrHash.elementID: 4396847808.254>
+                                      Other, 0x114aebc00, {{40.0, 2357.0}, {156.0, 94.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 4396848640.338>
+                                        Other, 0x114aebd40, {{40.0, 2357.0}, {156.0, 94.0}}, label: 'Ja A', value: 0, Focused <AX element pid: 68991, elementOrHash.elementID: 4396848672.365>
+                                        StaticText, 0x114aebe80, {{102.0, 2411.0}, {32.0, 22.0}}, label: 'Ja A', value: Ja A, Focused <AX element pid: 68991, elementOrHash.elementID: 5251208256.383>
+                                      Other, 0x114aec000, {{206.0, 2357.0}, {156.0, 94.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 4396848800.339>
+                                        Other, 0x114aec140, {{206.0, 2357.0}, {156.0, 94.0}}, label: 'Nein A', value: 0, Focused <AX element pid: 68991, elementOrHash.elementID: 4396848864.367>
+                                        StaticText, 0x114aec280, {{258.0, 2411.0}, {52.0, 22.0}}, label: 'Nein A', value: Nein A, Focused <AX element pid: 68991, elementOrHash.elementID: 4396943552.368>
+                                    Other, 0x114aec3c0, {{40.0, 2470.0}, {322.0, 23.0}}, label: 'XXXX XXXXXXXXX XX XXX (XXXXXXXX)', Focused <AX element pid: 68991, elementOrHash.elementID: 4396849888.255>
+                                      StaticText, 0x114aec500, {{40.0, 2473.0}, {271.0, 17.0}}, label: 'XXXX XXXXXXXXX XX XXX (XXXXXXXX)', value: XXXX XXXXXXXXX XX ..., Focused <AX element pid: 68991, elementOrHash.elementID: 4396943584.340>
+                                    TextView, 0x114aec640, {{40.0, 2498.0}, {322.0, 97.0}}, label: 'Feld Text', placeholderValue: 'xxx xxxxxx xxx xxxx xxx xxxx xxxxx …', value: xxx xxxxxx xxx xxx..., Focused <AX element pid: 68991, elementOrHash.elementID: 4396849952.256>
+                                      Other, 0x114aec780, {{55.0, 2511.0}, {292.0, 29.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 4396943648.341>
+                                        StaticText, 0x114aec8c0, {{55.0, 2515.0}, {276.0, 21.0}}, label: 'xxx xxxxxx xxx xxxx xxx xxxx xxxxx …', value: xxx xxxxxx xxx xxx..., Focused <AX element pid: 68991, elementOrHash.elementID: 4396943680.342>
+                                      StaticText, 0x114aeca00, {{55.0, 2515.0}, {276.0, 21.0}}, label: 'xxx xxxxxx xxx xxxx xxx xxxx xxxxx …', value: xxx xxxxxx xxx xxx..., Focused <AX element pid: 68991, elementOrHash.elementID: 4396943680.342>
+                                    Other, 0x114aecb40, {{40.0, 2621.0}, {322.0, 49.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 4396943168.257>
+                                      Button, 0x114aecc80, {{133.0, 2621.0}, {137.0, 49.0}}, label: 'Senden', Focused <AX element pid: 68991, elementOrHash.elementID: 4396943712.343>
+                                  Other, 0x114aecdc0, {{16.0, 2814.0}, {370.0, 42.0}}, label: 'Titel 5', value: 2, Focused <AX element pid: 68991, elementOrHash.elementID: 4396891776.91>
+                                    StaticText, 0x114aecf00, {{157.0, 2814.0}, {88.0, 42.0}}, label: 'Titel 5', value: Titel 5, Focused <AX element pid: 68991, elementOrHash.elementID: 4396943808.258>
+                                  Other, 0x114aed040, {{16.0, 2971.0}, {370.0, 57.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 4396877792.92>
+                                    StaticText, 0x114aed180, {{20.0, 2975.0}, {362.0, 50.0}}, label: 'xxx xxxxxx xxxxxxxx xxx, xxxx xxx xxxxxx xxx xxx xxx xxxxxx.', value: xxx xxxxxx xxxxxxx..., Focused <AX element pid: 68991, elementOrHash.elementID: 4396943840.259>
+                                  Other, 0x114aed2c0, {{16.0, 3044.0}, {370.0, 114.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 4396889440.93>
+                                    StaticText, 0x114aed400, {{25.0, 3048.0}, {352.0, 106.0}}, label: 'xxxxx xxxxxxxx xxx xxxxxxx xxxxxxxx xxx xxx xxxxxxxxxxxx: xxx xxxxxxx xx xxxxxxx xxxxxxxxxxxxxx xxxxx xxx, xxxxxx xxxxx xxx xxxxxx xxxxxxx xxxx xxxxxx xx xxxxxx.', value: xxxxx xxxxxxxx xxx..., Focused <AX element pid: 68991, elementOrHash.elementID: 4396943872.260>
+                                  Other, 0x114aed540, {{16.0, 3268.0}, {370.0, 42.0}}, label: 'Titel 6', value: 2, Focused <AX element pid: 68991, elementOrHash.elementID: 4396924992.94>
+                                    StaticText, 0x114aed680, {{156.0, 3268.0}, {90.0, 42.0}}, label: 'Titel 6', value: Titel 6, Focused <AX element pid: 68991, elementOrHash.elementID: 4396943904.261>
+                                  Other, 0x114aed7c0, {{16.0, 3314.0}, {370.0, 85.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 4396925024.95>
+                                    StaticText, 0x114aed900, {{19.0, 3318.0}, {364.0, 77.0}}, label: 'xxx xxxx xxxx xxxxxxxxxxxxxxx xxx xxxxx xxxx xx xxx xxxxxx xxx. xx xxxxxx, xxxxxxxxxxxxxx xxxx xxxxxxxxxxxxxx: xxxxxx xxxx xxxx xxxxxx xxx xxxxx.', value: xxx xxxx xxxx xxxx..., Focused <AX element pid: 68991, elementOrHash.elementID: 4396943936.262>
+                                  Image, 0x114aeda40, {{170.0, 3463.0}, {62.0, 63.0}}, label: 'xxxxx xxxxxxxxxx', Focused <AX element pid: 68991, elementOrHash.elementID: 4396925248.96>
+                                  Other, 0x114aedb80, {{34.0, 3538.0}, {334.0, 30.0}}, label: 'xxxxx xxxxxxxxxx', value: 3, Focused <AX element pid: 68991, elementOrHash.elementID: 4396925280.97>
+                                    StaticText, 0x114aedcc0, {{119.0, 3538.0}, {164.0, 30.0}}, label: 'xxxxx xxxxxxxxxx', value: xxxxx xxxxxxxxxx, Focused <AX element pid: 68991, elementOrHash.elementID: 4396943968.263>
+                                  Link, 0x114aede00, {{126.0, 3593.0}, {50.0, 16.0}}, label: 'xxxxxxx', Focused <AX element pid: 68991, elementOrHash.elementID: 4396925344.98>
+                                    StaticText, 0x114aedf40, {{126.0, 3593.0}, {50.0, 16.0}}, label: 'xxxxxxx', value: xxxxxxx, Focused <AX element pid: 68991, elementOrHash.elementID: 4396944000.264>
+                                  Link, 0x114aee080, {{218.0, 3593.0}, {57.0, 16.0}}, label: 'xxxxxxxx', Focused <AX element pid: 68991, elementOrHash.elementID: 4396925376.99>
+                                    StaticText, 0x114aee1c0, {{218.0, 3593.0}, {57.0, 16.0}}, label: 'xxxxxxxx', value: xxxxxxxx, Focused <AX element pid: 68991, elementOrHash.elementID: 4396944032.265>
+                                  Image, 0x114aee300, {{170.0, 3690.0}, {62.0, 63.0}}, label: 'xxxxxx xxxxxxxxxx', Focused <AX element pid: 68991, elementOrHash.elementID: 4396925472.100>
+                                  Other, 0x114aee440, {{34.0, 3765.0}, {334.0, 30.0}}, label: 'xxxxxx xxxxxxxxxx', value: 3, Focused <AX element pid: 68991, elementOrHash.elementID: 4396925504.101>
+                                    StaticText, 0x114aee580, {{113.0, 3765.0}, {176.0, 30.0}}, label: 'xxxxxx xxxxxxxxxx', value: xxxxxx xxxxxxxxxx, Focused <AX element pid: 68991, elementOrHash.elementID: 4396944064.266>
+                                  Link, 0x114aee6c0, {{126.0, 3820.0}, {50.0, 16.0}}, label: 'xxxxxxx', Focused <AX element pid: 68991, elementOrHash.elementID: 4396925568.102>
+                                    StaticText, 0x114aee800, {{126.0, 3820.0}, {50.0, 16.0}}, label: 'xxxxxxx', value: xxxxxxx, Focused <AX element pid: 68991, elementOrHash.elementID: 4396944096.267>
+                                  Link, 0x114aee940, {{218.0, 3820.0}, {57.0, 16.0}}, label: 'xxxxxxxx', Focused <AX element pid: 68991, elementOrHash.elementID: 4396925600.103>
+                                    StaticText, 0x114aeea80, {{218.0, 3820.0}, {57.0, 16.0}}, label: 'xxxxxxxx', value: xxxxxxxx, Focused <AX element pid: 68991, elementOrHash.elementID: 4396944128.268>
+                                  Image, 0x114aeebc0, {{170.0, 3916.0}, {62.0, 63.0}}, label: 'xxxxxxxx xxxxxxxxxx', Focused <AX element pid: 68991, elementOrHash.elementID: 4396925696.104>
+                                  Other, 0x114aeed00, {{34.0, 3991.0}, {334.0, 30.0}}, label: 'xxxxxxxx xxxxxxxxxx', value: 3, Focused <AX element pid: 68991, elementOrHash.elementID: 4396925728.105>
+                                    StaticText, 0x114aeee40, {{103.0, 3991.0}, {196.0, 30.0}}, label: 'xxxxxxxx xxxxxxxxxx', value: xxxxxxxx xxxxxxxxxx, Focused <AX element pid: 68991, elementOrHash.elementID: 4396944160.269>
+                                  Link, 0x114aeef80, {{126.0, 4046.0}, {50.0, 17.0}}, label: 'xxxxxxx', Focused <AX element pid: 68991, elementOrHash.elementID: 4396925792.106>
+                                    StaticText, 0x114aef0c0, {{126.0, 4046.0}, {50.0, 17.0}}, label: 'xxxxxxx', value: xxxxxxx, Focused <AX element pid: 68991, elementOrHash.elementID: 4396944192.270>
+                                  Link, 0x114aef200, {{218.0, 4046.0}, {57.0, 17.0}}, label: 'xxxxxxxx', Focused <AX element pid: 68991, elementOrHash.elementID: 4396925824.107>
+                                    StaticText, 0x114aef340, {{218.0, 4046.0}, {57.0, 17.0}}, label: 'xxxxxxxx', value: xxxxxxxx, Focused <AX element pid: 68991, elementOrHash.elementID: 4396944224.271>
+                                  StaticText, 0x114aef480, {{195.0, 4155.0}, {12.0, 33.0}}, label: 'x', value: x, Focused <AX element pid: 68991, elementOrHash.elementID: 4396925920.108>
+                                  Other, 0x114aef5c0, {{34.0, 4218.0}, {334.0, 30.0}}, label: 'xxxxx xxxxxxxx', value: 3, Focused <AX element pid: 68991, elementOrHash.elementID: 4396925952.109>
+                                    StaticText, 0x114aef700, {{129.0, 4218.0}, {144.0, 30.0}}, label: 'xxxxx xxxxxxxx', value: xxxxx xxxxxxxx, Focused <AX element pid: 68991, elementOrHash.elementID: 4396944256.272>
+                                  Link, 0x114aef840, {{126.0, 4273.0}, {50.0, 17.0}}, label: 'xxxxxxx', Focused <AX element pid: 68991, elementOrHash.elementID: 4396926016.110>
+                                    StaticText, 0x114aef980, {{126.0, 4273.0}, {50.0, 17.0}}, label: 'xxxxxxx', value: xxxxxxx, Focused <AX element pid: 68991, elementOrHash.elementID: 4396944288.273>
+                                  Link, 0x114aefac0, {{218.0, 4273.0}, {57.0, 17.0}}, label: 'xxxxxxxx', Focused <AX element pid: 68991, elementOrHash.elementID: 4396926048.111>
+                                    StaticText, 0x114aefc00, {{218.0, 4273.0}, {57.0, 17.0}}, label: 'xxxxxxxx', value: xxxxxxxx, Focused <AX element pid: 68991, elementOrHash.elementID: 4396944320.274>
+                                  Other, 0x114aefd40, {{16.0, 4438.0}, {370.0, 42.0}}, label: 'Titel 7', value: 2, Focused <AX element pid: 68991, elementOrHash.elementID: 4396926112.112>
+                                    StaticText, 0x114aefe80, {{157.0, 4438.0}, {88.0, 42.0}}, label: 'Titel 7', value: Titel 7, Focused <AX element pid: 68991, elementOrHash.elementID: 4396944352.275>
+                                  Other, 0x114af0000, {{16.0, 4484.0}, {370.0, 29.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 4396926144.113>
+                                    StaticText, 0x114af0140, {{61.0, 4488.0}, {280.0, 21.0}}, label: 'xxx xxx xxxxxxxxxx xxxx xxxxxx xxxxxxx.', value: xxx xxx xxxxxxxxxx..., Focused <AX element pid: 68991, elementOrHash.elementID: 4396944384.276>
+                                  Other, 0x114af0280, {{16.0, 4552.0}, {370.0, 149.0}}, label: 'xxxxxx', Focused <AX element pid: 68991, elementOrHash.elementID: 4396850112.114>
+                                    Button, 0x114af03c0, {{36.0, 4552.0}, {115.0, 45.0}}, label: 'xxxxxxxxx', Focused, Selected <AX element pid: 68991, elementOrHash.elementID: 4396850016.277>
+                                    Button, 0x114af0500, {{158.0, 4552.0}, {115.0, 45.0}}, label: 'xxxxxxxxx', Focused <AX element pid: 68991, elementOrHash.elementID: 4396850432.278>
+                                    Button, 0x114af0640, {{279.0, 4552.0}, {87.0, 45.0}}, label: 'xxxxx', Focused <AX element pid: 68991, elementOrHash.elementID: 4396850528.279>
+                                    Button, 0x114af0780, {{29.0, 4604.0}, {94.0, 45.0}}, label: 'xxxxxx', Focused <AX element pid: 68991, elementOrHash.elementID: 4396850816.280>
+                                    Button, 0x114af08c0, {{130.0, 4604.0}, {128.0, 45.0}}, label: 'xxxxxxxxxxx', Focused <AX element pid: 68991, elementOrHash.elementID: 4396850688.281>
+                                    Button, 0x114af0a00, {{265.0, 4604.0}, {108.0, 45.0}}, label: 'xxxxxxxx', Focused <AX element pid: 68991, elementOrHash.elementID: 4396850624.282>
+                                    Button, 0x114af0b40, {{147.0, 4656.0}, {108.0, 45.0}}, label: 'xxxxxxxx', Focused <AX element pid: 68991, elementOrHash.elementID: 4396850560.283>
+                                  Other, 0x114af0c80, {{16.0, 4718.0}, {370.0, 171.0}}, label: 'xxxxxxxxx, tab panel', Focused <AX element pid: 68991, elementOrHash.elementID: 4396850368.115>
+                                    Other, 0x114af0dc0, {{38.0, 4742.0}, {326.0, 59.0}}, label: 'xxxx xxxx xxxxx xxx xxx xxxxxxx xxxxxxxx?', value: 3, Focused <AX element pid: 68991, elementOrHash.elementID: 4396945632.284>
+                                      StaticText, 0x114af0f00, {{38.0, 4742.0}, {303.0, 59.0}}, label: 'xxxx xxxx xxxxx xxx xxx xxxxxxx xxxxxxxx?', value: xxxx xxxx xxxxx xx..., Focused <AX element pid: 68991, elementOrHash.elementID: 4396945760.344>
+                                    Other, 0x114af1040, {{38.0, 4808.0}, {326.0, 57.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 4396945696.285>
+                                      StaticText, 0x114af1180, {{38.0, 4812.0}, {73.0, 21.0}}, label: 'xxxx, xxxx', value: xxxx, xxxx , Focused <AX element pid: 68991, elementOrHash.elementID: 4396945792.345>
+                                      Link, 0x114af12c0, {{110.0, 4812.0}, {72.0, 21.0}}, label: 'xxxxxxxxx', Focused <AX element pid: 68991, elementOrHash.elementID: 4396945824.346>
+                                        StaticText, 0x114af1400, {{110.0, 4812.0}, {72.0, 21.0}}, label: 'xxxxxxxxx', value: xxxxxxxxx, Focused <AX element pid: 68991, elementOrHash.elementID: 4396945984.369>
+                                      StaticText, 0x114af1540, {{38.0, 4812.0}, {311.0, 49.0}}, label: 'xxxxxx xxx xxxx, xxx xxxxxxxx Ende ihr xxx xxxx xxxx xxx xxxxxxx.', value:  xxxxxx xxx xxxx, ..., Focused <AX element pid: 68991, elementOrHash.elementID: 4396945856.347>
+                                Other, 0x114af1680, {{0.0, 4944.0}, {402.0, 307.0}}, label: 'content information', Focused <AX element pid: 68991, elementOrHash.elementID: 4396850240.8>
+                                  Other, 0x114af17c0, {{16.0, 5018.0}, {370.0, 22.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 4396946016.116>
+                                    StaticText, 0x114af1900, {{69.0, 5021.0}, {264.0, 16.0}}, label: 'XXX XXXXXX XXX XXX XXXX', value: XXX XXXXXX XXX XXX..., Focused <AX element pid: 68991, elementOrHash.elementID: 4396946144.286>
+                                  Other, 0x114af1a40, {{16.0, 5054.0}, {370.0, 56.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 4396946048.117>
+                                    StaticText, 0x114af1b80, {{91.0, 5054.0}, {220.0, 56.0}}, label: 'xxxxxx & xxxxxx', value: xxxxxx & xxxxxx, Focused <AX element pid: 68991, elementOrHash.elementID: 4396946176.287>
+                                  Other, 0x114af1cc0, {{16.0, 5110.0}, {370.0, 49.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 4396946080.118>
+                                    StaticText, 0x114af1e00, {{131.0, 5115.0}, {140.0, 38.0}}, label: 'xxxx. xxxxxxxxx', value: xxxx. xxxxxxxxx, Focused <AX element pid: 68991, elementOrHash.elementID: 4396946208.288>
+                                  Other, 0x114af1f40, {{16.0, 5168.0}, {370.0, 29.0}}, Focused <AX element pid: 68991, elementOrHash.elementID: 4396946112.119>
+                                    StaticText, 0x114af2080, {{57.0, 5171.0}, {288.0, 22.0}}, label: '00. xxxxxx 0000 · xxxxxxxxx & xxxxxxxxx', value: 00. xxxxxx 0000 · ..., Focused <AX element pid: 68991, elementOrHash.elementID: 4396946304.289>
+                                Button, 0x114af21c0, {{352.0, 135.0}, {42.0, 42.0}}, label: 'E Umschlag', Focused <AX element pid: 68991, elementOrHash.elementID: 4396850176.9>
+                      Other, 0x114af2300, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 68730, elementOrHash.elementID: 4422521664.47>
+                        Other, 0x114af2440, {{0.0, 736.0}, {402.0, 138.0}} <AX element pid: 68730, elementOrHash.elementID: 5296627840.56>
+                      Other, 0x114af2580, {{369.0, 62.0}, {30.0, 750.0}}, label: 'Vertical scroll bar, 14 pages', value: 50% <AX element pid: 68730, elementOrHash.elementID: 4418259968.48>
+                        Other, 0x114af26c0, {{396.0, 402.7}, {3.0, 66.3}} <AX element pid: 68730, elementOrHash.elementID: 4422539392.57>
+                      Other, 0x114af2800, {{62.0, 841.0}, {278.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0% <AX element pid: 68730, elementOrHash.elementID: 4418258944.49>
+                        Other, 0x114af2940, {{65.0, 868.0}, {272.0, 3.0}} <AX element pid: 68730, elementOrHash.elementID: 4422538496.58>
+                      Other, 0x114af2a80, {{369.0, 62.0}, {30.0, 750.0}}, label: 'Vertical scroll bar, 14 pages', value: 50% <AX element pid: 68730, elementOrHash.elementID: 4418259968.48>
+                        Other, 0x114af2bc0, {{396.0, 402.7}, {3.0, 66.3}} <AX element pid: 68730, elementOrHash.elementID: 4422539392.57>
+                      Other, 0x114af2d00, {{62.0, 841.0}, {278.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0% <AX element pid: 68730, elementOrHash.elementID: 4418258944.49>
+                        Other, 0x114af2e40, {{65.0, 868.0}, {272.0, 3.0}} <AX element pid: 68730, elementOrHash.elementID: 4422538496.58>
+                Other, 0x114af2f80, {{62.0, 841.0}, {278.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0% <AX element pid: 68730, elementOrHash.elementID: 4418295296.28>
+                  Other, 0x114af30c0, {{334.3, 868.0}, {7.0, 3.0}} <AX element pid: 68730, elementOrHash.elementID: 4422543424.35>
+                Other, 0x114af3200, {{62.0, 841.0}, {278.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0% <AX element pid: 68730, elementOrHash.elementID: 4418295296.28>
+                  Other, 0x114af3340, {{334.3, 868.0}, {7.0, 3.0}} <AX element pid: 68730, elementOrHash.elementID: 4422543424.35>
+          Other, 0x114af3480, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'CapsuleViewController' <AX element pid: 68730, elementOrHash.elementID: 4377114368.13>
+            Other, 0x114af35c0, {{0.0, 776.0}, {402.0, 98.0}} <AX element pid: 68730, elementOrHash.elementID: 4377699328.15>
+              Other, 0x114af3700, {{0.0, 776.0}, {402.0, 98.0}} <AX element pid: 68730, elementOrHash.elementID: 4418351616.19>
+                Other, 0x114af3840, {{0.0, 776.0}, {402.0, 98.0}} <AX element pid: 68730, elementOrHash.elementID: 4375284736.29>
+                  Other, 0x114af3980, {{0.0, 776.0}, {402.0, 98.0}} <AX element pid: 68730, elementOrHash.elementID: 4418318848.36>
+                    Other, 0x114af3ac0, {{0.0, 776.0}, {402.0, 98.0}} <AX element pid: 68730, elementOrHash.elementID: 4418319360.41>
+                      Other, 0x114af3c00, {{0.0, 776.0}, {402.0, 98.0}} <AX element pid: 68730, elementOrHash.elementID: 5274408576.50>
+                        Other, 0x114af3d40, {{0.0, 776.0}, {402.0, 98.0}} <AX element pid: 68730, elementOrHash.elementID: 4422540736.59>
+                    Other, 0x114af3e80, {{0.0, 776.0}, {402.0, 98.0}} <AX element pid: 68730, elementOrHash.elementID: 5274409216.42>
+                      Other, 0x114b14000, {{0.0, 776.0}, {402.0, 98.0}} <AX element pid: 68730, elementOrHash.elementID: 4418320384.51>
+              Other, 0x114b14140, {{34.0, 792.0}, {48.0, 48.0}} <AX element pid: 68730, elementOrHash.elementID: 4429995520.20>
+                Other, 0x114b14280, {{34.0, 792.0}, {48.0, 48.0}} <AX element pid: 68730, elementOrHash.elementID: 4418352128.30>
+                  Button, 0x114b143c0, {{34.0, 792.0}, {48.0, 48.0}}, identifier: 'BackButton', label: 'Back' <AX element pid: 68730, elementOrHash.elementID: 4422348160.37>
+              Other, 0x114b14500, {{90.0, 792.0}, {222.0, 48.0}} <AX element pid: 68730, elementOrHash.elementID: 4418405888.21>
+                Other, 0x114b14640, {{90.0, 792.0}, {222.0, 48.0}} <AX element pid: 68730, elementOrHash.elementID: 4422531520.31>
+                  Other, 0x114b14780, {{90.0, 792.0}, {222.0, 48.0}} <AX element pid: 68730, elementOrHash.elementID: 4422531968.38>
+                    Other, 0x114b148c0, {{90.0, 792.0}, {222.0, 48.0}}, identifier: 'CapsuleNavigationBar?isSelected=true&isDistractionControlOverlayUp=false', Selected <AX element pid: 68730, elementOrHash.elementID: 4422347264.43>
+                      Button, 0x114b14a00, {{90.0, 792.0}, {48.0, 48.0}}, identifier: 'MoreMenuButton', label: 'Page Menu' <AX element pid: 68730, elementOrHash.elementID: 4376686592.52>
+                        StaticText, 0x114b14b40, {{90.0, 792.0}, {0.0, 0.0}} <AX element pid: 68730, elementOrHash.elementID: 4418312704.60>
+                      TextField, 0x114b14c80, {{165.7, 806.0}, {71.0, 20.3}}, identifier: 'TabBarItemTitle', label: 'Address', value: ‎localhost <AX element pid: 68730, elementOrHash.elementID: 4418406656.53>
+                      Button, 0x114b14dc0, {{281.3, 805.3}, {17.7, 21.7}}, identifier: 'ReloadButton', label: 'refresh' <AX element pid: 68730, elementOrHash.elementID: 4422374656.62>
+              Other, 0x114b14f00, {{320.0, 792.0}, {48.0, 48.0}} <AX element pid: 68730, elementOrHash.elementID: 4429998720.22>
+                Other, 0x114b15040, {{320.0, 792.0}, {48.0, 48.0}} <AX element pid: 68730, elementOrHash.elementID: 4418352640.32>
+                  Button, 0x114b15180, {{320.0, 792.0}, {48.0, 48.0}}, identifier: 'TabOverviewButton', label: 'Tabs' <AX element pid: 68730, elementOrHash.elementID: 4422349952.39>
+  Window, 0x114b152c0, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 68730, elementOrHash.elementID: 4375290880.6>
+    Other, 0x114b15400, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 68730, elementOrHash.elementID: 4418263552.8>
+      Other, 0x114b15540, {{0.0, 0.0}, {402.0, 874.0}} <AX element pid: 68730, elementOrHash.elementID: 4418264576.10>

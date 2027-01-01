@@ -1,0 +1,51 @@
+16:47:48 AUF seite.html?gast&zu&helfer=1&halt&h1
+16:48:17 TIPP Punkt 4 316,107
+16:48:20 BILD hell-h-01-helfer-leer oben [251, 248, 242] mitte [255, 255, 255]
+16:48:21 OK Helfer ohne Zu- und Absage
+16:48:28 ZIEH 0.03,0.75 -> 0.03,0.6267276887871853
+16:48:30 TIPP Senden H 201,415
+16:48:33 LAGE Sendet 527-560 von 874 im Bild
+16:48:34 BILD hell-h-02-helfer-sendet oben [251, 248, 242] mitte [251, 248, 242]
+16:48:43 DA Fertig nach 8 s
+16:48:44 BILD hell-h-03-herz-helfer oben [251, 248, 242] mitte [251, 248, 242]
+16:48:53 OK leeres Feld heißt keine: keine
+16:48:54 BILD hell-h-04-helfer-uebersicht oben [251, 248, 242] mitte [255, 255, 255]
+16:48:57 TIPP Aendern 201,512
+16:49:02 TIPP Feld H 201,398
+16:49:06 Tastatur da: true
+16:49:08 TEXT Verworfen
+16:49:08 BILD hell-h-05-helfer-tastatur oben [251, 248, 242] mitte [243, 236, 224]
+16:49:12 ZU mit Done, Tastatur da: false
+16:49:18 ZIEH 0.03,0.35 -> 0.03,0.5583858114631006
+16:49:20 TIPP Abbrechen 306,454
+16:49:23 OK Abbrechen verwirft: keine
+16:49:26 TIPP Aendern 201,748
+16:49:32 TIPP Feld H 201,398
+16:49:34 Tastatur da: true
+16:49:36 TEXT Soja
+16:49:40 ZU mit Done, Tastatur da: false
+16:49:40 BILD hell-h-06-helfer-aendern oben [251, 248, 242] mitte [243, 236, 224]
+16:49:43 TIPP Speichern H 201,331
+16:49:57 OK geändert: Soja
+16:49:58 BILD hell-h-07-helfer-geaendert oben [251, 248, 242] mitte [255, 255, 255]
+16:50:06 AUF seite.html?gast&zu&helfer=1&h2&abriss=3
+16:50:13 TIPP Punkt 4 316,107
+16:50:21 ZIEH 0.03,0.45 -> 0.03,0.17
+16:50:23 TIPP Feld H 201,308
+16:50:25 Tastatur da: true
+16:50:28 TEXT MilchRETURN
+16:50:29 BILD hell-h-08-helfer-ab-1 oben [251, 248, 242] mitte [255, 255, 255]
+16:50:36 DA Nochmal nach 7 s
+16:50:40 LAGE Hinweis Kasten 320-353 von 874 im Bild
+16:50:42 LAGE Nochmal 444-493 von 874 im Bild
+16:50:42 BILD hell-h-09-helfer-hinweis oben [251, 248, 242] mitte [248, 235, 231]
+16:50:45 TIPP Nochmal 201,468
+16:50:54 OK zweiter Versuch: Milch
+16:50:55 BILD hell-h-10-helfer-nochmal oben [251, 248, 242] mitte [255, 255, 255]
+16:51:03 AUF seite.html?gast&zu&halt&h3
+16:51:09 TIPP Punkt 4 316,107
+16:51:14 TIPP Nein A 284,560
+16:51:22 ZIEH 0.03,0.75 -> 0.03,0.5729519450800915
+16:51:23 TIPP Senden 201,476
+16:51:24 DA Fertig nach 1 s
+16:51:26 BILD hell-h-11-herz-gast oben [251, 248, 242] mitte [255, 255, 255]

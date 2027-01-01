@@ -83,3 +83,5 @@ visionOS 27.0 (27.0 - 24M362) - com.apple.CoreSimulator.SimRuntime.xrOS-27-0
 visionOS 27.2 (27.2 - 24N120) - com.apple.CoreSimulator.SimRuntime.xrOS-27-2
 gewaehlt (27, 3, 'iPhone 18 Pro', '04D816B8-053E-42F4-A57A-D850F71E9100')
 cv2 5.1.0
+ffmpeg: /opt/homebrew/bin/ffmpeg
+Hell xcodebuild: 65 Modus: light
