@@ -10,7 +10,7 @@ permissions:
 jobs:
   safari:
     # Findet GitHub keinen freien Mac, bricht ein Versuch nach 15 Minuten ab, dann kommt der nächste. Schon begonnene Teile beenden sich sofort.
-    strategy: { fail-fast: false, max-parallel: 3, matrix: { versuch: [1, 2, 3, 4, 5, 6], teil: [Hell], runner: [xcode-27] } }
+    strategy: { fail-fast: false, max-parallel: 3, matrix: { versuch: [1, 2, 3, 4, 5, 6], teil: [Dunkel], runner: [xcode-27] } }
     runs-on: ${{ matrix.runner }}
     timeout-minutes: 170
     steps:
