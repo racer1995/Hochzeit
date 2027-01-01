@@ -56,5 +56,50 @@
    "hell-unterkunft.jpg"
   ],
   "s": 6
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Menüleiste und Flimmern",
+  "name": "Rollen langsam: nichts flimmert, Leiste bleibt oben",
+  "status": "Fehler",
+  "text": "film-hell-langsam: 26 Bilder, 25 verschiedene, größter Rollweg je Bild 44 % der Höhe, nicht vergleichbar 0   FLIMMERN bei 00010.jpg, 5 Bild(er) lang, 438 Punkte bei x 65 % y 42 %, rollender Inhalt   FLIMMERN bei 00020.jpg, 3 Bild(er) lang, 665 Punkte bei x 62 % y 96 %, rollender Inhalt   FLIMMERN bei 00023.jpg, 3 Bild(er) lang, 87 Punkte bei x 16 % y 14 %, rollender Inhalt   Ergebnis: 3 Fundstellen | Flimmern, Bilder unter flimmern/ ansehen | nur 26 Bilder, Aussage schwach",
+  "bilder": [],
+  "s": 33
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Menüleiste und Flimmern",
+  "name": "Rollen normal: nichts flimmert, Leiste bleibt oben",
+  "status": "Fehler",
+  "text": "film-hell-normal: 43 Bilder, 42 verschiedene, größter Rollweg je Bild 44 % der Höhe, nicht vergleichbar 0   FLIMMERN bei 00014.jpg, 4 Bild(er) lang, 723 Punkte bei x 54 % y 11 %, rollender Inhalt   FLIMMERN bei 00018.jpg, 3 Bild(er) lang, 17799 Punkte bei x 54 % y 71 %, rollender Inhalt   Ergebnis: 2 Fundstellen | Flimmern, Bilder unter flimmern/ ansehen",
+  "bilder": [],
+  "s": 31
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Menüleiste und Flimmern",
+  "name": "Rollen schnell: nichts flimmert, Leiste bleibt oben",
+  "status": "Fehler",
+  "text": "film-hell-schnell: 103 Bilder, 103 verschiedene, größter Rollweg je Bild 44 % der Höhe, nicht vergleichbar 0   FLIMMERN bei 00050.jpg, 5 Bild(er) lang, 40 Punkte bei x 43 % y 1 %, fester Teil   FLIMMERN bei 00008.jpg, 3 Bild(er) lang, 313 Punkte bei x 66 % y 64 %, rollender Inhalt   FLIMMERN bei 00013.jpg, 1 Bild(er) lang, 92 Punkte bei x 24 % y 34 %, rollender Inhalt   Ergebnis: 21 Fundstellen | Flimmern, Bilder unter flimmern/ ansehen",
+  "bilder": [],
+  "s": 54
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Menüleiste und Flimmern",
+  "name": "Rollen wisch: nichts flimmert, Leiste bleibt oben",
+  "status": "Fehler",
+  "text": "film-hell-wisch: 96 Bilder, 96 verschiedene, größter Rollweg je Bild 44 % der Höhe, nicht vergleichbar 0   FLIMMERN bei 00005.jpg, 2 Bild(er) lang, 8553 Punkte bei x 50 % y 67 %, rollender Inhalt   FLIMMERN bei 00021.jpg, 1 Bild(er) lang, 184 Punkte bei x 25 % y 18 %, rollender Inhalt   FLIMMERN bei 00022.jpg, 2 Bild(er) lang, 248 Punkte bei x 25 % y 13 %, rollender Inhalt   Ergebnis: 30 Fundstellen | Flimmern, Bilder unter flimmern/ ansehen",
+  "bilder": [],
+  "s": 46
+ },
+ {
+  "modus": "hell",
+  "gruppe": "Menüleiste und Flimmern",
+  "name": "Farbstreifen hinter der Leiste: keine Lücke, keine Überdeckung",
+  "status": "Fehler",
+  "text": "film-hell-streifen: 130 Bilder, Leiste endet bei 59.0 bis 59.0, ohne Leiste (Laden, Wechsel) 0   Lücke darüber: 0 Bilder, größte 0.0 px | Überdeckung darunter: 49 Bilder, größte 116.8 px     bei 00055.jpg: Lücke 0.0, Überdeckung 116.8 | Lücke oder Überdeckung",
+  "bilder": [],
+  "s": 28
  }
 ]
