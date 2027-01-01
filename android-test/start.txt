@@ -1,1 +1,0 @@
-Lauf 28 (Stand PR 116, Nachtest 37-hell-4, Android kam vorher nicht hoch)

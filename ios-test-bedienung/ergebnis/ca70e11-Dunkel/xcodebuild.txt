@@ -1,2 +1,0 @@
-Test Case '-[UITests.T test9Leiste]' started.
-Test Case '-[UITests.T test9Leiste]' passed (779.035 seconds).

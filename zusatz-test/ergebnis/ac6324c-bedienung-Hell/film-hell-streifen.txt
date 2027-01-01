@@ -1,4 +1,0 @@
-/bin/sh: line 1: 46037 Killed: 9               python3 werkzeug/leiste_mass.py /tmp/hell-streifen.mp4 /tmp/aus/film-hell-streifen streifen
-IOServiceMatchingfailed for: AppleM2ScalerParavirtDriver
-avconvert completed with error:0.
-

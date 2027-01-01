@@ -1,7 +1,0 @@
-/bin/sh: line 1: 57886 Killed: 9               python3 werkzeug/leiste_mass.py /tmp/hell-streifen.mp4 /tmp/aus/film-hell-streifen streifen
-IOServiceMatchingfailed for: AppleM2ScalerParavirtDriver
-avconvert:  failed with error:Cannot Decode.  (null)
-avconvert completed with error:1.
-
-stat: /tmp/hell-streifen-k.mp4: stat: No such file or directory
-/bin/sh: line 0: [: -lt: unary operator expected
