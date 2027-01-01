@@ -1,0 +1,65 @@
+17:57:59 AUF seite.html?gast&zu&v1&streifen&film=dunkel-streifen
+17:57:59 ROLLEN langsam runter
+17:58:19 ROLLEN langsam hoch
+17:58:38 ROLLEN normal runter
+17:59:01 ROLLEN normal hoch
+17:59:23 ROLLEN schnell runter
+17:59:50 ROLLEN schnell hoch
+18:00:21 ROLLEN wisch
+18:00:43 ABSCHNITT 1
+18:00:49 TIPP Punkt 1 45,107
+18:01:00 ABSCHNITT 2
+18:01:05 TIPP Punkt 2 136,107
+18:01:16 ABSCHNITT 3
+18:01:20 TIPP Punkt 3 226,107
+18:01:31 ABSCHNITT 4
+18:01:36 TIPP Punkt 4 291,107
+18:01:46 ABSCHNITT 5
+18:01:51 TIPP Punkt 5 292,107
+18:02:02 ABSCHNITT 6
+18:02:06 TIPP Punkt 6 291,107
+18:02:17 ABSCHNITT 7
+18:02:24 FEHLT Menue rechts
+18:02:32 FEHLT Menue rechts
+18:02:39 FEHLT Menue rechts
+18:02:43 TIPP Punkt 7 357,107
+18:02:54 BILD dunkel-v-01-leiste-streifen oben [251, 248, 242] mitte [203, 51, 52]
+18:03:01 AUF seite.html?leer&filmende
+18:03:09 AUF seite.html?gast&zu&v1&film=dunkel-echt
+18:03:09 ROLLEN langsam runter
+18:03:28 ROLLEN langsam hoch
+18:03:47 ROLLEN normal runter
+18:04:09 ROLLEN normal hoch
+18:04:30 ROLLEN schnell runter
+18:04:57 ROLLEN schnell hoch
+18:05:29 ROLLEN wisch
+18:05:51 ABSCHNITT 1
+18:05:56 TIPP Punkt 1 45,107
+18:06:07 ABSCHNITT 2
+18:06:12 TIPP Punkt 2 136,107
+18:06:23 ABSCHNITT 3
+18:06:28 TIPP Punkt 3 226,107
+18:06:39 ABSCHNITT 4
+18:06:43 TIPP Punkt 4 291,107
+18:06:54 ABSCHNITT 5
+18:06:59 TIPP Punkt 5 292,107
+18:07:10 ABSCHNITT 6
+18:07:15 TIPP Punkt 6 291,107
+18:07:25 ABSCHNITT 7
+18:07:32 FEHLT Menue rechts
+18:07:40 FEHLT Menue rechts
+18:07:48 FEHLT Menue rechts
+18:07:51 TIPP Punkt 7 357,107
+18:08:07 TIPP Punkt 4 85,116
+18:08:12 TIPP Nein A 284,560
+18:08:18 ZIEH 0.03,0.45 -> 0.03,0.17
+18:08:22 TIPP Feld Text 201,279
+18:08:25 Tastatur da: true
+18:08:27 TEXT Test
+18:08:31 ZIEH 0.03,0.45 -> 0.03,0.2
+18:08:31 BILD dunkel-v-02-leiste-tastatur oben [251, 248, 242] mitte [251, 248, 242]
+18:08:36 ZIEH 0.03,0.2 -> 0.03,0.45
+18:08:39 ZU mit Done, Tastatur da: false
+18:08:40 NACH TASTATUR
+18:09:04 BILD dunkel-v-03-leiste-echt oben [251, 248, 242] mitte [255, 255, 255]
+18:09:09 AUF seite.html?leer&filmende

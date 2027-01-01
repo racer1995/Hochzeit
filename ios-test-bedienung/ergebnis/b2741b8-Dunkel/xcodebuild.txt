@@ -1,0 +1,36 @@
+Test Case '-[UITests.T test0Adaptiv]' started.
+Test Case '-[UITests.T test0Adaptiv]' passed (1.912 seconds).
+Test Case '-[UITests.T test1Form]' started.
+Test Case '-[UITests.T test1Form]' passed (154.348 seconds).
+Test Case '-[UITests.T test1Helfer]' started.
+Test Case '-[UITests.T test1Helfer]' passed (224.214 seconds).
+Test Case '-[UITests.T test1Kasten]' started.
+Test Case '-[UITests.T test1Kasten]' passed (182.053 seconds).
+Test Case '-[UITests.T test1Links]' started.
+Test Case '-[UITests.T test1Links]' passed (169.503 seconds).
+Test Case '-[UITests.T test1Personen]' started.
+Test Case '-[UITests.T test1Personen]' passed (209.700 seconds).
+Test Case '-[UITests.T test1Senden]' started.
+Test Case '-[UITests.T test1Senden]' passed (267.681 seconds).
+Test Case '-[UITests.T test1Wegweiser]' started.
+Test Case '-[UITests.T test1Wegweiser]' passed (162.012 seconds).
+Test Case '-[UITests.T test2Menue]' started.
+Test Case '-[UITests.T test2Menue]' passed (145.905 seconds).
+Test Case '-[UITests.T test2Mitte]' started.
+Test Case '-[UITests.T test2Mitte]' passed (347.677 seconds).
+Test Case '-[UITests.T test3Geschichte]' started.
+Test Case '-[UITests.T test3Geschichte]' passed (149.373 seconds).
+Test Case '-[UITests.T test4Umschlag]' started.
+Test Case '-[UITests.T test4Umschlag]' passed (43.275 seconds).
+Test Case '-[UITests.T test5Zugang]' started.
+Test Case '-[UITests.T test5Zugang]' passed (134.657 seconds).
+Test Case '-[UITests.T test6Streifen]' started.
+Test Case '-[UITests.T test6Streifen]' passed (173.266 seconds).
+Test Case '-[UITests.T test7Zoom]' started.
+Test Case '-[UITests.T test7Zoom]' passed (321.728 seconds).
+Test Case '-[UITests.T test8Neuladen]' started.
+Test Case '-[UITests.T test8Neuladen]' passed (450.838 seconds).
+Test Case '-[UITests.T test8Seitenende]' started.
+Test Case '-[UITests.T test8Seitenende]' passed (216.951 seconds).
+Test Case '-[UITests.T test9Leiste]' started.
+Test Case '-[UITests.T test9Leiste]' passed (770.927 seconds).

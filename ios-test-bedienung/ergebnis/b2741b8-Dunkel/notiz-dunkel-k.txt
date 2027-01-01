@@ -1,0 +1,29 @@
+17:07:09 AUF seite.html?gast&zu&k1&lang=6&kasten
+17:07:15 TIPP Punkt 4 316,107
+17:07:20 TIPP Nein A 284,560
+17:08:00 Knopf 101-150, Leiste bis 115
+17:08:00 BILD dunkel-k-01-kasten-halb-vorher oben [251, 248, 242] mitte [251, 248, 242]
+17:08:03 BILD dunkel-k-02-kasten-halb oben [251, 248, 242] mitte [255, 255, 255]
+17:08:07 FALSCH Kasten Knopf halb unter der Leiste: keine Angabe lesbar
+17:08:19 AUF seite.html?gast&zu&k2&lang=6&kasten
+17:08:24 TIPP Punkt 4 316,107
+17:08:29 TIPP Nein A 284,560
+17:08:37 ZIEH 0.03,0.45 -> 0.03,0.17
+17:08:40 TIPP Feld Text 201,302
+17:08:42 Tastatur da: true
+17:08:44 TEXT Test
+17:08:47 TIPP Senden bei offener Tastatur 201,395
+17:08:47 Tastatur da: false
+17:08:49 BILD dunkel-k-03-kasten-tastatur-1 oben [251, 248, 242] mitte [236, 229, 217]
+17:08:53 BILD dunkel-k-04-kasten-tastatur-2 oben [251, 248, 242] mitte [236, 229, 217]
+17:08:55 FALSCH Kasten Tastatur offen: keine Angabe lesbar
+17:09:06 AUF seite.html?gast&zu&k3&lang=14&kasten
+17:09:11 TIPP Punkt 4 316,107
+17:09:16 TIPP Nein A 284,560
+17:09:24 ZIEH 0.03,0.75 -> 0.03,0.5729519450800915
+17:09:26 TIPP Senden 201,484
+17:09:30 FALSCH Kasten vor dem Drehen: keine Angabe lesbar
+17:09:34 BILD dunkel-k-05-kasten-quer oben [251, 248, 242] mitte [251, 248, 242]
+17:09:36 FALSCH Kasten quer: keine Angabe lesbar
+17:09:40 BILD dunkel-k-06-kasten-wieder-hoch oben [251, 249, 242] mitte [251, 248, 242]
+17:09:42 FALSCH Kasten wieder hoch: keine Angabe lesbar
