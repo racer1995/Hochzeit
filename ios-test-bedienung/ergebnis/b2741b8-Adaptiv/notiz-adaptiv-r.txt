@@ -1,0 +1,62 @@
+17:25:53 AUF light.html
+17:25:53 light.html Mitte [41, 39, 33]
+17:25:53 ADAPTIV BEWIESEN
+17:26:01 AUF seite.html?gast&zu&r1&abriss=1
+17:26:07 TIPP Punkt 4 316,107
+17:26:12 TIPP Ja A 118,560
+17:26:20 ZIEH 0.03,0.45 -> 0.03,0.17
+17:26:25 ZIEH 0.03,0.45 -> 0.03,0.17
+17:26:27 TIPP Alter 212,231
+17:26:30 Tastatur da: true
+17:26:32 TEXT 3
+17:26:36 ZU mit Done, Tastatur da: false
+17:26:39 TIPP Senden 201,635
+17:26:42 LAGE Sendet 505-539 von 874 im Bild
+17:26:42 BILD adaptiv-r-01-reise-1 oben [139, 138, 135] mitte [251, 248, 242]
+17:26:42 Tastatur da: false
+17:26:43 BILD adaptiv-r-02-reise-2 oben [139, 138, 135] mitte [251, 248, 242]
+17:26:46 BILD adaptiv-r-03-reise-3 oben [139, 138, 135] mitte [255, 255, 255]
+17:26:53 BILD adaptiv-r-04-reise-danke oben [139, 138, 135] mitte [255, 255, 255]
+17:27:00 AUF seite.html?gast&zu&r2&abriss=3
+17:27:06 TIPP Punkt 4 316,107
+17:27:11 TIPP Nein A 284,560
+17:27:18 ZIEH 0.03,0.75 -> 0.03,0.5729519450800915
+17:27:20 TIPP Senden 201,484
+17:27:23 BILD adaptiv-r-05-reise-ab-1 oben [139, 138, 135] mitte [255, 255, 255]
+17:27:29 DA Nochmal nach 5 s
+17:27:32 LAGE Hinweis Kasten 596-630 von 874 im Bild
+17:27:34 LAGE Nochmal 720-769 von 874 im Bild
+17:27:34 BILD adaptiv-r-06-reise-hinweis oben [139, 138, 135] mitte [255, 255, 255]
+17:27:36 TIPP Nochmal 201,744
+17:27:37 BILD adaptiv-r-07-reise-nochmal oben [139, 138, 135] mitte [255, 255, 255]
+17:27:43 BILD adaptiv-r-08-reise-ab-danke oben [139, 138, 135] mitte [255, 255, 255]
+17:27:50 AUF seite.html?gast&zu&r3&lang=14
+17:27:55 TIPP Punkt 4 316,107
+17:28:00 TIPP Nein A 284,560
+17:28:08 ZIEH 0.03,0.75 -> 0.03,0.5729519450800915
+17:28:09 TIPP Senden 201,484
+17:28:12 BILD adaptiv-r-09-reise-lang-3s oben [139, 138, 135] mitte [255, 255, 255]
+17:28:19 BILD adaptiv-r-10-reise-nach-wechsel oben [139, 138, 135] mitte [255, 255, 255]
+17:28:29 BILD adaptiv-r-11-reise-lang-danke oben [139, 138, 135] mitte [255, 255, 255]
+17:28:37 AUF seite.html?leer&r4&abriss=3
+17:28:41 TIPP Punkt 4 316,107
+17:28:46 TIPP Nein A 284,546
+17:28:51 TIPP Feld Name 201,425
+17:28:53 Tastatur da: true
+17:28:55 TEXT Test PersonRETURN
+17:28:59 LAGE Sendet 460-494 von 874 im Bild
+17:28:59 Tastatur da: false
+17:28:59 BILD adaptiv-r-12-reise-ohne-1 oben [139, 138, 135] mitte [251, 248, 242]
+17:29:04 DA Nochmal nach 4 s
+17:29:07 LAGE Hinweis Kasten 460-494 von 874 im Bild
+17:29:09 LAGE Nochmal 585-634 von 874 im Bild
+17:29:09 BILD adaptiv-r-13-reise-ohne-hinweis oben [139, 138, 135] mitte [248, 235, 231]
+17:29:12 TIPP Nochmal 201,609
+17:29:18 BILD adaptiv-r-14-reise-ohne-danke oben [139, 138, 135] mitte [238, 242, 236]
+17:29:25 AUF seite.html?gast&zu&r5&lang=8
+17:29:31 TIPP Punkt 4 316,107
+17:29:36 TIPP Nein A 284,560
+17:29:43 ZIEH 0.03,0.75 -> 0.03,0.5729519450800915
+17:29:45 TIPP Senden 201,484
+17:29:51 BILD adaptiv-r-15-reise-quer oben [251, 248, 242] mitte [251, 248, 242]
+17:29:58 BILD adaptiv-r-16-reise-quer-danke oben [139, 138, 135] mitte [255, 255, 255]

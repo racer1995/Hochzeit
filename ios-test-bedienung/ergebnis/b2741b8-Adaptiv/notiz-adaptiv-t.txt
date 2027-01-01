@@ -1,0 +1,94 @@
+17:35:36 AUF light.html
+17:35:36 light.html Mitte [41, 39, 33]
+17:35:36 ADAPTIV BEWIESEN
+17:35:44 AUF seite.html?gast&zu&mitte
+17:35:46 OK mittig Anfang: Lage 0 0 0 0
+17:35:52 TIPP Punkt 1 45,107
+17:35:57 OK mittig Tipp auf 1: Lage 1 0 17 0
+17:35:57 BILD adaptiv-t-01-mitte-tipp-1 oben [139, 138, 135] mitte [253, 253, 253]
+17:36:02 TIPP Punkt 4 316,107
+17:36:08 OK mittig Tipp auf 4: Lage 4 0 17 0
+17:36:08 BILD adaptiv-t-02-mitte-tipp-4 oben [139, 138, 135] mitte [255, 255, 255]
+17:36:12 TIPP Menue rechts 379,93
+17:36:20 FEHLT Menue rechts
+17:36:27 FEHLT Menue rechts
+17:36:30 TIPP Punkt 7 357,107
+17:36:36 OK mittig Tipp auf 7: Lage 7 0 17 0
+17:36:36 BILD adaptiv-t-03-mitte-tipp-7 oben [139, 138, 135] mitte [255, 255, 255]
+17:36:40 TIPP Menue links 23,93
+17:36:45 TIPP Punkt 2 131,107
+17:36:51 OK mittig Tipp auf 2: Lage 2 0 17 0
+17:36:51 BILD adaptiv-t-04-mitte-tipp-2 oben [139, 138, 135] mitte [83, 79, 72]
+17:36:55 TIPP Menue rechts 379,93
+17:37:02 TIPP Punkt 6 272,107
+17:37:07 OK mittig Tipp auf 6: Lage 6 0 17 0
+17:37:08 BILD adaptiv-t-05-mitte-tipp-6 oben [139, 138, 135] mitte [255, 255, 255]
+17:37:13 TIPP Menue links 23,93
+17:37:19 TIPP Punkt 3 221,107
+17:37:25 OK mittig Tipp auf 3: Lage 3 0 17 0
+17:37:25 BILD adaptiv-t-06-mitte-tipp-3 oben [139, 138, 135] mitte [105, 121, 101]
+17:37:29 TIPP Menue rechts 379,93
+17:37:35 TIPP Punkt 5 176,107
+17:37:40 OK mittig Tipp auf 5: Lage 5 0 17 0
+17:37:40 BILD adaptiv-t-07-mitte-tipp-5 oben [139, 138, 135] mitte [251, 248, 242]
+17:37:45 OK mittig quer: Lage 5 0 304 0
+17:37:46 BILD adaptiv-t-08-mitte-quer oben [251, 248, 242] mitte [243, 236, 224]
+17:37:50 OK mittig wieder hoch: Lage 5 0 17 0
+17:37:51 BILD adaptiv-t-09-mitte-hoch oben [139, 138, 135] mitte [251, 248, 242]
+17:37:58 AUF seite.html?gast&zu&mitte&w
+17:38:01 ZIEH 0.03,0.75 -> 0.03,0.3
+17:38:05 OK mittig gewischt 1: Lage 0 0 0 0
+17:38:08 ZIEH 0.03,0.75 -> 0.03,0.3
+17:38:11 OK mittig gewischt 2: Lage 1 0 83 0
+17:38:14 ZIEH 0.03,0.75 -> 0.03,0.3
+17:38:17 OK mittig gewischt 3: Lage 1 0 -291 0
+17:38:20 ZIEH 0.03,0.75 -> 0.03,0.3
+17:38:23 OK mittig gewischt 4: Lage 1 0 -665 0
+17:38:24 BILD adaptiv-t-10-mitte-wisch-4 oben [139, 138, 135] mitte [255, 255, 255]
+17:38:26 ZIEH 0.03,0.75 -> 0.03,0.3
+17:38:30 OK mittig gewischt 5: Lage 2 0 157 0
+17:38:32 ZIEH 0.03,0.75 -> 0.03,0.3
+17:38:36 OK mittig gewischt 6: Lage 2 0 -217 0
+17:38:39 ZIEH 0.03,0.75 -> 0.03,0.3
+17:38:42 OK mittig gewischt 7: Lage 2 0 -591 0
+17:38:45 ZIEH 0.03,0.75 -> 0.03,0.3
+17:38:48 OK mittig gewischt 8: Lage 2 0 -964 0
+17:38:49 BILD adaptiv-t-11-mitte-wisch-8 oben [139, 138, 135] mitte [243, 236, 224]
+17:38:51 ZIEH 0.03,0.75 -> 0.03,0.3
+17:38:55 OK mittig gewischt 9: Lage 2 0 -1338 0
+17:38:57 ZIEH 0.03,0.75 -> 0.03,0.3
+17:39:01 OK mittig gewischt 10: Lage 2 0 -1712 0
+17:39:03 ZIEH 0.03,0.75 -> 0.03,0.3
+17:39:07 OK mittig gewischt 11: Lage 2 0 -2092 0
+17:39:09 ZIEH 0.03,0.75 -> 0.03,0.3
+17:39:13 OK mittig gewischt 12: Lage 3 0 -40 0
+17:39:13 BILD adaptiv-t-12-mitte-wisch-12 oben [139, 138, 135] mitte [198, 40, 40]
+17:39:16 ZIEH 0.03,0.75 -> 0.03,0.3
+17:39:19 OK mittig gewischt 13: Lage 3 0 -414 0
+17:39:23 ZIEH 0.03,0.75 -> 0.03,0.3
+17:39:26 OK mittig gewischt 14: Lage 3 0 -951 0
+17:39:29 ZIEH 0.03,0.75 -> 0.03,0.3
+17:39:32 OK mittig gewischt 15: Lage 3 0 -1325 0
+17:39:35 ZIEH 0.03,0.75 -> 0.03,0.3
+17:39:39 OK mittig gewischt 16: Lage 4 0 146 0
+17:39:39 BILD adaptiv-t-13-mitte-wisch-16 oben [139, 138, 135] mitte [255, 255, 255]
+17:39:41 ZIEH 0.03,0.75 -> 0.03,0.3
+17:39:45 OK mittig gewischt 17: Lage 4 0 -235 0
+17:39:48 ZIEH 0.03,0.75 -> 0.03,0.3
+17:39:51 OK mittig gewischt 18: Lage 5 0 221 0
+17:39:54 ZIEH 0.03,0.75 -> 0.03,0.3
+17:39:58 OK mittig gewischt 19: Lage 6 0 301 0
+17:40:00 ZIEH 0.03,0.75 -> 0.03,0.3
+17:40:04 OK mittig gewischt 20: Lage 6 0 -73 0
+17:40:04 BILD adaptiv-t-14-mitte-wisch-20 oben [139, 138, 135] mitte [234, 227, 215]
+17:40:07 ZIEH 0.03,0.75 -> 0.03,0.3
+17:40:10 OK mittig gewischt 21: Lage 6 0 -447 0
+17:40:13 ZIEH 0.03,0.75 -> 0.03,0.3
+17:40:17 OK mittig gewischt 22: Lage 6 0 -820 0
+17:40:20 ZIEH 0.03,0.75 -> 0.03,0.3
+17:40:23 OK mittig gewischt 23: Lage 7 0 -23 0
+17:40:26 ZIEH 0.03,0.75 -> 0.03,0.3
+17:40:30 OK mittig gewischt 24: Lage 7 0 -159 0
+17:40:30 BILD adaptiv-t-15-mitte-wisch-24 oben [139, 138, 135] mitte [248, 245, 239]
+17:41:07 OK mittig wieder ganz oben: Lage 0 0 0 0
+17:41:08 BILD adaptiv-t-16-mitte-oben oben [139, 138, 135] mitte [244, 239, 229]

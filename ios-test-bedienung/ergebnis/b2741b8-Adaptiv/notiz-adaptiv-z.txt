@@ -1,0 +1,41 @@
+17:44:48 AUF light.html
+17:44:49 light.html Mitte [41, 39, 33]
+17:44:49 ADAPTIV BEWIESEN
+17:44:56 AUF seite.html?leer
+17:45:04 AUF login/?a
+17:45:04 BILD adaptiv-z-01-pw-start oben [139, 138, 135] mitte [251, 248, 242]
+17:45:04 Tastatur gleich offen: true
+17:45:05 TEXT ab
+17:45:05 BILD adaptiv-z-02-pw-getippt oben [140, 140, 138] mitte [251, 248, 242]
+17:45:08 TIPP Zeigen 356,303
+17:45:09 Tastatur nach Zeigen: false
+17:45:11 TIPP Testfeld 201,608
+17:45:12 Tastatur da: true
+17:45:12 BILD adaptiv-z-03-pw-sichtbar oben [139, 138, 135] mitte [251, 248, 242]
+17:45:14 TEXT cRETURN
+17:45:17 BILD adaptiv-z-04-pw-falsch oben [138, 137, 134] mitte [251, 248, 242]
+17:45:25 AUF seite.html?leer
+17:45:32 AUF login/?einmal
+17:45:34 TEXT test
+17:45:34 BILD adaptiv-z-05-pw-vor oben [140, 140, 138] mitte [251, 248, 242]
+17:45:36 TIPP Merken 201,351
+17:45:39 TIPP Testfeld 201,608
+17:45:41 Tastatur da: true
+17:45:42 TEXT RETURN
+17:45:52 WEG Not Now
+17:45:53 BILD adaptiv-z-06-pw-offen oben [139, 138, 135] mitte [239, 238, 231]
+17:45:58 TIPP Punkt 4 316,107
+17:46:03 TIPP Ja A 118,546
+17:46:06 BILD adaptiv-z-07-pw-ja oben [139, 138, 135] mitte [251, 248, 242]
+17:46:13 AUF login/?wieder
+17:46:13 BILD adaptiv-z-08-pw-gemerkt oben [139, 138, 135] mitte [243, 240, 229]
+17:46:21 AUF seite.html?leer
+17:46:33 AUF login/?quer
+17:46:33 BILD adaptiv-z-09-quer-start oben [251, 248, 242] mitte [251, 248, 242]
+17:46:34 BILD adaptiv-z-10-quer-tastatur oben [251, 248, 242] mitte [251, 248, 242]
+17:46:35 TEXT test
+17:46:36 BILD adaptiv-z-11-quer-getippt oben [251, 248, 242] mitte [251, 248, 242]
+17:46:37 TEXT RETURN
+17:46:47 WEG Not Now
+17:46:48 BILD adaptiv-z-12-quer-offen oben [251, 248, 242] mitte [184, 151, 90]
+17:46:52 BILD adaptiv-z-13-quer-zurueck-hochkant oben [139, 138, 135] mitte [243, 240, 229]
