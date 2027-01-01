@@ -10,3 +10,13 @@
 16:44:09 [hell] bestanden: Passwortseite / Feld antippen, Tastatur, falsches und richtiges Passwort (24s) Feld ganz sichtbar | Knopf neben Tastatur sichtbar
 16:44:13 [hell] nicht geprüft: Passwortseite / quer: alles ohne Scrollen sichtbar (4s) Querformat hier nicht geprüft (Drehen bringt das simulierte Android zum Absturz)
 16:44:13 [hell] nicht geprüft: Passwortseite / quer: mit Tastatur (0s) Querformat hier nicht geprüft (Drehen bringt das simulierte Android zum Absturz)
+16:44:53 [hell] Fehler: Menüleiste / alle Sprungziele, Adressleiste sichtbar (29s) #ablauf: Überschrift nicht zu sehen (-94), Verlauf 2100,2100,2100,2100,2100 | Abstand Überschrift zu Leiste: #geschichte 17, #ablauf -94, #orte 17, #rsvp 17, #geschenke 17, #kontakt 17, #fragen 17
+16:45:30 Tipp (document.querySelectorAll('nav li a')[6: etwas liegt darüber
+16:45:33 [hell] bestanden: Menüleiste / alle Sprungziele, Adressleiste eingeklappt (40s) Abstand Überschrift zu Leiste: #geschichte 17, #ablauf 17, #orte 17, #rsvp 17, #geschenke 17, #kontakt 17, #fragen 17
+16:46:32 [hell] bestanden: Menüleiste / Sprung zur Anmeldung zehnmal direkt nach dem Wischen (60s) Abstand: 4229, 17, 4243, 17, 4230, 17, 4227, 17, 17, 17 | 4-mal hat das Tippen nur das Ausrollen gestoppt (normal bei Android)
+16:47:45 [hell] bestanden: Menüleiste / jeder Sprung, wenn die Leiste nachrücken muss, auch nach „Zurück“ (72s) Abstand zuerst: 17,17,17,17,17,17,17 | nach Zurück: 17,17,17,17,17,17,17
+16:48:48 [hell] bestanden: Menüleiste / Aktiver Menüpunkt mittig: Tippen, Wischen, Drehen, ganz oben (63s) 
+16:49:27 [hell] bestanden: Menüleiste / Abstände zwischen den Abschnitten, Überschrift nach dem Sprung frei (39s) Überschrift zur Leiste: 17, 17, 17, 17, 17, 17, 17
+16:49:31 [hell] bestanden: Menüleiste / Leiste seitlich wischen, Seite bleibt stehen (4s) 
+16:49:57 [hell] bestanden: Menüleiste / Zurück-Taste nach einem Sprung (27s) vorher 700, Sprung 4421, zurück 700
+16:50:05 [hell] bestanden: Menüleiste / schnelles Wischen: Leiste bleibt oben (8s) 90 Einzelbilder gemessen
