@@ -33,3 +33,4 @@
 16:41:48 [hell] bestanden: Persönlicher Link / Sende-Animation ganz im Bild: Tastatur offen (22s) Tastatur offen: ganz zu sehen ab 957 ms
 16:41:48 [hell] bestanden: Persönlicher Link / Sende-Animation ganz im Bild: Drehen während des Sendens (0s) Querformat hier nicht geprüft (Drehen bringt das simulierte Android zum Absturz)
 16:42:18 [hell] bestanden: Persönlicher Link / Einzelgast mit Begleitung: Name fehlt, dann eintragen (30s) 
+16:42:29 FERTIG 25 von 27
