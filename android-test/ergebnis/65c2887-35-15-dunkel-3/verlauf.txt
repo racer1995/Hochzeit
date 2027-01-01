@@ -6,3 +6,4 @@
 17:08:06 Chrome gestartet (com.android.chrome/com.google.android.apps.chrome.IntentDispatcher), Versuch 1
 17:08:11 Eichung hoch: links 0, oben 282, unten 2275, dpr 2.625, innen 759
 17:08:50 [dunkel] bestanden: Zoom-Sperre / Fragen passend zur Anrede: Familie und Einzelgast (29s) 
+17:08:51 FERTIG 1 von 1
