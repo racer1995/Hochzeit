@@ -1,0 +1,7 @@
+17:08:14 Chrome gestartet (com.android.chrome/com.google.android.apps.chrome.IntentDispatcher), Versuch 1
+17:08:16 Fenster weggetippt: Close app
+17:08:24 Eichung hoch: links 0, oben 210, unten 2273, dpr 2.625, innen 786
+17:08:25 Bildschirmfoto unbrauchbar: 72 Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma.Aborted .
+17:08:27 Bildschirmfoto unbrauchbar: 72 Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma.Aborted .
+17:08:30 Weg für Bildschirmfotos: 1
+17:08:30 Android 17 (API 37) sdk_gphone64_x86_64 · Chrome 149.0.7827.5 · Bildschirm 1080x2400, Physical density: 420 · Bedienung 0 (0 = Knöpfe, 2 = Gesten) · Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Mobile Safari/537.36 · 
