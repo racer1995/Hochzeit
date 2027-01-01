@@ -1,0 +1,20 @@
+[
+ {
+  "modus": "dunkel",
+  "gruppe": "Menüsprung zu tief",
+  "name": "Geschichte, dann Ablauf, achtmal mit Nachspringen",
+  "status": "bestanden",
+  "text": "0 von 16 daneben | Gesch. 17 y786 [tipp@0, 454 NETZ 0>786, 1495 ende@786] | Ablauf 17 y1989 [tipp@0, 451 NETZ 0>1989, 2014 ende@1989] | Gesch. 17 y786 [tipp@0, 1118 ende@786] | Ablauf 17 y1989 [3671 ende@0, tipp@0, 934 ende@1989] | Gesch. 17 y786 [tipp@0, 1277 ende@786] | Ablauf 17 y1989 [3677 ende@0, tipp@0, 886 ende@1989] | Gesch. 17 y786 [tipp@0, 1120 ende@786] | Ablauf 17 y1989 [3729 ende@0, tipp@0, 892 ende@1989] | Gesch. 17 y786 [tipp@0, 1257 ende@786] | Ablauf 17 y1989 [3679 ende@0, tipp@0, 958 ende@1989] | Gesch. 17 y786 [tipp@0, 1037 ende@786] | Ablauf 17 y1989 [3678 ende@0, tipp@0, 879 ende@1989] | Gesch. 17 y786 [tipp@0, 991 ende@786] | Ablauf 17 y1989 [3667 ende@0, tipp@0, 948 ende@1989] | Gesch. 17 y786 [tipp@0, 1138 ende@786] | Ablauf 17 y1989 [3689 ende@0, tipp@0, 985 ende@1989]",
+  "bilder": [],
+  "s": 144
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Menüsprung zu tief",
+  "name": "Geschichte, dann Ablauf, achtmal ohne Nachspringen",
+  "status": "bestanden",
+  "text": "0 von 16 daneben | Gesch. 17 y786 [tipp@0, 1030 ende@786] | Ablauf 17 y1989 [3670 ende@0, tipp@0, 958 ende@1989] | Gesch. 17 y786 [tipp@0, 1014 ende@786] | Ablauf 17 y1989 [3714 ende@0, tipp@0, 908 ende@1989] | Gesch. 17 y786 [tipp@0, 1159 ende@786] | Ablauf 17 y1989 [3645 ende@0, tipp@0, 952 ende@1989] | Gesch. 17 y786 [tipp@0, 964 ende@786] | Ablauf 17 y1989 [3702 ende@0, tipp@0, 954 ende@1989] | Gesch. 17 y786 [tipp@0, 1166 ende@786] | Ablauf 17 y1989 [3686 ende@0, tipp@0, 929 ende@1989] | Gesch. 17 y786 [tipp@0, 1033 ende@786] | Ablauf 17 y1989 [3672 ende@0, tipp@0, 1007 ende@1989] | Gesch. 17 y786 [tipp@0, 946 ende@786] | Ablauf 17 y1989 [3670 ende@0, tipp@0, 946 ende@1989] | Gesch. 17 y786 [tipp@0, 970 ende@786] | Ablauf 17 y1989 [3694 ende@0, tipp@0, 838 ende@1989]",
+  "bilder": [],
+  "s": 142
+ }
+]
