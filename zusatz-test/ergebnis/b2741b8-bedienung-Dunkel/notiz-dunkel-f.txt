@@ -1,0 +1,56 @@
+20:27:51 AUF seite.html?gast&zu&f
+20:27:55 TIPP Punkt 4 295,65
+20:27:57 BILD dunkel-f-01-form-sprung oben [251, 248, 242] mitte [255, 255, 255]
+20:28:01 ZIEH 0.03,0.75 -> 0.03,0.7
+20:28:02 Senden bei 446-495
+20:28:04 TIPP Senden unten 188,470
+20:28:05 BILD dunkel-f-02-form-leer-unten oben [251, 248, 242] mitte [251, 248, 242]
+20:28:08 TIPP Senden 188,470
+20:28:09 BILD dunkel-f-03-form-leer oben [251, 248, 242] mitte [251, 248, 242]
+20:28:13 TIPP Ja A 111,229
+20:28:15 BILD dunkel-f-04-form-ja oben [251, 248, 242] mitte [238, 242, 236]
+20:28:21 ZIEH 0.03,0.75 -> 0.03,0.2688605697151425
+20:28:24 TIPP Feld Essen 187,345
+20:28:27 Tastatur da: true
+20:28:27 BILD dunkel-f-05-tastatur-auf oben [251, 248, 242] mitte [251, 248, 242]
+20:28:29 TEXT Test
+20:28:33 ZIEH 0.03,0.45 -> 0.03,0.2
+20:28:33 BILD dunkel-f-06-tastatur-gescrollt oben [251, 248, 242] mitte [251, 248, 242]
+20:28:38 ZIEH 0.03,0.45 -> 0.03,0.2
+20:28:38 BILD dunkel-f-07-tastatur-gescrollt2 oben [251, 248, 242] mitte [251, 248, 242]
+20:28:44 ZIEH 0.03,0.35 -> 0.03,0.8
+20:28:49 ZIEH 0.03,0.35 -> 0.03,0.5750374812593703
+20:28:53 ZIEH 0.03,0.45 -> 0.03,0.25653673163418295
+20:28:58 ZIEH 0.03,0.35 -> 0.03,0.5360569715142429
+20:29:03 ZIEH 0.03,0.45 -> 0.03,0.24004497751124437
+20:29:07 ZIEH 0.03,0.35 -> 0.03,0.5345577211394302
+20:29:12 ZIEH 0.03,0.45 -> 0.03,0.24679160419790108
+20:29:16 ZIEH 0.03,0.35 -> 0.03,0.5060719640179909
+20:29:21 ZIEH 0.03,0.45 -> 0.03,0.2505397301349325
+20:29:25 ZIEH 0.03,0.35 -> 0.03,0.622263868065967
+20:29:27 TIPP Feld Text 187,396
+20:29:30 Tastatur da: true
+20:29:30 BILD dunkel-f-08-feld2 oben [251, 248, 242] mitte [255, 255, 255]
+20:29:34 TEXT Langer Text 
+20:29:36 BILD dunkel-f-09-langer-text oben [251, 248, 242] mitte [255, 255, 255]
+20:29:40 ZIEH 0.03,0.45 -> 0.03,0.18
+20:29:44 ZIEH 0.03,0.45 -> 0.03,0.18
+20:29:49 ZIEH 0.03,0.45 -> 0.03,0.18
+20:29:49 BILD dunkel-f-10-tastatur-senden-erreichbar oben [251, 248, 242] mitte [255, 255, 255]
+20:29:53 ZU mit Done, Tastatur da: false
+20:29:53 BILD dunkel-f-11-tastatur-zu oben [251, 248, 242] mitte [255, 255, 255]
+20:30:00 ZIEH 0.03,0.35 -> 0.03,0.8
+20:30:05 ZIEH 0.03,0.35 -> 0.03,0.8
+20:30:07 TIPP Senden 188,355
+20:30:09 BILD dunkel-f-12-fehler-alter oben [251, 248, 242] mitte [255, 255, 255]
+20:30:11 TEXT 3
+20:30:11 BILD dunkel-f-13-alter oben [251, 248, 242] mitte [255, 255, 255]
+20:30:14 ZU mit Done, Tastatur da: false
+20:30:18 TIPP Alterstext 132,202
+20:30:19 BILD dunkel-f-14-alterstext-angetippt oben [251, 248, 242] mitte [251, 248, 242]
+20:30:22 TIPP Kind D 187,157
+20:30:23 BILD dunkel-f-15-kind-wieder oben [251, 248, 242] mitte [255, 255, 255]
+20:30:27 TIPP Feld Essen 187,361
+20:30:29 Tastatur da: true
+20:30:32 TEXT RETURN
+20:30:36 BILD dunkel-f-16-return-im-textfeld oben [251, 248, 242] mitte [255, 255, 255]

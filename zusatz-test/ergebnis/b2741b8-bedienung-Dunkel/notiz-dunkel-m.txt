@@ -1,0 +1,32 @@
+20:46:21 AUF seite.html?gast&zu&m
+20:46:26 TIPP Punkt 1 42,65
+20:46:32 TIPP Punkt 2 126,65
+20:46:34 BILD dunkel-m-01-menue-2 oben [251, 248, 242] mitte [243, 236, 224]
+20:46:38 TIPP Punkt 3 211,65
+20:46:44 TIPP Punkt 4 272,65
+20:46:46 BILD dunkel-m-02-menue-4 oben [251, 248, 242] mitte [255, 255, 255]
+20:46:50 TIPP Punkt 5 273,65
+20:46:56 TIPP Punkt 6 272,65
+20:46:58 BILD dunkel-m-03-menue-6 oben [251, 248, 242] mitte [255, 255, 255]
+20:47:05 FEHLT Menue rechts
+20:47:08 TIPP Punkt 7 332,65
+20:47:11 BILD dunkel-m-04-menue-7 oben [251, 248, 242] mitte [251, 248, 242]
+20:47:13 BILD dunkel-m-05-zurueck-1 oben [251, 248, 242] mitte [255, 255, 255]
+20:47:18 BILD dunkel-m-06-zurueck-3 oben [251, 248, 242] mitte [255, 255, 255]
+20:47:22 ZIEH 0.03,0.6 -> 0.03,0.5
+20:47:22 BILD dunkel-m-07-nach-zurueck-gescrollt oben [251, 248, 242] mitte [251, 248, 242]
+20:47:25 ZIEH 0.8,0.105 -> 0.2,0.105
+20:47:25 BILD dunkel-m-08-leiste-gewischt oben [251, 248, 242] mitte [251, 248, 242]
+20:47:28 TIPP Menue links 23,51
+20:47:29 BILD dunkel-m-09-leiste-links oben [251, 248, 242] mitte [251, 248, 242]
+20:47:33 TIPP Punkt 2 118,65
+20:47:39 ZIEH 0.03,0.7 -> 0.03,0.4
+20:47:39 BILD dunkel-m-10-drehen-ablauf-vorher oben [251, 248, 242] mitte [253, 252, 249]
+20:47:43 BILD dunkel-m-11-drehen-ablauf-quer oben [243, 236, 224] mitte [255, 255, 255]
+20:47:46 BILD dunkel-m-12-drehen-ablauf-nachher oben [251, 248, 242] mitte [253, 252, 249]
+20:47:49 TIPP Punkt 4 295,65
+20:47:55 ZIEH 0.03,0.7 -> 0.03,0.4
+20:47:55 BILD dunkel-m-13-drehen-form-vorher oben [251, 248, 242] mitte [251, 248, 242]
+20:47:59 BILD dunkel-m-14-drehen-form-quer oben [242, 235, 223] mitte [105, 121, 101]
+20:48:02 BILD dunkel-m-15-drehen-form-nachher oben [251, 248, 242] mitte [251, 248, 242]
+20:48:17 BILD dunkel-m-16-ende oben [251, 248, 242] mitte [86, 102, 79]

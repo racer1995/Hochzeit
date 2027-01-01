@@ -1,0 +1,1 @@
+/bin/sh: line 1: 59088 Killed: 9               python3 werkzeug/leiste_mass.py /tmp/dunkel-echt.mp4 /tmp/aus/film-dunkel-echt

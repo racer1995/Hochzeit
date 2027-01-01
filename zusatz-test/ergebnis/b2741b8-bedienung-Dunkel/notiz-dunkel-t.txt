@@ -1,0 +1,91 @@
+20:48:35 AUF seite.html?gast&zu&mitte
+20:48:36 OK mittig Anfang: Lage 0 0 0 0
+20:48:41 TIPP Punkt 1 42,65
+20:48:47 OK mittig Tipp auf 1: Lage 1 0 17 0
+20:48:47 BILD dunkel-t-01-mitte-tipp-1 oben [251, 248, 242] mitte [255, 255, 255]
+20:48:52 TIPP Punkt 4 295,65
+20:48:58 OK mittig Tipp auf 4: Lage 4 0 17 0
+20:48:58 BILD dunkel-t-02-mitte-tipp-4 oben [251, 248, 242] mitte [255, 255, 255]
+20:49:02 TIPP Menue rechts 352,51
+20:49:10 FEHLT Menue rechts
+20:49:18 FEHLT Menue rechts
+20:49:22 TIPP Punkt 7 332,65
+20:49:27 OK mittig Tipp auf 7: Lage 7 0 17 0
+20:49:27 BILD dunkel-t-03-mitte-tipp-7 oben [251, 248, 242] mitte [251, 248, 242]
+20:49:33 TIPP Menue links 23,51
+20:49:39 TIPP Punkt 2 118,65
+20:49:44 OK mittig Tipp auf 2: Lage 2 0 17 0
+20:49:44 BILD dunkel-t-04-mitte-tipp-2 oben [251, 248, 242] mitte [243, 236, 224]
+20:49:48 TIPP Menue rechts 352,51
+20:49:54 TIPP Punkt 6 257,65
+20:50:00 OK mittig Tipp auf 6: Lage 6 0 17 0
+20:50:00 BILD dunkel-t-05-mitte-tipp-6 oben [251, 248, 242] mitte [255, 255, 255]
+20:50:04 TIPP Menue links 23,51
+20:50:10 TIPP Punkt 3 203,65
+20:50:16 OK mittig Tipp auf 3: Lage 3 0 17 0
+20:50:16 BILD dunkel-t-06-mitte-tipp-3 oben [251, 248, 242] mitte [255, 255, 255]
+20:50:20 TIPP Menue rechts 352,51
+20:50:26 TIPP Punkt 5 164,65
+20:50:31 OK mittig Tipp auf 5: Lage 5 0 17 0
+20:50:31 BILD dunkel-t-07-mitte-tipp-5 oben [251, 248, 242] mitte [251, 248, 242]
+20:50:37 OK mittig quer: Lage 5 0 -69 0
+20:50:37 BILD dunkel-t-08-mitte-quer oben [255, 255, 255] mitte [251, 248, 242]
+20:50:41 OK mittig wieder hoch: Lage 5 0 17 0
+20:50:41 BILD dunkel-t-09-mitte-hoch oben [251, 248, 242] mitte [251, 248, 242]
+20:50:49 AUF seite.html?gast&zu&mitte&w
+20:50:53 ZIEH 0.03,0.75 -> 0.03,0.3
+20:50:56 OK mittig gewischt 1: Lage 0 0 0 0
+20:51:01 ZIEH 0.03,0.75 -> 0.03,0.3
+20:51:04 OK mittig gewischt 2: Lage 1 0 -90 0
+20:51:08 ZIEH 0.03,0.75 -> 0.03,0.3
+20:51:12 OK mittig gewischt 3: Lage 1 0 -541 0
+20:51:16 ZIEH 0.03,0.75 -> 0.03,0.3
+20:51:19 OK mittig gewischt 4: Lage 2 0 197 0
+20:51:19 BILD dunkel-t-10-mitte-wisch-4 oben [251, 248, 242] mitte [243, 236, 224]
+20:51:24 ZIEH 0.03,0.75 -> 0.03,0.3
+20:51:27 OK mittig gewischt 5: Lage 2 0 -258 0
+20:51:31 ZIEH 0.03,0.75 -> 0.03,0.3
+20:51:35 OK mittig gewischt 6: Lage 2 0 -708 0
+20:51:39 ZIEH 0.03,0.75 -> 0.03,0.3
+20:51:42 OK mittig gewischt 7: Lage 2 0 -1163 0
+20:51:46 ZIEH 0.03,0.75 -> 0.03,0.3
+20:51:50 OK mittig gewischt 8: Lage 2 0 -1612 0
+20:51:50 BILD dunkel-t-11-mitte-wisch-8 oben [251, 248, 242] mitte [243, 236, 224]
+20:51:54 ZIEH 0.03,0.75 -> 0.03,0.3
+20:51:58 OK mittig gewischt 9: Lage 2 0 -2060 0
+20:52:02 ZIEH 0.03,0.75 -> 0.03,0.3
+20:52:05 OK mittig gewischt 10: Lage 3 0 -16 0
+20:52:09 ZIEH 0.03,0.75 -> 0.03,0.3
+20:52:13 OK mittig gewischt 11: Lage 3 0 -471 0
+20:52:17 ZIEH 0.03,0.75 -> 0.03,0.3
+20:52:20 OK mittig gewischt 12: Lage 3 0 -929 0
+20:52:20 BILD dunkel-t-12-mitte-wisch-12 oben [251, 248, 242] mitte [105, 121, 101]
+20:52:25 ZIEH 0.03,0.75 -> 0.03,0.3
+20:52:28 OK mittig gewischt 13: Lage 3 0 -1384 0
+20:52:32 ZIEH 0.03,0.75 -> 0.03,0.3
+20:52:36 OK mittig gewischt 14: Lage 4 0 0 0
+20:52:40 ZIEH 0.03,0.75 -> 0.03,0.3
+20:52:44 OK mittig gewischt 15: Lage 4 0 -455 0
+20:52:48 ZIEH 0.03,0.75 -> 0.03,0.3
+20:52:52 OK mittig gewischt 16: Lage 5 0 -78 0
+20:52:52 BILD dunkel-t-13-mitte-wisch-16 oben [251, 248, 242] mitte [251, 248, 242]
+20:52:56 ZIEH 0.03,0.75 -> 0.03,0.3
+20:53:00 OK mittig gewischt 17: Lage 6 0 -80 0
+20:53:04 ZIEH 0.03,0.75 -> 0.03,0.3
+20:53:08 OK mittig gewischt 18: Lage 6 0 -536 0
+20:53:12 ZIEH 0.03,0.75 -> 0.03,0.3
+20:53:15 OK mittig gewischt 19: Lage 7 0 204 0
+20:53:19 ZIEH 0.03,0.75 -> 0.03,0.3
+20:53:23 OK mittig gewischt 20: Lage 7 0 -260 0
+20:53:23 BILD dunkel-t-14-mitte-wisch-20 oben [251, 248, 242] mitte [250, 247, 241]
+20:53:26 ZIEH 0.03,0.75 -> 0.03,0.3
+20:53:29 OK mittig gewischt 21: Lage 7 0 -274 0
+20:53:32 ZIEH 0.03,0.75 -> 0.03,0.3
+20:53:35 OK mittig gewischt 22: Lage 7 0 -351 0
+20:53:38 ZIEH 0.03,0.75 -> 0.03,0.3
+20:53:42 OK mittig gewischt 23: Lage 7 0 -351 0
+20:53:44 ZIEH 0.03,0.75 -> 0.03,0.3
+20:53:48 OK mittig gewischt 24: Lage 7 0 -351 0
+20:53:48 BILD dunkel-t-15-mitte-wisch-24 oben [251, 248, 242] mitte [86, 102, 79]
+20:54:26 OK mittig wieder ganz oben: Lage 0 0 0 0
+20:54:26 BILD dunkel-t-16-mitte-oben oben [251, 248, 242] mitte [244, 239, 227]
