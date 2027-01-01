@@ -3,3 +3,8 @@
 16:31:14 Weg für Bildschirmfotos: 0
 16:31:14 Android 15 (API 35) sdk_gphone64_x86_64 · Chrome 124.0.6367.219 · Bildschirm 1080x2400, Physical density: 420 · Bedienung 0 (0 = Knöpfe, 2 = Gesten) · Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36 · 
 16:31:24 Simulator läuft flüssig
+16:32:15 [hell] bestanden: Helfer und Links / Helfer: leer senden, Übersicht, ändern, abbrechen, Netzaussetzer (49s) Herz 11.2 unter dem Dach, 0.3 über den Lichtern
+16:32:44 [hell] bestanden: Helfer und Links / Helfer: alles bricht ab, Hinweis, noch einmal (29s) 
+16:32:58 [hell] bestanden: Helfer und Links / Herz unterm Dach auch bei den Gästen (14s) Herz 11.2 unter dem Dach, 0.3 über den Lichtern
+16:34:18 [hell] bestanden: Helfer und Links / Karten- und Unterkunftslinks öffnen das richtige Ziel (79s) 8 Links
+16:34:23 [hell] bestanden: Helfer und Links / Grafik und Text zu den Unterkünften: nichts abgeschnitten oder übereinander (6s) 
