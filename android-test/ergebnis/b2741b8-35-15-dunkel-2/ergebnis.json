@@ -219,5 +219,44 @@
    "dunkel-link-begleitung-danke.jpg"
   ],
   "s": 29
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Darstellung",
+  "name": "ganze Seite: nichts zu breit, überall hell",
+  "status": "bestanden",
+  "text": "abgeschnittener Text: B.sr,B.sr | Breite 412",
+  "bilder": [
+   "dunkel-abschnitt-1.jpg",
+   "dunkel-abschnitt-2.jpg",
+   "dunkel-abschnitt-3.jpg",
+   "dunkel-abschnitt-4.jpg",
+   "dunkel-abschnitt-5.jpg",
+   "dunkel-abschnitt-6.jpg",
+   "dunkel-abschnitt-7.jpg"
+  ],
+  "s": 16
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Darstellung",
+  "name": "Themen-Knöpfe bei Fragen, Aufklappen, Anrufen",
+  "status": "bestanden",
+  "text": "nach „Anrufen“ offen: com.google.android.dialer",
+  "bilder": [
+   "dunkel-anrufen.jpg"
+  ],
+  "s": 33
+ },
+ {
+  "modus": "dunkel",
+  "gruppe": "Darstellung",
+  "name": "quer: Breite, Leiste, Drehen verliert keine Eingaben",
+  "status": "bestanden",
+  "text": "",
+  "bilder": [
+   "dunkel-quer.jpg"
+  ],
+  "s": 11
  }
 ]
