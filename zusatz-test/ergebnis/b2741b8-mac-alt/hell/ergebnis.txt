@@ -1,0 +1,147 @@
+Browser: Safari 27.2 | macOS 15.8.3 
+     Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15
+     Kann der Browser: {"viewAnimation":true,"has":true,"svh":true,"scrollend":true,"gross":"1440x848","inert":true,"scrollAnimation":true,"clip":true}
+ok   Passwort: falsches Passwort wird abgelehnt 
+ok   Passwort: richtiges Passwort öffnet 
+ok   Passwort: Schriften geladen 
+ok   1440x900 Darstellung: nichts zu breit {"b":1425,"n":7,"sw":1425,"l":[]}
+ok   1440x900 Darstellung: alle sieben Abschnitte 
+ok   1440x900 Darstellung: Abstände zwischen den Abschnitten [["geschichte",80,80],["ablauf",80,80],["orte",80,80],["rsvp",80,80],["geschenke",80,80],["kontakt",80,80],["fragen",80,80]]
+ok   1440x900 Darstellung: überall hell, Leiste klebt oben und verdeckt nichts []
+ok   1440x900 Darstellung: Fotos geladen []
+ok   1440x900 Menü: jeder Sprung: Überschrift frei, Punkt markiert, in der Mitte 18, 18, 19, 19, 18, 18, 18
+ok   1440x900 Fotos: jedes Foto der Reihe lädt []
+ok   1440x900 Fotos: Pfeil blättert weiter 0 → 190
+ok   1440x900 Fotos: VIP-Pass öffnet groß 
+ok   1440x900 Fotos: VIP-Pass ganz im Bild [true,true,true,true]
+ok   1440x900 Fotos: VIP-Pass schließt 
+ok   1440x900 Fotos: Ort öffnet groß 
+ok   1440x900 Fotos: Ort ganz im Bild [true,true,true,true]
+ok   1440x900 Fotos: Ort schließt 
+ok   1440x900 Fragen: Themen-Knopf wirkt 
+ok   1440x900 Fragen: Satz zwischen den Orten [28,12]
+ok   1440x900 Fragen: Abstände um Überschriften [34,80,514,529,12,1.2,1.2,1440]
+ok   1440x900 Fragen: Aufklappen wirkt 
+ok   1180x820 Darstellung: nichts zu breit {"b":1165,"n":7,"sw":1165,"l":[]}
+ok   1180x820 Darstellung: alle sieben Abschnitte 
+ok   1180x820 Darstellung: Abstände zwischen den Abschnitten [["geschichte",80,80],["ablauf",80,80],["orte",80,80],["rsvp",80,80],["geschenke",80,80],["kontakt",80,80],["fragen",80,80]]
+ok   1180x820 Darstellung: überall hell, Leiste klebt oben und verdeckt nichts []
+ok   1180x820 Darstellung: Fotos geladen []
+ok   1180x820 Menü: jeder Sprung: Überschrift frei, Punkt markiert, in der Mitte 18, 18, 19, 19, 18, 18, 18
+ok   1180x820 Fotos: jedes Foto der Reihe lädt []
+ok   1180x820 Fotos: Pfeil blättert weiter 0 → 190
+ok   1180x820 Fotos: VIP-Pass öffnet groß 
+ok   1180x820 Fotos: VIP-Pass ganz im Bild [true,true,true,true]
+ok   1180x820 Fotos: VIP-Pass schließt 
+ok   1180x820 Fotos: Ort öffnet groß 
+ok   1180x820 Fotos: Ort ganz im Bild [true,true,true,true]
+ok   1180x820 Fotos: Ort schließt 
+ok   1180x820 Fragen: Themen-Knopf wirkt 
+ok   1180x820 Fragen: Satz zwischen den Orten [28,12]
+ok   1180x820 Fragen: Abstände um Überschriften [34,80,384,399,12,1.2,1.2,1180]
+ok   1180x820 Fragen: Aufklappen wirkt 
+ok   820x1180 Darstellung: nichts zu breit {"b":805,"n":7,"sw":805,"l":[]}
+ok   820x1180 Darstellung: alle sieben Abschnitte 
+ok   820x1180 Darstellung: Abstände zwischen den Abschnitten [["geschichte",80,80],["ablauf",80,80],["orte",80,80],["rsvp",80,80],["geschenke",80,80],["kontakt",80,80],["fragen",80,80]]
+ok   820x1180 Darstellung: überall hell, Leiste klebt oben und verdeckt nichts []
+ok   820x1180 Darstellung: Fotos geladen []
+ok   820x1180 Menü: jeder Sprung: Überschrift frei, Punkt markiert, in der Mitte 18, 18, 19, 18, 18, 19, 252 Ende
+ok   820x1180 Fotos: jedes Foto der Reihe lädt []
+ok   820x1180 Fotos: Pfeil blättert weiter 0 → 236
+ok   820x1180 Fotos: VIP-Pass öffnet groß 
+ok   820x1180 Fotos: VIP-Pass ganz im Bild [true,true,true,true]
+ok   820x1180 Fotos: VIP-Pass schließt 
+ok   820x1180 Fotos: Ort öffnet groß 
+ok   820x1180 Fotos: Ort ganz im Bild [true,true,true,true]
+ok   820x1180 Fotos: Ort schließt 
+ok   820x1180 Fragen: Themen-Knopf wirkt 
+ok   820x1180 Fragen: Satz zwischen den Orten [28,12]
+ok   820x1180 Fragen: Abstände um Überschriften [34,80,204,219,12,1.2,1.2,820]
+ok   820x1180 Fragen: Aufklappen wirkt 
+ok   390x760 Darstellung: nichts zu breit {"b":375,"n":7,"sw":375,"l":[]}
+ok   390x760 Darstellung: alle sieben Abschnitte 
+ok   390x760 Darstellung: Abstände zwischen den Abschnitten [["geschichte",80,56],["ablauf",56,56],["orte",56,56],["rsvp",56,56],["geschenke",56,56],["kontakt",56,56],["fragen",56,56]]
+ok   390x760 Darstellung: überall hell, Leiste klebt oben und verdeckt nichts []
+ok   390x760 Darstellung: Fotos geladen []
+ok   390x760 Menü: jeder Sprung: Überschrift frei, Punkt markiert, in der Mitte 17, 17, 17, 17, 17, 17, 17
+ok   390x760 Fotos: jedes Foto der Reihe lädt []
+ok   390x760 Fotos: Pfeil blättert weiter 0 → 286
+ok   390x760 Fotos: VIP-Pass öffnet groß 
+ok   390x760 Fotos: VIP-Pass ganz im Bild [true,true,true,true]
+ok   390x760 Fotos: VIP-Pass schließt 
+ok   390x760 Fotos: Ort öffnet groß 
+ok   390x760 Fotos: Ort ganz im Bild [true,true,true,true]
+ok   390x760 Fotos: Ort schließt 
+ok   390x760 Fragen: Themen-Knopf wirkt 
+ok   390x760 Fragen: Satz zwischen den Orten [28,12]
+FEHL 390x760 Fragen: Abstände um Überschriften [34,56,16,31,12,1.2,1.2,390]
+ok   390x760 Fragen: Aufklappen wirkt 
+ok   1440x900 Familie: Willkommenskarte offen 
+ok   1440x900 Familie: Karte schließt in den Knopf 
+ok   1440x900 Familie: Anrede steht oben 
+ok   1440x900 Familie: fehlendes Alter wird gemeldet 
+     3 Brursord eoaein: 2 Ealnrureer, 1 Bedd
+ok   1440x900 Familie: Zusage: Sende-Animation erscheint 
+ok   1440x900 Familie: Zusage: Animation ganz im Bild [339,132]
+ok   1440x900 Familie: Zusage: genau einmal gesendet 1
+ok   1440x900 Familie: Alter kommt an Rita (5 J.)
+ok   1440x900 Familie: Bestätigung 
+ok   1440x900 Familie: Änderung auf Absage: Sende-Animation erscheint 
+ok   1440x900 Familie: Änderung auf Absage: Animation ganz im Bild [338,133]
+ok   1440x900 Familie: Änderung auf Absage: genau einmal gesendet 1
+ok   1440x900 Familie: Absage kommt an Nein
+ok   1440x900 Familie: Bestätigung der Absage 
+ok   1440x900 Familie: erneutes Öffnen zeigt die Antwort 
+ok   1440x900 Einzelgast: Zeile nennt eine Person 1 Botssn estse: 1 Erwachsener
+ok   1440x900 Einzelgast: Feld für den Namen der Begleitung 
+ok   1440x900 Einzelgast: mit Begleitung: Sende-Animation erscheint 
+ok   1440x900 Einzelgast: mit Begleitung: Animation ganz im Bild [338,133]
+ok   1440x900 Einzelgast: mit Begleitung: genau einmal gesendet 1
+ok   1440x900 Einzelgast: Begleitung kommt an Emil, Begleitung: Alex Test
+ok   1440x900 Einzelgast: Bestätigung 
+ok   1440x900 Helfer: Helfer: Sende-Animation erscheint 
+ok   1440x900 Helfer: Helfer: Animation ganz im Bild [338,133]
+ok   1440x900 Helfer: Helfer: genau einmal gesendet 1
+ok   1440x900 Helfer: Angaben kommen an Helfer Laktose
+ok   1440x900 Helfer: Übersicht mit Ändern-Knopf 
+ok   1440x900 ohne Link: Zusage: Sende-Animation erscheint 
+ok   1440x900 ohne Link: Zusage: Animation ganz im Bild [339,133]
+ok   1440x900 ohne Link: Zusage: genau einmal gesendet 1
+ok   1440x900 ohne Link: Angaben kommen an ["1","1","Kim (7 J.)"]
+ok   1440x900 ohne Link: Erfolgsmeldung 
+ok   1440x900 Neuladen: Stelle bleibt 2146 → 2146
+ok   390x760 Familie: Willkommenskarte offen 
+ok   390x760 Familie: Karte schließt in den Knopf 
+ok   390x760 Familie: Anrede steht oben 
+ok   390x760 Familie: fehlendes Alter wird gemeldet 
+     3 Brursord eoaein: 2 Ealnrureer, 1 Bedd
+ok   390x760 Familie: Zusage: Sende-Animation erscheint 
+ok   390x760 Familie: Zusage: Animation ganz im Bild [267,174]
+ok   390x760 Familie: Zusage: genau einmal gesendet 1
+ok   390x760 Familie: Alter kommt an Rita (5 J.)
+ok   390x760 Familie: Bestätigung 
+ok   390x760 Familie: Änderung auf Absage: Sende-Animation erscheint 
+ok   390x760 Familie: Änderung auf Absage: Animation ganz im Bild [267,173]
+ok   390x760 Familie: Änderung auf Absage: genau einmal gesendet 1
+ok   390x760 Familie: Absage kommt an Nein
+ok   390x760 Familie: Bestätigung der Absage 
+ok   390x760 Familie: erneutes Öffnen zeigt die Antwort 
+ok   390x760 Einzelgast: Zeile nennt eine Person 1 Botssn estse: 1 Erwachsener
+ok   390x760 Einzelgast: Feld für den Namen der Begleitung 
+ok   390x760 Einzelgast: mit Begleitung: Sende-Animation erscheint 
+ok   390x760 Einzelgast: mit Begleitung: Animation ganz im Bild [267,173]
+ok   390x760 Einzelgast: mit Begleitung: genau einmal gesendet 1
+ok   390x760 Einzelgast: Begleitung kommt an Emil, Begleitung: Alex Test
+ok   390x760 Einzelgast: Bestätigung 
+ok   390x760 Helfer: Helfer: Sende-Animation erscheint 
+ok   390x760 Helfer: Helfer: Animation ganz im Bild [267,173]
+ok   390x760 Helfer: Helfer: genau einmal gesendet 1
+ok   390x760 Helfer: Angaben kommen an Helfer Laktose
+ok   390x760 Helfer: Übersicht mit Ändern-Knopf 
+ok   390x760 ohne Link: Zusage: Sende-Animation erscheint 
+ok   390x760 ohne Link: Zusage: Animation ganz im Bild [267,174]
+ok   390x760 ohne Link: Zusage: genau einmal gesendet 1
+ok   390x760 ohne Link: Angaben kommen an ["1","1","Kim (7 J.)"]
+ok   390x760 ohne Link: Erfolgsmeldung 
+ok   390x760 Neuladen: Stelle bleibt 1937 → 1937
+140 ok, 1 Fehler
