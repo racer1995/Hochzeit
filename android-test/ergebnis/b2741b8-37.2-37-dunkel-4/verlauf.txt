@@ -29,3 +29,4 @@
 16:38:05 [dunkel] bestanden: Zoom-Sperre / Abstände um Überschriften, Countdown, Geschenke, Anmeldung (6s) 
 16:38:28 [dunkel] Fehler: Zoom-Sperre / Fragen passend zur Anrede: Familie und Einzelgast (24s) TESTFAMY44: Anrede kommt nicht
 16:38:53 [dunkel] bestanden: Zoom-Sperre / Anrede wird beim Wiederkommen nicht neu aufgebaut (25s) 
+16:39:12 FERTIG 19 von 21
