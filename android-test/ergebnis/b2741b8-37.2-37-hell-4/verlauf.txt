@@ -6,3 +6,7 @@
 16:32:32 Weg für Bildschirmfotos: 1
 16:32:32 Android 17 (API 37) sdk_gphone64_x86_64 · Chrome 149.0.7827.5 · Bildschirm 1080x2400, Physical density: 420 · Bedienung 0 (0 = Knöpfe, 2 = Gesten) · Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Mobile Safari/537.36 · 
 16:32:51 Simulator läuft flüssig
+16:34:05 [hell] bestanden: Personen und Anrede / Paar: Zeile, Meldungen und Bestätigung mit Namen (67s) 
+16:34:49 [hell] bestanden: Personen und Anrede / Einzelgast: allein, nur Begleitung, zusammen, ändern (44s) 
+16:35:17 [hell] bestanden: Personen und Anrede / Mehrere mit Begleitung: nur die Begleitung geht nicht (28s) 
+16:35:31 [hell] bestanden: Personen und Anrede / Plus, Fotopfeile und Buchstabe sitzen mittig (14s) {"plus":[0,0],"links":[0,0],"rechts":[0,0]}
