@@ -216,6 +216,9 @@ final class T: XCTestCase {
     // VIP-Foto bei langsamem Netz: Ring statt Kasten mit Bildtext, dann das Foto (PR 109), Bilder ansehen
     auf("seite.html?gast&zu&ziel=vip&langsam=1", 4); p(0.5, 0.5).tap(); bild("vip-laedt-1"); bild("vip-laedt-2"); sleep(6); bild("vip-da")
     auf("seite.html?gast&zu&anrede", 9); bild("anrede")
+    // PR 115: Satz zwischen den Orten, Fragen passend zur Anrede. Zeilen TEXTE in messung.txt (werkzeug/ende.py), Bilder ansehen
+    auf("seite.html?gast&zu&ziel=satz&x1", 9); bild("orte-satz"); punkt(7); sleep(1); bild("fragen-familie")
+    auf("seite.html?gast&zu&solo=1&x2", 9); punkt(7); sleep(1); bild("fragen-einzelgast")
   }
   // Seitenende (PR 105): Leiste bleibt beim Wischen bis ganz unten stehen, Herunterziehen lädt am Anfang neu, sonst nicht. Auswertung: werkzeug/ende.py
   func zug(_ y1: Double, _ y2: Double, _ v: Double, halten: Double = 0.4) { p(0.03, y1).press(forDuration: 0.05, thenDragTo: p(0.03, y2), withVelocity: XCUIGestureVelocity(rawValue: CGFloat(v)), thenHoldForDuration: halten) }
