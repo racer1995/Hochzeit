@@ -25,3 +25,28 @@ hell-ende.mp4: 1478 Bilder, Leiste endet bei 120.9 bis 173.7, ohne Leiste (Laden
     bei 3.02s: Lücke 28.1, Überdeckung 0.0
     bei 3.12s: Lücke 28.1, Überdeckung 0.0
     bei 3.22s: Lücke 28.1, Überdeckung 0.0
+hell-ende.mp4: 1478 Bilder, 1118 verschiedene, größter Rollweg je Bild 43 % der Höhe, nicht vergleichbar 1
+  FLIMMERN bei 14.25s, 1 Bild(er) lang, 268 Punkte bei x 64 % y 93 %, rollender Inhalt
+  FLIMMERN bei 14.34s, 1 Bild(er) lang, 260 Punkte bei x 64 % y 93 %, rollender Inhalt
+  FLIMMERN bei 14.36s, 1 Bild(er) lang, 57 Punkte bei x 71 % y 91 %, rollender Inhalt
+  FLIMMERN bei 14.38s, 1 Bild(er) lang, 504 Punkte bei x 50 % y 91 %, rollender Inhalt
+  FLIMMERN bei 14.40s, 1 Bild(er) lang, 52 Punkte bei x 71 % y 91 %, rollender Inhalt
+  FLIMMERN bei 14.48s, 1 Bild(er) lang, 32 Punkte bei x 17 % y 93 %, rollender Inhalt
+  FLIMMERN bei 14.88s, 2 Bild(er) lang, 161 Punkte bei x 56 % y 92 %, rollender Inhalt
+  FLIMMERN bei 14.90s, 1 Bild(er) lang, 87 Punkte bei x 50 % y 91 %, rollender Inhalt
+  FLIMMERN bei 14.97s, 1 Bild(er) lang, 100 Punkte bei x 50 % y 91 %, rollender Inhalt
+  FLIMMERN bei 15.06s, 1 Bild(er) lang, 104 Punkte bei x 52 % y 91 %, rollender Inhalt
+  FLIMMERN bei 15.13s, 2 Bild(er) lang, 216 Punkte bei x 50 % y 90 %, rollender Inhalt
+  FLIMMERN bei 15.15s, 4 Bild(er) lang, 36 Punkte bei x 12 % y 91 %, rollender Inhalt
+  FLIMMERN bei 15.16s, 5 Bild(er) lang, 111 Punkte bei x 48 % y 91 %, rollender Inhalt
+  FLIMMERN bei 15.20s, 5 Bild(er) lang, 163 Punkte bei x 30 % y 91 %, rollender Inhalt
+  FLIMMERN bei 15.22s, 2 Bild(er) lang, 50 Punkte bei x 28 % y 91 %, rollender Inhalt
+  FLIMMERN bei 15.23s, 5 Bild(er) lang, 40 Punkte bei x 14 % y 91 %, rollender Inhalt
+  FLIMMERN bei 15.27s, 5 Bild(er) lang, 39 Punkte bei x 13 % y 91 %, rollender Inhalt
+  FLIMMERN bei 24.43s, 5 Bild(er) lang, 67 Punkte bei x 29 % y 92 %, fester Teil
+  FLIMMERN bei 24.45s, 5 Bild(er) lang, 73 Punkte bei x 29 % y 94 %, fester Teil
+  FLIMMERN bei 24.46s, 4 Bild(er) lang, 217 Punkte bei x 70 % y 14 %, fester Teil
+  Ergebnis: 24 Fundstellen
+IOServiceMatchingfailed for: AppleM2ScalerParavirtDriver
+avconvert completed with error:0.
+
