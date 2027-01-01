@@ -9,3 +9,20 @@
 16:39:35 [dunkel] bestanden: Personen und Anrede / Einzelgast: allein, nur Begleitung, zusammen, ändern (44s) 
 16:40:02 [dunkel] bestanden: Personen und Anrede / Mehrere mit Begleitung: nur die Begleitung geht nicht (28s) 
 16:40:15 [dunkel] bestanden: Personen und Anrede / Plus, Fotopfeile und Buchstabe sitzen mittig (13s) {"plus":[0,0],"links":[0,0],"rechts":[0,0]}
+16:40:47 [dunkel] bestanden: Zoom-Sperre / Kontrolle: auf Text wirkt die Zwei-Finger-Geste (11s) Vergrößerung 5.00
+16:40:54 [dunkel] bestanden: Zoom-Sperre / Grafik: kein Zoom, Scrollen geht weiter (7s) 
+16:41:00 [dunkel] bestanden: Zoom-Sperre / Fotoreihe: kein Zoom, Scrollen geht weiter (6s) 
+16:41:06 [dunkel] bestanden: Zoom-Sperre / VIP-Pass: kein Zoom, Scrollen geht weiter (6s) 
+16:41:11 [dunkel] bestanden: Zoom-Sperre / Ort 1: kein Zoom, Scrollen geht weiter (6s) 
+16:41:17 [dunkel] bestanden: Zoom-Sperre / Ort 2: kein Zoom, Scrollen geht weiter (6s) 
+16:41:23 [dunkel] bestanden: Zoom-Sperre / Kontakte: kein Zoom, Scrollen geht weiter (6s) 
+16:41:33 [dunkel] bestanden: Zoom-Sperre / Seite schon gezoomt: auf dem Foto kommt man wieder heraus (10s) 5.00 → 1.00
+16:41:40 [dunkel] bestanden: Zoom-Sperre / Foto groß geöffnet: kein Zoom, schließt normal (7s) 
+16:41:49 [dunkel] bestanden: Zoom-Sperre / Ort 1: Abstand, Foto öffnet groß, Doppeltipp zoomt nicht (9s) 
+16:41:58 [dunkel] bestanden: Zoom-Sperre / Ort 2: Abstand, Foto öffnet groß, Doppeltipp zoomt nicht (9s) 
+16:42:12 [dunkel] bestanden: Zoom-Sperre / VIP-Foto bei langsamem Netz: Ring statt Kasten, dann das Foto (14s) 
+16:42:15 [dunkel] bestanden: Zoom-Sperre / Seitenende: Nachfedern bleibt bei Android unverändert (3s) 
+16:42:18 [dunkel] bestanden: Zoom-Sperre / Satz zwischen den beiden Orten: Abstand, mittig (2s) 
+16:42:24 [dunkel] bestanden: Zoom-Sperre / Abstände um Überschriften, Countdown, Geschenke, Anmeldung (6s) 
+16:42:47 [dunkel] Fehler: Zoom-Sperre / Fragen passend zur Anrede: Familie und Einzelgast (24s) TESTFAMY44: Anrede kommt nicht
+16:43:13 [dunkel] bestanden: Zoom-Sperre / Anrede wird beim Wiederkommen nicht neu aufgebaut (25s) 
