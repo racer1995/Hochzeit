@@ -23,3 +23,9 @@ system-images;android-37.2;google_apis_playstore;x86_64
 system-images;android-37.2;google_apis_playstore_ps16k;x86_64
 system-images;android-37.2;google_apis_ps16k;x86_64
 16:29:13 Auftrag: system-images;android-35;google_apis_playstore;x86_64, Grafik swiftshader_indirect
+GLDMA = on
+GLDMA2 = on
+GLDirectMem = off
+Vulkan = off
+16:29:14 lade system-images;android-35;google_apis_playstore;x86_64
+16:30:24 Android läuft, warte auf Chrome (Version: ImageMagick 6.9.12-98 Q16 x86_6)
