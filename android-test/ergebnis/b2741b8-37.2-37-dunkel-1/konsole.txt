@@ -23,3 +23,4 @@
 16:39:22 [dunkel] bestanden: Menüleiste / Leiste seitlich wischen, Seite bleibt stehen (4s) 
 16:39:49 [dunkel] bestanden: Menüleiste / Zurück-Taste nach einem Sprung (27s) vorher 700, Sprung 4421, zurück 700
 16:39:56 [dunkel] bestanden: Menüleiste / schnelles Wischen: Leiste bleibt oben (7s) 105 Einzelbilder gemessen
+16:40:01 FERTIG 11 von 13
