@@ -40,3 +40,4 @@ GLDirectMem = off
 Vulkan = off
 16:35:58 lade system-images;android-37.2;google_apis_playstore;x86_64
 16:36:58 Android läuft, warte auf Chrome (Version: ImageMagick 6.9.12-98 Q16 x86_6)
+16:38:12 ruhig: 8, Neustarts: 0
